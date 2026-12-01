@@ -3,7 +3,7 @@ import json
 import math
 import re
 import secrets
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, timedelta
 from difflib import get_close_matches
 from functools import lru_cache
@@ -170,10 +170,14 @@ def browse(category='', sub='', slug=''):
     if sub or slug:
         crumbs.append((name, request.path))
     rows = groups.get(key, [])
-    ranked = bool(category and not sub and not site and request.args.get('ranking') == 'top')
-    if ranked:
-        rows = rows[:40]
+    available_total = len(rows)
     query = request.args.get('q', '').strip()[:160]
+    top_mode = bool(category and not sub and not site and not query and request.args.get('ranking') != 'all')
+    all_mode = bool(category and not sub and not site and request.args.get('ranking') == 'all')
+    ranked = top_mode
+    if top_mode:
+        rows = rows[:40]
+    scope_rows = rows
     if query:
         hits = matches(query, terms)
         rows = [r for r in rows if r['slug'] in hits]
@@ -203,6 +207,12 @@ def browse(category='', sub='', slug=''):
     if not 1 <= page <= pages:
         abort(404)
     visible = rows[(page-1)*PAGE_SIZE:page*PAGE_SIZE]
+    price_counts = Counter(r['pricing'] for r in scope_rows)
+    latest = max((r['last_verified'] for r in scope_rows), default='')
+    updated_label = date.fromisoformat(latest).strftime('%b %d, %Y') if latest else 'Not yet checked'
+    category_stats = sorted(((k, c['name'], len(groups[k])) for k, c in cats.items() if k in groups), key=lambda item: (-item[2], item[1]))
+    popular_subs = sorted(((k, label, len(groups.get(category + '/' + k, []))) for k, label in subs.items()), key=lambda item: (-item[2], item[1]))[:6]
+    page_numbers = list(range(1, pages + 1)) if pages <= 7 else sorted({1, pages, page, *range(max(2, page - 1), min(pages, page + 1) + 1)})
     description = site['detail'] if site else editorial().get(key, 'Explore verified websites by subject and compare their pricing, platforms and practical uses.')
     metadata = site.get('seo', {}) if site else {}
     g.directory_seo = (metadata.get('title', name + ' | SanuwarTools'), metadata.get('description', description))
@@ -212,9 +222,21 @@ def browse(category='', sub='', slug=''):
     g.directory_ads = bool(not request.args and (site['ad_eligible'] if site else rows and all(r['ad_eligible'] for r in rows)))
     def page_url(n):
         return '?' + urlencode(dict(request.args, page=n))
+    def wd_url(**updates):
+        params = request.args.to_dict()
+        params.pop('page', None)
+        for field, value in updates.items():
+            if value is None:
+                params.pop(field, None)
+            else:
+                params[field] = value
+        return request.path + ('?' + urlencode(params) if params else '')
     return render_template('web_directory.html',site=site, name=name, description=description, crumbs=crumbs,
         ranks={r['slug']:r['_ranks'][key] for r in visible}, rows=visible, total=len(rows), groups=groups, cats=cats, category=category, subs=subs, sub=sub, query=query,
-        platforms=sorted({r["platform"] for r in groups.get(key,[])}),
-        prices=sorted({r["pricing"] for r in groups.get(key,[])}),
-        languages=sorted({lang for r in groups.get(key,[]) for lang in r['languages']}),
-        ranked=ranked, related=[r for r in groups.get(category,[]) if r!=site][:4], page=page, pages=pages, page_url=page_url)
+        platforms=sorted({r["platform"] for r in scope_rows}),
+        prices=sorted({r["pricing"] for r in scope_rows}),
+        languages=sorted({lang for r in scope_rows for lang in r['languages']}),
+        ranked=ranked, all_mode=all_mode, available_total=available_total, scope_total=len(scope_rows),
+        price_counts=price_counts, updated_label=updated_label, category_stats=category_stats, popular_subs=popular_subs,
+        page_numbers=page_numbers, wd_url=wd_url,
+        related=[r for r in groups.get(category,[]) if r!=site][:4], page=page, pages=pages, page_url=page_url)

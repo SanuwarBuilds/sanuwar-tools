@@ -11,16 +11,26 @@
     catch { status.textContent = "Browser storage is unavailable. Changes last for this page only."; }
   }
   function refresh() {
-    for (const [attr, group, active, idle] of [["save","saved","Saved","Save"],["compare","compare","Selected","Compare"]]) {
+    for (const [attr, group, active, idle, activeLong, idleLong] of [["save","saved","Saved","Save","Saved website","Save website"],["compare","compare","Selected","Compare","Selected","Compare"]]) {
       root.querySelectorAll("[data-" + attr + "]").forEach(button => {
-        const selected = list(group).some(r => r.id === button.closest("[data-record]").dataset.record);
-        button.textContent = selected ? active : idle;
-        button.setAttribute("aria-pressed", String(selected));
+        const record = button.closest("[data-record]");
+        if (!record) return;
+        const selected = list(group).some(r => r.id === record.dataset.record);
+        const label = button.querySelector("[data-label]");
+        if (label) label.textContent = selected ? active : idle;
+        else button.textContent = selected ? activeLong : idleLong;
+        if (selected) button.setAttribute("aria-pressed", "true");
+        else button.removeAttribute("aria-pressed");
       });
     }
-    root.querySelector("#wd-results")?.classList.toggle("is-list", !!state.listView);
+    const grid = !!state.gridView;
+    root.querySelector("#wd-results")?.classList.toggle("is-grid", grid);
     const view = root.querySelector("[data-view]");
-    if (view) view.textContent = state.listView ? "Grid view" : "List view";
+    if (view) {
+      const label = view.querySelector("[data-view-label]");
+      if (label) label.textContent = grid ? "List view" : "Grid view";
+      view.setAttribute("aria-label", grid ? "Switch to list view" : "Switch to grid view");
+    }
   }
   function panel(group) {
     const target = root.querySelector("[data-library-panel]");
@@ -50,12 +60,18 @@
     }
   }
   refresh();
+  root.querySelectorAll("[data-auto-submit]").forEach(select => {
+    select.addEventListener("change", () => {
+      if (select.form?.requestSubmit) select.form.requestSubmit();
+      else select.form?.submit();
+    });
+  });
   root.addEventListener("click", async event => {
     const el = event.target.closest("button,a");
     if (!el) return;
     const d = el.dataset, record = el.closest("[data-record]")?.dataset;
     if ("library" in d) return panel(d.library);
-    if ("view" in d) { state.listView = !state.listView; write(); refresh(); return; }
+    if ("view" in d) { state.gridView = !state.gridView; write(); refresh(); return; }
     if ("copy" in d || "share" in d) {
       try {
         if ("share" in d && navigator.share) await navigator.share({url:location.href,title:document.title});
