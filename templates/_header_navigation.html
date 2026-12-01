@@ -9,6 +9,7 @@
 </div>
 <div class="wb-nav-panel" id="nav-panel-{{ key }}" hidden aria-label="{{ label }}">
 <div class="wb-nav-panel-head"><h2>{{ label }}</h2><a href="{{ href }}">{{ 'About the site' if key == 'more' else 'View all' }} <span aria-hidden="true">→</span></a></div>
+{% if key == 'directories' %}<a href="/websites/">Web Directory · Verified websites →</a>{% endif %}
 <input class="wb-nav-filter" type="search" aria-label="Filter {{ label | lower }}" placeholder="Find {{ 'pages' if key == 'more' else label | lower }}…" autocomplete="off">
 <div class="wb-nav-links" role="list"><p role="status">Loading…</p></div>
 </div>

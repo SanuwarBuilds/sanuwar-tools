@@ -4,7 +4,7 @@ import os
 import re
 import unicodedata
 from xml.etree.ElementTree import Element, SubElement, tostring
-from flask import Response, g, request
+from flask import Response, abort, g, request
 import security
 from download_metadata import upload_time
 from tool_guides import GUIDES
@@ -210,7 +210,10 @@ def install(app, load_config, load_directory=None, load_tool_catalog=None, load_
         path = '/downloads' if request.path == '/download.html' else request.path
         category = None
         tool_page = None
-        page = PAGES.get(path)
+        directory = g.get("directory_seo")
+        if directory and (request.args or not g.get('directory_index')):
+            return {"seo": {"indexable": False, "description": directory[1]}, "seo_verification": []}
+        page = directory or PAGES.get(path)
         guide = GUIDES.get(path.removeprefix('/guides/')) if path.startswith('/guides/') else None
         if guide:
             page = (f"{guide['title']} | SanuwarTools", guide['intro'])
@@ -325,6 +328,17 @@ def install(app, load_config, load_directory=None, load_tool_catalog=None, load_
                 ]
             graph.append({'@type': 'BreadcrumbList', '@id': canonical + '#breadcrumb',
                           'itemListElement': crumb_items})
+        if directory:
+            webpage['@type'] = 'WebPage' if path.startswith('/websites/site/') else 'CollectionPage'
+            webpage.pop('dateModified', None)
+            graph[-1]['itemListElement'] = [
+                {'@type':'ListItem', 'position': i, 'name': label, 'item': ORIGIN + href}
+                for i, (label, href) in enumerate([('Home','/'), *g.directory_crumbs], 1)]
+            graph.append(website)
+            if g.directory_items:
+                graph.append({'@type':'ItemList', 'itemListElement': [
+                    {'@type':'ListItem','position':i,'url':ORIGIN + item['path'],'name':item['name']}
+                    for i,item in enumerate(g.directory_items, 1)]})
         if category is not None:
             site_items = []
             position = 0
@@ -405,8 +419,30 @@ def install(app, load_config, load_directory=None, load_tool_catalog=None, load_
                           'Disallow: /bypass',
                           'Disallow: /purchase', 'Disallow: /payment-demo',
                           'Disallow: /api/admin/', 'Disallow: /api/payments/',
-                          'Disallow: /api/license/', 'Sitemap: ' + ORIGIN + '/sitemap.xml', ''])
+                          'Disallow: /api/license/', 'Sitemap: ' + ORIGIN + '/sitemap.xml',
+                          'Sitemap: ' + ORIGIN + '/websites-sitemap.xml', ''])
         return Response(body, mimetype='text/plain', headers={'Cache-Control': 'public, max-age=3600'})
+
+    @app.get('/websites-sitemap.xml')
+    @app.get('/websites-sitemap-<int:part>.xml')
+    def websites_sitemap(part=None):
+        from web_directory import public_paths
+        paths = public_paths()
+        size = 10000
+        namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+        count = (len(paths) + size - 1) // size
+        if part is None and count > 1:
+            root = Element('sitemapindex', xmlns=namespace)
+            for i in range(1, count+1):
+                SubElement(SubElement(root, 'sitemap'), 'loc').text = f'{ORIGIN}/websites-sitemap-{i}.xml'
+        else:
+            if part is not None and (count == 1 or not 1 <= part <= count):
+                abort(404)
+            start = ((part or 1)-1)*size
+            root = Element('urlset', xmlns=namespace)
+            for path in paths[start:start+size]:
+                SubElement(SubElement(root, 'url'), 'loc').text = ORIGIN+path
+        return Response(tostring(root, encoding='utf-8', xml_declaration=True), mimetype='application/xml')
 
     @app.get('/sitemap.xml')
     def sitemap():

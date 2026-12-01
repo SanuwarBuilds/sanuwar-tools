@@ -1,0 +1,34 @@
+name: Web directory suggestion or correction
+description: Send a resource to the directory editors for review
+title: "[Web Directory] "
+labels: []
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request
+      options:
+        - Suggest a website
+        - Suggest a category
+        - Report a broken link
+        - Correct listing information
+        - Give editorial feedback
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Website or category name
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Official website or directory profile URL
+  - type: textarea
+    id: details
+    attributes:
+      label: What should the editors review?
+      description: Include the intended use or correction. This issue is public. Leave out personal information.
+    validations:
+      required: true

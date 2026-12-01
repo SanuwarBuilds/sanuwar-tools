@@ -67,6 +67,8 @@ def upload_to_cloudinary(file_storage, resource_type="auto", folder="sanuwar-too
     )
     return result.get("secure_url", ""), (file_storage.filename or "file")
 
+from web_directory import bp as web_directory_bp
+app.register_blueprint(web_directory_bp)
 security.install(app)
 
 def login_required(f):

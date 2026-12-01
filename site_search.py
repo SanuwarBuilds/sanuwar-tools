@@ -1,5 +1,6 @@
 """Explicit, public metadata for the site's unified navigation search."""
 from urllib.parse import quote, urlencode, urlsplit, unquote
+from web_directory import catalog as web_catalog
 from availability import is_public
 from tool_guides import GUIDES
 
@@ -55,6 +56,9 @@ def build_index(config, catalog, downloads, directory, eduhelp, admin=False, wid
 
     for name, href, description in PAGES:
         add(name, href, 'Page', description)
+    add("Web Directory", "/websites/", "Directory", "Browse verified websites by subject")
+    for site in web_catalog()[2].get('', [])[:100]:
+        add(site["name"], site["path"], "Website", site["description"], " ".join([site["domain"], *site["tags"]]))
     for slug, guide in GUIDES.items():
         add(guide['title'], '/guides/' + slug, 'Guide', guide['intro'], slug.replace('-', ' '))
     for category in catalog.get('categories', []):

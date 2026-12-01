@@ -100,6 +100,11 @@
       return;
     }
     if (loading) return;
+    if (term) {
+      const directory = make("a", "wb-search-more", "Search the Web Directory");
+      directory.href = "/websites/?q=" + encodeURIComponent(term.slice(0,160));
+      paletteBody.append(directory);
+    }
     if (!matches.length) {
       groupLabel.textContent = "Search";
       paletteBody?.append(renderEmpty(query.trim()));

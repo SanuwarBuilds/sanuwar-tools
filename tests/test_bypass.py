@@ -16,7 +16,7 @@ class BypassGateTests(unittest.TestCase):
         self.client = module.app.test_client()
         config = json.loads((ROOT / 'data' / 'tools.config.json').read_text(encoding='utf-8'))
         self.entry = next(tool for tool in config['tools'] if tool.get('id') == 'builtin-lyrics-bypass')
-        self.entry['enabled'] = True
+        self.entry.update(enabled=True, visible=True)
         safe_read = module.safe_read
         fixture = patch.object(module, 'safe_read', side_effect=lambda path:
                                config if path == module.TOOLS_CONFIG_REL else safe_read(path))

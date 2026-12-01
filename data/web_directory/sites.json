@@ -1,0 +1,1341 @@
+[
+  {
+    "id": "phet-interactive-simulations",
+    "slug": "phet-interactive-simulations",
+    "name": "PhET Interactive Simulations",
+    "url": "https://phet.colorado.edu/",
+    "category": "science",
+    "subcategories": [
+      "laboratory-simulations"
+    ],
+    "tags": [
+      "simulations",
+      "physics",
+      "classroom"
+    ],
+    "description": "Explore science models by changing one variable at a time.",
+    "detail": "Use a circuit simulation before wiring a breadboard. Toggle components and watch the meter respond, then ask students to predict the next reading.",
+    "limitations": [
+      "A simulation simplifies the physical system."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      10,
+      9,
+      9,
+      9,
+      10,
+      9
+    ],
+    "featured": true,
+    "editors_choice": true,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "desmos-graphing-calculator",
+    "slug": "desmos-graphing-calculator",
+    "name": "Desmos Graphing Calculator",
+    "url": "https://www.desmos.com/calculator",
+    "category": "education",
+    "subcategories": [
+      "mathematics"
+    ],
+    "tags": [
+      "graphing",
+      "math",
+      "algebra"
+    ],
+    "description": "Plot expressions and explore how equations behave.",
+    "detail": "Enter two functions on separate lines to compare their intersections. Add a slider to a coefficient to see the whole family of curves.",
+    "limitations": [
+      "Small screens leave less room for expressions."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      10,
+      9,
+      9,
+      10,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "favicon": "/assets/web-directory/desmos-graphing-calculator.png",
+    "free_plan": true
+  },
+  {
+    "id": "mdn-web-docs",
+    "slug": "mdn-web-docs",
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/",
+    "category": "programming",
+    "subcategories": [
+      "documentation"
+    ],
+    "tags": [
+      "javascript",
+      "css",
+      "reference"
+    ],
+    "description": "Look up browser APIs, HTML elements and CSS properties.",
+    "detail": "Start with a feature's reference page, try its example, then check the compatibility table before using it in a public website.",
+    "limitations": [
+      "Reference examples usually focus on one feature at a time."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      10,
+      10,
+      10,
+      9,
+      10,
+      9
+    ],
+    "featured": true,
+    "editors_choice": true,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "favicon": "/assets/web-directory/mdn-web-docs.png",
+    "free_plan": true
+  },
+  {
+    "id": "google-fonts",
+    "slug": "google-fonts",
+    "name": "Google Fonts",
+    "url": "https://fonts.google.com/",
+    "category": "design",
+    "subcategories": [
+      "fonts"
+    ],
+    "tags": [
+      "typography",
+      "web design"
+    ],
+    "description": "Preview type families and compare how they render your text.",
+    "detail": "Test a heading in the intended script before choosing a family. Download the font files or use the provided stylesheet for a website.",
+    "limitations": [
+      "Language coverage varies by type family."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      8,
+      9,
+      9,
+      9,
+      10,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "project-gutenberg",
+    "slug": "project-gutenberg",
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/",
+    "category": "books",
+    "subcategories": [
+      "public-domain-books"
+    ],
+    "tags": [
+      "ebooks",
+      "literature"
+    ],
+    "description": "Read and download classic books in digital formats.",
+    "detail": "Choose EPUB for a reflowable reading experience or HTML for a quick look in a browser. Check the edition before citing a passage.",
+    "limitations": [
+      "Copyright status depends on the reader's country."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      8,
+      9,
+      7,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "pending",
+    "published": false,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "free_plan": true
+  },
+  {
+    "id": "government-of-assam",
+    "slug": "government-of-assam",
+    "name": "Government of Assam",
+    "url": "https://assam.gov.in/",
+    "category": "government",
+    "subcategories": [
+      "assam-government-services"
+    ],
+    "tags": [
+      "assam",
+      "india",
+      "public services"
+    ],
+    "description": "Find Assam departments and official government information.",
+    "detail": "Use the state portal to identify the department responsible for a service before following its application guidance.",
+    "limitations": [
+      "Individual services may require separate registration."
+    ],
+    "pricing": "Free",
+    "registration": "Varies",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "India",
+    "scores": [
+      9,
+      8,
+      9,
+      7,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "favicon": "/assets/web-directory/government-of-assam.png",
+    "free_plan": true
+  },
+  {
+    "id": "wikimedia-commons",
+    "slug": "wikimedia-commons",
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/",
+    "category": "design",
+    "subcategories": [
+      "stock-photos"
+    ],
+    "tags": [
+      "images",
+      "attribution",
+      "media"
+    ],
+    "description": "Find reusable photographs, maps and illustrations.",
+    "detail": "Open the file page to find the original resolution, creator and licensing terms. Keep this information with the image when preparing attribution.",
+    "limitations": [
+      "Reuse conditions vary by file."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      7,
+      10,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": true,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "openstreetmap",
+    "slug": "openstreetmap",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "category": "travel",
+    "subcategories": [
+      "maps"
+    ],
+    "tags": [
+      "navigation",
+      "geography"
+    ],
+    "description": "Explore a community-maintained map of roads, paths and places.",
+    "detail": "Zoom in on a destination to inspect nearby routes and landmarks. The map is particularly handy for checking paths that do not have street addresses.",
+    "limitations": [
+      "Detail varies with local contributor activity."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      10,
+      9,
+      9,
+      8,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": true,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "favicon": "/assets/web-directory/openstreetmap.png",
+    "free_plan": true
+  },
+  {
+    "id": "photopea",
+    "slug": "photopea",
+    "name": "Photopea",
+    "url": "https://www.photopea.com/",
+    "category": "photography",
+    "subcategories": [
+      "photo-editing"
+    ],
+    "tags": [
+      "psd",
+      "images",
+      "layers"
+    ],
+    "description": "Open layered image files and edit them in a browser.",
+    "detail": "Use the Layers panel to change a design element while keeping the rest of the composition intact. Save a layered copy before exporting a flat image.",
+    "limitations": [
+      "Large layered files depend on the device's available memory."
+    ],
+    "pricing": "Freemium",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      8,
+      7,
+      9,
+      9
+    ],
+    "featured": true,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "favicon": "/assets/web-directory/photopea.png",
+    "free_plan": true
+  },
+  {
+    "id": "audacity",
+    "slug": "audacity",
+    "name": "Audacity",
+    "url": "https://www.audacityteam.org/",
+    "category": "music",
+    "subcategories": [
+      "audio-editing"
+    ],
+    "tags": [
+      "audio",
+      "podcasts",
+      "open source"
+    ],
+    "description": "Record and edit audio tracks on a desktop computer.",
+    "detail": "Trim a recording, inspect its waveform and balance several tracks before exporting a listening copy. Keep the project for later edits.",
+    "limitations": [
+      "The desktop editor requires installation."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      7,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "favicon": "/assets/web-directory/audacity.png",
+    "free_plan": true
+  },
+  {
+    "id": "zotero",
+    "slug": "zotero",
+    "name": "Zotero",
+    "url": "https://www.zotero.org/",
+    "category": "science",
+    "subcategories": [
+      "citation-tools"
+    ],
+    "tags": [
+      "bibliography",
+      "research",
+      "open source"
+    ],
+    "description": "Organize sources and build citations for research projects.",
+    "detail": "Collect source metadata as you read and group it by project. Check imported authors and titles before generating the bibliography.",
+    "limitations": [
+      "Imported citation metadata can need correction."
+    ],
+    "pricing": "Freemium",
+    "registration": "Optional for core use",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      8,
+      9,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": true,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "blender",
+    "slug": "blender",
+    "name": "Blender",
+    "url": "https://www.blender.org/",
+    "category": "design",
+    "subcategories": [
+      "3d-design"
+    ],
+    "tags": [
+      "3d",
+      "animation",
+      "open source"
+    ],
+    "description": "Model, animate and render three-dimensional scenes.",
+    "detail": "Build a scene from meshes, materials and lights, then render a still or animation. Save the source scene to revisit camera and lighting decisions.",
+    "limitations": [
+      "Rendering complex scenes can require substantial hardware."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      10,
+      9,
+      6,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "pending",
+    "published": false,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "free_plan": true
+  },
+  {
+    "id": "khan-academy",
+    "slug": "khan-academy",
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org/",
+    "category": "education",
+    "subcategories": [
+      "online-courses"
+    ],
+    "tags": [
+      "lessons",
+      "math",
+      "practice"
+    ],
+    "description": "Study concepts with lessons and practice exercises.",
+    "detail": "Choose a course and use exercises alongside lessons to locate gaps in understanding. Compare its sequence with your school's syllabus.",
+    "limitations": [
+      "Course coverage varies by language and curriculum."
+    ],
+    "pricing": "Free",
+    "registration": "Varies",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "gimp",
+    "slug": "gimp",
+    "name": "GIMP",
+    "url": "https://www.gimp.org/",
+    "category": "photography",
+    "subcategories": [
+      "photo-editing"
+    ],
+    "tags": [
+      "images",
+      "retouching",
+      "open source"
+    ],
+    "description": "Retouch photographs with a desktop raster image editor.",
+    "detail": "Keep edits in separate layers and save an editable project before exporting an image for publication.",
+    "limitations": [
+      "Raster edits depend on source resolution."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      7,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "favicon": "/assets/web-directory/gimp.png",
+    "free_plan": true
+  },
+  {
+    "id": "libreoffice",
+    "slug": "libreoffice",
+    "name": "LibreOffice",
+    "url": "https://www.libreoffice.org/",
+    "category": "documents",
+    "subcategories": [
+      "word-documents"
+    ],
+    "tags": [
+      "office",
+      "documents",
+      "open source"
+    ],
+    "description": "Create documents, spreadsheets and slide decks offline.",
+    "detail": "Use Writer styles for long reports and export a PDF for distribution. Keep the editable document for later corrections.",
+    "limitations": [
+      "Complex formatting can shift between office suites."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      10,
+      9,
+      9,
+      8,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "inkscape",
+    "slug": "inkscape",
+    "name": "Inkscape",
+    "url": "https://www.inkscape.org/",
+    "category": "design",
+    "subcategories": [
+      "svg-resources"
+    ],
+    "tags": [
+      "svg",
+      "vector",
+      "open source"
+    ],
+    "description": "Draw and edit scalable vector artwork.",
+    "detail": "Build an icon from paths and shapes and keep the SVG master for exporting different sizes.",
+    "limitations": [
+      "Detailed photographs are better handled in a raster editor."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      7,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "favicon": "/assets/web-directory/inkscape.png",
+    "free_plan": true
+  },
+  {
+    "id": "chatgpt",
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com/overview/",
+    "category": "ai",
+    "subcategories": [
+      "ai-chatbots"
+    ],
+    "tags": [
+      "conversation",
+      "writing",
+      "assistant"
+    ],
+    "description": "Discuss a question or draft with a conversational assistant.",
+    "detail": "Give the question, audience and preferred format together. Use follow-up questions to refine an explanation and check factual claims against original sources.",
+    "limitations": [
+      "Features and usage limits vary by plan and region."
+    ],
+    "pricing": "Freemium",
+    "registration": "Varies",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      8,
+      9,
+      7,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "hugging-face-models",
+    "slug": "hugging-face-models",
+    "name": "Hugging Face Models",
+    "url": "https://huggingface.co/models",
+    "category": "ai",
+    "subcategories": [
+      "ai-models"
+    ],
+    "tags": [
+      "machine learning",
+      "models",
+      "research"
+    ],
+    "description": "Browse model cards by task, library and license.",
+    "detail": "Filter by task and open a model card before downloading weights. Look for the training language, evaluation conditions and reuse license to decide if a model fits the project.",
+    "limitations": [
+      "The amount of documentation varies between contributors."
+    ],
+    "pricing": "Freemium",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      8,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "ubuntu-alternative-downloads",
+    "slug": "ubuntu-alternative-downloads",
+    "name": "Ubuntu Alternative Downloads",
+    "url": "https://ubuntu.com/download/alternative-downloads",
+    "category": "downloads",
+    "subcategories": [
+      "legal-torrent-indexes"
+    ],
+    "tags": [
+      "linux",
+      "bitTorrent",
+      "operating systems"
+    ],
+    "description": "Find official torrents and alternative downloads for Ubuntu releases.",
+    "detail": "Match the release and computer architecture before opening a torrent. Follow the Ubuntu verification guidance to check the downloaded image before installation.",
+    "limitations": [
+      "This index covers Ubuntu images only."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      8,
+      9,
+      10,
+      8,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "national-screening-room",
+    "slug": "national-screening-room",
+    "name": "National Screening Room",
+    "url": "https://www.loc.gov/collections/national-screening-room/",
+    "category": "entertainment",
+    "subcategories": [
+      "international-cinema"
+    ],
+    "tags": [
+      "film archive",
+      "cinema",
+      "history"
+    ],
+    "description": "Browse historical films preserved by the Library of Congress.",
+    "detail": "Read the collection record alongside a film to understand its production date and historical context. Check the rights advisory before reusing footage.",
+    "limitations": [
+      "Access and reuse conditions vary by item."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      8,
+      8,
+      10,
+      7,
+      9,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": true,
+    "verified": "pending",
+    "published": false,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "free_plan": true
+  },
+  {
+    "id": "chess-com-computer",
+    "slug": "chess-com-computer",
+    "name": "Chess.com Computer",
+    "url": "https://www.chess.com/play/computer",
+    "category": "gaming",
+    "subcategories": [
+      "chess"
+    ],
+    "tags": [
+      "chess",
+      "practice",
+      "board games"
+    ],
+    "description": "Play against a computer opponent at a chosen level.",
+    "detail": "Pick an opponent appropriate to your experience and replay a difficult position to try a different response. Practice one opening across several games.",
+    "limitations": [
+      "Some opponents or learning features require a paid plan."
+    ],
+    "pricing": "Freemium",
+    "registration": "Varies",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      8,
+      9,
+      8,
+      9,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "lichess",
+    "slug": "lichess",
+    "name": "Lichess",
+    "url": "https://lichess.org/",
+    "category": "gaming",
+    "subcategories": [
+      "chess"
+    ],
+    "tags": [
+      "chess",
+      "puzzles",
+      "open source"
+    ],
+    "description": "Play chess and practise tactical positions online.",
+    "detail": "Try a puzzle, inspect the variations and replay the position before moving to the next one. The analysis board also works as a teaching aid.",
+    "limitations": [
+      "Rated games and a persistent playing history require an account."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      9,
+      10,
+      9
+    ],
+    "featured": true,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "world-meteorological-organization",
+    "slug": "world-meteorological-organization",
+    "name": "World Meteorological Organization",
+    "url": "https://wmo.int/",
+    "category": "agriculture",
+    "subcategories": [
+      "climate-monitoring"
+    ],
+    "tags": [
+      "climate",
+      "weather",
+      "reports"
+    ],
+    "description": "Read international climate reports and weather observations.",
+    "detail": "Use the publication date and geographical scope to select an appropriate climate summary. Follow the national service for an immediate local forecast.",
+    "limitations": [
+      "Global reports do not provide street-level predictions."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      8,
+      8,
+      10,
+      7,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "nasa",
+    "slug": "nasa",
+    "name": "NASA",
+    "url": "https://www.nasa.gov/",
+    "category": "science",
+    "subcategories": [
+      "space-exploration"
+    ],
+    "tags": [
+      "space",
+      "astronomy",
+      "missions"
+    ],
+    "description": "Explore mission updates, images and space science explanations.",
+    "detail": "Open a mission page to connect recent images with the scientific questions behind them. Use instrument names and observation dates when comparing results.",
+    "limitations": [
+      "Mission schedules can change after publication."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      10,
+      8,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "timeanddate-world-clock",
+    "slug": "timeanddate-world-clock",
+    "name": "Timeanddate World Clock",
+    "url": "https://www.timeanddate.com/worldclock/",
+    "category": "utilities",
+    "subcategories": [
+      "time-zones"
+    ],
+    "tags": [
+      "clocks",
+      "scheduling",
+      "time zones"
+    ],
+    "description": "Compare local times across cities worldwide.",
+    "detail": "Search for both cities before scheduling a call and check the date as well as the hour. Daylight-saving changes can move the time difference during the year.",
+    "limitations": [
+      "Current offsets alone do not establish future meeting times."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": true,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "w3c-web-accessibility-initiative",
+    "slug": "w3c-web-accessibility-initiative",
+    "name": "W3C Web Accessibility Initiative",
+    "url": "https://www.w3.org/WAI/",
+    "category": "additional",
+    "subcategories": [
+      "accessibility"
+    ],
+    "tags": [
+      "accessibility",
+      "standards",
+      "web"
+    ],
+    "description": "Find accessibility standards and practical guidance for the web.",
+    "detail": "Start with a tutorial for a concrete task such as labeling forms. Consult the associated success criteria when writing acceptance checks for a website.",
+    "limitations": [
+      "Reading the guidance alone does not verify a site's accessibility."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      10,
+      9,
+      10,
+      8,
+      10,
+      9
+    ],
+    "featured": false,
+    "editors_choice": true,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "availability": "online",
+    "free_plan": true
+  },
+  {
+    "id": "national-government-services-portal",
+    "slug": "national-government-services-portal",
+    "name": "National Government Services Portal",
+    "url": "https://services.india.gov.in/",
+    "category": "government",
+    "subcategories": [
+      "citizen-services"
+    ],
+    "tags": [
+      "india",
+      "citizen services"
+    ],
+    "description": "Find links to Indian government services by subject.",
+    "detail": "Look up a service and confirm which authority handles the application before preparing documents. Requirements can vary by state and department.",
+    "limitations": [
+      "Applications may continue on separate official websites."
+    ],
+    "pricing": "Free",
+    "registration": "Varies",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "India",
+    "scores": [
+      9,
+      8,
+      9,
+      7,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "pending",
+    "published": false,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "free_plan": true
+  },
+  {
+    "id": "india-post",
+    "slug": "india-post",
+    "name": "India Post",
+    "url": "https://www.indiapost.gov.in/",
+    "category": "additional",
+    "subcategories": [
+      "postal-services"
+    ],
+    "tags": [
+      "india",
+      "post",
+      "delivery"
+    ],
+    "description": "Find postal information and services from India Post.",
+    "detail": "Start with the official portal when checking a postal service or consignment. Keep the tracking reference handy when following the item's progress.",
+    "limitations": [
+      "Tracking status depends on the latest recorded scan."
+    ],
+    "pricing": "Free",
+    "registration": "Varies",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "India",
+    "scores": [
+      9,
+      8,
+      9,
+      7,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "pending",
+    "published": false,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "inconsistent",
+    "free_plan": true
+  }
+]
