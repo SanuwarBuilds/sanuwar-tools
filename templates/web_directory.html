@@ -1,32 +1,48 @@
 {% extends 'base.html' %}
 {% from '_ad_unit.html' import ad_unit with context %}
 {% block title %}{{ seo.title if seo.indexable else name ~ ' | SanuwarTools' }}{% endblock %}
-{% block page_styles %}<link rel="stylesheet" href="/assets/css/web-directory.css">{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/web-directory.css?v=2">{% endblock %}
 {% block content %}
 <div class="wd wrap">
 <nav class="wd-crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{% for label, href in crumbs %}<span aria-hidden="true">/</span>{% if loop.last %}<span aria-current="page">{{ label }}</span>{% else %}<a href="{{ href }}">{{ label }}</a>{% endif %}{% endfor %}</nav>
 {% if site %}
 <article class="wd-profile" data-record="{{ site.slug }}" data-name="{{ name }}" data-path="{{ site.path }}">
-<header class="wd-hero"><small>{{ site.domain }}</small><h1>{{ name }}</h1><p>{{ site.description }}</p><div class="wd-actions"><a class="wd-primary" href="{{ site.url }}" target="_blank" rel="noopener noreferrer" data-visit>Visit website ↗</a><button data-save>Save website</button><button data-copy="{{ site.url }}">Copy website URL</button><button data-share>Share profile</button></div></header>
+<header class="wd-hero"><h1>{{ name }}</h1><small>{{ site.domain }}</small><p>{{ site.description }}</p><div class="wd-actions"><a class="wd-primary" href="{{ site.url }}" target="_blank" rel="noopener noreferrer" data-visit>Visit website ↗</a><button data-save>Save website</button><button data-copy="{{ site.url }}">Copy website URL</button><button data-share>Share profile</button></div></header>
 <div class="wd-grid"><section class="wd-card"><h2>When to use it</h2><p>{{ site.detail }}</p>{% for label,items in [('Features',site.features),('Best uses',site.use_cases),('Advantages',site.advantages)] if items %}<h3>{{ label }}</h3><ul>{% for item in items %}<li>{{ item }}</li>{% endfor %}</ul>{% endfor %}<h3>Keep in mind</h3>{% for text in site.limitations %}<p>{{ text }}</p>{% endfor %}</section>
 <section class="wd-card"><h2>Access and availability</h2><dl>{% for label,value in [('Pricing',site.pricing),('Account',site.registration),('Platform',site.platform),('Region',site.region),('Last verified',site.last_verified),('Editorial score',site.score|string ~ '/100')] %}<dt>{{ label }}</dt><dd>{{ value }}</dd>{% endfor %}</dl></section></div>
 {{ ad_unit(adsense_slots.get('directory_detail')) }}
 {% if related %}<h2>Explore more in {{ cats[category].name }}</h2><div class="wd-links">{% for r in related %}<a href="{{ r.path }}">{{ r.name }} →</a>{% endfor %}</div>{% endif %}</article>
 {% else %}
-<header class="wd-hero"><small>{{ 'Explore the Internet. Discover the Best.' if not category else 'Web directory' }}</small><h1>{{ name }}</h1><p>{{ description if category else 'Find a website for the job. Compare what it does, what it costs and where it works.' }}</p>
-<form class="wd-search" method="get" action="{{ request.path }}"><label for="wd-query" class="wd-sr">Search websites</label><input id="wd-query" type="search" name="q" value="{{ query }}" placeholder="Search by name, topic or domain" list="wd-suggestions" maxlength="160"><datalist id="wd-suggestions">{% for r in groups.get(category,[])[:12] %}<option value="{{ r.name }}">{% endfor %}</datalist><button class="wd-primary">Search</button></form>
-{% if not category %}<p class="wd-stat">{{ groups.get('',[])|length }} verified websites · {{ cats|select('in',groups)|list|length }} active categories</p>{% endif %}</header>
+<header class="wd-hero wd-cover">
+<div class="wd-intro">
+<h1>{{ name }}</h1>
+<p>{{ description if category else 'Explore the Internet. Discover the Best.' }}</p>
+<form class="wd-search" method="get" action="{{ request.path }}#listings"><label for="wd-query" class="wd-sr">Search websites</label><input id="wd-query" type="search" name="q" value="{{ query }}" placeholder="Search by name, topic or domain" list="wd-suggestions" maxlength="160"><datalist id="wd-suggestions">{% for r in groups.get(category,[])[:12] %}<option value="{{ r.name }}">{% endfor %}</datalist><button class="wd-primary">Search</button></form>
+{% if not category %}<p class="wd-stat">{{ groups.get('',[])|length }} verified websites · {{ cats|select('in',groups)|list|length }} categories</p>{% endif %}
+</div>
+{% if not category %}
+<aside class="wd-featured">
+<h2>Featured websites</h2>
+{% for r in groups.get('',[]) if r.featured %}
+<a href="{{ r.path }}">{% if r.favicon %}<img src="{{ r.favicon }}" width="28" height="28" alt="">{% else %}<span class="wd-initial" aria-hidden="true">{{ r.name[:1] }}</span>{% endif %}
+<span><strong>{{ r.name }}</strong><small>{{ cats[r.category].name }}</small></span><span aria-hidden="true">↗</span></a>
+{% endfor %}
+</aside>
+{% endif %}
+</header>
 {{ ad_unit(adsense_slots.get('directory_hero')) }}
-{% if not category %}<section><h2>Browse categories</h2><div class="wd-links">{% for key,c in cats.items() if key in groups %}<a href="/websites/{{ key }}/">{{ c.name }} <small>{{ groups[key]|length }}</small></a>{% endfor %}</div></section>
-{% if not request.args %}<section><h2>Featured websites</h2><div class="wd-links">{% for r in groups[''] if r.featured %}<a href="{{ r.path }}">{{ r.name }}</a>{% endfor %}</div></section>{% endif %}
+{% if not category %}
+<details class="wd-categories"><summary>Browse all {{ cats|select('in',groups)|list|length }} categories</summary>
+<nav class="wd-links" aria-label="Website categories">{% for key,c in cats.items() if key in groups %}<a href="/websites/{{ key }}/">{{ c.name }} <small>{{ groups[key]|length }}</small></a>{% endfor %}</nav></details>
 <div class="wd-links wd-picks">{% for label,value in [('Featured','Featured'),("Editor’s choice",'Editors choice'),('Hidden gems','Hidden gems')] %}<a href="?filter={{ value|urlencode }}#listings">{{ label }}</a>{% endfor %}<a href="?sort=added#listings">Recently added</a><a href="/websites/random/">Surprise me ↗</a></div>
 {% else %}<div class="wd-links">{% for key,label in subs.items() %}<a href="/websites/{{ category }}/{{ key }}/">{{ label }}</a>{% endfor %}</div>{% endif %}
-<section id="listings"><h2>{{ total }} {{ 'website' if total == 1 else 'websites' }}</h2>
-<form class="wd-filters" method="get"><input type="hidden" name="q" value="{{ query }}">
+<section id="listings"><div class="wd-list-head"><h2>{{ 'Search results' if query else 'Website listings' }} <small>{{ total }}</small></h2></div>
+<details class="wd-filter-panel" {% if request.args and not query %}open{% endif %}><summary>Filter and sort websites</summary>
+<form class="wd-filters" method="get" action="{{ request.path }}#listings"><input type="hidden" name="q" value="{{ query }}">
 {% for field,label,options in [('pricing','Price',['Free','Freemium','Paid']),('platform','Platform',['Web','Desktop']),('language','Language',languages),('filter','Show',['Verified','Editors choice','No registration','Open source','Recently added','Featured','Hidden gems']),('sort','Sort',['name','added','updated'])] %}
-<label>{{ label }}<select name="{{ field }}"><option value="">{{ 'Editorial rank' if field=='sort' else 'All' }}</option>{% for v in options %}<option value="{{ v }}" {{ 'selected' if request.args.get(field)==v }}>{{ {'name':'Alphabetical','added':'Newest','updated':'Last updated'}.get(v,v) }}</option>{% endfor %}</select></label>{% endfor %}{% if not category %}<label>Category<select name="category"><option value="">All</option>{% for key,c in cats.items() if key in groups %}<option value="{{ key }}" {{ 'selected' if request.args.get('category')==key }}>{{ c.name }}</option>{% endfor %}</select></label>{% endif %}<button>Apply</button><a href="{{ request.path }}">Reset</a></form>
+<label>{{ label }}<select name="{{ field }}"><option value="">{{ 'Editorial rank' if field=='sort' else 'All' }}</option>{% for v in options %}<option value="{{ v }}" {{ 'selected' if request.args.get(field)==v }}>{{ {'name':'Alphabetical','added':'Newest','updated':'Last updated'}.get(v,v) }}</option>{% endfor %}</select></label>{% endfor %}{% if not category %}<label>Category<select name="category"><option value="">All</option>{% for key,c in cats.items() if key in groups %}<option value="{{ key }}" {{ 'selected' if request.args.get('category')==key }}>{{ c.name }}</option>{% endfor %}</select></label>{% endif %}<button>Apply</button><a href="{{ request.path }}">Reset</a></form></details>
 <div class="wd-actions" data-directory-controls hidden><button data-view>List view</button><button data-library="saved">Bookmarks</button><button data-library="recent">Recently visited</button><button data-library="compare">Compare websites</button></div><div data-library-panel></div>
-<div class="wd-grid" id="wd-results">{% for r in rows %}<article class="wd-card" data-record="{{ r.slug }}" data-name="{{ r.name }}" data-path="{{ r.path }}" data-price="{{ r.pricing }}" data-platform="{{ r.platform }}" data-score="{{ r.score }}"><div class="wd-card-top">{% if r.favicon %}<img loading="lazy" width="28" height="28" src="{{ r.favicon }}" alt="">{% else %}<span class="wd-initial" aria-hidden="true">{{ r.name[:1] }}</span>{% endif %}<small>Editorial #{{ ranks[r.slug] }}</small></div><small>{{ r.domain }} · {{ r.pricing }}</small><h3><a href="{{ r.path }}">{{ r.name }}</a></h3><p>{{ r.description }}</p><small>{{ r.tags|join(' · ') }}</small><p>Editorial score <strong>{{ r.score }}/100</strong></p><div class="wd-actions"><a href="{{ r.path }}">Details</a><a href="{{ r.url }}" target="_blank" rel="noopener noreferrer" data-visit>Visit ↗</a><button data-save>Save</button><button data-compare>Compare</button></div></article>{% if loop.index==6 %}{{ ad_unit(adsense_slots.get('directory_between')) }}{% endif %}{% else %}<p>No websites match these filters. <a href="{{ request.path }}">Clear filters</a></p>{% endfor %}</div>
+<div class="wd-grid" id="wd-results">{% for r in rows %}<article class="wd-card" data-record="{{ r.slug }}" data-name="{{ r.name }}" data-path="{{ r.path }}" data-price="{{ r.pricing }}" data-platform="{{ r.platform }}" data-score="{{ r.score }}"><div class="wd-card-top">{% if r.favicon %}<img loading="lazy" width="28" height="28" src="{{ r.favicon }}" alt="">{% else %}<span class="wd-initial" aria-hidden="true">{{ r.name[:1] }}</span>{% endif %}<small>Rank {{ ranks[r.slug] }}</small></div><small class="wd-domain">{{ r.domain }}</small><h3><a href="{{ r.path }}">{{ r.name }}</a></h3><p>{{ r.description }}</p><small>{{ r.tags|join(' · ') }}</small><p class="wd-rating"><span>{{ r.pricing }}</span> Editorial score <strong>{{ r.score }}/100</strong></p><div class="wd-actions"><a href="{{ r.path }}">Details</a><a href="{{ r.url }}" target="_blank" rel="noopener noreferrer" data-visit>Visit ↗</a><button data-save>Save</button><button data-compare>Compare</button></div></article>{% if loop.index==6 %}{{ ad_unit(adsense_slots.get('directory_between')) }}{% endif %}{% else %}<p>No websites match these filters. <a href="{{ request.path }}">Clear filters</a></p>{% endfor %}</div>
 <aside class="wd-sidebar">{{ ad_unit(adsense_slots.get('directory_sidebar')) }}</aside>
 {% if pages>1 %}<nav class="wd-links" aria-label="Result pages">{% if page>1 %}<a href="{{ page_url(page-1) }}">← Previous</a>{% endif %}<span>Page {{ page }} of {{ pages }}</span>{% if page<pages %}<a href="{{ page_url(page+1) }}">Next →</a>{% endif %}</nav>{% endif %}</section>
 {{ ad_unit(adsense_slots.get('directory_category')) }}
