@@ -4,7 +4,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Entertainment & Streaming
 
-216 published websites.
+244 published websites.
 
 - Movie streaming — ARTE, France.tv, SBS On Demand, Yle Areena, Netflix, BFI Player, Plex, Apple TV, Curiosity Stream, Filmoteca UNAM, MUBI, Prime Video, HBO Max, RTBF Auvio, hoichoi, 3sat Film, BBC iPlayer Films, Filmfriend, Filmstriben, LaCinetek, PBS Independent Lens, RTVE Play Cine, Hoopla, Kino Film Collection, MagellanTV, OVID, Paramount+, Viaplay, aha, Shout! TV, Film Movement Plus, GuideDoc, Klassiki, Sun NXT, DocuBay, FilmDoo, Metrograph At Home, Rakuten TV, True Story, Filmzie
 - Movie watching — ARTE, France.tv, SBS On Demand, Yle Areena, Netflix, BFI Player, Plex, Apple TV, Curiosity Stream, Filmoteca UNAM, MUBI, Prime Video, HBO Max, RTBF Auvio, hoichoi, 3sat Film, BBC iPlayer Films, Filmfriend, Filmstriben, LaCinetek, PBS Independent Lens, RTVE Play Cine, Hoopla, Kino Film Collection, MagellanTV, OVID, Paramount+, Viaplay, aha, Shout! TV, Film Movement Plus, GuideDoc, Klassiki, Sun NXT, DocuBay, FilmDoo, Metrograph At Home, Rakuten TV, True Story, Filmzie
@@ -17,7 +17,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Anime downloads — Netflix, Prime Video, ABEMA, FOD, HIDIVE, U-NEXT, d Anime Store, Crunchyroll, Anime Houdai
 - Cartoons — National Film Board of Canada, Bluey, Kidoodle.TV, PBS KIDS, Sesame Street, Toon Goggles, Anifilm, Anim'est, Anima Brussels, Animafest Zagreb, Annecy Festival, Hiroshima Animation Season, Ottawa International Animation Festival, Aardman, Animation Show of Shows, Brown Bag Films, Cartoon Saloon, DreamWorks Animation, Folivari, GKIDS, JPL Films, Lupus Films, Magic Light Pictures, Mediatoon Distribution, Mondo TV, Nelvana, Nickelodeon, ON Animation Studios, Pixar, Shaun the Sheep, Sony Pictures Animation, Studio 100 International, Studio Ghibli, Studio Soi, The Tiny Chef Show, Toei Animation, Wallace & Gromit, Walt Disney Animation Studios, WildBrain, Xilam
 - Korean dramas — Netflix, OnDemandKorea, CJ ENM, KBS World TV, MBC Global Media, SLL, Viki
-- Documentaries — ARTE, Curiosity Stream, National Film Board of Canada, NHK WORLD-JAPAN, MagellanTV, OVID, GuideDoc, DocuBay, True Story
+- Documentaries — ARTE, Netflix, Curiosity Stream, National Film Board of Canada, Al Jazeera, AFI DOCS, Aeon Video, Bullfrog Films, CPH:DOX, DAFilms, DOC NYC, DOK Leipzig, Doclisboa, Docuseek, FIPADOC, Field of Vision, Films For Action, Full Frame Documentary Film Festival, GOOD DOCS, Hot Docs, IDFA, Icarus Films, International Documentary Association, Ji.hlava IDFF, Journeyman Pictures, Mountainfilm, NHK WORLD-JAPAN, PBS Independent Lens, Sheffield DocFest, The Guardian Documentaries, The Why, True/False Film Fest, Visions du Réel, Women Make Movies, iwonder, MagellanTV, OVID, GuideDoc, DocuBay, True Story
 - Short films — National Film Board of Canada
 - Hollywood — Disney+, Hulu, JioHotstar, Peacock, The Roku Channel, Tubi, YouTube, iQIYI, Amazon miniTV, Tencent Video, WeTV, Youku
 - Bollywood — —

@@ -6,15 +6,15 @@ The master specification has 43 categories and 918 topics. The live configuratio
 
 | Measure | Count |
 |---|---:|
-| Catalog records | 373 |
-| Published verified websites | 348 |
+| Catalog records | 401 |
+| Published verified websites | 376 |
 | Eligible subjects | 907 |
 | Required assignments | 36280 |
-| Published assignments | 682 |
-| Remaining assignments | 35598 |
-| Overall coverage | 1.88% |
+| Published assignments | 713 |
+| Remaining assignments | 35567 |
+| Overall coverage | 1.965% |
 
-Ten requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms and PDF Tools. Entertainment and Documents retain full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
+Eleven requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms, Documentaries and PDF Tools. Entertainment and Documents retain full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
 
 Run `python scripts/audit_web_directory.py` after catalog edits. Run the same command with `--check` in CI. The generated [coverage dashboard](DIRECTORY_COMPLETION_REPORT.md) reports every requested topic. The [research queue](WEBSITE_RESEARCH_QUEUE.json) lists each open target, held candidates, and recorded exceptions. The [machine-readable audit](DIRECTORY_COMPLETION_REPORT.json) also identifies missing profile fields and all legacy topics outside the requested denominator.
 
@@ -51,3 +51,7 @@ In local Chrome at 390, 768 and 1440 pixels the directory had no horizontal over
 ### Regional drama and offline viewing follow-up
 
 Nine new profiles and nine additional assignments on existing profiles added 18 placements across the five open topics. Four regional or inaccessible destinations were held for review.
+
+### Documentaries
+
+The collection expanded from 9 to 40 distinct public domains, adding 28 new profiles and 3 assignments on existing profiles. It includes viewing libraries, educational distributors and festivals.

@@ -3904,7 +3904,8 @@
       "korean-dramas",
       "chinese-drama",
       "turkish-drama",
-      "japanese-drama"
+      "japanese-drama",
+      "documentaries"
     ],
     "tags": [
       "Movie streaming",
@@ -3957,7 +3958,8 @@
       "https://www.netflix.com/title/81200228",
       "https://www.netflix.com/tudum/articles/turkish-tv-shows",
       "https://www.netflix.com/browse/genre/2638104",
-      "https://www.netflix.com/title/80200575"
+      "https://www.netflix.com/title/80200575",
+      "https://www.netflix.com/browse/genre/6839"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -7647,7 +7649,8 @@
     "category": "entertainment",
     "subcategories": [
       "movie-streaming",
-      "movie-watching"
+      "movie-watching",
+      "documentaries"
     ],
     "tags": [
       "Movie streaming",
@@ -16093,7 +16096,8 @@
     "url": "https://www.aljazeera.com/",
     "category": "entertainment",
     "subcategories": [
-      "live-tv"
+      "live-tv",
+      "documentaries"
     ],
     "tags": [
       "live-tv",
@@ -16135,7 +16139,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://www.aljazeera.com/"
+      "https://www.aljazeera.com/",
+      "https://www.aljazeera.com/documentaries"
     ],
     "seo": {
       "title": "Al Jazeera | Sanuwar Web Directory",
@@ -24553,5 +24558,1866 @@
       "title": "TVBAnywhere North America | Sanuwar Web Directory",
       "description": "Find Cantonese-language Hong Kong drama in TVB’s North American program selection."
     }
+  },
+  {
+    "id": "field-of-vision",
+    "slug": "field-of-vision",
+    "name": "Field of Vision",
+    "url": "https://fieldofvision.org/features/zodiac-killer-project",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Explore independently produced nonfiction films through the film studio’s feature catalog.",
+    "detail": "Explore independently produced nonfiction films through the film studio’s feature catalog. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://fieldofvision.org/features/zodiac-killer-project"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://fieldofvision.org/features/zodiac-killer-project",
+      "page_title": "Zodiac Killer Project",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Field of Vision | Sanuwar Web Directory",
+      "description": "Explore independently produced nonfiction films through the film studio’s feature catalog."
+    }
+  },
+  {
+    "id": "iwonder",
+    "slug": "iwonder",
+    "name": "iwonder",
+    "url": "https://iwonder.com/new-documentaries",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Browse newly listed documentaries and current affairs films by release.",
+    "detail": "Browse newly listed documentaries and current affairs films by release. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://iwonder.com/new-documentaries"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://iwonder.com/new-documentaries",
+      "page_title": "New Documentaries 2026 | iWonder",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "iwonder | Sanuwar Web Directory",
+      "description": "Browse newly listed documentaries and current affairs films by release."
+    },
+    "favicon": "/assets/web-directory/iwonder.png"
+  },
+  {
+    "id": "aeon-video",
+    "slug": "aeon-video",
+    "name": "Aeon Video",
+    "url": "https://aeon.co/videos",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Watch curated short documentaries and read essays about the people and ideas behind them.",
+    "detail": "Watch curated short documentaries and read essays about the people and ideas behind them. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://aeon.co/videos"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://aeon.co/videos",
+      "page_title": "Videos — Latest | Aeon",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Aeon Video | Sanuwar Web Directory",
+      "description": "Watch curated short documentaries and read essays about the people and ideas behind them."
+    },
+    "favicon": "/assets/web-directory/aeon-video.png"
+  },
+  {
+    "id": "films-for-action",
+    "slug": "films-for-action",
+    "name": "Films For Action",
+    "url": "https://www.filmsforaction.org/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Explore social-change documentaries by issue and check access terms on the individual film.",
+    "detail": "Explore social-change documentaries by issue and check access terms on the individual film. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.filmsforaction.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.filmsforaction.org/",
+      "page_title": "Films For Action: A Documentary Library for Changing the World",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Films For Action | Sanuwar Web Directory",
+      "description": "Explore social-change documentaries by issue and check access terms on the individual film."
+    }
+  },
+  {
+    "id": "the-guardian-documentaries",
+    "slug": "the-guardian-documentaries",
+    "name": "The Guardian Documentaries",
+    "url": "https://www.theguardian.com/news/series/the-guardian-documentary",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Watch documentary shorts commissioned or published by The Guardian.",
+    "detail": "Watch documentary shorts commissioned or published by The Guardian. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.theguardian.com/news/series/the-guardian-documentary"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.theguardian.com/news/series/the-guardian-documentary",
+      "page_title": "The Guardian documentary | The Guardian",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "The Guardian Documentaries | Sanuwar Web Directory",
+      "description": "Watch documentary shorts commissioned or published by The Guardian."
+    },
+    "favicon": "/assets/web-directory/the-guardian-documentaries.png"
+  },
+  {
+    "id": "bullfrog-films",
+    "slug": "bullfrog-films",
+    "name": "Bullfrog Films",
+    "url": "https://www.bullfrogfilms.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Look up environmental and social-issue documentaries for educational screenings.",
+    "detail": "Look up environmental and social-issue documentaries for educational screenings. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.bullfrogfilms.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.bullfrogfilms.com/",
+      "page_title": "Bullfrog Films: 1-800-543-3764: Environmental DVDs and Educational DVDs",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Bullfrog Films | Sanuwar Web Directory",
+      "description": "Look up environmental and social-issue documentaries for educational screenings."
+    },
+    "favicon": "/assets/web-directory/bullfrog-films.png"
+  },
+  {
+    "id": "icarus-films",
+    "slug": "icarus-films",
+    "name": "Icarus Films",
+    "url": "https://icarusfilms.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Browse independent documentary releases and institutional screening information.",
+    "detail": "Browse independent documentary releases and institutional screening information. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://icarusfilms.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://icarusfilms.com/",
+      "page_title": "Icarus Films",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Icarus Films | Sanuwar Web Directory",
+      "description": "Browse independent documentary releases and institutional screening information."
+    },
+    "favicon": "/assets/web-directory/icarus-films.png"
+  },
+  {
+    "id": "women-make-movies",
+    "slug": "women-make-movies",
+    "name": "Women Make Movies",
+    "url": "https://www.wmm.com/catalog/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Explore films by women directors and find distribution and screening details.",
+    "detail": "Explore films by women directors and find distribution and screening details. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.wmm.com/catalog/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.wmm.com/catalog/",
+      "page_title": "Catalog | Women Make Movies",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Women Make Movies | Sanuwar Web Directory",
+      "description": "Explore films by women directors and find distribution and screening details."
+    },
+    "favicon": "/assets/web-directory/women-make-movies.png"
+  },
+  {
+    "id": "good-docs",
+    "slug": "good-docs",
+    "name": "GOOD DOCS",
+    "url": "https://gooddocs.net/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Find social-issue documentaries and educational screening resources.",
+    "detail": "Find social-issue documentaries and educational screening resources. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://gooddocs.net/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://gooddocs.net/",
+      "page_title": "GOOD DOCS",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "GOOD DOCS | Sanuwar Web Directory",
+      "description": "Find social-issue documentaries and educational screening resources."
+    }
+  },
+  {
+    "id": "docuseek",
+    "slug": "docuseek",
+    "name": "Docuseek",
+    "url": "https://docuseek2.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Look up educational documentaries available through participating institutions.",
+    "detail": "Look up educational documentaries available through participating institutions. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://docuseek2.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://docuseek2.com/",
+      "page_title": "Docuseek | Home Page",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Docuseek | Sanuwar Web Directory",
+      "description": "Look up educational documentaries available through participating institutions."
+    },
+    "favicon": "/assets/web-directory/docuseek.png"
+  },
+  {
+    "id": "dafilms",
+    "slug": "dafilms",
+    "name": "DAFilms",
+    "url": "https://dafilms.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Discover films programmed by the Doc Alliance streaming platform.",
+    "detail": "Discover films programmed by the Doc Alliance streaming platform. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://dafilms.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://dafilms.com/",
+      "page_title": "dafilms.com",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "DAFilms | Sanuwar Web Directory",
+      "description": "Discover films programmed by the Doc Alliance streaming platform."
+    }
+  },
+  {
+    "id": "journeyman-pictures",
+    "slug": "journeyman-pictures",
+    "name": "Journeyman Pictures",
+    "url": "https://www.journeyman.tv/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Explore independent documentary films and reporting from international filmmakers.",
+    "detail": "Explore independent documentary films and reporting from international filmmakers. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.journeyman.tv/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.journeyman.tv/",
+      "page_title": "Journeyman Pictures",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Journeyman Pictures | Sanuwar Web Directory",
+      "description": "Explore independent documentary films and reporting from international filmmakers."
+    }
+  },
+  {
+    "id": "the-why",
+    "slug": "the-why",
+    "name": "The Why",
+    "url": "https://www.thewhy.dk/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Discover public-interest documentaries and the organization’s broadcast projects.",
+    "detail": "Discover public-interest documentaries and the organization’s broadcast projects. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.thewhy.dk/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.thewhy.dk/",
+      "page_title": "Human rights documentaries - THE WHY Foundation",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "The Why | Sanuwar Web Directory",
+      "description": "Discover public-interest documentaries and the organization’s broadcast projects."
+    }
+  },
+  {
+    "id": "international-documentary-association",
+    "slug": "international-documentary-association",
+    "name": "International Documentary Association",
+    "url": "https://www.documentary.org/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Documentary discovery"
+    ],
+    "description": "Read documentary reporting and discover filmmakers through awards and screening programs.",
+    "detail": "Read documentary reporting and discover filmmakers through awards and screening programs. Full-film viewing, territory and licensing terms depend on the individual title.",
+    "features": [
+      "Documentary discovery"
+    ],
+    "advantages": [
+      "Identify a documentary by its subject and follow the publisher’s title details."
+    ],
+    "limitations": [
+      "Full-film viewing, territory and licensing terms depend on the individual title."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.documentary.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.documentary.org/",
+      "page_title": "Homepage | International Documentary Association",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "International Documentary Association | Sanuwar Web Directory",
+      "description": "Read documentary reporting and discover filmmakers through awards and screening programs."
+    }
+  },
+  {
+    "id": "hot-docs",
+    "slug": "hot-docs",
+    "name": "Hot Docs",
+    "url": "https://hotdocs.ca/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Find documentary screenings and festival selections in Toronto.",
+    "detail": "Find documentary screenings and festival selections in Toronto. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://hotdocs.ca/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://hotdocs.ca/",
+      "page_title": "Hot Docs",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Hot Docs | Sanuwar Web Directory",
+      "description": "Find documentary screenings and festival selections in Toronto."
+    }
+  },
+  {
+    "id": "idfa",
+    "slug": "idfa",
+    "name": "IDFA",
+    "url": "https://www.idfa.nl/en/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Explore documentary selections and film records from Amsterdam’s international festival.",
+    "detail": "Explore documentary selections and film records from Amsterdam’s international festival. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.idfa.nl/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.idfa.nl/en/",
+      "page_title": "IDFA Institute | Discover the Power of Creative Documentaries",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "IDFA | Sanuwar Web Directory",
+      "description": "Explore documentary selections and film records from Amsterdam’s international festival."
+    },
+    "favicon": "/assets/web-directory/idfa.png"
+  },
+  {
+    "id": "sheffield-docfest",
+    "slug": "sheffield-docfest",
+    "name": "Sheffield DocFest",
+    "url": "https://www.sheffdocfest.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Discover documentary films and screening programs from the Sheffield festival.",
+    "detail": "Discover documentary films and screening programs from the Sheffield festival. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.sheffdocfest.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.sheffdocfest.com/",
+      "page_title": "Sheffield DocFest: Sheffield International Documentary Festival",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Sheffield DocFest | Sanuwar Web Directory",
+      "description": "Discover documentary films and screening programs from the Sheffield festival."
+    }
+  },
+  {
+    "id": "doc-nyc",
+    "slug": "doc-nyc",
+    "name": "DOC NYC",
+    "url": "https://www.docnyc.net/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Browse documentary films selected for New York’s DOC NYC festival.",
+    "detail": "Browse documentary films selected for New York’s DOC NYC festival. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.docnyc.net/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.docnyc.net/",
+      "page_title": "DOC NYC - America's Largest Documentary Festival",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "DOC NYC | Sanuwar Web Directory",
+      "description": "Browse documentary films selected for New York’s DOC NYC festival."
+    },
+    "favicon": "/assets/web-directory/doc-nyc.png"
+  },
+  {
+    "id": "cph-dox",
+    "slug": "cph-dox",
+    "name": "CPH:DOX",
+    "url": "https://cphdox.dk/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Discover documentary screenings and festival programs in Copenhagen.",
+    "detail": "Discover documentary screenings and festival programs in Copenhagen. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://cphdox.dk/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://cphdox.dk/",
+      "page_title": "CPH:DOX",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "CPH:DOX | Sanuwar Web Directory",
+      "description": "Discover documentary screenings and festival programs in Copenhagen."
+    }
+  },
+  {
+    "id": "dok-leipzig",
+    "slug": "dok-leipzig",
+    "name": "DOK Leipzig",
+    "url": "https://www.dok-leipzig.de/en",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Find documentary and animated films in the Leipzig festival program.",
+    "detail": "Find documentary and animated films in the Leipzig festival program. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.dok-leipzig.de/en"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.dok-leipzig.de/en",
+      "page_title": "DOK Leipzig » 25 – 31 Oct 2027",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "DOK Leipzig | Sanuwar Web Directory",
+      "description": "Find documentary and animated films in the Leipzig festival program."
+    }
+  },
+  {
+    "id": "visions-du-r-el",
+    "slug": "visions-du-r-el",
+    "name": "Visions du Réel",
+    "url": "https://www.visionsdureel.ch/en/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Explore nonfiction cinema from the international festival in Nyon.",
+    "detail": "Explore nonfiction cinema from the international festival in Nyon. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.visionsdureel.ch/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.visionsdureel.ch/en/",
+      "page_title": "Visions du Réel",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Visions du Réel | Sanuwar Web Directory",
+      "description": "Explore nonfiction cinema from the international festival in Nyon."
+    }
+  },
+  {
+    "id": "full-frame-documentary-film-festival",
+    "slug": "full-frame-documentary-film-festival",
+    "name": "Full Frame Documentary Film Festival",
+    "url": "https://www.fullframefest.org/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Find documentary selections and screening information from Durham’s Full Frame festival.",
+    "detail": "Find documentary selections and screening information from Durham’s Full Frame festival. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.fullframefest.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.fullframefest.org/",
+      "page_title": "Home - Full Frame Documentary Film Festival",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Full Frame Documentary Film Festival | Sanuwar Web Directory",
+      "description": "Find documentary selections and screening information from Durham’s Full Frame festival."
+    },
+    "favicon": "/assets/web-directory/full-frame-documentary-film-festival.png"
+  },
+  {
+    "id": "true-false-film-fest",
+    "slug": "true-false-film-fest",
+    "name": "True/False Film Fest",
+    "url": "https://truefalse.org/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Discover nonfiction cinema programmed in Columbia, Missouri.",
+    "detail": "Discover nonfiction cinema programmed in Columbia, Missouri. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://truefalse.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://truefalse.org/",
+      "page_title": "True/False Film Fest",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "True/False Film Fest | Sanuwar Web Directory",
+      "description": "Discover nonfiction cinema programmed in Columbia, Missouri."
+    }
+  },
+  {
+    "id": "doclisboa",
+    "slug": "doclisboa",
+    "name": "Doclisboa",
+    "url": "https://doclisboa.org/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Explore films and retrospectives from Lisbon’s documentary festival.",
+    "detail": "Explore films and retrospectives from Lisbon’s documentary festival. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Portuguese"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://doclisboa.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://doclisboa.org/",
+      "page_title": "doclisboa - XXIV International Film Festival",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Doclisboa | Sanuwar Web Directory",
+      "description": "Explore films and retrospectives from Lisbon’s documentary festival."
+    }
+  },
+  {
+    "id": "fipadoc",
+    "slug": "fipadoc",
+    "name": "FIPADOC",
+    "url": "https://www.fipadoc.com/en",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Browse documentary programs and screenings at the Biarritz festival.",
+    "detail": "Browse documentary programs and screenings at the Biarritz festival. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.fipadoc.com/en"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.fipadoc.com/en",
+      "page_title": "FIPADOC | International Documentary Film Festival",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "FIPADOC | Sanuwar Web Directory",
+      "description": "Browse documentary programs and screenings at the Biarritz festival."
+    },
+    "favicon": "/assets/web-directory/fipadoc.png"
+  },
+  {
+    "id": "ji-hlava-idff",
+    "slug": "ji-hlava-idff",
+    "name": "Ji.hlava IDFF",
+    "url": "https://www.ji-hlava.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Look up documentary films and programs from the Ji.hlava festival.",
+    "detail": "Look up documentary films and programs from the Ji.hlava festival. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ji-hlava.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ji-hlava.com/",
+      "page_title": "Ji.hlava IDFF",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Ji.hlava IDFF | Sanuwar Web Directory",
+      "description": "Look up documentary films and programs from the Ji.hlava festival."
+    },
+    "favicon": "/assets/web-directory/ji-hlava-idff.png"
+  },
+  {
+    "id": "afi-docs",
+    "slug": "afi-docs",
+    "name": "AFI DOCS",
+    "url": "https://docs.afi.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Find archival selections and film descriptions from the AFI documentary festival.",
+    "detail": "Find archival selections and film descriptions from the AFI documentary festival. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://docs.afi.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://docs.afi.com/",
+      "page_title": "AFI DOCS Film Festival",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "AFI DOCS | Sanuwar Web Directory",
+      "description": "Find archival selections and film descriptions from the AFI documentary festival."
+    }
+  },
+  {
+    "id": "mountainfilm",
+    "slug": "mountainfilm",
+    "name": "Mountainfilm",
+    "url": "https://www.mountainfilm.org/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries"
+    ],
+    "tags": [
+      "Documentaries",
+      "Festival selections"
+    ],
+    "description": "Discover documentary films on adventure, environments and communities in the Telluride program.",
+    "detail": "Discover documentary films on adventure, environments and communities in the Telluride program. Festival selections may require tickets or be available only during scheduled screenings.",
+    "features": [
+      "Festival selections"
+    ],
+    "advantages": [
+      "Check a selected film against the official festival program before planning a screening."
+    ],
+    "limitations": [
+      "Festival selections may require tickets or be available only during scheduled screenings."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Viewing and screenings vary by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.mountainfilm.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.mountainfilm.org/",
+      "page_title": "Home | Mountainfilm Festival, Telluride CO",
+      "scope": "Official public page verified. Individual playback and ticket availability not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Mountainfilm | Sanuwar Web Directory",
+      "description": "Discover documentary films on adventure, environments and communities in the Telluride program."
+    },
+    "favicon": "/assets/web-directory/mountainfilm.png"
   }
 ]

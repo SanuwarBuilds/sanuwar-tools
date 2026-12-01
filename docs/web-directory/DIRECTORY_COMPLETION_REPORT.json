@@ -6,21 +6,21 @@
     "configured_subcategories": 968,
     "eligible_subcategories": 907,
     "required_placements": 36280,
-    "published_eligible_placements": 682,
-    "missing_placements": 35598,
-    "completion_percent": 1.88,
-    "catalog_records": 373,
-    "unique_catalog_websites": 373,
-    "verified_catalog_websites": 366,
-    "published_websites": 348,
+    "published_eligible_placements": 713,
+    "missing_placements": 35567,
+    "completion_percent": 1.965,
+    "catalog_records": 401,
+    "unique_catalog_websites": 401,
+    "verified_catalog_websites": 394,
+    "published_websites": 376,
     "main_ranking_status_counts": {
       "COMPLETE": 2,
       "INCOMPLETE": 40,
       "BLOCKED": 1
     },
     "subcategory_status_counts": {
-      "COMPLETE": 10,
-      "INCOMPLETE": 121,
+      "COMPLETE": 11,
+      "INCOMPLETE": 120,
       "EMPTY": 776,
       "BLOCKED": 11
     },
@@ -38,10 +38,10 @@
       "key": "entertainment",
       "name": "Entertainment & Streaming",
       "required": 40,
-      "actual": 235,
-      "unique": 235,
-      "verified": 234,
-      "published": 216,
+      "actual": 263,
+      "unique": 263,
+      "verified": 262,
+      "published": 244,
       "missing": 0,
       "duplicates": 0,
       "broken_links": [],
@@ -880,15 +880,15 @@
       "key": "entertainment/documentaries",
       "name": "Documentaries",
       "required": 40,
-      "actual": 10,
-      "unique": 10,
-      "verified": 10,
-      "published": 9,
-      "missing": 31,
+      "actual": 41,
+      "unique": 41,
+      "verified": 41,
+      "published": 40,
+      "missing": 0,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 22.5,
-      "status": "INCOMPLETE",
+      "completion_percent": 100.0,
+      "status": "COMPLETE",
       "exception": ""
     },
     {
@@ -15135,6 +15135,51 @@
       "favicon"
     ],
     "tvbanywhere-north-america": [
+      "favicon"
+    ],
+    "field-of-vision": [
+      "favicon"
+    ],
+    "films-for-action": [
+      "favicon"
+    ],
+    "good-docs": [
+      "favicon"
+    ],
+    "dafilms": [
+      "favicon"
+    ],
+    "journeyman-pictures": [
+      "favicon"
+    ],
+    "the-why": [
+      "favicon"
+    ],
+    "international-documentary-association": [
+      "favicon"
+    ],
+    "hot-docs": [
+      "favicon"
+    ],
+    "sheffield-docfest": [
+      "favicon"
+    ],
+    "cph-dox": [
+      "favicon"
+    ],
+    "dok-leipzig": [
+      "favicon"
+    ],
+    "visions-du-r-el": [
+      "favicon"
+    ],
+    "true-false-film-fest": [
+      "favicon"
+    ],
+    "doclisboa": [
+      "favicon"
+    ],
+    "afi-docs": [
       "favicon"
     ]
   }

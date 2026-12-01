@@ -33,11 +33,6 @@
       "status": "INCOMPLETE"
     },
     {
-      "path": "entertainment/documentaries",
-      "missing": 31,
-      "status": "INCOMPLETE"
-    },
-    {
       "path": "entertainment/short-films",
       "missing": 39,
       "status": "INCOMPLETE"
@@ -5531,6 +5526,175 @@
       "title": "Just a moment...",
       "checked": "2026-12-01",
       "reason": "The direct check could not confirm the original page and subject in this region."
+    },
+    {
+      "name": "The New Yorker Documentary",
+      "source": "https://www.newyorker.com/video/series/the-new-yorker-documentary",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 404,
+      "final_url": "https://www.newyorker.com/video/series/the-new-yorker-documentary",
+      "title": "Page Not Found | The New Yorker",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the catalog page."
+    },
+    {
+      "name": "Documentary Educational Resources",
+      "source": "https://www.der.org/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.der.org/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the catalog page."
+    },
+    {
+      "name": "Documentary Australia",
+      "source": "https://documentaryaustralia.com.au/films/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://documentaryaustralia.com.au/films/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the catalog page."
+    },
+    {
+      "name": "DocsBarcelona",
+      "source": "https://docsbarcelona.com/en/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://docsbarcelona.com/en/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the catalog page."
+    },
+    {
+      "name": "Big Sky Documentary Film Festival",
+      "source": "https://www.bigskyfilmfest.org/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.bigskyfilmfest.org/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the catalog page."
+    },
+    {
+      "name": "Hot Springs Documentary Film Festival",
+      "source": "https://hsdfi.org/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://hsdfi.org/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the catalog page."
+    },
+    {
+      "name": "Camden International Film Festival",
+      "source": "https://pointsnorthinstitute.org/ciff/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://pointsnorthinstitute.org/ciff/",
+      "title": "CIFF 2026 - Points North Institute",
+      "checked": "2026-12-01",
+      "reason": "Additional candidate held after 40 distinct published domains."
+    },
+    {
+      "name": "DOK.fest München",
+      "source": "https://www.dokfest-muenchen.de/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.dokfest-muenchen.de/",
+      "title": "DOK.fest München",
+      "checked": "2026-12-01",
+      "reason": "Additional candidate held after 40 distinct published domains."
+    },
+    {
+      "name": "Millennium Docs Against Gravity",
+      "source": "https://mdag.pl/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://mdag.pl/24/pl/warszawa/homepage",
+      "title": "24. Millennium Docs Against Gravity Film Festival – Strona główna",
+      "checked": "2026-12-01",
+      "reason": "Additional candidate held after 40 distinct published domains."
+    },
+    {
+      "name": "Doc Edge",
+      "source": "https://docedge.nz/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://docedge.nz/",
+      "title": "Doc Edge",
+      "checked": "2026-12-01",
+      "reason": "Additional candidate held after 40 distinct published domains."
+    },
+    {
+      "name": "One World",
+      "source": "https://www.oneworld.cz/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.oneworld.cz/",
+      "title": "One World Festival",
+      "checked": "2026-12-01",
+      "reason": "Additional candidate held after 40 distinct published domains."
+    },
+    {
+      "name": "Thessaloniki Documentary Festival",
+      "source": "https://www.filmfestival.gr/en/",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://filmfestival.gr/en/",
+      "title": "Home- Thessaloniki Film Festival",
+      "checked": "2026-12-01",
+      "reason": "Additional candidate held after 40 distinct published domains."
+    },
+    {
+      "name": "Yamagata International Documentary Film Festival",
+      "source": "https://www.yidff.jp/home-e.html",
+      "category": "entertainment",
+      "topics": [
+        "documentaries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.yidff.jp/home-e.html",
+      "title": "YIDFF Official Site",
+      "checked": "2026-12-01",
+      "reason": "Additional candidate held after 40 distinct published domains."
     }
   ],
   "unpublished_catalog_records": [

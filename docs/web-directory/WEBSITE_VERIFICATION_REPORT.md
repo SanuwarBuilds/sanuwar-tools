@@ -464,3 +464,41 @@ Official pages checked on 1 December 2026. The table includes new profiles and a
 | Anime Houdai | anime-downloads | [作品をダウンロードする・削除する - よくある質問 - アニメ放題 ヘルプセンター](https://help.animehodai.jp/faq/detail/how-to-download) |
 
 Prime Video also documents [device and title limits for downloads](https://www.primevideo.com/help?nodeId=GMF637NHNEF9D8GT).
+
+## Documentary intake, 1 December 2026
+
+Reviewed official public pages for viewing libraries, distributors and festival selections. Individual playback, subscriptions and screening tickets were not tested. Additional candidates and failed probes are recorded in the research queue.
+
+| Published addition | Official page |
+|---|---|
+| PBS Independent Lens | [Home - Independent Lens](https://www.pbs.org/independentlens/) |
+| Netflix | [Best Documentaries — Netflix Official Site](https://www.netflix.com/browse/genre/6839) |
+| Al Jazeera | [Video — Documentary — Today's latest from Al Jazeera](https://www.aljazeera.com/documentaries) |
+| Field of Vision | [Zodiac Killer Project](https://fieldofvision.org/features/zodiac-killer-project) |
+| iwonder | [New Documentaries 2026 — iWonder](https://iwonder.com/new-documentaries) |
+| Aeon Video | [Videos — Latest — Aeon](https://aeon.co/videos) |
+| Films For Action | [Films For Action: A Documentary Library for Changing the World](https://www.filmsforaction.org/) |
+| The Guardian Documentaries | [The Guardian documentary — The Guardian](https://www.theguardian.com/news/series/the-guardian-documentary) |
+| Bullfrog Films | [Bullfrog Films: 1-800-543-3764: Environmental DVDs and Educational DVDs](https://www.bullfrogfilms.com/) |
+| Icarus Films | [Icarus Films](https://icarusfilms.com/) |
+| Women Make Movies | [Catalog — Women Make Movies](https://www.wmm.com/catalog/) |
+| GOOD DOCS | [GOOD DOCS](https://gooddocs.net/) |
+| Docuseek | [Docuseek — Home Page](https://docuseek2.com/) |
+| DAFilms | [dafilms.com](https://dafilms.com/) |
+| Journeyman Pictures | [Journeyman Pictures](https://www.journeyman.tv/) |
+| The Why | [Human rights documentaries - THE WHY Foundation](https://www.thewhy.dk/) |
+| International Documentary Association | [Homepage — International Documentary Association](https://www.documentary.org/) |
+| Hot Docs | [Hot Docs](https://hotdocs.ca/) |
+| IDFA | [IDFA Institute — Discover the Power of Creative Documentaries](https://www.idfa.nl/en/) |
+| Sheffield DocFest | [Sheffield DocFest: Sheffield International Documentary Festival](https://www.sheffdocfest.com/) |
+| DOC NYC | [DOC NYC - America's Largest Documentary Festival](https://www.docnyc.net/) |
+| CPH:DOX | [CPH:DOX](https://cphdox.dk/) |
+| DOK Leipzig | [DOK Leipzig » 25 – 31 Oct 2027](https://www.dok-leipzig.de/en) |
+| Visions du Réel | [Visions du Réel](https://www.visionsdureel.ch/en/) |
+| Full Frame Documentary Film Festival | [Home - Full Frame Documentary Film Festival](https://www.fullframefest.org/) |
+| True/False Film Fest | [True/False Film Fest](https://truefalse.org/) |
+| Doclisboa | [doclisboa - XXIV International Film Festival](https://doclisboa.org/) |
+| FIPADOC | [FIPADOC — International Documentary Film Festival](https://www.fipadoc.com/en) |
+| Ji.hlava IDFF | [Ji.hlava IDFF](https://www.ji-hlava.com/) |
+| AFI DOCS | [AFI DOCS Film Festival](https://docs.afi.com/) |
+| Mountainfilm | [Home — Mountainfilm Festival, Telluride CO](https://www.mountainfilm.org/) |
