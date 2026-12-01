@@ -1,7 +1,7 @@
 # Directory completion dashboard
 
-Verified placements: 664 / 36,280 (1.83%).
-Published websites: 339. Last verification: 2026-12-01.
+Verified placements: 682 / 36,280 (1.88%).
+Published websites: 348. Last verification: 2026-12-01.
 
 The denominator counts eligible subcategory placements. Main rankings reuse the same websites. A complete ranking has 40 reviewed entries. Empty and incomplete topics remain queued for research. A shortage has not been established merely because fewer than 40 sites have been found.
 
@@ -11,11 +11,11 @@ The denominator counts eligible subcategory placements. Main rankings reuse the 
 | Requested subcategories | 918 |
 | Eligible subcategories | 907 |
 | Required placements | 36,280 |
-| Published eligible placements | 664 |
-| Missing placements | 35,616 |
-| Unique catalog websites | 364 |
-| Verified websites | 357 |
-| Published websites | 339 |
+| Published eligible placements | 682 |
+| Missing placements | 35,598 |
+| Unique catalog websites | 373 |
+| Verified websites | 366 |
+| Published websites | 348 |
 
 Main rankings: complete 2, incomplete 40, empty 0, blocked 1.
 Subcategories: complete 10, incomplete 121, empty 776, blocked 11.
@@ -24,7 +24,7 @@ Subcategories: complete 10, incomplete 121, empty 776, blocked 11.
 
 | Category / topic | Required | Assigned | Unique | Verified | Published | Missing | Duplicate | Broken¹ | Coverage | Status | Exception |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| entertainment | 40 | 226 | 226 | 225 | 207 | 0 | 0 | 0 | 100% | COMPLETE |  |
+| entertainment | 40 | 235 | 235 | 234 | 216 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | downloads | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | ai | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | programming | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
@@ -74,12 +74,12 @@ Subcategories: complete 10, incomplete 121, empty 776, blocked 11.
 | entertainment/tv-shows | 40 | 42 | 42 | 42 | 40 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | entertainment/live-tv | 40 | 44 | 44 | 44 | 40 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | entertainment/anime-streaming | 40 | 44 | 44 | 44 | 40 | 0 | 0 | 0 | 100% | COMPLETE |  |
-| entertainment/anime-downloads | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| entertainment/anime-downloads | 40 | 9 | 9 | 9 | 9 | 31 | 0 | 0 | 22.5% | INCOMPLETE |  |
 | entertainment/cartoons | 40 | 40 | 40 | 40 | 40 | 0 | 0 | 0 | 100% | COMPLETE |  |
-| entertainment/korean-dramas | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
-| entertainment/chinese-drama | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
-| entertainment/japanese-drama | 40 | 8 | 8 | 8 | 8 | 32 | 0 | 0 | 20% | INCOMPLETE |  |
-| entertainment/turkish-drama | 40 | 11 | 11 | 11 | 11 | 29 | 0 | 0 | 27.5% | INCOMPLETE |  |
+| entertainment/korean-dramas | 40 | 7 | 7 | 7 | 7 | 33 | 0 | 0 | 17.5% | INCOMPLETE |  |
+| entertainment/chinese-drama | 40 | 8 | 8 | 8 | 8 | 32 | 0 | 0 | 20% | INCOMPLETE |  |
+| entertainment/japanese-drama | 40 | 12 | 12 | 12 | 12 | 28 | 0 | 0 | 30% | INCOMPLETE |  |
+| entertainment/turkish-drama | 40 | 15 | 15 | 15 | 15 | 25 | 0 | 0 | 37.5% | INCOMPLETE |  |
 | entertainment/documentaries | 40 | 10 | 10 | 10 | 9 | 31 | 0 | 0 | 22.5% | INCOMPLETE |  |
 | entertainment/short-films | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
 | entertainment/regional-movies | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |

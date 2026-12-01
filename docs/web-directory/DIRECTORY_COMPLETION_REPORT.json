@@ -6,13 +6,13 @@
     "configured_subcategories": 968,
     "eligible_subcategories": 907,
     "required_placements": 36280,
-    "published_eligible_placements": 664,
-    "missing_placements": 35616,
-    "completion_percent": 1.83,
-    "catalog_records": 364,
-    "unique_catalog_websites": 364,
-    "verified_catalog_websites": 357,
-    "published_websites": 339,
+    "published_eligible_placements": 682,
+    "missing_placements": 35598,
+    "completion_percent": 1.88,
+    "catalog_records": 373,
+    "unique_catalog_websites": 373,
+    "verified_catalog_websites": 366,
+    "published_websites": 348,
     "main_ranking_status_counts": {
       "COMPLETE": 2,
       "INCOMPLETE": 40,
@@ -38,10 +38,10 @@
       "key": "entertainment",
       "name": "Entertainment & Streaming",
       "required": 40,
-      "actual": 226,
-      "unique": 226,
-      "verified": 225,
-      "published": 207,
+      "actual": 235,
+      "unique": 235,
+      "verified": 234,
+      "published": 216,
       "missing": 0,
       "duplicates": 0,
       "broken_links": [],
@@ -790,14 +790,14 @@
       "key": "entertainment/anime-downloads",
       "name": "Anime Downloads",
       "required": 40,
-      "actual": 5,
-      "unique": 5,
-      "verified": 5,
-      "published": 5,
-      "missing": 35,
+      "actual": 9,
+      "unique": 9,
+      "verified": 9,
+      "published": 9,
+      "missing": 31,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 12.5,
+      "completion_percent": 22.5,
       "status": "INCOMPLETE",
       "exception": ""
     },
@@ -820,35 +820,20 @@
       "key": "entertainment/korean-dramas",
       "name": "Korean Drama",
       "required": 40,
-      "actual": 5,
-      "unique": 5,
-      "verified": 5,
-      "published": 5,
-      "missing": 35,
+      "actual": 7,
+      "unique": 7,
+      "verified": 7,
+      "published": 7,
+      "missing": 33,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 12.5,
+      "completion_percent": 17.5,
       "status": "INCOMPLETE",
       "exception": ""
     },
     {
       "key": "entertainment/chinese-drama",
       "name": "Chinese Drama",
-      "required": 40,
-      "actual": 4,
-      "unique": 4,
-      "verified": 4,
-      "published": 4,
-      "missing": 36,
-      "duplicates": 0,
-      "broken_links": [],
-      "completion_percent": 10.0,
-      "status": "INCOMPLETE",
-      "exception": ""
-    },
-    {
-      "key": "entertainment/japanese-drama",
-      "name": "Japanese Drama",
       "required": 40,
       "actual": 8,
       "unique": 8,
@@ -862,17 +847,32 @@
       "exception": ""
     },
     {
+      "key": "entertainment/japanese-drama",
+      "name": "Japanese Drama",
+      "required": 40,
+      "actual": 12,
+      "unique": 12,
+      "verified": 12,
+      "published": 12,
+      "missing": 28,
+      "duplicates": 0,
+      "broken_links": [],
+      "completion_percent": 30.0,
+      "status": "INCOMPLETE",
+      "exception": ""
+    },
+    {
       "key": "entertainment/turkish-drama",
       "name": "Turkish Drama",
       "required": 40,
-      "actual": 11,
-      "unique": 11,
-      "verified": 11,
-      "published": 11,
-      "missing": 29,
+      "actual": 15,
+      "unique": 15,
+      "verified": 15,
+      "published": 15,
+      "missing": 25,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 27.5,
+      "completion_percent": 37.5,
       "status": "INCOMPLETE",
       "exception": ""
     },
@@ -15108,6 +15108,33 @@
       "favicon"
     ],
     "kanal-d-drama": [
+      "favicon"
+    ],
+    "mbc-global-media": [
+      "favicon"
+    ],
+    "sll": [
+      "favicon"
+    ],
+    "mainichi-broadcasting-system": [
+      "favicon"
+    ],
+    "yomiuri-telecasting": [
+      "favicon"
+    ],
+    "tv-tokyo": [
+      "favicon"
+    ],
+    "calinos-entertainment": [
+      "favicon"
+    ],
+    "ogm-universe": [
+      "favicon"
+    ],
+    "eccho-rights": [
+      "favicon"
+    ],
+    "tvbanywhere-north-america": [
       "favicon"
     ]
   }

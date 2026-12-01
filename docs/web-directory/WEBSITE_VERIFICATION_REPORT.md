@@ -436,3 +436,31 @@ Official documentation for offline viewing in supported apps:
 - [d Anime Store](https://animestore.docomo.ne.jp/animestore/CF/help_qa_howtoplay)
 - [U-NEXT](https://help.unext.jp/guide/detail/original-app)
 - [HIDIVE](https://support.hidive.com/kb/guide/en/how-does-offline-downloading-work-XNhqD8braY/Steps/4307580)
+
+## Regional drama and offline viewing follow-up
+
+Official pages checked on 1 December 2026. The table includes new profiles and additional topics assigned to existing profiles. Source pages confirm catalog or app features. Paid playback was not tested.
+
+| Website | Subject | Verified page |
+|---|---|---|
+| MBC Global Media | korean-dramas | [Drama :: MBC Global Media](https://content.mbc.co.kr/korean/drama/index.html) |
+| SLL | korean-dramas | [WORKS :: SLL](https://www.sll.co.kr/works) |
+| Mainichi Broadcasting System | japanese-drama | [Drama — Program — MBS](https://www.mbs.jp/english/program/drama/) |
+| Yomiuri Telecasting | japanese-drama | [Drama — ytv Program Catalogue](https://ytvcontents.com/drama/) |
+| TV Tokyo | japanese-drama | [テレ東 — ドラマ・映画放送終了番組 — テレ東・ＢＳテレ東 7ch(公式)](https://www.tv-tokyo.co.jp/genre_drama/broad_tvtokyo/archive/) |
+| Calinos Entertainment | turkish-drama | [Home — Calinos Entertainment](https://calinosentertainment.com/) |
+| OGM Universe | turkish-drama | [FERDA - OGM UNIVERSE](https://www.ogmuniverse.com/series/ferda/) |
+| Eccho Rights | turkish-drama | [Eccho Rights — Golden Boy](https://ecchorights.com/series/golden-boy) |
+| TVBAnywhere North America | chinese-drama | [瀏覽 — 免費觀看TVB劇集 — TVBAnywhere 北美官方網站](https://tvbanywherena.com/cantonese/category/USA_AllDramas) |
+| Netflix | chinese-drama | [Watch The Untamed — Netflix](https://www.netflix.com/title/81200228) |
+| Netflix | turkish-drama | [10 Best Turkish TV Shows to Stream ASAP - Netflix Tudum](https://www.netflix.com/tudum/articles/turkish-tv-shows) |
+| Netflix | korean-dramas | [K-Dramas — Netflix Official Site — Netflix Official Site](https://www.netflix.com/browse/genre/2638104) |
+| Netflix | japanese-drama | [Watch Alice in Borderland — Netflix Official Site](https://www.netflix.com/title/80200575) |
+| Viki | chinese-drama | [The Untamed — Watch with English Subtitles, Reviews & Cast Info — Viki](https://www.viki.com/tv/36657c-the-untamed?locale=en) |
+| Apple TV | chinese-drama | [‎The Untamed - Apple TV](https://tv.apple.com/us/show/the-untamed/umc.cmc.3up5ijwhb3rqcigt8k25vg7s1) |
+| Prime Video | anime-downloads | [Prime Video: Dororo](https://www.primevideo.com/detail/0LONKPM6NF995K99X4MTNFMY2Z) |
+| FOD | anime-downloads | [ダウンロード機能について – FOD ヘルプセンター](https://help.fod.fujitv.co.jp/hc/ja/articles/4412349118873) |
+| ABEMA | anime-downloads | [動画ダウンロード機能とは – ABEMAヘルプ](https://help.abema.tv/hc/ja/articles/52058930943257) |
+| Anime Houdai | anime-downloads | [作品をダウンロードする・削除する - よくある質問 - アニメ放題 ヘルプセンター](https://help.animehodai.jp/faq/detail/how-to-download) |
+
+Prime Video also documents [device and title limits for downloads](https://www.primevideo.com/help?nodeId=GMF637NHNEF9D8GT).

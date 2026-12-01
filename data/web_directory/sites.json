@@ -3749,7 +3749,8 @@
       "movie-watching",
       "web-series",
       "tv-shows",
-      "legal-movie-downloads"
+      "legal-movie-downloads",
+      "chinese-drama"
     ],
     "tags": [
       "Movie streaming",
@@ -3795,7 +3796,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://tv.apple.com"
+      "https://tv.apple.com",
+      "https://tv.apple.com/us/show/the-untamed/umc.cmc.3up5ijwhb3rqcigt8k25vg7s1"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -3821,7 +3823,8 @@
       "web-series",
       "tv-shows",
       "legal-movie-downloads",
-      "anime-streaming"
+      "anime-streaming",
+      "anime-downloads"
     ],
     "tags": [
       "Movie streaming",
@@ -3836,7 +3839,8 @@
       "The inclusion label helps avoid purchasing a film unnecessarily."
     ],
     "limitations": [
-      "Catalog rights, viewing windows and device support can differ by territory."
+      "Catalog rights, viewing windows and device support can differ by territory.",
+      "Offline playback applies to eligible titles in the supported app and depends on your account, device and territory."
     ],
     "pricing": "Freemium",
     "registration": "Check title and market",
@@ -3867,7 +3871,9 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://www.primevideo.com"
+      "https://www.primevideo.com",
+      "https://www.primevideo.com/detail/0LONKPM6NF995K99X4MTNFMY2Z",
+      "https://www.primevideo.com/help?nodeId=GMF637NHNEF9D8GT"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -3895,7 +3901,10 @@
       "legal-movie-downloads",
       "anime-streaming",
       "anime-downloads",
-      "korean-dramas"
+      "korean-dramas",
+      "chinese-drama",
+      "turkish-drama",
+      "japanese-drama"
     ],
     "tags": [
       "Movie streaming",
@@ -3944,7 +3953,11 @@
     "research_sources": [
       "https://www.netflix.com",
       "https://help.netflix.com/en/node/54816",
-      "https://www.netflix.com/browse/genre/67879"
+      "https://www.netflix.com/browse/genre/67879",
+      "https://www.netflix.com/title/81200228",
+      "https://www.netflix.com/tudum/articles/turkish-tv-shows",
+      "https://www.netflix.com/browse/genre/2638104",
+      "https://www.netflix.com/title/80200575"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -7836,7 +7849,8 @@
       "tv-shows",
       "legal-movie-downloads",
       "anime-streaming",
-      "japanese-drama"
+      "japanese-drama",
+      "chinese-drama"
     ],
     "tags": [
       "Korean dramas"
@@ -7883,7 +7897,8 @@
     "research_sources": [
       "https://www.viki.com",
       "https://www.viki.com/explore?country=korea",
-      "https://www.viki.com/explore?country=japan"
+      "https://www.viki.com/explore?country=japan",
+      "https://www.viki.com/tv/36657c-the-untamed?locale=en"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -17913,7 +17928,8 @@
     "url": "https://abema.tv/",
     "category": "entertainment",
     "subcategories": [
-      "anime-streaming"
+      "anime-streaming",
+      "anime-downloads"
     ],
     "tags": [
       "anime",
@@ -17923,7 +17939,8 @@
     "description": "Japanese streaming service with live anime channels and on-demand titles.",
     "detail": "Use the anime channel guide for scheduled broadcasts and the on-demand catalogue for catch-up; some programmes are free with ads.",
     "limitations": [
-      "Most content is intended for viewers in Japan."
+      "Most content is intended for viewers in Japan.",
+      "Offline playback applies to eligible titles in the supported app and depends on your account, device and territory."
     ],
     "pricing": "Freemium",
     "registration": "Optional for core use",
@@ -17954,7 +17971,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://abema.tv/"
+      "https://abema.tv/",
+      "https://help.abema.tv/hc/ja/articles/52058930943257"
     ],
     "seo": {
       "title": "ABEMA | Sanuwar Web Directory",
@@ -18171,7 +18189,8 @@
     "url": "https://fod.fujitv.co.jp/",
     "category": "entertainment",
     "subcategories": [
-      "anime-streaming"
+      "anime-streaming",
+      "anime-downloads"
     ],
     "tags": [
       "anime",
@@ -18181,7 +18200,8 @@
     "description": "Fuji TV's on-demand service with anime and drama.",
     "detail": "Check the anime section for current Fuji TV titles and whether an episode is free or requires the subscription.",
     "limitations": [
-      "Most content is intended for Japan."
+      "Most content is intended for Japan.",
+      "Offline playback applies to eligible titles in the supported app and depends on your account, device and territory."
     ],
     "pricing": "Freemium",
     "registration": "Account required for most viewing",
@@ -18212,7 +18232,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://fod.fujitv.co.jp/"
+      "https://fod.fujitv.co.jp/",
+      "https://help.fod.fujitv.co.jp/hc/ja/articles/4412349118873"
     ],
     "seo": {
       "title": "FOD | Sanuwar Web Directory",
@@ -18297,7 +18318,8 @@
     "url": "https://www.animehodai.jp/",
     "category": "entertainment",
     "subcategories": [
-      "anime-streaming"
+      "anime-streaming",
+      "anime-downloads"
     ],
     "tags": [
       "anime",
@@ -18307,7 +18329,8 @@
     "description": "Anime-focused unlimited streaming service in Japan.",
     "detail": "Check the supported devices and catalogue rotation, because the service focuses on back-catalogue anime rather than current simulcasts.",
     "limitations": [
-      "Limited to the Japanese market."
+      "Limited to the Japanese market.",
+      "Offline playback applies to eligible titles in the supported app and depends on your account, device and territory."
     ],
     "pricing": "Paid",
     "registration": "Account and subscription required",
@@ -18338,7 +18361,8 @@
     "availability": "online",
     "free_plan": false,
     "research_sources": [
-      "https://www.animehodai.jp/"
+      "https://www.animehodai.jp/",
+      "https://help.animehodai.jp/faq/detail/how-to-download"
     ],
     "seo": {
       "title": "Anime Houdai | Sanuwar Web Directory",
@@ -23934,6 +23958,600 @@
     "seo": {
       "title": "Kanal D Drama | Sanuwar Web Directory",
       "description": "Discover Turkish dramas offered for Spanish-speaking viewers and check the local schedule."
+    }
+  },
+  {
+    "id": "mbc-global-media",
+    "slug": "mbc-global-media",
+    "name": "MBC Global Media",
+    "url": "https://content.mbc.co.kr/korean/drama/index.html",
+    "category": "entertainment",
+    "subcategories": [
+      "korean-dramas"
+    ],
+    "tags": [
+      "Korean dramas",
+      "Drama program catalog"
+    ],
+    "description": "Find MBC drama titles in the Korean broadcaster’s international program catalog.",
+    "detail": "Find MBC drama titles in the Korean broadcaster’s international program catalog. Full episodes and licensing terms depend on the title and region.",
+    "features": [
+      "Drama program catalog"
+    ],
+    "advantages": [
+      "Find MBC drama titles in the Korean broadcaster’s international program catalog."
+    ],
+    "limitations": [
+      "Full episodes and licensing terms depend on the title and region."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for catalog browsing",
+    "platform": "Web",
+    "languages": [
+      "Korean"
+    ],
+    "region": "Public catalog; viewing availability varies by region.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://content.mbc.co.kr/korean/drama/index.html"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://content.mbc.co.kr/korean/drama/index.html",
+      "page_title": "Drama :: MBC Global Media",
+      "scope": "Verified public catalog page. Subscription playback not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "MBC Global Media | Sanuwar Web Directory",
+      "description": "Find MBC drama titles in the Korean broadcaster’s international program catalog."
+    }
+  },
+  {
+    "id": "sll",
+    "slug": "sll",
+    "name": "SLL",
+    "url": "https://www.sll.co.kr/works",
+    "category": "entertainment",
+    "subcategories": [
+      "korean-dramas"
+    ],
+    "tags": [
+      "Korean dramas",
+      "Drama program catalog"
+    ],
+    "description": "Explore television productions from SLL and identify the original Korean series title.",
+    "detail": "Explore television productions from SLL and identify the original Korean series title. Full episodes and licensing terms depend on the title and region.",
+    "features": [
+      "Drama program catalog"
+    ],
+    "advantages": [
+      "Explore television productions from SLL and identify the original Korean series title."
+    ],
+    "limitations": [
+      "Full episodes and licensing terms depend on the title and region."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for catalog browsing",
+    "platform": "Web",
+    "languages": [
+      "Korean"
+    ],
+    "region": "Public catalog; viewing availability varies by region.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.sll.co.kr/works"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.sll.co.kr/works",
+      "page_title": "WORKS :: SLL",
+      "scope": "Verified public catalog page. Subscription playback not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "SLL | Sanuwar Web Directory",
+      "description": "Explore television productions from SLL and identify the original Korean series title."
+    }
+  },
+  {
+    "id": "mainichi-broadcasting-system",
+    "slug": "mainichi-broadcasting-system",
+    "name": "Mainichi Broadcasting System",
+    "url": "https://www.mbs.jp/english/program/drama/",
+    "category": "entertainment",
+    "subcategories": [
+      "japanese-drama"
+    ],
+    "tags": [
+      "Japanese Drama",
+      "Drama program catalog"
+    ],
+    "description": "Browse Japanese drama synopses in the English-language MBS program catalog.",
+    "detail": "Browse Japanese drama synopses in the English-language MBS program catalog. Full episodes and licensing terms depend on the title and region.",
+    "features": [
+      "Drama program catalog"
+    ],
+    "advantages": [
+      "Browse Japanese drama synopses in the English-language MBS program catalog."
+    ],
+    "limitations": [
+      "Full episodes and licensing terms depend on the title and region."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for catalog browsing",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Public catalog; viewing availability varies by region.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.mbs.jp/english/program/drama/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.mbs.jp/english/program/drama/",
+      "page_title": "Drama | Program | MBS",
+      "scope": "Verified public catalog page. Subscription playback not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Mainichi Broadcasting System | Sanuwar Web Directory",
+      "description": "Browse Japanese drama synopses in the English-language MBS program catalog."
+    }
+  },
+  {
+    "id": "yomiuri-telecasting",
+    "slug": "yomiuri-telecasting",
+    "name": "Yomiuri Telecasting",
+    "url": "https://ytvcontents.com/drama/",
+    "category": "entertainment",
+    "subcategories": [
+      "japanese-drama"
+    ],
+    "tags": [
+      "Japanese Drama",
+      "Drama program catalog"
+    ],
+    "description": "Find Japanese scripted series and international program information from Yomiuri TV.",
+    "detail": "Find Japanese scripted series and international program information from Yomiuri TV. Full episodes and licensing terms depend on the title and region.",
+    "features": [
+      "Drama program catalog"
+    ],
+    "advantages": [
+      "Find Japanese scripted series and international program information from Yomiuri TV."
+    ],
+    "limitations": [
+      "Full episodes and licensing terms depend on the title and region."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for catalog browsing",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Public catalog; viewing availability varies by region.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://ytvcontents.com/drama/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://ytvcontents.com/drama/",
+      "page_title": "Drama | ytv Program Catalogue",
+      "scope": "Verified public catalog page. Subscription playback not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Yomiuri Telecasting | Sanuwar Web Directory",
+      "description": "Find Japanese scripted series and international program information from Yomiuri TV."
+    }
+  },
+  {
+    "id": "tv-tokyo",
+    "slug": "tv-tokyo",
+    "name": "TV Tokyo",
+    "url": "https://www.tv-tokyo.co.jp/genre_drama/broad_tvtokyo/archive/",
+    "category": "entertainment",
+    "subcategories": [
+      "japanese-drama"
+    ],
+    "tags": [
+      "Japanese Drama",
+      "Drama program catalog"
+    ],
+    "description": "Look up past drama broadcasts in TV Tokyo’s Japanese-language program archive.",
+    "detail": "Look up past drama broadcasts in TV Tokyo’s Japanese-language program archive. Full episodes and licensing terms depend on the title and region.",
+    "features": [
+      "Drama program catalog"
+    ],
+    "advantages": [
+      "Look up past drama broadcasts in TV Tokyo’s Japanese-language program archive."
+    ],
+    "limitations": [
+      "Full episodes and licensing terms depend on the title and region."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for catalog browsing",
+    "platform": "Web",
+    "languages": [
+      "Japanese"
+    ],
+    "region": "Public catalog; viewing availability varies by region.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.tv-tokyo.co.jp/genre_drama/broad_tvtokyo/archive/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.tv-tokyo.co.jp/genre_drama/broad_tvtokyo/archive/",
+      "page_title": "テレ東 | ドラマ・映画放送終了番組 | テレ東・ＢＳテレ東 7ch(公式)",
+      "scope": "Verified public catalog page. Subscription playback not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "TV Tokyo | Sanuwar Web Directory",
+      "description": "Look up past drama broadcasts in TV Tokyo’s Japanese-language program archive."
+    }
+  },
+  {
+    "id": "calinos-entertainment",
+    "slug": "calinos-entertainment",
+    "name": "Calinos Entertainment",
+    "url": "https://calinosentertainment.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Drama program catalog"
+    ],
+    "description": "Look up Turkish series distributed internationally by Calinos Entertainment.",
+    "detail": "Look up Turkish series distributed internationally by Calinos Entertainment. Full episodes and licensing terms depend on the title and region.",
+    "features": [
+      "Drama program catalog"
+    ],
+    "advantages": [
+      "Look up Turkish series distributed internationally by Calinos Entertainment."
+    ],
+    "limitations": [
+      "Full episodes and licensing terms depend on the title and region."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for catalog browsing",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Public catalog; viewing availability varies by region.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://calinosentertainment.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://calinosentertainment.com/",
+      "page_title": "Home | Calinos Entertainment",
+      "scope": "Verified public catalog page. Subscription playback not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Calinos Entertainment | Sanuwar Web Directory",
+      "description": "Look up Turkish series distributed internationally by Calinos Entertainment."
+    }
+  },
+  {
+    "id": "ogm-universe",
+    "slug": "ogm-universe",
+    "name": "OGM Universe",
+    "url": "https://www.ogmuniverse.com/series/ferda/",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Drama program catalog"
+    ],
+    "description": "Find the original title and distributor synopsis for Ferda and explore other Turkish productions.",
+    "detail": "Find the original title and distributor synopsis for Ferda and explore other Turkish productions. Full episodes and licensing terms depend on the title and region.",
+    "features": [
+      "Drama program catalog"
+    ],
+    "advantages": [
+      "Find the original title and distributor synopsis for Ferda and explore other Turkish productions."
+    ],
+    "limitations": [
+      "Full episodes and licensing terms depend on the title and region."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for catalog browsing",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Public catalog; viewing availability varies by region.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ogmuniverse.com/series/ferda/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ogmuniverse.com/series/ferda/",
+      "page_title": "FERDA - OGM UNIVERSE",
+      "scope": "Verified public catalog page. Subscription playback not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "OGM Universe | Sanuwar Web Directory",
+      "description": "Find the original title and distributor synopsis for Ferda and explore other Turkish productions."
+    }
+  },
+  {
+    "id": "eccho-rights",
+    "slug": "eccho-rights",
+    "name": "Eccho Rights",
+    "url": "https://ecchorights.com/series/golden-boy",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Drama program catalog"
+    ],
+    "description": "Consult the international distributor’s title page for the Turkish drama Golden Boy.",
+    "detail": "Consult the international distributor’s title page for the Turkish drama Golden Boy. Full episodes and licensing terms depend on the title and region.",
+    "features": [
+      "Drama program catalog"
+    ],
+    "advantages": [
+      "Consult the international distributor’s title page for the Turkish drama Golden Boy."
+    ],
+    "limitations": [
+      "Full episodes and licensing terms depend on the title and region."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for catalog browsing",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Public catalog; viewing availability varies by region.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://ecchorights.com/series/golden-boy"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://ecchorights.com/series/golden-boy",
+      "page_title": "Eccho Rights | Golden Boy",
+      "scope": "Verified public catalog page. Subscription playback not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Eccho Rights | Sanuwar Web Directory",
+      "description": "Consult the international distributor’s title page for the Turkish drama Golden Boy."
+    }
+  },
+  {
+    "id": "tvbanywhere-north-america",
+    "slug": "tvbanywhere-north-america",
+    "name": "TVBAnywhere North America",
+    "url": "https://tvbanywherena.com/cantonese/category/USA_AllDramas",
+    "category": "entertainment",
+    "subcategories": [
+      "chinese-drama"
+    ],
+    "tags": [
+      "Chinese Drama",
+      "Drama program catalog"
+    ],
+    "description": "Find Cantonese-language Hong Kong drama in TVB’s North American program selection.",
+    "detail": "Find Cantonese-language Hong Kong drama in TVB’s North American program selection. Full episodes and licensing terms depend on the title and region.",
+    "features": [
+      "Drama program catalog"
+    ],
+    "advantages": [
+      "Find Cantonese-language Hong Kong drama in TVB’s North American program selection."
+    ],
+    "limitations": [
+      "Full episodes and licensing terms depend on the title and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Optional for catalog browsing",
+    "platform": "Web",
+    "languages": [
+      "Chinese"
+    ],
+    "region": "Public catalog; viewing availability varies by region.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://tvbanywherena.com/cantonese/category/USA_AllDramas"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://tvbanywherena.com/browse",
+      "page_title": "瀏覽 | 免費觀看TVB劇集 | TVBAnywhere 北美官方網站",
+      "scope": "Verified public catalog page. Subscription playback not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "TVBAnywhere North America | Sanuwar Web Directory",
+      "description": "Find Cantonese-language Hong Kong drama in TVB’s North American program selection."
     }
   }
 ]

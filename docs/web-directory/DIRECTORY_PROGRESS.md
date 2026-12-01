@@ -6,13 +6,13 @@ The master specification has 43 categories and 918 topics. The live configuratio
 
 | Measure | Count |
 |---|---:|
-| Catalog records | 364 |
-| Published verified websites | 339 |
+| Catalog records | 373 |
+| Published verified websites | 348 |
 | Eligible subjects | 907 |
 | Required assignments | 36280 |
-| Published assignments | 664 |
-| Remaining assignments | 35616 |
-| Overall coverage | 1.83% |
+| Published assignments | 682 |
+| Remaining assignments | 35598 |
+| Overall coverage | 1.88% |
 
 Ten requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms and PDF Tools. Entertainment and Documents retain full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
 
@@ -47,3 +47,7 @@ In local Chrome at 390, 768 and 1440 pixels the directory had no horizontal over
 ### Animation and drama intake
 
 62 new public profiles and 73 new subject placements. Cartoon Websites reached 40 distinct domains. Korean, Chinese, Japanese and Turkish drama have 5, 4, 8 and 11 entries respectively. Five official services document offline viewing in their apps.
+
+### Regional drama and offline viewing follow-up
+
+Nine new profiles and nine additional assignments on existing profiles added 18 placements across the five open topics. Four regional or inaccessible destinations were held for review.

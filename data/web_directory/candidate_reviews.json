@@ -938,5 +938,57 @@
     "title": "Dizi - Film - Yarışma ve Televizyon Dünyasından Haberler - Med Yapım",
     "checked": "2026-12-01",
     "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Studio Dragon",
+    "source": "https://www.studiodragon.net/en/about/company/",
+    "category": "entertainment",
+    "topics": [
+      "korean-dramas"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "The direct check could not confirm the original page and subject in this region."
+  },
+  {
+    "name": "hulu",
+    "source": "https://www.hulu.com/hub/anime",
+    "category": "entertainment",
+    "topics": [
+      "anime-downloads"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.hotstar.com/in",
+    "title": "JioHotstar - Watch TV Shows, Movies, Specials, Live Cricket & Football",
+    "checked": "2026-12-01",
+    "reason": "The direct check could not confirm the original page and subject in this region."
+  },
+  {
+    "name": "disney-plus",
+    "source": "https://www.disneyplus.com/browse/entity-2bd9a5cd-ab23-40ec-b211-4c87f2e94528",
+    "category": "entertainment",
+    "topics": [
+      "anime-downloads"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.hotstar.com/in",
+    "title": "JioHotstar - Watch TV Shows, Movies, Specials, Live Cricket & Football",
+    "checked": "2026-12-01",
+    "reason": "The direct check could not confirm the original page and subject in this region."
+  },
+  {
+    "name": "hulu-japan",
+    "source": "https://help.hulu.jp/hc/ja/articles/360044689653",
+    "category": "entertainment",
+    "topics": [
+      "anime-downloads"
+    ],
+    "observed_status": 403,
+    "final_url": "https://help.hulu.jp/hc/ja/articles/360044689653",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "The direct check could not confirm the original page and subject in this region."
   }
 ]
