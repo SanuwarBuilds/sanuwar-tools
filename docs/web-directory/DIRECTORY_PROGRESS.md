@@ -5,17 +5,21 @@
 | Measure | Count |
 |---|---:|
 | Main categories configured, including the restricted group | 32 |
-| Subcategories configured | 530 |
-| Restricted subcategories, disabled | 7 |
-| Main categories with public listings | 15 |
-| Subcategories with public listings | 21 |
-| Candidates researched | 28 |
-| Verified and published | 23 |
-| Candidates held for review | 5 |
-| Eligible subcategories awaiting their first verified website | 502 |
+| Subcategories configured | 558 |
+| Restricted subcategories, disabled | 9 |
+| Main categories with public listings | 31 |
+| Subcategories with public listings | 43 |
+| Candidates researched | 47 |
+| Verified and published | 39 |
+| Candidates held for review | 8 |
+| Eligible subcategories awaiting their first verified website | 506 |
 | Confirmed permanently broken destinations | 0 |
 
 The category master list identifies each remaining subcategory. The verification report records observations for every candidate. A failed automated request is insufficient evidence to mark a destination permanently broken.
+
+## Master-list expansion
+
+The second batch adds 16 published profiles across the 16 formerly empty main categories. All 30 general subjects in the proposed list and the existing Additional Categories section now have public listings. The separate restricted group stays disabled. Etsy, Europeana and The Met Collection returned access challenges and remain in the review queue. Pricing distinctions such as free and paid courses or storage can use the existing price filter. Overlapping topics such as VPS and backlinks retain their original category.
 
 ## Completed
 
@@ -30,6 +34,6 @@ In local Chrome at 390, 768 and 1440 pixels the directory had no horizontal over
 ## Resume research
 
 1. Start the next batch with lawful entertainment archives, free hosting, school education and Assam citizen services. Verify deep links, registration and pricing on the official source. Prefer useful comparisons in existing topics before publishing many single-entry categories.
-2. Review the five held destinations using normal browser access. Add positive observations to the verification report before publishing.
+2. Review the eight held destinations using normal browser access. Add positive observations to the verification report before publishing.
 3. Add category introductions and sufficiently detailed original profile guidance for new topics. Maintain at most 40 listings per subcategory. Update the manifest, master list and verification record together.
 4. Trending and popularity sorting need measured activity over a defined interval. No activity counters or synthetic trends were seeded. Future work includes richer geographic and language coverage, cross-category associations, production measurements and rechecking ad eligibility when content changes.

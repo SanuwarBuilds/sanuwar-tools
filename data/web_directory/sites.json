@@ -1337,5 +1337,901 @@
     "updated": "2026-12-01",
     "availability": "inconsistent",
     "free_plan": true
+  },
+  {
+    "id": "national-film-board-of-canada",
+    "slug": "national-film-board-of-canada",
+    "name": "National Film Board of Canada",
+    "url": "https://www.nfb.ca/",
+    "category": "entertainment",
+    "subcategories": [
+      "documentaries",
+      "short-films"
+    ],
+    "tags": [
+      "Canadian cinema",
+      "animation"
+    ],
+    "description": "Explore Canadian documentary and animated films from their producer.",
+    "detail": "Use the documentary collection to find a film by subject, then open its credits and running time before choosing a screening.",
+    "limitations": [
+      "Viewing rights vary by title and location."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "github-pages-documentation",
+    "slug": "github-pages-documentation",
+    "name": "GitHub Pages documentation",
+    "url": "https://docs.github.com/en/pages",
+    "category": "hosting",
+    "subcategories": [
+      "free-hosting"
+    ],
+    "tags": [
+      "static hosting",
+      "GitHub"
+    ],
+    "description": "Learn how to publish a static website from a repository.",
+    "detail": "Start with the Pages quickstart, then follow the section for your publishing source. Use the custom domain instructions when the default address works.",
+    "limitations": [
+      "Server-side applications need another hosting environment."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "have-i-been-pwned",
+    "slug": "have-i-been-pwned",
+    "name": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/",
+    "category": "privacy",
+    "subcategories": [
+      "breach-checking"
+    ],
+    "tags": [
+      "account safety",
+      "breach notifications"
+    ],
+    "description": "Check whether your own email address appears in known breach records.",
+    "detail": "Read the incident summary and affected data types for a matching address to decide which accounts need attention.",
+    "limitations": [
+      "A clean result only covers incidents in this database."
+    ],
+    "pricing": "Freemium",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      8,
+      8,
+      9,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "investor-gov-compound-interest-calculator",
+    "slug": "investor-gov-compound-interest-calculator",
+    "name": "Investor.gov Compound Interest Calculator",
+    "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+    "category": "finance",
+    "subcategories": [
+      "financial-calculators"
+    ],
+    "tags": [
+      "savings",
+      "compound interest"
+    ],
+    "description": "Explore how contributions and compounding change a hypothetical balance.",
+    "detail": "Keep the starting amount constant and vary the contribution interval or assumed interest rate to compare scenarios.",
+    "limitations": [
+      "The calculation uses your assumptions and does not predict investment returns."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "usajobs",
+    "slug": "usajobs",
+    "name": "USAJOBS",
+    "url": "https://www.usajobs.gov/",
+    "category": "careers",
+    "subcategories": [
+      "government-jobs",
+      "job-search-engines"
+    ],
+    "tags": [
+      "employment",
+      "federal jobs"
+    ],
+    "description": "Search the official United States federal vacancy listings.",
+    "detail": "Read the hiring path, location and closing date before checking the qualifications and required documents in an announcement.",
+    "limitations": [
+      "Eligibility and application requirements vary by vacancy."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "United States",
+    "scores": [
+      9,
+      9,
+      8,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "etsy",
+    "slug": "etsy",
+    "name": "Etsy",
+    "url": "https://www.etsy.com/",
+    "category": "shopping",
+    "subcategories": [
+      "handmade-products"
+    ],
+    "tags": [
+      "crafts",
+      "marketplace"
+    ],
+    "description": "Browse independent sellers offering handmade and custom goods.",
+    "detail": "Review the individual shop, delivery estimate and materials before comparing offers.",
+    "limitations": [
+      "Availability and return policies depend on the seller."
+    ],
+    "pricing": "Paid",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      8,
+      8,
+      7,
+      8,
+      7,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "pending",
+    "published": false,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "unconfirmed",
+    "free_plan": false
+  },
+  {
+    "id": "wordpress-org",
+    "slug": "wordpress-org",
+    "name": "WordPress.org",
+    "url": "https://wordpress.org/",
+    "category": "social",
+    "subcategories": [
+      "blogging"
+    ],
+    "tags": [
+      "blogging",
+      "open source"
+    ],
+    "description": "Find the open-source publishing software and its documentation.",
+    "detail": "Start with the installation guide for a self-hosted blog. Look at theme compatibility before selecting a layout.",
+    "limitations": [
+      "Hosting and domain registration may carry separate charges."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      8,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "sciencedaily",
+    "slug": "sciencedaily",
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/",
+    "category": "news",
+    "subcategories": [
+      "science-news"
+    ],
+    "tags": [
+      "research news",
+      "journals"
+    ],
+    "description": "Browse research news organized by scientific discipline.",
+    "detail": "Open the source and journal reference beneath a story to distinguish the reported findings from the underlying research.",
+    "limitations": [
+      "Many articles draw on material supplied by research institutions."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      8,
+      8,
+      7,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "medlineplus",
+    "slug": "medlineplus",
+    "name": "MedlinePlus",
+    "url": "https://medlineplus.gov/",
+    "category": "health",
+    "subcategories": [
+      "medical-information"
+    ],
+    "tags": [
+      "patient education",
+      "health topics"
+    ],
+    "description": "Find plain-language health topics from the US National Library of Medicine.",
+    "detail": "Start with the health topic overview, then use the linked resources to prepare questions for a clinician.",
+    "limitations": [
+      "General educational information cannot diagnose an individual condition."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "open-library",
+    "slug": "open-library",
+    "name": "Open Library",
+    "url": "https://openlibrary.org/",
+    "category": "books",
+    "subcategories": [
+      "digital-libraries"
+    ],
+    "tags": [
+      "bibliography",
+      "books"
+    ],
+    "description": "Explore a library catalog and compare editions of a book.",
+    "detail": "Look up an author or title, then open the edition record for its publisher, publication year and available reading options.",
+    "limitations": [
+      "Many catalog records have no digital copy available to read."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      8,
+      8,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "world-athletics",
+    "slug": "world-athletics",
+    "name": "World Athletics",
+    "url": "https://worldathletics.org/",
+    "category": "sports",
+    "subcategories": [
+      "statistics",
+      "schedules"
+    ],
+    "tags": [
+      "track and field",
+      "results"
+    ],
+    "description": "Find track and field competition dates, results and athlete profiles.",
+    "detail": "Use the competition calendar to locate an event and check the event discipline and round before comparing results.",
+    "limitations": [
+      "Published schedules may change as an event approaches."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      8,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "google-search-central",
+    "slug": "google-search-central",
+    "name": "Google Search Central",
+    "url": "https://developers.google.com/search/docs",
+    "category": "marketing",
+    "subcategories": [
+      "seo-tools",
+      "seo-analytics"
+    ],
+    "tags": [
+      "search engine optimization",
+      "indexing"
+    ],
+    "description": "Read Google's documentation about crawling and indexing websites.",
+    "detail": "Start with the Search Essentials and consult the troubleshooting guides when important pages are missing from search.",
+    "limitations": [
+      "Following the documentation does not guarantee indexing or a particular ranking."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      8,
+      9,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "syncthing",
+    "slug": "syncthing",
+    "name": "Syncthing",
+    "url": "https://syncthing.net/",
+    "category": "cloud",
+    "subcategories": [
+      "file-synchronization"
+    ],
+    "tags": [
+      "open source",
+      "file sync"
+    ],
+    "description": "Keep selected folders synchronized between your own devices.",
+    "detail": "Install the client on each device and choose the shared folder explicitly. Check synchronization status before relying on an updated file elsewhere.",
+    "limitations": [
+      "Deletions can synchronize too. Keep separate backups of important files."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      7,
+      9,
+      9
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "good-food",
+    "slug": "good-food",
+    "name": "Good Food",
+    "url": "https://www.bbcgoodfood.com/",
+    "category": "lifestyle",
+    "subcategories": [
+      "recipes",
+      "meal-planning"
+    ],
+    "tags": [
+      "cooking",
+      "ingredients"
+    ],
+    "description": "Browse recipes by ingredient, occasion and preparation time.",
+    "detail": "Check portions, equipment and prep time before building a shopping list from a recipe.",
+    "limitations": [
+      "Some features or content may require a subscription."
+    ],
+    "pricing": "Freemium",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "europeana",
+    "slug": "europeana",
+    "name": "Europeana",
+    "url": "https://www.europeana.eu/en",
+    "category": "culture",
+    "subcategories": [
+      "cultural-heritage"
+    ],
+    "tags": [
+      "heritage",
+      "archives"
+    ],
+    "description": "Search digitized objects from European cultural institutions.",
+    "detail": "Open the contributing institution's record for provenance and reuse information.",
+    "limitations": [
+      "Rights and download options vary by object."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "pending",
+    "published": false,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "unconfirmed",
+    "free_plan": true
+  },
+  {
+    "id": "david-rumsey-map-collection",
+    "slug": "david-rumsey-map-collection",
+    "name": "David Rumsey Map Collection",
+    "url": "https://www.davidrumsey.com/",
+    "category": "discovery",
+    "subcategories": [
+      "historical-maps"
+    ],
+    "tags": [
+      "cartography",
+      "archives"
+    ],
+    "description": "Explore digitized historical maps and atlases.",
+    "detail": "Search using both the historical and current place name. Compare the publication dates, scale and mapmaker before interpreting changes.",
+    "limitations": [
+      "Historical boundaries and names can differ from current ones."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      8,
+      7,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "the-met-collection",
+    "slug": "the-met-collection",
+    "name": "The Met Collection",
+    "url": "https://www.metmuseum.org/art/collection",
+    "category": "culture",
+    "subcategories": [
+      "museums"
+    ],
+    "tags": [
+      "art",
+      "museum"
+    ],
+    "description": "Explore collection records from the Metropolitan Museum of Art.",
+    "detail": "Use object numbers and maker names to distinguish works with similar titles.",
+    "limitations": [
+      "Image reuse rights vary by object."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "pending",
+    "published": false,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "unconfirmed",
+    "free_plan": true
+  },
+  {
+    "id": "ikea",
+    "slug": "ikea",
+    "name": "IKEA",
+    "url": "https://www.ikea.com/",
+    "category": "shopping",
+    "subcategories": [
+      "online-shopping",
+      "international-shopping"
+    ],
+    "tags": [
+      "furniture",
+      "home"
+    ],
+    "description": "Find the local IKEA store and its furniture catalog.",
+    "detail": "Choose the country storefront first, then compare dimensions and local stock before selecting delivery or pickup.",
+    "limitations": [
+      "Pricing, product range and availability vary by market."
+    ],
+    "pricing": "Paid",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      8,
+      8,
+      8,
+      8,
+      7,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": false,
+    "last_verified": "2026-12-01"
+  },
+  {
+    "id": "unesco-world-heritage-list",
+    "slug": "unesco-world-heritage-list",
+    "name": "UNESCO World Heritage List",
+    "url": "https://whc.unesco.org/en/list/",
+    "category": "culture",
+    "subcategories": [
+      "cultural-heritage"
+    ],
+    "tags": [
+      "conservation",
+      "history"
+    ],
+    "description": "Explore officially inscribed cultural and natural heritage sites.",
+    "detail": "Select a country or property, then read its inscription criteria and maps for context beyond the site's name.",
+    "limitations": [
+      "Inscription records do not provide current visitor access conditions."
+    ],
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "International",
+    "scores": [
+      9,
+      9,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "published": true,
+    "enabled": true,
+    "safety": "general",
+    "ad_eligible": false,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "availability": "online",
+    "free_plan": true,
+    "last_verified": "2026-12-01"
   }
 ]

@@ -4,7 +4,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Entertainment & Streaming
 
-0 published websites.
+1 published websites.
 
 - Movie streaming — —
 - Movie watching — —
@@ -17,8 +17,8 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Anime downloads — —
 - Cartoons — —
 - Korean dramas — —
-- Documentaries — —
-- Short films — —
+- Documentaries — National Film Board of Canada
+- Short films — National Film Board of Canada
 - Hollywood — —
 - Bollywood — —
 - Regional movies — —
@@ -27,6 +27,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Movie reviews — —
 - Movie discovery — —
 - Public-domain movies — —
+- Free streaming platforms — —
 
 ## Downloads & File Sharing
 
@@ -51,6 +52,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Internet archives — —
 - Public-domain resources — —
 - Piracy and copyright education — —
+- File sharing — —
 
 ## Artificial Intelligence
 
@@ -74,6 +76,8 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Prompt libraries — —
 - AI avatars — —
 - AI directories — —
+- AI image editors — —
+- AI video editors — —
 
 ## Programming & Development
 
@@ -98,12 +102,14 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Developer communities — —
 - Open-source projects — —
 - UI libraries — —
+- Developer tools — —
+- Website templates — —
 
 ## Web Hosting & Domains
 
-0 published websites.
+1 published websites.
 
-- Free hosting — —
+- Free hosting — GitHub Pages documentation
 - Paid hosting — —
 - Domain registration — —
 - Free domains — —
@@ -119,6 +125,8 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Website monitoring — —
 - Performance testing — —
 - Technology detection — —
+- Domain information lookup — —
+- Website security checks — —
 
 ## Education & Learning
 
@@ -145,6 +153,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Scholarships — —
 - Certificates — —
 - Language learning — —
+- Educational games — —
 
 ## Graphic Design & Creative Resources
 
@@ -190,6 +199,8 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Video effects — —
 - GIF creation — —
 - Cinematography — —
+- Video upscaling — —
+- Video templates — —
 
 ## Music & Audio
 
@@ -212,6 +223,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Karaoke — —
 - Transcription — —
 - Vocal removal — —
+- Instrument learning — —
 
 ## Documents & Productivity
 
@@ -240,7 +252,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Cybersecurity & Privacy
 
-0 published websites.
+1 published websites.
 
 - VPNs — —
 - Proxies — —
@@ -253,13 +265,14 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - IP lookup — —
 - DNS lookup — —
 - Malware scanning — —
-- Breach checking — —
+- Breach checking — Have I Been Pwned
 - Ethical hacking education — —
 - Cybersecurity labs — —
 - CTF platforms — —
 - OSINT — —
 - Scam detection — —
 - Digital privacy — —
+- Internet censorship information — —
 
 ## Gaming
 
@@ -287,14 +300,14 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Finance & Business
 
-0 published websites.
+1 published websites.
 
 - Banking — —
 - Personal finance — —
 - Stock markets — —
 - Cryptocurrency information — —
 - Investment research — —
-- Financial calculators — —
+- Financial calculators — Investor.gov Compound Interest Calculator
 - Taxes — —
 - Budgeting — —
 - Expense tracking — —
@@ -307,12 +320,13 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Insurance — —
 - Currency conversion — —
 - Loan comparison — —
+- Business management — —
 
 ## Jobs & Careers
 
-0 published websites.
+1 published websites.
 
-- Government jobs — —
+- Government jobs — USAJOBS
 - Private jobs — —
 - International jobs — —
 - Remote jobs — —
@@ -326,12 +340,13 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Skill development — —
 - Online earning — —
 - Portfolio builders — —
+- Job search engines — USAJOBS
 
 ## Shopping & Marketplaces
 
-0 published websites.
+1 published websites.
 
-- Online shopping — —
+- Online shopping — IKEA
 - Electronics — —
 - Fashion — —
 - Groceries — —
@@ -342,21 +357,21 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Coupons — —
 - Product reviews — —
 - Digital products — —
-- International shopping — —
+- International shopping — IKEA
 - Handmade products — —
 - Auctions — —
 - Local marketplaces — —
 
 ## Social Media & Communication
 
-0 published websites.
+1 published websites.
 
 - Social networks — —
 - Messaging — —
 - Video calls — —
 - Forums — —
 - Discussion communities — —
-- Blogging — —
+- Blogging — WordPress.org
 - Microblogging — —
 - Photo sharing — —
 - Video sharing — —
@@ -366,16 +381,17 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Social media management — —
 - Dating — —
 - Matrimonial platforms — —
+- Social media analytics — —
 
 ## News & Information
 
-0 published websites.
+1 published websites.
 
 - World news — —
 - Indian news — —
 - Regional news — —
 - Technology news — —
-- Science news — —
+- Science news — ScienceDaily
 - Business news — —
 - Politics — —
 - Sports news — —
@@ -406,12 +422,13 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Statistics — —
 - Patents — —
 - Research collaboration — —
+- Scientific calculators — —
 
 ## Health & Fitness
 
-0 published websites.
+1 published websites.
 
-- Medical information — —
+- Medical information — MedlinePlus
 - Doctor consultation — —
 - Medicine information — —
 - Hospital discovery — —
@@ -425,6 +442,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Sleep — —
 - First aid education — —
 - Public health — —
+- Health calculators — —
 
 ## Travel & Transportation
 
@@ -451,10 +469,10 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Books & Literature
 
-0 published websites.
+1 published websites.
 
 - E-books — —
-- Digital libraries — —
+- Digital libraries — Open Library
 - Public-domain books — —
 - Academic books — —
 - Audiobooks — —
@@ -488,10 +506,11 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Citizen services — —
 - Consumer protection — —
 - Legal aid — —
+- Government documents — —
 
 ## Sports
 
-0 published websites.
+1 published websites.
 
 - Legal live sports streaming — —
 - Live scores — —
@@ -502,17 +521,18 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Badminton — —
 - Motorsports — —
 - Olympics — —
-- Statistics — —
+- Statistics — World Athletics
 - Analysis — —
 - Highlights — —
-- Schedules — —
+- Schedules — World Athletics
 - Sports communities — —
+- Non-wagering fantasy sports — —
 
 ## Digital Marketing & SEO
 
-0 published websites.
+1 published websites.
 
-- SEO tools — —
+- SEO tools — Google Search Central
 - Keyword research — —
 - Backlinks — —
 - Competitor analysis — —
@@ -527,6 +547,8 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Landing pages — —
 - Newsletters — —
 - Link-in-bio tools — —
+- SEO analytics — Google Search Central
+- E-commerce tools — —
 
 ## Internet Utilities
 
@@ -552,10 +574,12 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Base64 — —
 - Hash generators — —
 - Browser tools — —
+- Browser testing — —
+- Online clipboard — —
 
 ## Cloud & Storage
 
-0 published websites.
+1 published websites.
 
 - Cloud storage — —
 - Online backup — —
@@ -565,17 +589,17 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Audio hosting — —
 - Cloud computing — —
 - Remote desktop — —
-- File synchronization — —
+- File synchronization — Syncthing
 - Online file management — —
 
 ## Food & Lifestyle
 
-0 published websites.
+1 published websites.
 
-- Recipes — —
+- Recipes — Good Food
 - Food delivery — —
 - Restaurants — —
-- Meal planning — —
+- Meal planning — Good Food
 - Interior design — —
 - Home improvement — —
 - Gardening — —
@@ -589,7 +613,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Religion & Culture
 
-0 published websites.
+1 published websites.
 
 - Islamic resources — —
 - Quran — —
@@ -601,7 +625,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Other religions — —
 - Religious education — —
 - Philosophy — —
-- Cultural heritage — —
+- Cultural heritage — UNESCO World Heritage List
 - World history — —
 - Genealogy — —
 - Museums — —
@@ -626,12 +650,12 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Specialized & Unusual Websites
 
-0 published websites.
+1 published websites.
 
 - Reverse image search — —
 - Public webcams — —
 - Internet history — —
-- Historical maps — —
+- Historical maps — David Rumsey Map Collection
 - Web archives — —
 - Digital museums — —
 - Virtual reality — —
@@ -643,6 +667,8 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Fun websites — —
 - Interactive websites — —
 - Internet safety education — —
+- People search — —
+- Reverse phone lookup — —
 
 ## Additional Categories
 
@@ -691,3 +717,5 @@ Disabled and unpublished.
 - Alcohol — —
 - Tobacco — —
 - Dark web education — —
+- Restricted content information — —
+- Fantasy sports with stakes — —

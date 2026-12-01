@@ -32,3 +32,22 @@ Initial editorial checks on 1 December 2026. HTTP values describe single observa
 | W3C Web Accessibility Initiative | [Official website](https://www.w3.org/WAI/) | 200 | Published |
 | National Government Services Portal | [Official website](https://services.india.gov.in/) | ConnectionError | Pending review |
 | India Post | [Official website](https://www.indiapost.gov.in/) | 200, 406 | Pending review |
+| National Film Board of Canada | [Official website](https://www.nfb.ca/) | 200 | Published |
+| GitHub Pages documentation | [Official website](https://docs.github.com/en/pages) | 200 | Published |
+| Have I Been Pwned | [Official website](https://haveibeenpwned.com/) | 200 | Published |
+| Investor.gov Compound Interest Calculator | [Official website](https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator) | 200 | Published |
+| USAJOBS | [Official website](https://www.usajobs.gov/) | 200 | Published |
+| Etsy | [Official website](https://www.etsy.com/) | 403 | Pending review |
+| WordPress.org | [Official website](https://wordpress.org/) | 200 | Published |
+| ScienceDaily | [Official website](https://www.sciencedaily.com/) | 200 | Published |
+| MedlinePlus | [Official website](https://medlineplus.gov/) | 200 | Published |
+| Open Library | [Official website](https://openlibrary.org/) | 200 | Published |
+| World Athletics | [Official website](https://worldathletics.org/) | 200 | Published |
+| Google Search Central | [Official website](https://developers.google.com/search/docs) | 200 | Published |
+| Syncthing | [Official website](https://syncthing.net/) | 200 | Published |
+| Good Food | [Official website](https://www.bbcgoodfood.com/) | 200 | Published |
+| Europeana | [Official website](https://www.europeana.eu/en) | 403 | Pending review |
+| David Rumsey Map Collection | [Official website](https://www.davidrumsey.com/) | 200 | Published |
+| The Met Collection | [Official website](https://www.metmuseum.org/art/collection) | 429 | Pending review |
+| IKEA | [Official website](https://www.ikea.com/) | 200 | Published |
+| UNESCO World Heritage List | [Official website](https://whc.unesco.org/en/list/) | 200 | Published |

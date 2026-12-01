@@ -4,4 +4,4 @@ Published profiles and curated category introductions render on the server. Ever
 
 Robots.txt advertises a separate directory sitemap at `/websites-sitemap.xml`. This leaves the original sitemap available at its existing URL. Beyond 10,000 directory URLs, the directory sitemap becomes an index of numbered files. Pagination links remain navigable. Query variants carry noindex. Disabled, pending and empty category routes return 404. Newly populated categories without editorial copy remain outside the index and sitemap.
 
-The initial release has 60 canonical directory URLs. Route tests parse every emitted structured-data graph and compare sitemap URLs with public routes. Search engine indexing and ranking are determined externally.
+The expanded catalog has 114 canonical directory URLs. Route tests parse every emitted structured-data graph and compare sitemap URLs with public routes. Search engine indexing and ranking are determined externally.

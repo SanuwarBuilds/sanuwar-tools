@@ -24,7 +24,8 @@
       "subtitles": "Subtitles",
       "movie-reviews": "Movie reviews",
       "movie-discovery": "Movie discovery",
-      "public-domain-movies": "Public-domain movies"
+      "public-domain-movies": "Public-domain movies",
+      "free-streaming-platforms": "Free streaming platforms"
     }
   },
   "downloads": {
@@ -50,7 +51,8 @@
       "open-source-downloads": "Open-source downloads",
       "internet-archives": "Internet archives",
       "public-domain-resources": "Public-domain resources",
-      "piracy-and-copyright-education": "Piracy and copyright education"
+      "piracy-and-copyright-education": "Piracy and copyright education",
+      "file-sharing": "File sharing"
     }
   },
   "ai": {
@@ -75,7 +77,9 @@
       "ai-detection": "AI detection",
       "prompt-libraries": "Prompt libraries",
       "ai-avatars": "AI avatars",
-      "ai-directories": "AI directories"
+      "ai-directories": "AI directories",
+      "ai-image-editors": "AI image editors",
+      "ai-video-editors": "AI video editors"
     }
   },
   "programming": {
@@ -101,7 +105,9 @@
       "low-code": "Low-code",
       "developer-communities": "Developer communities",
       "open-source-projects": "Open-source projects",
-      "ui-libraries": "UI libraries"
+      "ui-libraries": "UI libraries",
+      "developer-tools": "Developer tools",
+      "website-templates": "Website templates"
     }
   },
   "hosting": {
@@ -124,7 +130,9 @@
       "analytics": "Analytics",
       "website-monitoring": "Website monitoring",
       "performance-testing": "Performance testing",
-      "technology-detection": "Technology detection"
+      "technology-detection": "Technology detection",
+      "domain-information-lookup": "Domain information lookup",
+      "website-security-checks": "Website security checks"
     }
   },
   "education": {
@@ -152,7 +160,8 @@
       "study-materials": "Study materials",
       "scholarships": "Scholarships",
       "certificates": "Certificates",
-      "language-learning": "Language learning"
+      "language-learning": "Language learning",
+      "educational-games": "Educational games"
     }
   },
   "design": {
@@ -201,7 +210,9 @@
       "photo-filters": "Photo filters",
       "video-effects": "Video effects",
       "gif-creation": "GIF creation",
-      "cinematography": "Cinematography"
+      "cinematography": "Cinematography",
+      "video-upscaling": "Video upscaling",
+      "video-templates": "Video templates"
     }
   },
   "music": {
@@ -225,7 +236,8 @@
       "lyrics": "Lyrics",
       "karaoke": "Karaoke",
       "transcription": "Transcription",
-      "vocal-removal": "Vocal removal"
+      "vocal-removal": "Vocal removal",
+      "instrument-learning": "Instrument learning"
     }
   },
   "documents": {
@@ -277,7 +289,8 @@
       "ctf-platforms": "CTF platforms",
       "osint": "OSINT",
       "scam-detection": "Scam detection",
-      "digital-privacy": "Digital privacy"
+      "digital-privacy": "Digital privacy",
+      "internet-censorship-information": "Internet censorship information"
     }
   },
   "gaming": {
@@ -328,7 +341,8 @@
       "crowdfunding": "Crowdfunding",
       "insurance": "Insurance",
       "currency-conversion": "Currency conversion",
-      "loan-comparison": "Loan comparison"
+      "loan-comparison": "Loan comparison",
+      "business-management": "Business management"
     }
   },
   "careers": {
@@ -349,7 +363,8 @@
       "career-guidance": "Career guidance",
       "skill-development": "Skill development",
       "online-earning": "Online earning",
-      "portfolio-builders": "Portfolio builders"
+      "portfolio-builders": "Portfolio builders",
+      "job-search-engines": "Job search engines"
     }
   },
   "shopping": {
@@ -393,7 +408,8 @@
       "q-a-websites": "Q&A websites",
       "social-media-management": "Social media management",
       "dating": "Dating",
-      "matrimonial-platforms": "Matrimonial platforms"
+      "matrimonial-platforms": "Matrimonial platforms",
+      "social-media-analytics": "Social media analytics"
     }
   },
   "news": {
@@ -437,7 +453,8 @@
       "public-datasets": "Public datasets",
       "statistics": "Statistics",
       "patents": "Patents",
-      "research-collaboration": "Research collaboration"
+      "research-collaboration": "Research collaboration",
+      "scientific-calculators": "Scientific calculators"
     }
   },
   "health": {
@@ -458,7 +475,8 @@
       "yoga": "Yoga",
       "sleep": "Sleep",
       "first-aid-education": "First aid education",
-      "public-health": "Public health"
+      "public-health": "Public health",
+      "health-calculators": "Health calculators"
     }
   },
   "travel": {
@@ -527,7 +545,8 @@
       "passports": "Passports",
       "citizen-services": "Citizen services",
       "consumer-protection": "Consumer protection",
-      "legal-aid": "Legal aid"
+      "legal-aid": "Legal aid",
+      "government-documents": "Government documents"
     }
   },
   "sports": {
@@ -548,7 +567,8 @@
       "analysis": "Analysis",
       "highlights": "Highlights",
       "schedules": "Schedules",
-      "sports-communities": "Sports communities"
+      "sports-communities": "Sports communities",
+      "non-wagering-fantasy-sports": "Non-wagering fantasy sports"
     }
   },
   "marketing": {
@@ -570,7 +590,9 @@
       "lead-generation": "Lead generation",
       "landing-pages": "Landing pages",
       "newsletters": "Newsletters",
-      "link-in-bio-tools": "Link-in-bio tools"
+      "link-in-bio-tools": "Link-in-bio tools",
+      "seo-analytics": "SEO analytics",
+      "e-commerce-tools": "E-commerce tools"
     }
   },
   "utilities": {
@@ -597,7 +619,9 @@
       "json": "JSON",
       "base64": "Base64",
       "hash-generators": "Hash generators",
-      "browser-tools": "Browser tools"
+      "browser-tools": "Browser tools",
+      "browser-testing": "Browser testing",
+      "online-clipboard": "Online clipboard"
     }
   },
   "cloud": {
@@ -698,7 +722,9 @@
       "experimental-websites": "Experimental websites",
       "fun-websites": "Fun websites",
       "interactive-websites": "Interactive websites",
-      "internet-safety-education": "Internet safety education"
+      "internet-safety-education": "Internet safety education",
+      "people-search": "People search",
+      "reverse-phone-lookup": "Reverse phone lookup"
     }
   },
   "additional": {
@@ -750,7 +776,9 @@
       "betting": "Betting",
       "alcohol": "Alcohol",
       "tobacco": "Tobacco",
-      "dark-web-education": "Dark web education"
+      "dark-web-education": "Dark web education",
+      "restricted-content-information": "Restricted content information",
+      "fantasy-sports-with-stakes": "Fantasy sports with stakes"
     }
   }
 }
