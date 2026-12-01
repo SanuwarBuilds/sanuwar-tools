@@ -98,5 +98,11 @@
   "entertainment/tv-shows": "Find broadcaster catch-up services and subscription platforms carrying current television. Confirm the series region, season order and expiry date on the provider’s own page.",
   "entertainment/live-tv": "Compare free ad-supported guides, public broadcaster streams and paid live-TV packages. Channel line-ups, local stations and sports rights change by country, so check coverage directly with each provider.",
   "entertainment/anime-streaming": "Choose between global anime services and regional platforms with local subtitles. Verify simulcast schedules, dub availability and market restrictions on each title page.",
-  "entertainment/ott-platforms": "Use this index to compare subscription, ad-supported and library-funded streaming services. Check plan limits, supported devices and regional catalogues directly with each provider."
+  "entertainment/ott-platforms": "Use this index to compare subscription, ad-supported and library-funded streaming services. Check plan limits, supported devices and regional catalogues directly with each provider.",
+  "entertainment/anime-downloads": "Find licensed offline viewing through official anime services. Open a title in the supported app and look for the download control. Device, subscription, territory and expiry rules can change which episodes you can save.",
+  "entertainment/cartoons": "Start with a broadcaster for episodes, a studio for original titles and credits, or a festival for curated shorts. Production catalogs and screening programs can help identify a film even when full playback is offered elsewhere.",
+  "entertainment/korean-dramas": "Find Korean dramas by original broadcaster, production studio or licensed viewing catalog. Match the original title and broadcast year, then check which episodes and subtitles are available in your region.",
+  "entertainment/chinese-drama": "Browse Chinese dramas through official service catalogs. Check the production country, spoken language, subtitle tracks and whether later episodes need a subscription.",
+  "entertainment/japanese-drama": "Use broadcaster listings and program catalogs to identify a Japanese series by its original title, broadcaster and release year. Check regional availability separately when following a viewing link.",
+  "entertainment/turkish-drama": "Search by the original Turkish title and broadcaster. Network pages may offer episodes in specific territories, while producers and distributors list production credits and international titles."
 }

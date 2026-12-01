@@ -522,5 +522,421 @@
     "title": "PDF Association – PDF’s technical community",
     "checked": "2026-12-01",
     "reason": "Consider in future ranking review. Current PDF tools selection has 40 websites."
+  },
+  {
+    "name": "Peppa Pig",
+    "source": "https://www.peppapig.com/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.peppapig.com/en-us/",
+    "title": "Peppa Pig Toys, Games, Collectibles & Playsets - Peppa Pig",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Daniel Tiger",
+    "source": "https://www.danieltiger.org",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.danieltiger.org/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Cartoon Network",
+    "source": "https://www.cartoonnetwork.co.uk/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.youtube.com/@cartoonnetworkuk",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Nick Jr.",
+    "source": "https://www.nickjr.com/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.nick.com/global",
+    "title": "Nickelodeon Global | Homepage",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Disney Junior",
+    "source": "https://disneynow.com/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://disneynow.com/",
+    "title": "Disney Channel, Disney Junior & Disney XD TV, Shows & Episodes | DisneyNOW",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Laika",
+    "source": "https://www.laika.com/our-films",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 404,
+    "final_url": "https://www.laika.com/our-films",
+    "title": "LAIKA Studios",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Illumination",
+    "source": "https://www.illumination.com/movies/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 404,
+    "final_url": "https://www.illumination.com/movies/",
+    "title": "Page not found – Illumination Entertainment",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Warner Bros. Animation",
+    "source": "https://www.warnerbros.com",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.warnerbros.com/",
+    "title": "WarnerBros.com | Home of WB Movies, TV, Games, and more!",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Hanna-Barbera",
+    "source": "https://www.hannabarbera.com/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Kidscreen",
+    "source": "https://kidscreen.com/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 202,
+    "final_url": "https://kidscreen.com/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Animation World Network",
+    "source": "https://www.awn.com/animationworld",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.awn.com/animationworld",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "The Animation Showcase",
+    "source": "https://www.animationshowcase.com/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.animationshowcase.com/",
+    "title": "The Animation Showcase | Strategy Agency",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Dargaud Media",
+    "source": "https://www.dargaudmedia.com/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Cyber Group Studios",
+    "source": "https://www.cybergroupstudios.com/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": "ConnectionError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "MBC Global Media",
+    "source": "https://content.mbc.co.kr/",
+    "category": "entertainment",
+    "topics": [
+      "korean-dramas"
+    ],
+    "observed_status": 200,
+    "final_url": "https://content.mbc.co.kr/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "SBS International",
+    "source": "https://programs.sbs.co.kr/drama",
+    "category": "entertainment",
+    "topics": [
+      "korean-dramas"
+    ],
+    "observed_status": 200,
+    "final_url": "https://programs.sbs.co.kr/drama",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Studio Dragon",
+    "source": "https://www.studiodragon.net/en/works/",
+    "category": "entertainment",
+    "topics": [
+      "korean-dramas"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "KOCOWA",
+    "source": "https://www.kocowa.com/",
+    "category": "entertainment",
+    "topics": [
+      "korean-dramas"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.kocowa.com/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Viki Chinese drama",
+    "source": "https://www.viki.com/explore?country=mainland-china",
+    "category": "entertainment",
+    "topics": [
+      "chinese-drama"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.viki.com/categories/country/mainland-china/genre/all",
+    "title": "Watch K-Dramas, Korean Shows & Chinese Dramas | Rakuten Viki",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "TV Tokyo",
+    "source": "https://www.tv-tokyo.co.jp/genre/drama/",
+    "category": "entertainment",
+    "topics": [
+      "japanese-drama"
+    ],
+    "observed_status": 404,
+    "final_url": "https://www.tv-tokyo.co.jp/genre/drama/",
+    "title": "お探しのページは見つかりませんでした：テレビ東京",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Animac",
+    "source": "https://animac.cat/en/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Manchester Animation Festival",
+    "source": "https://www.manchesteranimationfestival.co.uk/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.manchesteranimationfestival.co.uk/",
+    "title": "Manchester Animation Festival 2026 | 8-12 November 2026",
+    "checked": "2026-12-01",
+    "reason": "Queue for editorial comparison; the list already contains 40 published domains."
+  },
+  {
+    "name": "Stuttgart Festival of Animated Film",
+    "source": "https://www.itfs.de/en/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://itfs.de/en/home/",
+    "title": "Stuttgart International Festival of Animated Film (ITFS)",
+    "checked": "2026-12-01",
+    "reason": "Queue for editorial comparison; the list already contains 40 published domains."
+  },
+  {
+    "name": "Tokyo Anime Award Festival",
+    "source": "https://animefestival.jp/en/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://animefestival.jp/en/",
+    "title": "TOKYO ANIME AWARD FESTIVAL",
+    "checked": "2026-12-01",
+    "reason": "Queue for editorial comparison; the list already contains 40 published domains."
+  },
+  {
+    "name": "New York International Children's Film Festival",
+    "source": "https://nyicff.org/",
+    "category": "entertainment",
+    "topics": [
+      "cartoons"
+    ],
+    "observed_status": 200,
+    "final_url": "https://nyicff.org/",
+    "title": "New York Int'l Children's Film Festival",
+    "checked": "2026-12-01",
+    "reason": "Queue for editorial comparison; the list already contains 40 published domains."
+  },
+  {
+    "name": "China Huace Film & TV",
+    "source": "https://www.huacemedia.com/",
+    "category": "entertainment",
+    "topics": [
+      "chinese-drama"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.huacemedia.com/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "AsianWiki",
+    "source": "https://asianwiki.com/",
+    "category": "entertainment",
+    "topics": [
+      "korean-dramas"
+    ],
+    "observed_status": 403,
+    "final_url": "https://asianwiki.com/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Show TV",
+    "source": "https://www.showtv.com.tr/dizi",
+    "category": "entertainment",
+    "topics": [
+      "turkish-drama"
+    ],
+    "observed_status": 404,
+    "final_url": "https://www.showtv.com.tr/dizi",
+    "title": "Show TV - Sayfa Bulunamadı",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "NOW Türkiye",
+    "source": "https://www.nowtv.com.tr/diziler",
+    "category": "entertainment",
+    "topics": [
+      "turkish-drama"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.nowtv.com.tr",
+    "title": "NOW | Dizi, Film, Haber, TV",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "tabii",
+    "source": "https://www.tabii.com/",
+    "category": "entertainment",
+    "topics": [
+      "turkish-drama"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.tabii.com/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "Madd Entertainment",
+    "source": "https://madd.tv/",
+    "category": "entertainment",
+    "topics": [
+      "turkish-drama"
+    ],
+    "observed_status": 200,
+    "final_url": "https://madd.tv/",
+    "title": "Madd Entertainment – We Are Mad About Turkish Drama",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
+  },
+  {
+    "name": "MedYapım",
+    "source": "https://medyapim.com/",
+    "category": "entertainment",
+    "topics": [
+      "turkish-drama"
+    ],
+    "observed_status": 200,
+    "final_url": "https://medyapim.com/",
+    "title": "Dizi - Film - Yarışma ve Televizyon Dünyasından Haberler - Med Yapım",
+    "checked": "2026-12-01",
+    "reason": "Check the official destination and its subject-specific catalog before publishing."
   }
 ]

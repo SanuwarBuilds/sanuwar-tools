@@ -6,31 +6,31 @@
     "configured_subcategories": 968,
     "eligible_subcategories": 907,
     "required_placements": 36280,
-    "published_eligible_placements": 591,
-    "missing_placements": 35689,
-    "completion_percent": 1.629,
-    "catalog_records": 302,
-    "unique_catalog_websites": 302,
-    "verified_catalog_websites": 295,
-    "published_websites": 277,
+    "published_eligible_placements": 664,
+    "missing_placements": 35616,
+    "completion_percent": 1.83,
+    "catalog_records": 364,
+    "unique_catalog_websites": 364,
+    "verified_catalog_websites": 357,
+    "published_websites": 339,
     "main_ranking_status_counts": {
       "COMPLETE": 2,
       "INCOMPLETE": 40,
       "BLOCKED": 1
     },
     "subcategory_status_counts": {
-      "COMPLETE": 9,
-      "EMPTY": 782,
-      "INCOMPLETE": 116,
+      "COMPLETE": 10,
+      "INCOMPLETE": 121,
+      "EMPTY": 776,
       "BLOCKED": 11
     },
     "last_verified": "2026-12-01",
     "next_research_batch": [
       "entertainment/anime-downloads",
-      "entertainment/cartoons",
       "entertainment/korean-dramas",
       "entertainment/chinese-drama",
-      "entertainment/japanese-drama"
+      "entertainment/japanese-drama",
+      "entertainment/turkish-drama"
     ]
   },
   "main_rankings": [
@@ -38,10 +38,10 @@
       "key": "entertainment",
       "name": "Entertainment & Streaming",
       "required": 40,
-      "actual": 164,
-      "unique": 164,
-      "verified": 163,
-      "published": 145,
+      "actual": 226,
+      "unique": 226,
+      "verified": 225,
+      "published": 207,
       "missing": 0,
       "duplicates": 0,
       "broken_links": [],
@@ -790,44 +790,44 @@
       "key": "entertainment/anime-downloads",
       "name": "Anime Downloads",
       "required": 40,
-      "actual": 0,
-      "unique": 0,
-      "verified": 0,
-      "published": 0,
-      "missing": 40,
+      "actual": 5,
+      "unique": 5,
+      "verified": 5,
+      "published": 5,
+      "missing": 35,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 0.0,
-      "status": "EMPTY",
+      "completion_percent": 12.5,
+      "status": "INCOMPLETE",
       "exception": ""
     },
     {
       "key": "entertainment/cartoons",
       "name": "Cartoon Websites",
       "required": 40,
-      "actual": 0,
-      "unique": 0,
-      "verified": 0,
-      "published": 0,
-      "missing": 40,
+      "actual": 40,
+      "unique": 40,
+      "verified": 40,
+      "published": 40,
+      "missing": 0,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 0.0,
-      "status": "EMPTY",
+      "completion_percent": 100.0,
+      "status": "COMPLETE",
       "exception": ""
     },
     {
       "key": "entertainment/korean-dramas",
       "name": "Korean Drama",
       "required": 40,
-      "actual": 1,
-      "unique": 1,
-      "verified": 1,
-      "published": 1,
-      "missing": 39,
+      "actual": 5,
+      "unique": 5,
+      "verified": 5,
+      "published": 5,
+      "missing": 35,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 2.5,
+      "completion_percent": 12.5,
       "status": "INCOMPLETE",
       "exception": ""
     },
@@ -835,45 +835,45 @@
       "key": "entertainment/chinese-drama",
       "name": "Chinese Drama",
       "required": 40,
-      "actual": 0,
-      "unique": 0,
-      "verified": 0,
-      "published": 0,
-      "missing": 40,
+      "actual": 4,
+      "unique": 4,
+      "verified": 4,
+      "published": 4,
+      "missing": 36,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 0.0,
-      "status": "EMPTY",
+      "completion_percent": 10.0,
+      "status": "INCOMPLETE",
       "exception": ""
     },
     {
       "key": "entertainment/japanese-drama",
       "name": "Japanese Drama",
       "required": 40,
-      "actual": 0,
-      "unique": 0,
-      "verified": 0,
-      "published": 0,
-      "missing": 40,
+      "actual": 8,
+      "unique": 8,
+      "verified": 8,
+      "published": 8,
+      "missing": 32,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 0.0,
-      "status": "EMPTY",
+      "completion_percent": 20.0,
+      "status": "INCOMPLETE",
       "exception": ""
     },
     {
       "key": "entertainment/turkish-drama",
       "name": "Turkish Drama",
       "required": 40,
-      "actual": 0,
-      "unique": 0,
-      "verified": 0,
-      "published": 0,
-      "missing": 40,
+      "actual": 11,
+      "unique": 11,
+      "verified": 11,
+      "published": 11,
+      "missing": 29,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 0.0,
-      "status": "EMPTY",
+      "completion_percent": 27.5,
+      "status": "INCOMPLETE",
       "exception": ""
     },
     {
@@ -1000,15 +1000,15 @@
       "key": "entertainment/international-cinema",
       "name": "International Movies",
       "required": 40,
-      "actual": 1,
-      "unique": 1,
-      "verified": 0,
-      "published": 0,
-      "missing": 40,
+      "actual": 2,
+      "unique": 2,
+      "verified": 1,
+      "published": 1,
+      "missing": 39,
       "duplicates": 0,
       "broken_links": [],
-      "completion_percent": 0.0,
-      "status": "EMPTY",
+      "completion_percent": 2.5,
+      "status": "INCOMPLETE",
       "exception": ""
     },
     {
@@ -15012,6 +15012,102 @@
       "favicon"
     ],
     "bilibili-tv": [
+      "favicon"
+    ],
+    "bluey": [
+      "favicon"
+    ],
+    "pixar": [
+      "favicon"
+    ],
+    "dreamworks-animation": [
+      "favicon"
+    ],
+    "kidoodle-tv": [
+      "favicon"
+    ],
+    "toei-animation": [
+      "favicon"
+    ],
+    "animation-show-of-shows": [
+      "favicon"
+    ],
+    "on-animation-studios": [
+      "favicon"
+    ],
+    "mondo-tv": [
+      "favicon"
+    ],
+    "mediatoon-distribution": [
+      "favicon"
+    ],
+    "lupus-films": [
+      "favicon"
+    ],
+    "folivari": [
+      "favicon"
+    ],
+    "brown-bag-films": [
+      "favicon"
+    ],
+    "xilam": [
+      "favicon"
+    ],
+    "studio-100-international": [
+      "favicon"
+    ],
+    "kbs-world-tv": [
+      "favicon"
+    ],
+    "cj-enm": [
+      "favicon"
+    ],
+    "fuji-television": [
+      "favicon"
+    ],
+    "tv-asahi": [
+      "favicon"
+    ],
+    "the-tiny-chef-show": [
+      "favicon"
+    ],
+    "jpl-films": [
+      "favicon"
+    ],
+    "annecy-festival": [
+      "favicon"
+    ],
+    "ottawa-international-animation-festival": [
+      "favicon"
+    ],
+    "hiroshima-animation-season": [
+      "favicon"
+    ],
+    "anima-brussels": [
+      "favicon"
+    ],
+    "anifilm": [
+      "favicon"
+    ],
+    "anim-est": [
+      "favicon"
+    ],
+    "japan-program-catalog": [
+      "favicon"
+    ],
+    "kanal-d": [
+      "favicon"
+    ],
+    "kanal-d-international": [
+      "favicon"
+    ],
+    "inter-medya": [
+      "favicon"
+    ],
+    "tims-b-productions": [
+      "favicon"
+    ],
+    "kanal-d-drama": [
       "favicon"
     ]
   }

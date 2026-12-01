@@ -359,3 +359,80 @@ A focused intake covered lawful downloads, web series, television, live channels
 | YouTube | [Official website](https://www.youtube.com/) | 200 | Published |
 | YouTube TV | [Official website](https://tv.youtube.com/) | 200 | Verified; capacity held |
 | ZDF | [Official website](https://www.zdf.de/) | 200 | Published |
+
+## Animation and drama intake, 1 December 2026
+
+Reviewed official public pages. Availability of individual episodes, subscriptions and paid playback was not tested. Held candidates are recorded in the research queue.
+
+| New profile | Official page | HTTP status |
+|---|---|---:|
+| PBS KIDS | [Official source](https://pbskids.org/videos) | 200 |
+| Bluey | [Official source](https://www.bluey.tv/watch/) | 200 |
+| Sesame Street | [Official source](https://www.sesamestreet.org/videos) | 200 |
+| Aardman | [Official source](https://www.aardman.com/film-tv-games/) | 200 |
+| Shaun the Sheep | [Official source](https://www.shaunthesheep.com/) | 200 |
+| Wallace & Gromit | [Official source](https://www.wallaceandgromit.com/) | 200 |
+| Pixar | [Official source](https://www.pixar.com/short-films) | 200 |
+| Walt Disney Animation Studios | [Official source](https://disneyanimation.com/films/) | 200 |
+| DreamWorks Animation | [Official source](https://www.dreamworks.com/movies) | 200 |
+| Nickelodeon | [Official source](https://www.nick.com/global) | 200 |
+| Kidoodle.TV | [Official source](https://kidoodle.tv:443/) | 200 |
+| WildBrain | [Official source](https://www.wildbrain.com/) | 200 |
+| Toon Goggles | [Official source](https://www.toongoggles.com/) | 200 |
+| Studio Ghibli | [Official source](https://www.ghibli.jp/works/) | 200 |
+| Toei Animation | [Official source](https://www.toei-animation.com/catalog/) | 200 |
+| GKIDS | [Official source](https://gkids.com/films-series/) | 200 |
+| Cartoon Saloon | [Official source](https://www.cartoonsaloon.ie/) | 200 |
+| Animation Show of Shows | [Official source](https://www.animationshowofshows.com/) | 200 |
+| ON Animation Studios | [Official source](https://www.onanimationstudios.com/) | 200 |
+| Sony Pictures Animation | [Official source](https://www.sonypicturesanimation.com/projects) | 200 |
+| Mondo TV | [Official source](https://www.mondotv.it/) | 200 |
+| Mediatoon Distribution | [Official source](https://mediatoon-distribution.com/en/home/) | 200 |
+| Lupus Films | [Official source](https://www.lupusfilms.com/) | 200 |
+| Folivari | [Official source](https://folivari.com/) | 200 |
+| Magic Light Pictures | [Official source](https://www.magiclightpictures.com/) | 200 |
+| Brown Bag Films | [Official source](https://www.brownbagfilms.com/) | 200 |
+| Xilam | [Official source](https://xilam.com/en/) | 200 |
+| Studio 100 International | [Official source](https://www.studio100international.com/en/) | 200 |
+| Nelvana | [Official source](https://www.nelvana.com/) | 200 |
+| KBS World TV | [Official source](https://kbsworld.kbs.co.kr/program/list.php) | 200 |
+| CJ ENM | [Official source](https://www.cjenm.com/en/featured-contents/) | 200 |
+| OnDemandKorea | [Official source](https://www.ondemandkorea.com/) | 200 |
+| YOUKU International | [Official source](https://www.youku.tv/) | 200 |
+| MangoTV | [Official source](https://w.mgtv.com/) | 200 |
+| TBS Program Catalog | [Official source](https://www.tbscontents.com/en/) | 200 |
+| Fuji Television | [Official source](https://www.fujitv.com/drama/) | 200 |
+| Nippon TV | [Official source](https://www.ntv.co.jp/english/) | 200 |
+| TV Asahi | [Official source](https://www.tv-asahicontents.com/en/) | 200 |
+| Kansai TV | [Official source](https://www.ktv.jp/en/) | 200 |
+| The Tiny Chef Show | [Official source](https://thetinychefshow.com/) | 200 |
+| Studio Soi | [Official source](https://www.studiosoi.de/) | 200 |
+| JPL Films | [Official source](https://jplfilms.com/) | 200 |
+| Animafest Zagreb | [Official source](https://www.animafest.hr/en) | 200 |
+| Annecy Festival | [Official source](https://www.annecyfestival.com/en) | 200 |
+| Ottawa International Animation Festival | [Official source](https://www.animationfestival.ca/) | 200 |
+| Hiroshima Animation Season | [Official source](https://animation.hiroshimafest.org/en/) | 200 |
+| Anima Brussels | [Official source](https://animafestival.be/en) | 200 |
+| Anifilm | [Official source](https://www.anifilm.cz/en) | 200 |
+| Anim'est | [Official source](https://www.animest.ro/) | 200 |
+| Taiwan Cinema | [Official source](https://taiwancinema.bamid.gov.tw/Eng) | 200 |
+| Japan Program Catalog | [Official source](https://www.japan-programcatalog.com/en/) | 200 |
+| TRT 1 | [Official source](https://www.trt1.com.tr/diziler) | 200 |
+| Kanal D | [Official source](https://www.kanald.com.tr/diziler) | 200 |
+| atv Türkiye | [Official source](https://www.atv.com.tr/diziler) | 200 |
+| Star TV Türkiye | [Official source](https://www.startv.com.tr/dizi) | 200 |
+| Kanal 7 | [Official source](https://www.kanal7.com/dizi) | 200 |
+| Kanal D International | [Official source](https://kanald.international/series/) | 200 |
+| Inter Medya | [Official source](https://intermedya.tv/) | 200 |
+| Global Agency | [Official source](https://www.theglobalagency.tv/) | 200 |
+| Ay Yapım | [Official source](https://www.ayyapim.com/tr-tr/) | 200 |
+| TIMS&B Productions | [Official source](https://tims.tv/) | 200 |
+| Kanal D Drama | [Official source](https://www.kanalddrama.com/) | 200 |
+
+Official documentation for offline viewing in supported apps:
+
+- [Netflix](https://help.netflix.com/en/node/54816)
+- [Crunchyroll](https://help.crunchyroll.com/hc/en-us/articles/20076825961236-Why-can-t-I-download-episodes-to-watch-offline)
+- [d Anime Store](https://animestore.docomo.ne.jp/animestore/CF/help_qa_howtoplay)
+- [U-NEXT](https://help.unext.jp/guide/detail/original-app)
+- [HIDIVE](https://support.hidive.com/kb/guide/en/how-does-offline-downloading-work-XNhqD8braY/Steps/4307580)

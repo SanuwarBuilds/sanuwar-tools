@@ -1710,7 +1710,8 @@
     "subcategories": [
       "documentaries",
       "short-films",
-      "free-streaming-platforms"
+      "free-streaming-platforms",
+      "cartoons"
     ],
     "tags": [
       "Canadian cinema",
@@ -1750,7 +1751,8 @@
     "free_plan": true,
     "last_verified": "2026-12-01",
     "research_sources": [
-      "https://www.nfb.ca/"
+      "https://www.nfb.ca/",
+      "https://www.nfb.ca/animation/"
     ],
     "seo": {
       "title": "National Film Board of Canada | Sanuwar Web Directory",
@@ -3891,7 +3893,9 @@
       "web-series",
       "tv-shows",
       "legal-movie-downloads",
-      "anime-streaming"
+      "anime-streaming",
+      "anime-downloads",
+      "korean-dramas"
     ],
     "tags": [
       "Movie streaming",
@@ -3906,7 +3910,8 @@
       "Audio and subtitle settings support viewing across languages."
     ],
     "limitations": [
-      "Catalog rights, viewing windows and device support can differ by territory."
+      "Catalog rights, viewing windows and device support can differ by territory.",
+      "Offline viewing is limited to eligible titles in the official app; device, account and expiry rules apply."
     ],
     "pricing": "Paid",
     "registration": "Account required for paid viewing",
@@ -3937,7 +3942,9 @@
     "availability": "online",
     "free_plan": false,
     "research_sources": [
-      "https://www.netflix.com"
+      "https://www.netflix.com",
+      "https://help.netflix.com/en/node/54816",
+      "https://www.netflix.com/browse/genre/67879"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -7828,7 +7835,8 @@
       "web-series",
       "tv-shows",
       "legal-movie-downloads",
-      "anime-streaming"
+      "anime-streaming",
+      "japanese-drama"
     ],
     "tags": [
       "Korean dramas"
@@ -7873,7 +7881,9 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://www.viki.com"
+      "https://www.viki.com",
+      "https://www.viki.com/explore?country=korea",
+      "https://www.viki.com/explore?country=japan"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -7893,7 +7903,8 @@
     "url": "https://www.crunchyroll.com",
     "category": "entertainment",
     "subcategories": [
-      "anime-streaming"
+      "anime-streaming",
+      "anime-downloads"
     ],
     "tags": [
       "Anime streaming"
@@ -7907,7 +7918,8 @@
       "Dub and subtitle listings help choose a viewing version."
     ],
     "limitations": [
-      "Screening access depends on region and licensing window."
+      "Screening access depends on region and licensing window.",
+      "Offline viewing is limited to eligible titles in the official app; device, account and expiry rules apply."
     ],
     "pricing": "Freemium",
     "registration": "Varies by service",
@@ -7938,7 +7950,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://www.crunchyroll.com"
+      "https://www.crunchyroll.com",
+      "https://help.crunchyroll.com/hc/en-us/articles/20076825961236-Why-can-t-I-download-episodes-to-watch-offline"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -13268,7 +13281,8 @@
       "ott-platforms",
       "hollywood",
       "anime-streaming",
-      "legal-movie-downloads"
+      "legal-movie-downloads",
+      "chinese-drama"
     ],
     "tags": [
       "streaming",
@@ -13310,7 +13324,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://www.iq.com/"
+      "https://www.iq.com/",
+      "https://www.iq.com/drama"
     ],
     "seo": {
       "title": "iQIYI | Sanuwar Web Directory",
@@ -13337,7 +13352,8 @@
       "ott-platforms",
       "hollywood",
       "anime-streaming",
-      "legal-movie-downloads"
+      "legal-movie-downloads",
+      "chinese-drama"
     ],
     "tags": [
       "streaming",
@@ -13379,7 +13395,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://wetv.vip/"
+      "https://wetv.vip/",
+      "https://wetv.vip/en"
     ],
     "seo": {
       "title": "WeTV | Sanuwar Web Directory",
@@ -17959,7 +17976,8 @@
     "url": "https://animestore.docomo.ne.jp/",
     "category": "entertainment",
     "subcategories": [
-      "anime-streaming"
+      "anime-streaming",
+      "anime-downloads"
     ],
     "tags": [
       "anime",
@@ -17969,7 +17987,8 @@
     "description": "NTT Docomo's anime-focused subscription store.",
     "detail": "Search by season or studio and check whether an episode is included in the subscription or sold separately.",
     "limitations": [
-      "Japanese account and payment method may be required."
+      "Japanese account and payment method may be required.",
+      "Offline viewing is limited to eligible titles in the official app; device, account and expiry rules apply."
     ],
     "pricing": "Paid",
     "registration": "Account and subscription required",
@@ -18000,7 +18019,8 @@
     "availability": "online",
     "free_plan": false,
     "research_sources": [
-      "https://animestore.docomo.ne.jp/"
+      "https://animestore.docomo.ne.jp/",
+      "https://animestore.docomo.ne.jp/animestore/CF/help_qa_howtoplay"
     ],
     "seo": {
       "title": "d Anime Store | Sanuwar Web Directory",
@@ -18022,7 +18042,8 @@
     "url": "https://video.unext.jp/",
     "category": "entertainment",
     "subcategories": [
-      "anime-streaming"
+      "anime-streaming",
+      "anime-downloads"
     ],
     "tags": [
       "anime",
@@ -18032,7 +18053,8 @@
     "description": "Japanese subscription service with anime, drama and film.",
     "detail": "Check the monthly points and rental rules, because some titles are included while others need points or a separate purchase.",
     "limitations": [
-      "Most rights are limited to Japan."
+      "Most rights are limited to Japan.",
+      "Offline viewing is limited to eligible titles in the official app; device, account and expiry rules apply."
     ],
     "pricing": "Paid",
     "registration": "Account and subscription required",
@@ -18063,7 +18085,8 @@
     "availability": "online",
     "free_plan": false,
     "research_sources": [
-      "https://video.unext.jp/"
+      "https://video.unext.jp/",
+      "https://help.unext.jp/guide/detail/original-app"
     ],
     "seo": {
       "title": "U-NEXT | Sanuwar Web Directory",
@@ -18337,7 +18360,8 @@
     "url": "https://www.wowow.co.jp/",
     "category": "entertainment",
     "subcategories": [
-      "anime-streaming"
+      "anime-streaming",
+      "japanese-drama"
     ],
     "tags": [
       "anime",
@@ -18378,7 +18402,8 @@
     "availability": "online",
     "free_plan": false,
     "research_sources": [
-      "https://www.wowow.co.jp/"
+      "https://www.wowow.co.jp/",
+      "https://www.wowow.co.jp/drama/"
     ],
     "seo": {
       "title": "WOWOW | Sanuwar Web Directory",
@@ -19096,7 +19121,8 @@
     "url": "https://www.hidive.com/",
     "category": "entertainment",
     "subcategories": [
-      "anime-streaming"
+      "anime-streaming",
+      "anime-downloads"
     ],
     "tags": [
       "anime",
@@ -19106,7 +19132,8 @@
     "description": "Anime subscription service with simulcasts and English dubs.",
     "detail": "Check the simulcast schedule and subtitle or dub availability before subscribing, since the catalogue is smaller than the largest anime services.",
     "limitations": [
-      "Smaller catalogue and regional gaps."
+      "Smaller catalogue and regional gaps.",
+      "Offline viewing is limited to eligible titles in the official app; device, account and expiry rules apply."
     ],
     "pricing": "Paid",
     "registration": "Account and subscription required",
@@ -19137,7 +19164,8 @@
     "availability": "online",
     "free_plan": false,
     "research_sources": [
-      "https://www.hidive.com/"
+      "https://www.hidive.com/",
+      "https://support.hidive.com/kb/guide/en/how-does-offline-downloading-work-XNhqD8braY/Steps/4307580"
     ],
     "seo": {
       "title": "HIDIVE | Sanuwar Web Directory",
@@ -19782,5 +19810,4130 @@
       "Japanese carrier-backed catalogue."
     ],
     "research_wave": 2
+  },
+  {
+    "id": "pbs-kids",
+    "slug": "pbs-kids",
+    "name": "PBS KIDS",
+    "url": "https://pbskids.org/videos",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Program and episode discovery"
+    ],
+    "description": "Explore animated shows by character and choose an episode from the official kids video library.",
+    "detail": "Use the original publisher to identify an authorized viewing option. Full episodes, languages and access terms vary by title and country.",
+    "features": [
+      "Program and episode discovery"
+    ],
+    "advantages": [
+      "Use the original publisher to identify an authorized viewing option."
+    ],
+    "limitations": [
+      "Full episodes, languages and access terms vary by title and country."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by title",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://pbskids.org/videos"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://pbskids.org/videos",
+      "page_title": "Videos | PBS KIDS",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "PBS KIDS | Sanuwar Web Directory",
+      "description": "Explore animated shows by character and choose an episode from the official kids video library."
+    },
+    "favicon": "/assets/web-directory/pbs-kids.png"
+  },
+  {
+    "id": "bluey",
+    "slug": "bluey",
+    "name": "Bluey",
+    "url": "https://www.bluey.tv/watch/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Program and episode discovery"
+    ],
+    "description": "Use the Bluey watch page to find official viewing options and clips for your location.",
+    "detail": "Use the original publisher to identify an authorized viewing option. Full episodes, languages and access terms vary by title and country.",
+    "features": [
+      "Program and episode discovery"
+    ],
+    "advantages": [
+      "Use the original publisher to identify an authorized viewing option."
+    ],
+    "limitations": [
+      "Full episodes, languages and access terms vary by title and country."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by title",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.bluey.tv/watch/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.bluey.tv/watch/",
+      "page_title": "Bluey Episodes | Watch Bluey Seasons 1-3 and More! | - Bluey Official Website",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Bluey | Sanuwar Web Directory",
+      "description": "Use the Bluey watch page to find official viewing options and clips for your location."
+    }
+  },
+  {
+    "id": "sesame-street",
+    "slug": "sesame-street",
+    "name": "Sesame Street",
+    "url": "https://www.sesamestreet.org/videos",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Program and episode discovery"
+    ],
+    "description": "Find Sesame Street videos by character and look for animated learning segments.",
+    "detail": "Use the original publisher to identify an authorized viewing option. Full episodes, languages and access terms vary by title and country.",
+    "features": [
+      "Program and episode discovery"
+    ],
+    "advantages": [
+      "Use the original publisher to identify an authorized viewing option."
+    ],
+    "limitations": [
+      "Full episodes, languages and access terms vary by title and country."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by title",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.sesamestreet.org/videos"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.sesamestreet.org/videos",
+      "page_title": "Videos for Kids | Sesame Street",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Sesame Street | Sanuwar Web Directory",
+      "description": "Find Sesame Street videos by character and look for animated learning segments."
+    },
+    "favicon": "/assets/web-directory/sesame-street.png"
+  },
+  {
+    "id": "aardman",
+    "slug": "aardman",
+    "name": "Aardman",
+    "url": "https://www.aardman.com/film-tv-games/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Browse the animation studio's productions and distinguish showreels from full films.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.aardman.com/film-tv-games/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.aardman.com/film-tv-games/",
+      "page_title": "Film, TV & Games | Aardman",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Aardman | Sanuwar Web Directory",
+      "description": "Browse the animation studio's productions and distinguish showreels from full films."
+    },
+    "favicon": "/assets/web-directory/aardman.png"
+  },
+  {
+    "id": "shaun-the-sheep",
+    "slug": "shaun-the-sheep",
+    "name": "Shaun the Sheep",
+    "url": "https://www.shaunthesheep.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Find official Shaun the Sheep stories, characters and viewing information.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.shaunthesheep.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.shaunthesheep.com/",
+      "page_title": "Home | Shaun the Sheep",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Shaun the Sheep | Sanuwar Web Directory",
+      "description": "Find official Shaun the Sheep stories, characters and viewing information."
+    },
+    "favicon": "/assets/web-directory/shaun-the-sheep.png"
+  },
+  {
+    "id": "wallace-gromit",
+    "slug": "wallace-gromit",
+    "name": "Wallace & Gromit",
+    "url": "https://www.wallaceandgromit.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Explore the studio's filmography and identify a film before checking where to watch.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.wallaceandgromit.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.wallaceandgromit.com/",
+      "page_title": "Homepage | Wallace & Gromit",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Wallace & Gromit | Sanuwar Web Directory",
+      "description": "Explore the studio's filmography and identify a film before checking where to watch."
+    },
+    "favicon": "/assets/web-directory/wallace-gromit.png"
+  },
+  {
+    "id": "pixar",
+    "slug": "pixar",
+    "name": "Pixar",
+    "url": "https://www.pixar.com/short-films",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Browse the studio's short films, look up production details and identify the original release.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.pixar.com/short-films"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.pixar.com/short-films",
+      "page_title": "Short Films — Pixar Animation Studios",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Pixar | Sanuwar Web Directory",
+      "description": "Browse the studio's short films, look up production details and identify the original release."
+    }
+  },
+  {
+    "id": "walt-disney-animation-studios",
+    "slug": "walt-disney-animation-studios",
+    "name": "Walt Disney Animation Studios",
+    "url": "https://disneyanimation.com/films/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Browse Disney Animation's feature catalog and read about the individual production.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://disneyanimation.com/films/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://disneyanimation.com/films/",
+      "page_title": "Feature Films",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Walt Disney Animation Studios | Sanuwar Web Directory",
+      "description": "Browse Disney Animation's feature catalog and read about the individual production."
+    },
+    "favicon": "/assets/web-directory/walt-disney-animation-studios.png"
+  },
+  {
+    "id": "dreamworks-animation",
+    "slug": "dreamworks-animation",
+    "name": "DreamWorks Animation",
+    "url": "https://www.dreamworks.com/movies",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Find the studio's animated features and follow the official title pages.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.dreamworks.com/movies"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.dreamworks.com/movies",
+      "page_title": "DreamWorks",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "DreamWorks Animation | Sanuwar Web Directory",
+      "description": "Find the studio's animated features and follow the official title pages."
+    }
+  },
+  {
+    "id": "nickelodeon",
+    "slug": "nickelodeon",
+    "name": "Nickelodeon",
+    "url": "https://www.nick.com/shows",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Browse characters and animated series on the broadcaster's official show pages.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.nick.com/shows"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.nick.com/global",
+      "page_title": "Nickelodeon Global | Homepage",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Nickelodeon | Sanuwar Web Directory",
+      "description": "Browse characters and animated series on the broadcaster's official show pages."
+    },
+    "favicon": "/assets/web-directory/nickelodeon.png"
+  },
+  {
+    "id": "kidoodle-tv",
+    "slug": "kidoodle-tv",
+    "name": "Kidoodle.TV",
+    "url": "https://www.kidoodle.tv/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Program and episode discovery"
+    ],
+    "description": "Look for family-oriented animated series in the service's children's catalog.",
+    "detail": "Use the original publisher to identify an authorized viewing option. Full episodes, languages and access terms vary by title and country.",
+    "features": [
+      "Program and episode discovery"
+    ],
+    "advantages": [
+      "Use the original publisher to identify an authorized viewing option."
+    ],
+    "limitations": [
+      "Full episodes, languages and access terms vary by title and country."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by title",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.kidoodle.tv/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://kidoodle.tv:443/",
+      "page_title": "Kidoodle.TV - Safe Streaming™ for Kids",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kidoodle.TV | Sanuwar Web Directory",
+      "description": "Look for family-oriented animated series in the service's children's catalog."
+    }
+  },
+  {
+    "id": "wildbrain",
+    "slug": "wildbrain",
+    "name": "WildBrain",
+    "url": "https://www.wildbrain.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Find official information about animated brands and their producer or distributor.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.wildbrain.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.wildbrain.com/",
+      "page_title": "WildBrain | Franchise & Global Licensing, Content and the WildBrain Network",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "WildBrain | Sanuwar Web Directory",
+      "description": "Find official information about animated brands and their producer or distributor."
+    },
+    "favicon": "/assets/web-directory/wildbrain.png"
+  },
+  {
+    "id": "toon-goggles",
+    "slug": "toon-goggles",
+    "name": "Toon Goggles",
+    "url": "https://www.toongoggles.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Program and episode discovery"
+    ],
+    "description": "Explore a children's streaming catalog and check which episodes are available in your territory.",
+    "detail": "Use the original publisher to identify an authorized viewing option. Full episodes, languages and access terms vary by title and country.",
+    "features": [
+      "Program and episode discovery"
+    ],
+    "advantages": [
+      "Use the original publisher to identify an authorized viewing option."
+    ],
+    "limitations": [
+      "Full episodes, languages and access terms vary by title and country."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by title",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.toongoggles.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.toongoggles.com/",
+      "page_title": "Home | ToonGoggles",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Toon Goggles | Sanuwar Web Directory",
+      "description": "Explore a children's streaming catalog and check which episodes are available in your territory."
+    },
+    "favicon": "/assets/web-directory/toon-goggles.png"
+  },
+  {
+    "id": "studio-ghibli",
+    "slug": "studio-ghibli",
+    "name": "Studio Ghibli",
+    "url": "https://www.ghibli.jp/works/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Look up Japanese animation titles, original release information and official production credits.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "Japanese"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ghibli.jp/works/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ghibli.jp/works/",
+      "page_title": "スタジオジブリの作品 - スタジオジブリ｜STUDIO GHIBLI",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Studio Ghibli | Sanuwar Web Directory",
+      "description": "Look up Japanese animation titles, original release information and official production credits."
+    },
+    "favicon": "/assets/web-directory/studio-ghibli.png"
+  },
+  {
+    "id": "toei-animation",
+    "slug": "toei-animation",
+    "name": "Toei Animation",
+    "url": "https://www.toei-animation.com/catalog/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Find animation series in the producer's catalog and identify the official rights holder.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.toei-animation.com/catalog/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.toei-animation.com/catalog/",
+      "page_title": "Series Archive - Toei Animation",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Toei Animation | Sanuwar Web Directory",
+      "description": "Find animation series in the producer's catalog and identify the official rights holder."
+    }
+  },
+  {
+    "id": "gkids",
+    "slug": "gkids",
+    "name": "GKIDS",
+    "url": "https://gkids.com/films/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Find animation release information and official viewing or purchase options by film.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://gkids.com/films/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://gkids.com/films-series/",
+      "page_title": "Films & Series - GKIDS Films",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "GKIDS | Sanuwar Web Directory",
+      "description": "Find animation release information and official viewing or purchase options by film."
+    },
+    "favicon": "/assets/web-directory/gkids.png"
+  },
+  {
+    "id": "cartoon-saloon",
+    "slug": "cartoon-saloon",
+    "name": "Cartoon Saloon",
+    "url": "https://www.cartoonsaloon.ie/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Explore the Irish studio's feature films, shorts and television projects.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.cartoonsaloon.ie/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.cartoonsaloon.ie/",
+      "page_title": "Cartoon Saloon - Irish Animation Studio",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Cartoon Saloon | Sanuwar Web Directory",
+      "description": "Explore the Irish studio's feature films, shorts and television projects."
+    },
+    "favicon": "/assets/web-directory/cartoon-saloon.png"
+  },
+  {
+    "id": "animation-show-of-shows",
+    "slug": "animation-show-of-shows",
+    "name": "Animation Show of Shows",
+    "url": "https://www.animationshowofshows.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Browse curated short animation programs and their screening information.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.animationshowofshows.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.animationshowofshows.com/",
+      "page_title": "Inspired Animated Shorts Programs in Cinemas, Museums, Academia",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Animation Show of Shows | Sanuwar Web Directory",
+      "description": "Browse curated short animation programs and their screening information."
+    }
+  },
+  {
+    "id": "on-animation-studios",
+    "slug": "on-animation-studios",
+    "name": "ON Animation Studios",
+    "url": "https://www.onanimationstudios.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Explore the producer's animation projects and credits.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "French"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.onanimationstudios.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.onanimationstudios.com/",
+      "page_title": "Accueil - On Animation Studios",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ON Animation Studios | Sanuwar Web Directory",
+      "description": "Explore the producer's animation projects and credits."
+    }
+  },
+  {
+    "id": "sony-pictures-animation",
+    "slug": "sony-pictures-animation",
+    "name": "Sony Pictures Animation",
+    "url": "https://www.sonypicturesanimation.com/projects",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Browse animated projects by the studio and look up original production details.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.sonypicturesanimation.com/projects"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.sonypicturesanimation.com/projects",
+      "page_title": "Projects | Sony Pictures Animation",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Sony Pictures Animation | Sanuwar Web Directory",
+      "description": "Browse animated projects by the studio and look up original production details."
+    },
+    "favicon": "/assets/web-directory/sony-pictures-animation.png"
+  },
+  {
+    "id": "mondo-tv",
+    "slug": "mondo-tv",
+    "name": "Mondo TV",
+    "url": "https://www.mondotv.it/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Browse animated series in the producer's catalog and identify the original distributor.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "Italian"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.mondotv.it/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.mondotv.it/",
+      "page_title": "Mondo TV | Mondo TV",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Mondo TV | Sanuwar Web Directory",
+      "description": "Browse animated series in the producer's catalog and identify the original distributor."
+    }
+  },
+  {
+    "id": "mediatoon-distribution",
+    "slug": "mediatoon-distribution",
+    "name": "Mediatoon Distribution",
+    "url": "https://www.mediatoon-distribution.com/en/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Browse an animation distributor's series and follow individual title descriptions.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.mediatoon-distribution.com/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://mediatoon-distribution.com/en/home/",
+      "page_title": "Home - Mediatoon Distribution",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Mediatoon Distribution | Sanuwar Web Directory",
+      "description": "Browse an animation distributor's series and follow individual title descriptions."
+    }
+  },
+  {
+    "id": "lupus-films",
+    "slug": "lupus-films",
+    "name": "Lupus Films",
+    "url": "https://lupusfilms.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Explore the animation studio's films and television specials with production credits.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://lupusfilms.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.lupusfilms.com/",
+      "page_title": "Lupus Films",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Lupus Films | Sanuwar Web Directory",
+      "description": "Explore the animation studio's films and television specials with production credits."
+    }
+  },
+  {
+    "id": "folivari",
+    "slug": "folivari",
+    "name": "Folivari",
+    "url": "https://www.folivari.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Find French animation projects and identify the production companies involved.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "French"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.folivari.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://folivari.com/",
+      "page_title": "Folivari - Studio d’animation français",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Folivari | Sanuwar Web Directory",
+      "description": "Find French animation projects and identify the production companies involved."
+    }
+  },
+  {
+    "id": "magic-light-pictures",
+    "slug": "magic-light-pictures",
+    "name": "Magic Light Pictures",
+    "url": "https://www.magiclightpictures.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Discover animated adaptations and check each special's official program information.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.magiclightpictures.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.magiclightpictures.com/",
+      "page_title": "Home | Magic Light Pictures",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Magic Light Pictures | Sanuwar Web Directory",
+      "description": "Discover animated adaptations and check each special's official program information."
+    },
+    "favicon": "/assets/web-directory/magic-light-pictures.png"
+  },
+  {
+    "id": "brown-bag-films",
+    "slug": "brown-bag-films",
+    "name": "Brown Bag Films",
+    "url": "https://www.brownbagfilms.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Explore children's animation productions and see which studio contributed to a series.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.brownbagfilms.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.brownbagfilms.com/",
+      "page_title": "Home | Brown Bag Films",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Brown Bag Films | Sanuwar Web Directory",
+      "description": "Explore children's animation productions and see which studio contributed to a series."
+    }
+  },
+  {
+    "id": "xilam",
+    "slug": "xilam",
+    "name": "Xilam",
+    "url": "https://xilam.com/en/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Explore the French studio's animated series and films by production.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://xilam.com/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://xilam.com/en/",
+      "page_title": "Xilam animation",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Xilam | Sanuwar Web Directory",
+      "description": "Explore the French studio's animated series and films by production."
+    }
+  },
+  {
+    "id": "studio-100-international",
+    "slug": "studio-100-international",
+    "name": "Studio 100 International",
+    "url": "https://www.studio100international.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Discover family animation titles and their official distribution information.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.studio100international.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.studio100international.com/en/",
+      "page_title": "Studio 100 International",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Studio 100 International | Sanuwar Web Directory",
+      "description": "Discover family animation titles and their official distribution information."
+    }
+  },
+  {
+    "id": "nelvana",
+    "slug": "nelvana",
+    "name": "Nelvana",
+    "url": "https://www.nelvana.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Find children's animation brands and series associated with the Canadian studio.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.nelvana.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.nelvana.com/",
+      "page_title": "HOME | Nelvana",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Nelvana | Sanuwar Web Directory",
+      "description": "Find children's animation brands and series associated with the Canadian studio."
+    },
+    "favicon": "/assets/web-directory/nelvana.png"
+  },
+  {
+    "id": "kbs-world-tv",
+    "slug": "kbs-world-tv",
+    "name": "KBS World TV",
+    "url": "https://kbsworld.kbs.co.kr/program/list.php",
+    "category": "entertainment",
+    "subcategories": [
+      "korean-dramas"
+    ],
+    "tags": [
+      "Korean dramas",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Browse official Korean television series and check subtitle and broadcast information.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://kbsworld.kbs.co.kr/program/list.php"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://kbsworld.kbs.co.kr/program/list.php",
+      "page_title": "KBS WORLD TV",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "KBS World TV | Sanuwar Web Directory",
+      "description": "Browse official Korean television series and check subtitle and broadcast information."
+    }
+  },
+  {
+    "id": "cj-enm",
+    "slug": "cj-enm",
+    "name": "CJ ENM",
+    "url": "https://www.cjenm.com/en/featured-contents/",
+    "category": "entertainment",
+    "subcategories": [
+      "korean-dramas"
+    ],
+    "tags": [
+      "Korean dramas",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Look up Korean drama productions and find the original network or distribution details.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.cjenm.com/en/featured-contents/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.cjenm.com/en/featured-contents/",
+      "page_title": "Featured Contents - All of K-Content | CJ ENM",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "CJ ENM | Sanuwar Web Directory",
+      "description": "Look up Korean drama productions and find the original network or distribution details."
+    }
+  },
+  {
+    "id": "ondemandkorea",
+    "slug": "ondemandkorea",
+    "name": "OnDemandKorea",
+    "url": "https://www.ondemandkorea.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "korean-dramas"
+    ],
+    "tags": [
+      "Korean dramas",
+      "Program and episode discovery"
+    ],
+    "description": "Browse Korean series and check access terms on the individual program page.",
+    "detail": "Use the original publisher to identify an authorized viewing option. Full episodes, languages and access terms vary by title and country.",
+    "features": [
+      "Program and episode discovery"
+    ],
+    "advantages": [
+      "Use the original publisher to identify an authorized viewing option."
+    ],
+    "limitations": [
+      "Full episodes, languages and access terms vary by title and country."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by title",
+    "platform": "Web",
+    "languages": [
+      "Korean"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ondemandkorea.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ondemandkorea.com/",
+      "page_title": "드라마 예능 영화 다시보기 | 온디맨드코리아",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "OnDemandKorea | Sanuwar Web Directory",
+      "description": "Browse Korean series and check access terms on the individual program page."
+    },
+    "favicon": "/assets/web-directory/ondemandkorea.png"
+  },
+  {
+    "id": "youku-international",
+    "slug": "youku-international",
+    "name": "YOUKU International",
+    "url": "https://www.youku.tv/",
+    "category": "entertainment",
+    "subcategories": [
+      "chinese-drama"
+    ],
+    "tags": [
+      "Chinese Drama",
+      "Program and episode discovery"
+    ],
+    "description": "Browse Chinese drama series and choose subtitles on the international service.",
+    "detail": "Use the original publisher to identify an authorized viewing option. Full episodes, languages and access terms vary by title and country.",
+    "features": [
+      "Program and episode discovery"
+    ],
+    "advantages": [
+      "Use the original publisher to identify an authorized viewing option."
+    ],
+    "limitations": [
+      "Full episodes, languages and access terms vary by title and country."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by title",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.youku.tv/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.youku.tv/",
+      "page_title": "YOUKU-Drama, Film, Show, Anime",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "YOUKU International | Sanuwar Web Directory",
+      "description": "Browse Chinese drama series and choose subtitles on the international service."
+    },
+    "favicon": "/assets/web-directory/youku-international.png"
+  },
+  {
+    "id": "mangotv",
+    "slug": "mangotv",
+    "name": "MangoTV",
+    "url": "https://w.mgtv.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "chinese-drama"
+    ],
+    "tags": [
+      "Chinese Drama",
+      "Program and episode discovery"
+    ],
+    "description": "Explore the international MangoTV catalog and check available episodes and subtitle languages.",
+    "detail": "Use the original publisher to identify an authorized viewing option. Full episodes, languages and access terms vary by title and country.",
+    "features": [
+      "Program and episode discovery"
+    ],
+    "advantages": [
+      "Use the original publisher to identify an authorized viewing option."
+    ],
+    "limitations": [
+      "Full episodes, languages and access terms vary by title and country."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by title",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://w.mgtv.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://w.mgtv.com/",
+      "page_title": "Watch Asian Dramas, Variety & Shorts eng sub - MangoTV",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "MangoTV | Sanuwar Web Directory",
+      "description": "Explore the international MangoTV catalog and check available episodes and subtitle languages."
+    },
+    "favicon": "/assets/web-directory/mangotv.png"
+  },
+  {
+    "id": "tbs-program-catalog",
+    "slug": "tbs-program-catalog",
+    "name": "TBS Program Catalog",
+    "url": "https://www.tbscontents.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "japanese-drama"
+    ],
+    "tags": [
+      "Japanese Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Look up Japanese drama series in TBS's international program catalog.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.tbscontents.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.tbscontents.com/en/",
+      "page_title": "TBS Program Catalog",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "TBS Program Catalog | Sanuwar Web Directory",
+      "description": "Look up Japanese drama series in TBS's international program catalog."
+    },
+    "favicon": "/assets/web-directory/tbs-program-catalog.png"
+  },
+  {
+    "id": "fuji-television",
+    "slug": "fuji-television",
+    "name": "Fuji Television",
+    "url": "https://www.fujitv.com/drama/",
+    "category": "entertainment",
+    "subcategories": [
+      "japanese-drama"
+    ],
+    "tags": [
+      "Japanese Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Explore the Japanese broadcaster's drama titles, synopses and availability information.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.fujitv.com/drama/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.fujitv.com/drama/",
+      "page_title": "DRAMA Archive - FUJI TELEVISION NETWORK, INC.",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Fuji Television | Sanuwar Web Directory",
+      "description": "Explore the Japanese broadcaster's drama titles, synopses and availability information."
+    }
+  },
+  {
+    "id": "nippon-tv",
+    "slug": "nippon-tv",
+    "name": "Nippon TV",
+    "url": "https://www.ntv.co.jp/english/",
+    "category": "entertainment",
+    "subcategories": [
+      "japanese-drama"
+    ],
+    "tags": [
+      "Japanese Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Explore the broadcaster's international program catalog and identify Japanese drama productions.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ntv.co.jp/english/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ntv.co.jp/english/",
+      "page_title": "NIPPON TV",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Nippon TV | Sanuwar Web Directory",
+      "description": "Explore the broadcaster's international program catalog and identify Japanese drama productions."
+    },
+    "favicon": "/assets/web-directory/nippon-tv.png"
+  },
+  {
+    "id": "tv-asahi",
+    "slug": "tv-asahi",
+    "name": "TV Asahi",
+    "url": "https://www.tv-asahicontents.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "japanese-drama"
+    ],
+    "tags": [
+      "Japanese Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Find Japanese drama in the broadcaster's rights catalog and inspect individual title records.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.tv-asahicontents.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.tv-asahicontents.com/en/",
+      "page_title": "tv asahi PROGRAM GUIDE",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "TV Asahi | Sanuwar Web Directory",
+      "description": "Find Japanese drama in the broadcaster's rights catalog and inspect individual title records."
+    }
+  },
+  {
+    "id": "kansai-tv",
+    "slug": "kansai-tv",
+    "name": "Kansai TV",
+    "url": "https://www.ktv.jp/en/",
+    "category": "entertainment",
+    "subcategories": [
+      "japanese-drama"
+    ],
+    "tags": [
+      "Japanese Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Explore drama and format listings from the Japanese broadcaster.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ktv.jp/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ktv.jp/en/",
+      "page_title": "Kansai Television Co. Ltd.",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kansai TV | Sanuwar Web Directory",
+      "description": "Explore drama and format listings from the Japanese broadcaster."
+    },
+    "favicon": "/assets/web-directory/kansai-tv.png"
+  },
+  {
+    "id": "the-tiny-chef-show",
+    "slug": "the-tiny-chef-show",
+    "name": "The Tiny Chef Show",
+    "url": "https://www.thetinychefshow.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Find production information and official videos for the stop-motion cooking character.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.thetinychefshow.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://thetinychefshow.com/",
+      "page_title": "The Tiny Chef Show | Home of the worlds tiniest cooking show starring the Tiny Chef!",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "The Tiny Chef Show | Sanuwar Web Directory",
+      "description": "Find production information and official videos for the stop-motion cooking character."
+    }
+  },
+  {
+    "id": "studio-soi",
+    "slug": "studio-soi",
+    "name": "Studio Soi",
+    "url": "https://www.studiosoi.de/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Browse Studio Soi's animation projects and check its role in a production's credits.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.studiosoi.de/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.studiosoi.de/",
+      "page_title": "studio soi | animation | film",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Studio Soi | Sanuwar Web Directory",
+      "description": "Browse Studio Soi's animation projects and check its role in a production's credits."
+    },
+    "favicon": "/assets/web-directory/studio-soi.png"
+  },
+  {
+    "id": "jpl-films",
+    "slug": "jpl-films",
+    "name": "JPL Films",
+    "url": "https://www.jplfilms.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Animation production catalog"
+    ],
+    "description": "Explore the French studio's animated films and shorts by production.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Animation production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.jplfilms.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://jplfilms.com/",
+      "page_title": "PRODUCTION CINÉMATOGRAPHIQUE / STUDIO ANIMATION & VFX - RENNES - JPL Films",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "JPL Films | Sanuwar Web Directory",
+      "description": "Explore the French studio's animated films and shorts by production."
+    }
+  },
+  {
+    "id": "animafest-zagreb",
+    "slug": "animafest-zagreb",
+    "name": "Animafest Zagreb",
+    "url": "https://www.animafest.hr/en",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Festival selections and screening programs"
+    ],
+    "description": "Browse a festival program to discover animated shorts, filmmakers and screening dates.",
+    "detail": "Find shorts and filmmakers through the official selection for a particular edition. Screenings may require tickets; the program can remain online after the event.",
+    "features": [
+      "Festival selections and screening programs"
+    ],
+    "advantages": [
+      "Find shorts and filmmakers through the official selection for a particular edition."
+    ],
+    "limitations": [
+      "Screenings may require tickets; the program can remain online after the event."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.animafest.hr/en"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.animafest.hr/en",
+      "page_title": "Animafest",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Animafest Zagreb | Sanuwar Web Directory",
+      "description": "Browse a festival program to discover animated shorts, filmmakers and screening dates."
+    },
+    "favicon": "/assets/web-directory/animafest-zagreb.png"
+  },
+  {
+    "id": "annecy-festival",
+    "slug": "annecy-festival",
+    "name": "Annecy Festival",
+    "url": "https://www.annecyfestival.com/en",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Festival selections and screening programs"
+    ],
+    "description": "Use official selections to discover animated films by edition and competition category.",
+    "detail": "Find shorts and filmmakers through the official selection for a particular edition. Screenings may require tickets; the program can remain online after the event.",
+    "features": [
+      "Festival selections and screening programs"
+    ],
+    "advantages": [
+      "Find shorts and filmmakers through the official selection for a particular edition."
+    ],
+    "limitations": [
+      "Screenings may require tickets; the program can remain online after the event."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.annecyfestival.com/en"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.annecyfestival.com/en",
+      "page_title": "Official website - Annecy International Animation Film Festival and Market",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Annecy Festival | Sanuwar Web Directory",
+      "description": "Use official selections to discover animated films by edition and competition category."
+    }
+  },
+  {
+    "id": "ottawa-international-animation-festival",
+    "slug": "ottawa-international-animation-festival",
+    "name": "Ottawa International Animation Festival",
+    "url": "https://www.animationfestival.ca/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Festival selections and screening programs"
+    ],
+    "description": "Discover short and feature animation through the festival's selections and programs.",
+    "detail": "Find shorts and filmmakers through the official selection for a particular edition. Screenings may require tickets; the program can remain online after the event.",
+    "features": [
+      "Festival selections and screening programs"
+    ],
+    "advantages": [
+      "Find shorts and filmmakers through the official selection for a particular edition."
+    ],
+    "limitations": [
+      "Screenings may require tickets; the program can remain online after the event."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.animationfestival.ca/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.animationfestival.ca/",
+      "page_title": "Ottawa International Animation Festival |",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Ottawa International Animation Festival | Sanuwar Web Directory",
+      "description": "Discover short and feature animation through the festival's selections and programs."
+    }
+  },
+  {
+    "id": "hiroshima-animation-season",
+    "slug": "hiroshima-animation-season",
+    "name": "Hiroshima Animation Season",
+    "url": "https://animation.hiroshimafest.org/en/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Festival selections and screening programs"
+    ],
+    "description": "Look up Japanese and international animation selected for the festival.",
+    "detail": "Find shorts and filmmakers through the official selection for a particular edition. Screenings may require tickets; the program can remain online after the event.",
+    "features": [
+      "Festival selections and screening programs"
+    ],
+    "advantages": [
+      "Find shorts and filmmakers through the official selection for a particular edition."
+    ],
+    "limitations": [
+      "Screenings may require tickets; the program can remain online after the event."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://animation.hiroshimafest.org/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://animation.hiroshimafest.org/en/",
+      "page_title": "HIROSHIMA ANIMATION SEASON 2026 | HIROSHIMA FESTIVAL",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Hiroshima Animation Season | Sanuwar Web Directory",
+      "description": "Look up Japanese and international animation selected for the festival."
+    }
+  },
+  {
+    "id": "anima-brussels",
+    "slug": "anima-brussels",
+    "name": "Anima Brussels",
+    "url": "https://animafestival.be/en",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Festival selections and screening programs"
+    ],
+    "description": "Find animation screenings, competition selections and filmmaker events in Brussels.",
+    "detail": "Find shorts and filmmakers through the official selection for a particular edition. Screenings may require tickets; the program can remain online after the event.",
+    "features": [
+      "Festival selections and screening programs"
+    ],
+    "advantages": [
+      "Find shorts and filmmakers through the official selection for a particular edition."
+    ],
+    "limitations": [
+      "Screenings may require tickets; the program can remain online after the event."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://animafestival.be/en"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://animafestival.be/en",
+      "page_title": "Anima, the Brussels International Animation Film Festival | Anima Festival",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Anima Brussels | Sanuwar Web Directory",
+      "description": "Find animation screenings, competition selections and filmmaker events in Brussels."
+    }
+  },
+  {
+    "id": "anifilm",
+    "slug": "anifilm",
+    "name": "Anifilm",
+    "url": "https://www.anifilm.cz/en/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Festival selections and screening programs"
+    ],
+    "description": "Explore festival programs for animated features, shorts and student films.",
+    "detail": "Find shorts and filmmakers through the official selection for a particular edition. Screenings may require tickets; the program can remain online after the event.",
+    "features": [
+      "Festival selections and screening programs"
+    ],
+    "advantages": [
+      "Find shorts and filmmakers through the official selection for a particular edition."
+    ],
+    "limitations": [
+      "Screenings may require tickets; the program can remain online after the event."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.anifilm.cz/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.anifilm.cz/en",
+      "page_title": "Homepage",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Anifilm | Sanuwar Web Directory",
+      "description": "Explore festival programs for animated features, shorts and student films."
+    }
+  },
+  {
+    "id": "anim-est",
+    "slug": "anim-est",
+    "name": "Anim'est",
+    "url": "https://www.animest.ro/",
+    "category": "entertainment",
+    "subcategories": [
+      "cartoons"
+    ],
+    "tags": [
+      "Cartoons",
+      "Festival selections and screening programs"
+    ],
+    "description": "Check the animation festival's official film selections and venues.",
+    "detail": "Find shorts and filmmakers through the official selection for a particular edition. Screenings may require tickets; the program can remain online after the event.",
+    "features": [
+      "Festival selections and screening programs"
+    ],
+    "advantages": [
+      "Find shorts and filmmakers through the official selection for a particular edition."
+    ],
+    "limitations": [
+      "Screenings may require tickets; the program can remain online after the event."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.animest.ro/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.animest.ro/",
+      "page_title": "Animest",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Anim'est | Sanuwar Web Directory",
+      "description": "Check the animation festival's official film selections and venues."
+    }
+  },
+  {
+    "id": "taiwan-cinema",
+    "slug": "taiwan-cinema",
+    "name": "Taiwan Cinema",
+    "url": "https://taiwancinema.bamid.gov.tw/Eng",
+    "category": "entertainment",
+    "subcategories": [
+      "international-cinema"
+    ],
+    "tags": [
+      "International cinema",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Explore official production information and credits for Taiwanese films.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://taiwancinema.bamid.gov.tw/Eng"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://taiwancinema.bamid.gov.tw/Eng",
+      "page_title": "Taiwan Cinema",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Taiwan Cinema | Sanuwar Web Directory",
+      "description": "Explore official production information and credits for Taiwanese films."
+    },
+    "favicon": "/assets/web-directory/taiwan-cinema.png"
+  },
+  {
+    "id": "japan-program-catalog",
+    "slug": "japan-program-catalog",
+    "name": "Japan Program Catalog",
+    "url": "https://www.japan-programcatalog.com/en/",
+    "category": "entertainment",
+    "subcategories": [
+      "japanese-drama"
+    ],
+    "tags": [
+      "Japanese Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Filter Japanese television programs by genre and identify the broadcaster or distributor.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.japan-programcatalog.com/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.japan-programcatalog.com/en/",
+      "page_title": "Japan Program Catalog",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Japan Program Catalog | Sanuwar Web Directory",
+      "description": "Filter Japanese television programs by genre and identify the broadcaster or distributor."
+    }
+  },
+  {
+    "id": "trt-1",
+    "slug": "trt-1",
+    "name": "TRT 1",
+    "url": "https://www.trt1.com.tr/diziler",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Browse the Turkish public broadcaster's series and open the program page for episode listings.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "Turkish"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.trt1.com.tr/diziler"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.trt1.com.tr/diziler",
+      "page_title": "Diziler - TRT1",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "TRT 1 | Sanuwar Web Directory",
+      "description": "Browse the Turkish public broadcaster's series and open the program page for episode listings."
+    },
+    "favicon": "/assets/web-directory/trt-1.png"
+  },
+  {
+    "id": "kanal-d",
+    "slug": "kanal-d",
+    "name": "Kanal D",
+    "url": "https://www.kanald.com.tr/diziler",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Find Turkish-language drama series by their original title and check which episodes the broadcaster makes available.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "Turkish"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.kanald.com.tr/diziler"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.kanald.com.tr/diziler",
+      "page_title": "Dizi İzle - Yerli Diziler HD Kalitesinde Kanal D'de - Yeni Diziler",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kanal D | Sanuwar Web Directory",
+      "description": "Find Turkish-language drama series by their original title and check which episodes the broadcaster makes available."
+    }
+  },
+  {
+    "id": "atv-t-rkiye",
+    "slug": "atv-t-rkiye",
+    "name": "atv Türkiye",
+    "url": "https://www.atv.com.tr/diziler",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Compare current shows with the broadcaster's series archive and select a title to find its season information.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "Turkish"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.atv.com.tr/diziler"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.atv.com.tr/diziler",
+      "page_title": "Dizi İzle - Full HD kesintisiz yerli dizi izle | atv",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "atv Türkiye | Sanuwar Web Directory",
+      "description": "Compare current shows with the broadcaster's series archive and select a title to find its season information."
+    },
+    "favicon": "/assets/web-directory/atv-t-rkiye.png"
+  },
+  {
+    "id": "star-tv-t-rkiye",
+    "slug": "star-tv-t-rkiye",
+    "name": "Star TV Türkiye",
+    "url": "https://www.startv.com.tr/dizi",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Identify a Turkish series by its original broadcaster, cast and airing schedule.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "Turkish"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.startv.com.tr/dizi"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.startv.com.tr/dizi",
+      "page_title": "Dizi İzle, HD Dizi İzle, Yeni ve En İyi Diziler Star TV'de!",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Star TV Türkiye | Sanuwar Web Directory",
+      "description": "Identify a Turkish series by its original broadcaster, cast and airing schedule."
+    },
+    "favicon": "/assets/web-directory/star-tv-t-rkiye.png"
+  },
+  {
+    "id": "kanal-7",
+    "slug": "kanal-7",
+    "name": "Kanal 7",
+    "url": "https://www.kanal7.com/dizi",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Browse broadcaster program pages and check each title's synopsis and schedule.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "Turkish"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.kanal7.com/dizi"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.kanal7.com/dizi",
+      "page_title": "DİZİ - Kanal7",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kanal 7 | Sanuwar Web Directory",
+      "description": "Browse broadcaster program pages and check each title's synopsis and schedule."
+    },
+    "favicon": "/assets/web-directory/kanal-7.png"
+  },
+  {
+    "id": "kanal-d-international",
+    "slug": "kanal-d-international",
+    "name": "Kanal D International",
+    "url": "https://kanald.international/series/",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Look up international distribution titles and production details for Turkish drama.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://kanald.international/series/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://kanald.international/series/",
+      "page_title": "Series - Kanal D International",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kanal D International | Sanuwar Web Directory",
+      "description": "Look up international distribution titles and production details for Turkish drama."
+    }
+  },
+  {
+    "id": "inter-medya",
+    "slug": "inter-medya",
+    "name": "Inter Medya",
+    "url": "https://intermedya.tv/",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Explore Turkish drama titles in a distributor's catalog and match international titles to local productions.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://intermedya.tv/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://intermedya.tv/",
+      "page_title": "Inter Medya",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Inter Medya | Sanuwar Web Directory",
+      "description": "Explore Turkish drama titles in a distributor's catalog and match international titles to local productions."
+    }
+  },
+  {
+    "id": "global-agency",
+    "slug": "global-agency",
+    "name": "Global Agency",
+    "url": "https://www.theglobalagency.tv/",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Look up Turkish dramas by title and use distributor information to identify the original production.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.theglobalagency.tv/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.theglobalagency.tv/",
+      "page_title": "Global Agency",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Global Agency | Sanuwar Web Directory",
+      "description": "Look up Turkish dramas by title and use distributor information to identify the original production."
+    },
+    "favicon": "/assets/web-directory/global-agency.png"
+  },
+  {
+    "id": "ay-yap-m",
+    "slug": "ay-yap-m",
+    "name": "Ay Yapım",
+    "url": "https://www.ayyapim.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Explore Turkish television productions and verify series credits with the originating producer.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ayyapim.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ayyapim.com/tr-tr/",
+      "page_title": "Ay Yapım Resmi Web Sayfası | Official Website",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Ay Yapım | Sanuwar Web Directory",
+      "description": "Explore Turkish television productions and verify series credits with the originating producer."
+    },
+    "favicon": "/assets/web-directory/ay-yap-m.png"
+  },
+  {
+    "id": "tims-b-productions",
+    "slug": "tims-b-productions",
+    "name": "TIMS&B Productions",
+    "url": "https://tims.tv/",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Find official production information and distinguish similarly named Turkish television series.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://tims.tv/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://tims.tv/",
+      "page_title": "TIMS Productions",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "TIMS&B Productions | Sanuwar Web Directory",
+      "description": "Find official production information and distinguish similarly named Turkish television series."
+    }
+  },
+  {
+    "id": "kanal-d-drama",
+    "slug": "kanal-d-drama",
+    "name": "Kanal D Drama",
+    "url": "https://www.kanalddrama.com/",
+    "category": "entertainment",
+    "subcategories": [
+      "turkish-drama"
+    ],
+    "tags": [
+      "Turkish Drama",
+      "Broadcaster and production catalog"
+    ],
+    "description": "Discover Turkish dramas offered for Spanish-speaking viewers and check the local schedule.",
+    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "features": [
+      "Broadcaster and production catalog"
+    ],
+    "advantages": [
+      "Confirm original titles and production credits directly with the organization."
+    ],
+    "limitations": [
+      "A title record or trailer does not necessarily include full-length playback."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Optional for core use",
+    "platform": "Web",
+    "languages": [
+      "Spanish"
+    ],
+    "region": "Program information is public; viewing or attendance varies by territory.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      7
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.kanalddrama.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.kanalddrama.com/",
+      "page_title": "Kanal D Drama",
+      "scope": "Official public title, catalog or program page reviewed. Playback and paid access not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kanal D Drama | Sanuwar Web Directory",
+      "description": "Discover Turkish dramas offered for Spanish-speaking viewers and check the local schedule."
+    }
   }
 ]

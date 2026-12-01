@@ -4,33 +4,33 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Entertainment & Streaming
 
-55 published websites.
+207 published websites.
 
 - Movie streaming — ARTE, France.tv, SBS On Demand, Yle Areena, Netflix, BFI Player, Plex, Apple TV, Curiosity Stream, Filmoteca UNAM, MUBI, Prime Video, HBO Max, RTBF Auvio, hoichoi, 3sat Film, BBC iPlayer Films, Filmfriend, Filmstriben, LaCinetek, PBS Independent Lens, RTVE Play Cine, Hoopla, Kino Film Collection, MagellanTV, OVID, Paramount+, Viaplay, aha, Shout! TV, Film Movement Plus, GuideDoc, Klassiki, Sun NXT, DocuBay, FilmDoo, Metrograph At Home, Rakuten TV, True Story, Filmzie
 - Movie watching — ARTE, France.tv, SBS On Demand, Yle Areena, Netflix, BFI Player, Plex, Apple TV, Curiosity Stream, Filmoteca UNAM, MUBI, Prime Video, HBO Max, RTBF Auvio, hoichoi, 3sat Film, BBC iPlayer Films, Filmfriend, Filmstriben, LaCinetek, PBS Independent Lens, RTVE Play Cine, Hoopla, Kino Film Collection, MagellanTV, OVID, Paramount+, Viaplay, aha, Shout! TV, Film Movement Plus, GuideDoc, Klassiki, Sun NXT, DocuBay, FilmDoo, Metrograph At Home, Rakuten TV, True Story, Filmzie
-- Legal movie downloads — Wikimedia Commons, Blender Studio Open Movies, Internet Archive Moving Image Archive, Public Domain Review Film Collection
-- Web series — —
-- TV shows — —
-- Live TV — —
-- OTT platforms — National Theatre at Home
-- Anime streaming — Crunchyroll
-- Anime downloads — —
-- Cartoons — —
-- Korean dramas — Viki
+- Legal movie downloads — Disney+, Hulu, JioHotstar, Peacock, The Roku Channel, Tubi, YouTube, iQIYI, Morevna Project, Netflix, Wikimedia Commons, Apple TV, Prime Video, HBO Max, Blender Studio Open Movies, Internet Archive Moving Image Archive, Public Domain Review Film Collection, ALTBalaji, AMC+, Acorn TV, Amazon miniTV, BET+, Binge, BritBox, Crave, MGM+, STARZ, Stan, Tencent Video, WeTV, Youku, hoichoi, Viki, Paramount+, aha, Sun NXT, ETV Win, ManoramaMAX, Neon, Stage
+- Web series — Disney+, Hulu, JioHotstar, Peacock, The Roku Channel, Tubi, YouTube, iQIYI, France.tv, Netflix, Plex, Apple TV, Prime Video, HBO Max, ALTBalaji, AMC+, Acorn TV, Amazon miniTV, BET+, Binge, BritBox, CBC Gem, Crave, MGM+, STARZ, Stan, Tencent Video, WeTV, Youku, hoichoi, FilmRise, Viki, Paramount+, aha, Sun NXT, ALLBLK, ETV Win, ManoramaMAX, Neon, Stage
+- TV shows — Disney+, Hulu, JioHotstar, Peacock, The Roku Channel, Tubi, YouTube, iQIYI, Netflix, Plex, Apple TV, Prime Video, HBO Max, ALTBalaji, AMC+, Acorn TV, Amazon miniTV, BET+, Binge, BritBox, CBC Gem, Crave, MGM+, STARZ, Stan, Tencent Video, WeTV, Youku, hoichoi, FilmRise, Viki, Paramount+, aha, Shout! TV, Sun NXT, ALLBLK, ETV Win, ManoramaMAX, Neon, Stage
+- Live TV — France.tv, SBS On Demand, Yle Areena, ABC iview, ARD Mediathek, Channel 4, DRTV, My5, NPO Start, NRK TV, RTP Play, RTÉ Player, RaiPlay, S4C, STV Player, SVT Play, TG4, TVNZ+, VRT MAX, ZDF, 10 Play, 9Now, Al Jazeera, Arirang TV, CNA, DW, Euronews, JioCinema, LG Channels, Noovo, Pluto TV, Samsung TV Plus, ThreeNow, Xumo Play, RTBF Auvio, Airtel Xstream, Fubo, MTV Katsomo, Philo, NHK WORLD-JAPAN
+- OTT platforms — Disney+, Hulu, JioHotstar, Peacock, The Roku Channel, Tubi, YouTube, iQIYI, Curiosity Stream, MUBI, ALTBalaji, AMC+, Acorn TV, Amazon miniTV, BET+, Binge, BritBox, CBC Gem, Crave, MGM+, STARZ, Stan, Tencent Video, WeTV, Youku, National Theatre at Home, Hoopla, Kino Film Collection, MagellanTV, Film Movement Plus, GuideDoc, Klassiki, DocuBay, FilmDoo, True Story, ALLBLK, ETV Win, ManoramaMAX, Neon, Stage
+- Anime streaming — Disney+, Hulu, JioHotstar, Peacock, Tubi, iQIYI, Netflix, Plex, Prime Video, RetroCrush, ABEMA, Bilibili, DMM TV, FOD, HIDIVE, Hulu Japan, Lemino, NHK+, Niconico, TVING, Tencent Video, U-NEXT, Viu, WOWOW, Watcha, Wavve, WeTV, Youku, d Anime Store, meWATCH, Crunchyroll, Viki, AcFun, Anime Houdai, Anime Onegai, AnimeBox, Aniplus, Looke, Midnight Pulp, Migu Video
+- Anime downloads — Netflix, HIDIVE, U-NEXT, d Anime Store, Crunchyroll
+- Cartoons — National Film Board of Canada, Bluey, Kidoodle.TV, PBS KIDS, Sesame Street, Toon Goggles, Anifilm, Anim'est, Anima Brussels, Animafest Zagreb, Annecy Festival, Hiroshima Animation Season, Ottawa International Animation Festival, Aardman, Animation Show of Shows, Brown Bag Films, Cartoon Saloon, DreamWorks Animation, Folivari, GKIDS, JPL Films, Lupus Films, Magic Light Pictures, Mediatoon Distribution, Mondo TV, Nelvana, Nickelodeon, ON Animation Studios, Pixar, Shaun the Sheep, Sony Pictures Animation, Studio 100 International, Studio Ghibli, Studio Soi, The Tiny Chef Show, Toei Animation, Wallace & Gromit, Walt Disney Animation Studios, WildBrain, Xilam
+- Korean dramas — Netflix, OnDemandKorea, CJ ENM, KBS World TV, Viki
 - Documentaries — ARTE, Curiosity Stream, National Film Board of Canada, NHK WORLD-JAPAN, MagellanTV, OVID, GuideDoc, DocuBay, True Story
 - Short films — National Film Board of Canada
-- Hollywood — —
+- Hollywood — Disney+, Hulu, JioHotstar, Peacock, The Roku Channel, Tubi, YouTube, iQIYI, Amazon miniTV, Tencent Video, WeTV, Youku
 - Bollywood — —
 - Regional movies — hoichoi, aha, Sun NXT
-- International cinema — —
+- International cinema — Taiwan Cinema
 - Subtitles — —
 - Movie reviews — —
 - Movie discovery — European Film Gateway, ACMI Cinema, Cineteca Milano, Film at Lincoln Center, FilmRise, Northwest Film Forum
 - Public-domain movies — —
 - Free streaming platforms — ARTE, France.tv, SBS On Demand, Yle Areena, Plex, Filmoteca UNAM, National Film Board of Canada, RTBF Auvio, Shout! TV, Filmzie
-- Chinese Drama — —
-- Japanese Drama — —
-- Turkish Drama — —
+- Chinese Drama — iQIYI, MangoTV, YOUKU International, WeTV
+- Japanese Drama — WOWOW, Fuji Television, Japan Program Catalog, Kansai TV, Nippon TV, TBS Program Catalog, TV Asahi, Viki
+- Turkish Drama — Ay Yapım, Global Agency, Inter Medya, Kanal 7, Kanal D, Kanal D Drama, Kanal D International, Star TV Türkiye, TIMS&B Productions, TRT 1, atv Türkiye
 - South Indian Movies — aha, Sun NXT
 - Bengali Movies — hoichoi
 - Assamese Movies — —
@@ -988,7 +988,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Additional Categories
 
-1 published websites.
+2 published websites.
 
 - Architecture — —
 - Construction — —
@@ -999,7 +999,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Property rentals — —
 - Manufacturing — —
 - Logistics — —
-- Postal services — —
+- Postal services — India Post
 - Parcel tracking — —
 - Telecommunications — —
 - Accessibility — W3C Web Accessibility Initiative
