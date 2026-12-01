@@ -717,3 +717,113 @@ Official public pages inspected. Individual downloads, subscriptions, submission
 | Earth System Science Data | Scientific journals, Environmental science, Public datasets | [ESSD - Recent](https://essd.copernicus.org/) |
 | DOAB | Open-access publications | [Directory of Open Access Books — Directory of Open Access Books](https://www.doabooks.org/) |
 | International Science Council | Research collaboration, Open Science | [Homepage – International Science Council - International Science Council](https://council.science/) |
+
+## Religion & Culture, 1 December 2026
+
+Verified official public resource pages. Purchases, account-only features and location-dependent outputs were outside these checks.
+
+| Resource | Subjects | Official page |
+|---|---|---|
+| Sunnah.com | Hadith, Islamic resources, Religious Libraries | [Sunnah.com - Sayings and Teachings of Prophet Muhammad (صلى الله عليه و سلم)](https://sunnah.com/) |
+| HadithEnc | Hadith, Islamic Education | [Encyclopedia of Translated Prophetic Hadiths](https://hadeethenc.com/en/home) |
+| Tanzil | Quran, Islamic resources | [Tanzil - Quran Navigator — القرآن الكريم](https://tanzil.net/) |
+| Quranic Arabic Corpus | Quran, Islamic Education | [The Quranic Arabic Corpus - Word by Word Grammar, Syntax and Morphology of the Holy Quran](https://corpus.quran.com/) |
+| SeekersGuidance | Islamic Education, Islamic Lectures, Religious education | [Home - SeekersGuidance](https://seekersguidance.org/) |
+| Yaqeen Institute | Islamic History, Islamic Lectures, Islamic Education | [History: Videos and Papers — Yaqeen Institute](https://yaqeeninstitute.org/topic/history) |
+| Cambridge Muslim College | Islamic Education, Religious education | [Cambridge Muslim College](https://www.cambridgemuslimcollege.ac.uk/) |
+| Muslim Central | Islamic Lectures | [Muslim Central](https://muslimcentral.com/) |
+| IslamicFinder | Prayer times, Hijri Calendars, Qibla Direction Tools | [Most Accurate Prayer Times, Quran, Athan and Qibla Direction — IslamicFinder](https://www.islamicfinder.org/) |
+| AlAdhan | Prayer times, Hijri Calendars | [AlAdhan - Prayer Times, Adhan Player and Ramadan Calendar](https://aladhan.com/) |
+| Google Qibla Finder | Qibla Direction Tools | [Qibla Finder - Google](https://qiblafinder.withgoogle.com/) |
+| Islamic Relief Worldwide | Zakat Calculators, Islamic resources | [Zakat Calculator - Donate Zakat Today — Islamic Relief](https://islamic-relief.org/zakat-calculator/) |
+| Aga Khan Museum | Museums, Islamic History, Cultural heritage | [Aga Khan Museum](https://agakhanmuseum.org/) |
+| Museum With No Frontiers | Islamic History, Museums, Cultural heritage | [Discover Islamic Art - Virtual Museum](https://islamicart.museumwnf.org/) |
+| Gita Supersite | Hindu resources, Religious Libraries | [Gita Supersite, IIT Kanpur — the legacy portal and Heritage IITKanpur — Heritage IITKanpur](https://www.gitasupersite.iitk.ac.in/) |
+| Belur Math | Hindu resources, Religious education | [Belur Math - Ramakrishna Math and Ramakrishna Mission Home Page](https://belurmath.org/) |
+| Himalayan Academy | Hindu resources, Religious Libraries | [Home - Kauai's Hindu Monastery](https://www.himalayanacademy.com/) |
+| Bible Gateway | Christian resources, Religious Libraries | [BibleGateway.com: A searchable online Bible in over 150 versions and 50 languages.](https://www.biblegateway.com/) |
+| BibleProject | Christian resources, Religious education | [Study the Story of the Bible With Free Tools — BibleProject™](https://bibleproject.com/) |
+| Vatican | Christian resources, Religious Libraries | [The Holy See](https://www.vatican.va/content/vatican/en.html) |
+| Access to Insight | Buddhist resources, Religious Libraries | [Access to Insight](https://www.accesstoinsight.org/) |
+| 84000 | Buddhist resources, Religious Libraries | [84000: Timeless Wisdom for a Changing World](https://84000.co/) |
+| Buddhist Digital Resource Center | Buddhist resources, Religious Libraries, Cultural heritage | [Home - Buddhist Digital Resource Center](https://www.bdrc.io/) |
+| SikhiToTheMax | Sikh Religious Resources, Religious Libraries | [SikhiToTheMax](https://www.sikhitothemax.org/) |
+| My Jewish Learning | Jewish Religious Resources, Religious education | [My Jewish Learning - Judaism & Jewish Life — My Jewish Learning](https://www.myjewishlearning.com/) |
+| Jewish Virtual Library | Jewish Religious Resources, World history, Religious Libraries | [Jewish Virtual Library](https://www.jewishvirtuallibrary.org/) |
+| Bahá’í Reference Library | Other religions, Religious Libraries | [Bahá’í Reference Library — The Bahá’í Faith](https://www.bahai.org/library/) |
+| Stanford Encyclopedia of Philosophy | Philosophy | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) |
+| Internet Encyclopedia of Philosophy | Philosophy | [Internet Encyclopedia of Philosophy — An encyclopedia of philosophy articles written by professional philosophers.](https://iep.utm.edu/) |
+| Victoria and Albert Museum | Museums, Cultural heritage | [Explore the Collections · V&A](https://www.vam.ac.uk/collections) |
+| Smithsonian Folklife Festival | Cultural Events, Cultural heritage | [Homepage — Smithsonian Folklife Festival](https://festival.si.edu/) |
+| European Heritage Days | Cultural Events, Historical Monuments | [European Heritage Days — European Heritage Days](https://www.europeanheritagedays.com/) |
+| World Monuments Fund | Historical Monuments, Cultural heritage | [World Monuments Fund](https://www.wmf.org/) |
+| Archaeological Survey of India | Historical Monuments, Cultural heritage | [Archaeological Survey of India](https://asi.nic.in/) |
+| FamilySearch | Genealogy | [FamilySearch.org](https://www.familysearch.org/en/) |
+| Cyndi’s List | Genealogy | [Welcome to Cyndi's List](https://www.cyndislist.com/) |
+| The National Gallery | Museums, Cultural heritage | [Explore the collection — Paintings — National Gallery, London](https://www.nationalgallery.org.uk/paintings) |
+| Asian Art Museum | Museums, Cultural Events | [Asian Art Museum - Home](https://asianart.org/) |
+| UNESCO Intangible Cultural Heritage | Cultural heritage, Cultural Events | [Browse the Lists of Intangible Cultural Heritage and the Register of good safeguarding practices - UNESCO Intangible Cultural Heritage](https://ich.unesco.org/en/lists) |
+| Pew Research Center Religion | Comparative Religion, Religious education | [Religion - Research and data from Pew Research Center](https://www.pewresearch.org/religion/) |
+| Yale Library Religion Research Guide | Comparative Religion, Religious Libraries | [Home - Religious Studies: Getting Started - Yale University Library Research Guides at Yale University](https://guides.library.yale.edu/religion_research/home) |
+| The Association of Religion Data Archives | Comparative Religion, Religious education | [Association of Religion Data Archives](https://www.thearda.com/) |
+| Majuli District Heritage Guide | Hindu resources, Cultural heritage | [Welcome to Majuli — Majuli District — Government Of Assam, India](https://majuli.assam.gov.in/tourist-place-detail/483) |
+| Majuli Island | Cultural heritage, Hindu resources | [Awesome Assam](https://assamtourism.gov.in/Majuli-Island.php) |
+| Victoria and Albert Museum Events | Cultural Events | [What's On · Exhibitions, Events & Courses · V&A](https://www.vam.ac.uk/whatson) |
+
+## Artificial Intelligence, 1 December 2026
+
+Verified official public resource pages. Purchases, account-only features and location-dependent outputs were outside these checks.
+
+| Resource | Subjects | Official page |
+|---|---|---|
+| Claude | AI chatbots, AI writing, AI Productivity | [Claude — The AI assistant for work](https://claude.com/product/overview) |
+| Mistral Vibe | AI chatbots, AI Productivity | [Mistral Vibe (formerly Le Chat) - AI chat and coding agent](https://mistral.ai/products/le-chat) |
+| You.com | AI search engines, AI Business Tools | [You.com — Search and inference for AI](https://you.com/) |
+| Elicit | AI research, AI search engines | [Elicit: AI for research & decision-making](https://elicit.com/) |
+| Consensus | AI research, AI search engines | [Consensus: AI for Research](https://consensus.app/) |
+| Allen Institute for AI | AI research, AI models | [Ai2: Truly open breakthrough AI](https://allenai.org/) |
+| Google DeepMind | AI research, AI models | [Google DeepMind](https://deepmind.google/) |
+| scikit-learn | Open-Source AI, AI Education, Free AI Tools | [scikit-learn: machine learning in Python — scikit-learn 1.9.1 documentation](https://scikit-learn.org/stable/) |
+| PyTorch | Open-Source AI, AI Education | [PyTorch Foundation - PyTorch](https://pytorch.org/) |
+| TensorFlow | Open-Source AI, AI Education | [TensorFlow](https://www.tensorflow.org/) |
+| fast.ai | AI Education, Open-Source AI | [fast.ai—Making neural nets uncool again – fast.ai](https://www.fast.ai/) |
+| Google Teachable Machine | AI Education, Free AI Tools | [Teachable Machine](https://teachablemachine.withgoogle.com/) |
+| Ideogram | Image generation | [Ideogram — AI image generator, editing apps and video models](https://ideogram.ai/) |
+| Recraft | Image generation, AI image editors | [Recraft — AI for designers, creatives, sellers, and teams](https://www.recraft.ai/) |
+| Runway | Video generation, AI video editors | [Runway — Intelligent tools for scaling content and teams.](https://runwayml.com/) |
+| Luma Dream Machine | Video generation | [Creative agents for creative professionals — Luma](https://lumalabs.ai/dream-machine) |
+| Pika | Video generation, AI Animation Tools | [Pika: AI Creative Tools for Video, Image & Audio](https://pika.art/) |
+| Suno | Music generation | [Suno — AI Music Generator](https://suno.com/) |
+| AIVA | Music generation | [AIVA, the AI Music Generation Assistant](https://www.aiva.ai/) |
+| ElevenLabs | Voice generation, AI Voice Cloning Tools | [Voice Cloning overview — ElevenLabs Documentation](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning) |
+| Resemble AI | AI detection | [Multimodal Deepfake Detection and Watermarking for Enterprise — Resemble AI](https://www.resemble.ai/) |
+| Murf | Voice generation | [Leading AI Voice & Conversational Agent Platform - Murf AI](https://murf.ai/) |
+| Cursor | Coding assistants | [AI Coding Agent for Building Ambitious Software — Cursor](https://cursor.com/) |
+| Framer AI | AI website builders | [Framer AI: AI agents to design, build, and manage websites](https://www.framer.com/ai/) |
+| Wix AI Website Builder | AI website builders | [Free AI Website Builder - Create A Website with AI — Wix.com](https://www.wix.com/ai-website-builder) |
+| Bolt | AI App Builders | [Bolt AI builder: Websites, apps & prototypes](https://bolt.new/) |
+| Replit Agent | AI App Builders, Coding assistants | [AI Coding Agent: Build Apps Through Chat — Replit](https://replit.com/ai) |
+| Grammarly | AI writing, AI Productivity | [Free AI Writing & Text Generation Tools — Grammarly](https://www.grammarly.com/ai-writing-tools) |
+| Jasper | AI Marketing, AI writing, AI Business Tools | [Put AI agents to work for marketing — Jasper](https://www.jasper.ai/) |
+| Copy.ai | AI Marketing, AI Business Tools, Automation | [Future proof your business with GTM AI](https://www.copy.ai/) |
+| Beautiful.ai | Presentations | [AI Presentation Software for Teams](https://www.beautiful.ai/) |
+| Descript | AI video editors, AI Productivity | [Descript: AI Video & Audio Text-based Editor — Try Free](https://www.descript.com/) |
+| Kapwing | AI video editors, AI Translation | [AI Video Editor — Free. Online. Fast.](https://www.kapwing.com/ai) |
+| Zapier Agents | AI agents, Automation, AI Business Tools | [Build AI teammates with Zapier Agents](https://zapier.com/agents) |
+| n8n | Automation, AI agents | [AI Workflow Automation Platform - n8n](https://n8n.io/ai/) |
+| DeepL | AI Translation | [DeepL Translator — World's Most Accurate Translator](https://www.deepl.com/translator) |
+| GPTZero | AI detection | [AI Detector - Free AI Checker for ChatGPT, GPT-6 & Gemini](https://gptzero.me/) |
+| Synthesia | AI avatars, Video generation | [Synthesia: #1 AI Video Platform for Business](https://www.synthesia.io/) |
+| HeyGen | AI avatars, AI Translation | [HeyGen: Create AI Videos with Your Personal Avatar](https://www.heygen.com/) |
+| Learn Prompting | AI Education, Prompt libraries | [Learn Prompting: Your Guide to Communicating with AI](https://learnprompting.org/) |
+| Futurepedia | AI directories, AI Education | [Find The Best AI Tools & Software, Futurepedia.io](https://www.futurepedia.io/) |
+| FutureTools | AI directories | [Future Tools - The Pulse of AI](https://www.futuretools.io/) |
+| ChatPDF | AI PDF Tools | [ChatPDF AI — Chat with any PDF — Free](https://www.chatpdf.com/) |
+| Gemini Notebook | AI PDF Tools, AI research, AI Productivity | [Gemini Notebook — AI Research Tool & Thinking Partner](https://notebooklm.google/) |
+| Kickresume | AI Resume Builders, AI writing | [AI Resume Builder Trusted by 9 Million Job Seekers — Kickresume](https://www.kickresume.com/en/ai-resume-writer/) |
+| Teal | AI Resume Builders | [Free AI Resume Builder - Create & Download In Minutes](https://www.tealhq.com/tools/resume-builder) |
+| Tripo | AI 3D Generators | [Tripo AI 3D model Generator — Text & Images to 3D in Seconds](https://www.tripo3d.ai/) |
+| Animaker | AI Animation Tools, AI avatars | [Animaker — Animation Maker for Beginners & Pros (Start Free)](https://www.animaker.com/) |
+| Prompting Guide | Prompt libraries, AI Education | [Prompt Engineering Guide — Prompt Engineering Guide<!-- -->](https://www.promptingguide.ai/) |
+| DeepLearning.AI | AI Education, AI research | [DeepLearning.AI: Start or Advance Your Career in AI](https://www.deeplearning.ai/) |
+| Krea | Image generation, AI image editors | [Krea](https://www.krea.ai/) |

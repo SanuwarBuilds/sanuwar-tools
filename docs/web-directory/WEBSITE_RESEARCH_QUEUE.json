@@ -254,168 +254,168 @@
     },
     {
       "path": "ai/ai-chatbots",
-      "missing": 39,
+      "missing": 37,
       "status": "INCOMPLETE"
     },
     {
       "path": "ai/ai-search-engines",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "ai/image-generation",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "ai/video-generation",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "ai/music-generation",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/voice-generation",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/coding-assistants",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-website-builders",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-app-builders",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-writing",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/presentations",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-image-editors",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-video-editors",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-agents",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/automation",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-research",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-models",
       "missing": 38,
       "status": "INCOMPLETE"
     },
     {
-      "path": "ai/ai-detection",
-      "missing": 40,
-      "status": "EMPTY"
+      "path": "ai/voice-generation",
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
-      "path": "ai/prompt-libraries",
-      "missing": 40,
-      "status": "EMPTY"
+      "path": "ai/coding-assistants",
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
-      "path": "ai/ai-avatars",
-      "missing": 40,
-      "status": "EMPTY"
+      "path": "ai/ai-website-builders",
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
-      "path": "ai/ai-directories",
-      "missing": 40,
-      "status": "EMPTY"
+      "path": "ai/ai-app-builders",
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
-      "path": "ai/ai-translation",
-      "missing": 40,
-      "status": "EMPTY"
+      "path": "ai/ai-writing",
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
-      "path": "ai/ai-education",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-pdf-tools",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-productivity",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-marketing",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-resume-builders",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-voice-cloning-tools",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-3d-generators",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-animation-tools",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/ai-business-tools",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "ai/open-source-ai",
+      "path": "ai/presentations",
       "missing": 39,
       "status": "INCOMPLETE"
     },
     {
+      "path": "ai/ai-image-editors",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-video-editors",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-agents",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/automation",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-research",
+      "missing": 34,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-models",
+      "missing": 36,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-detection",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/prompt-libraries",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-avatars",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-directories",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-translation",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-education",
+      "missing": 31,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-pdf-tools",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-productivity",
+      "missing": 35,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-marketing",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-resume-builders",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-voice-cloning-tools",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-3d-generators",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-animation-tools",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-business-tools",
+      "missing": 36,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/open-source-ai",
+      "missing": 35,
+      "status": "INCOMPLETE"
+    },
+    {
       "path": "ai/free-ai-tools",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "programming/coding-education",
@@ -3634,128 +3634,128 @@
     },
     {
       "path": "culture/islamic-resources",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/quran",
-      "missing": 39,
+      "missing": 37,
       "status": "INCOMPLETE"
     },
     {
       "path": "culture/hadith",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/prayer-times",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/islamic-education",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/islamic-lectures",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/islamic-history",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/hijri-calendars",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/zakat-calculators",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/qibla-direction-tools",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/hindu-resources",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/christian-resources",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/buddhist-resources",
-      "missing": 39,
+      "missing": 36,
       "status": "INCOMPLETE"
     },
     {
       "path": "culture/sikh-religious-resources",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/jewish-religious-resources",
-      "missing": 39,
+      "missing": 37,
       "status": "INCOMPLETE"
     },
     {
       "path": "culture/religious-education",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 33,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/cultural-heritage",
-      "missing": 39,
+      "missing": 28,
       "status": "INCOMPLETE"
     },
     {
       "path": "culture/philosophy",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/world-history",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/genealogy",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/museums",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/religious-libraries",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 28,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/comparative-religion",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/cultural-events",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "culture/historical-monuments",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/agriculture",
@@ -6825,6 +6825,353 @@
       "title": "Just a moment...",
       "checked": "2026-12-01",
       "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "National Zakat Foundation",
+      "source": "https://nzf.org.uk/knowledge/zakat-calculator/",
+      "category": "culture",
+      "topics": [
+        "zakat-calculators",
+        "islamic-education"
+      ],
+      "observed_status": 404,
+      "final_url": "https://nzf.org.uk/knowledge/zakat-calculator/",
+      "title": "Page not found - NZF",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Sikh Coalition",
+      "source": "https://www.sikhcoalition.org/about-sikhs/",
+      "category": "culture",
+      "topics": [
+        "sikh-religious-resources",
+        "religious-education"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.sikhcoalition.org/about-sikhs/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Shiromani Gurdwara Parbandhak Committee",
+      "source": "https://sgpc.net/",
+      "category": "culture",
+      "topics": [
+        "sikh-religious-resources"
+      ],
+      "observed_status": "ReadTimeout",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Chabad",
+      "source": "https://www.chabad.org/",
+      "category": "culture",
+      "topics": [
+        "jewish-religious-resources",
+        "religious-education"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.chabad.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Harvard Pluralism Project",
+      "source": "https://pluralism.org/",
+      "category": "culture",
+      "topics": [
+        "comparative-religion",
+        "religious-education"
+      ],
+      "observed_status": 403,
+      "final_url": "https://pluralism.org/",
+      "title": "Access Denied",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Harvard Religion and Public Life",
+      "source": "https://rpl.hds.harvard.edu/",
+      "category": "culture",
+      "topics": [
+        "comparative-religion",
+        "religious-education"
+      ],
+      "observed_status": 403,
+      "final_url": "https://rpl.hds.harvard.edu/",
+      "title": "Access Denied",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "British Museum",
+      "source": "https://www.britishmuseum.org/collection",
+      "category": "culture",
+      "topics": [
+        "museums",
+        "world-history",
+        "cultural-heritage"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.britishmuseum.org/collection",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Assam Tourism Satras",
+      "source": "https://tourism.assam.gov.in/portlet-sub-innerpage/satras-of-assam",
+      "category": "culture",
+      "topics": [
+        "hindu-resources",
+        "cultural-heritage",
+        "historical-monuments"
+      ],
+      "observed_status": 404,
+      "final_url": "https://tourism.assam.gov.in/portlet-sub-innerpage/satras-of-assam",
+      "title": "Page not found | Department of Tourism | Government of Assam, India",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "National Archives UK Family History",
+      "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides-category/family-history/",
+      "category": "culture",
+      "topics": [
+        "genealogy",
+        "world-history"
+      ],
+      "observed_status": 404,
+      "final_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides-category/family-history/",
+      "title": "Page not found - The National Archives",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "World History Encyclopedia",
+      "source": "https://www.worldhistory.org/",
+      "category": "culture",
+      "topics": [
+        "world-history",
+        "cultural-heritage"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.worldhistory.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Smarthistory",
+      "source": "https://smarthistory.org/",
+      "category": "culture",
+      "topics": [
+        "world-history",
+        "cultural-heritage",
+        "historical-monuments"
+      ],
+      "observed_status": 403,
+      "final_url": "https://smarthistory.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "National Museum of Asian Art",
+      "source": "https://asia.si.edu/",
+      "category": "culture",
+      "topics": [
+        "museums",
+        "cultural-heritage"
+      ],
+      "observed_status": 403,
+      "final_url": "https://asia.si.edu/",
+      "title": "Smithsonian request verification",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Google Gemini",
+      "source": "https://gemini.google.com/",
+      "category": "ai",
+      "topics": [
+        "ai-chatbots",
+        "ai-productivity"
+      ],
+      "observed_status": 200,
+      "final_url": "https://gemini.google.com/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Perplexity",
+      "source": "https://www.perplexity.ai/",
+      "category": "ai",
+      "topics": [
+        "ai-search-engines",
+        "ai-chatbots"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.perplexity.ai/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Hugging Face Daily Papers",
+      "source": "https://huggingface.co/papers",
+      "category": "ai",
+      "topics": [
+        "ai-research"
+      ],
+      "observed_status": 200,
+      "final_url": "https://huggingface.co/papers",
+      "title": "Daily Papers - Hugging Face",
+      "checked": "2026-12-01",
+      "reason": "Existing profile on this domain is for another product, or the destination now serves a different resource."
+    },
+    {
+      "name": "Midjourney",
+      "source": "https://www.midjourney.com/",
+      "category": "ai",
+      "topics": [
+        "image-generation"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.midjourney.com/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Leonardo.Ai",
+      "source": "https://leonardo.ai/",
+      "category": "ai",
+      "topics": [
+        "image-generation",
+        "ai-image-editors"
+      ],
+      "observed_status": 403,
+      "final_url": "https://leonardo.ai/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "GitHub Copilot",
+      "source": "https://github.com/features/copilot",
+      "category": "ai",
+      "topics": [
+        "coding-assistants"
+      ],
+      "observed_status": 200,
+      "final_url": "https://github.com/features/copilot",
+      "title": "GitHub Copilot · Your AI coding agent · GitHub · GitHub",
+      "checked": "2026-12-01",
+      "reason": "Existing profile on this domain is for another product, or the destination now serves a different resource."
+    },
+    {
+      "name": "Tabnine",
+      "source": "https://www.tabnine.com/",
+      "category": "ai",
+      "topics": [
+        "coding-assistants",
+        "ai-business-tools"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.tricentis.com/products?utm_source=www.tabnine.com&utm_medium=referral&utm_campaign=redirect",
+      "title": "Agentic Quality Engineering Platform - Tricentis",
+      "checked": "2026-12-01",
+      "reason": "Existing profile on this domain is for another product, or the destination now serves a different resource."
+    },
+    {
+      "name": "Lovable",
+      "source": "https://lovable.dev/",
+      "category": "ai",
+      "topics": [
+        "ai-app-builders",
+        "ai-website-builders"
+      ],
+      "observed_status": 403,
+      "final_url": "https://lovable.dev/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Gamma",
+      "source": "https://gamma.app/",
+      "category": "ai",
+      "topics": [
+        "presentations",
+        "ai-productivity"
+      ],
+      "observed_status": 403,
+      "final_url": "https://gamma.app/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Make",
+      "source": "https://www.make.com/en/ai-agents",
+      "category": "ai",
+      "topics": [
+        "ai-agents",
+        "automation"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.make.com/en/ai-agents",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "FlowGPT",
+      "source": "https://flowgpt.com/",
+      "category": "ai",
+      "topics": [
+        "prompt-libraries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://flowgpt.com/",
+      "title": "Attention Required! | Cloudflare",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Meshy",
+      "source": "https://www.meshy.ai/",
+      "category": "ai",
+      "topics": [
+        "ai-3d-generators",
+        "ai-animation-tools"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.meshy.ai/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Repeat the access and identity check before publication."
+    },
+    {
+      "name": "Anthropic Prompt Library",
+      "source": "https://platform.claude.com/docs/en/resources/prompt-library/library",
+      "category": "ai",
+      "topics": [
+        "prompt-libraries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "title": "Prompting best practices - Claude Platform Docs",
+      "checked": "2026-12-01",
+      "reason": "Existing profile on this domain is for another product, or the destination now serves a different resource."
     }
   ],
   "unpublished_catalog_records": [

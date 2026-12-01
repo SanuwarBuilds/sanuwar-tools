@@ -74,41 +74,41 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Artificial Intelligence
 
-3 published websites.
+54 published websites.
 
-- AI chatbots — ChatGPT
-- AI search engines — —
-- Image generation — —
-- Video generation — —
-- Music generation — —
-- Voice generation — —
-- Coding assistants — —
-- AI agents — —
-- Automation — —
-- AI writing — —
-- Presentations — —
-- AI website builders — —
-- AI models — Hugging Face Models, Ollama
-- AI research — —
-- AI detection — —
-- Prompt libraries — —
-- AI avatars — —
-- AI directories — —
-- AI image editors — —
-- AI video editors — —
-- AI App Builders — —
-- AI Translation — —
-- AI Education — —
-- AI PDF Tools — —
-- AI Productivity — —
-- AI Marketing — —
-- AI Resume Builders — —
-- AI Voice Cloning Tools — —
-- AI 3D Generators — —
-- AI Animation Tools — —
-- AI Business Tools — —
-- Open-Source AI — Ollama
-- Free AI Tools — —
+- AI chatbots — ChatGPT, Claude, Mistral Vibe
+- AI search engines — Consensus, Elicit, You.com
+- Image generation — Krea, Recraft, Ideogram
+- Video generation — Pika, Runway, Synthesia, Luma Dream Machine
+- Music generation — AIVA, Suno
+- Voice generation — ElevenLabs, Murf
+- Coding assistants — Replit Agent, Cursor
+- AI agents — Zapier Agents, n8n
+- Automation — Copy.ai, Zapier Agents, n8n
+- AI writing — Claude, Grammarly, Jasper, Kickresume
+- Presentations — Beautiful.ai
+- AI website builders — Framer AI, Wix AI Website Builder
+- AI models — Hugging Face Models, Allen Institute for AI, Google DeepMind, Ollama
+- AI research — Allen Institute for AI, Consensus, DeepLearning.AI, Elicit, Gemini Notebook, Google DeepMind
+- AI detection — GPTZero, Resemble AI
+- Prompt libraries — Learn Prompting, Prompting Guide
+- AI avatars — Animaker, HeyGen, Synthesia
+- AI directories — Futurepedia, FutureTools
+- AI image editors — Krea, Recraft
+- AI video editors — Descript, Kapwing, Runway
+- AI App Builders — Replit Agent, Bolt
+- AI Translation — HeyGen, Kapwing, DeepL
+- AI Education — Google Teachable Machine, PyTorch, TensorFlow, fast.ai, scikit-learn, DeepLearning.AI, Futurepedia, Learn Prompting, Prompting Guide
+- AI PDF Tools — Gemini Notebook, ChatPDF
+- AI Productivity — Claude, Descript, Gemini Notebook, Grammarly, Mistral Vibe
+- AI Marketing — Copy.ai, Jasper
+- AI Resume Builders — Kickresume, Teal
+- AI Voice Cloning Tools — ElevenLabs
+- AI 3D Generators — Tripo
+- AI Animation Tools — Animaker, Pika
+- AI Business Tools — Copy.ai, Jasper, You.com, Zapier Agents
+- Open-Source AI — PyTorch, TensorFlow, fast.ai, scikit-learn, Ollama
+- Free AI Tools — Google Teachable Machine, scikit-learn
 
 ## Programming & Development
 
@@ -892,34 +892,34 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Religion & Culture
 
-4 published websites.
+48 published websites.
 
-- Islamic resources — —
-- Quran — Quran.com
-- Hadith — —
-- Prayer times — —
-- Hindu resources — —
-- Christian resources — —
-- Buddhist resources — SuttaCentral
-- Other religions — —
-- Religious education — —
-- Philosophy — —
-- Cultural heritage — UNESCO World Heritage List
-- World history — —
-- Genealogy — —
-- Museums — —
-- Islamic Education — —
-- Islamic Lectures — —
-- Islamic History — —
-- Hijri Calendars — —
-- Zakat Calculators — —
-- Qibla Direction Tools — —
-- Sikh Religious Resources — —
-- Jewish Religious Resources — Sefaria
-- Religious Libraries — —
-- Comparative Religion — —
-- Cultural Events — —
-- Historical Monuments — —
+- Islamic resources — Islamic Relief Worldwide, Sunnah.com, Tanzil
+- Quran — Quranic Arabic Corpus, Tanzil, Quran.com
+- Hadith — HadithEnc, Sunnah.com
+- Prayer times — AlAdhan, IslamicFinder
+- Hindu resources — Belur Math, Himalayan Academy, Majuli District Heritage Guide, Majuli Island, Gita Supersite
+- Christian resources — Bible Gateway, BibleProject, Vatican
+- Buddhist resources — 84000, Access to Insight, Buddhist Digital Resource Center, SuttaCentral
+- Other religions — Bahá’í Reference Library
+- Religious education — Belur Math, BibleProject, Cambridge Muslim College, My Jewish Learning, Pew Research Center Religion, SeekersGuidance, The Association of Religion Data Archives
+- Philosophy — Internet Encyclopedia of Philosophy, Stanford Encyclopedia of Philosophy
+- Cultural heritage — UNESCO World Heritage List, Archaeological Survey of India, Buddhist Digital Resource Center, Majuli District Heritage Guide, Majuli Island, World Monuments Fund, Aga Khan Museum, Museum With No Frontiers, Smithsonian Folklife Festival, The National Gallery, UNESCO Intangible Cultural Heritage, Victoria and Albert Museum
+- World history — Jewish Virtual Library
+- Genealogy — Cyndi’s List, FamilySearch
+- Museums — Aga Khan Museum, Asian Art Museum, Museum With No Frontiers, The National Gallery, Victoria and Albert Museum
+- Islamic Education — Cambridge Muslim College, HadithEnc, Quranic Arabic Corpus, SeekersGuidance, Yaqeen Institute
+- Islamic Lectures — SeekersGuidance, Yaqeen Institute, Muslim Central
+- Islamic History — Yaqeen Institute, Aga Khan Museum, Museum With No Frontiers
+- Hijri Calendars — AlAdhan, IslamicFinder
+- Zakat Calculators — Islamic Relief Worldwide
+- Qibla Direction Tools — IslamicFinder, Google Qibla Finder
+- Sikh Religious Resources — SikhiToTheMax
+- Jewish Religious Resources — Jewish Virtual Library, My Jewish Learning, Sefaria
+- Religious Libraries — 84000, Access to Insight, Bahá’í Reference Library, Bible Gateway, Buddhist Digital Resource Center, Himalayan Academy, Jewish Virtual Library, SikhiToTheMax, Sunnah.com, Vatican, Yale Library Religion Research Guide, Gita Supersite
+- Comparative Religion — Pew Research Center Religion, The Association of Religion Data Archives, Yale Library Religion Research Guide
+- Cultural Events — Asian Art Museum, European Heritage Days, Smithsonian Folklife Festival, UNESCO Intangible Cultural Heritage, Victoria and Albert Museum
+- Historical Monuments — Archaeological Survey of India, World Monuments Fund, European Heritage Days
 
 ## Agriculture & Environment
 

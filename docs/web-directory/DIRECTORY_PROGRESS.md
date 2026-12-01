@@ -6,15 +6,15 @@ The master specification has 43 categories and 918 topics. The live configuratio
 
 | Measure | Count |
 |---|---:|
-| Catalog records | 568 |
-| Published verified websites | 543 |
+| Catalog records | 660 |
+| Published verified websites | 635 |
 | Eligible subjects | 907 |
 | Required assignments | 36280 |
-| Published assignments | 1084 |
-| Remaining assignments | 35196 |
-| Overall coverage | 2.988% |
+| Published assignments | 1265 |
+| Remaining assignments | 35015 |
+| Overall coverage | 3.487% |
 
-Eleven requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms, Documentaries and PDF Tools. Graphic Design & Creative Resources, Science & Research, Books & Literature, Education & Learning, Entertainment and Documents have full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
+Eleven requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms, Documentaries and PDF Tools. Religion & Culture, Artificial Intelligence, Graphic Design & Creative Resources, Science & Research, Books & Literature, Education & Learning, Entertainment and Documents have full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
 
 Run `python scripts/audit_web_directory.py` after catalog edits. Run the same command with `--check` in CI. The generated [coverage dashboard](DIRECTORY_COMPLETION_REPORT.md) reports every requested topic. The [research queue](WEBSITE_RESEARCH_QUEUE.json) lists each open target, held candidates, and recorded exceptions. The [machine-readable audit](DIRECTORY_COMPLETION_REPORT.json) also identifies missing profile fields and all legacy topics outside the requested denominator.
 
@@ -71,3 +71,11 @@ All 24 subjects have published resources. The category expanded from 4 to 52 web
 ### Science & Research
 
 45 published websites cover all 26 requested subjects. The main ranking contains 40 resources. Individual subject rankings in both categories still need further research.
+
+### Religion & Culture
+
+The 48 public websites cover all 25 requested topics and the existing Other Religions collection. Readers can browse the main Top 40 or switch to the full selection.
+
+### Artificial Intelligence
+
+54 public websites cover all 33 requested topics. Both main rankings are populated. Individual subjects still need more sources to reach 40 each.

@@ -31283,7 +31283,12 @@
       "title": "Stanford Encyclopedia of Philosophy | Sanuwar Web Directory",
       "description": "Consult scholarly reference articles and follow bibliographies on philosophy topics."
     },
-    "favicon": "/assets/web-directory/stanford-encyclopedia-of-philosophy.png"
+    "favicon": "/assets/web-directory/stanford-encyclopedia-of-philosophy.png",
+    "related_categories": {
+      "culture": [
+        "philosophy"
+      ]
+    }
   },
   {
     "id": "internet-encyclopedia-of-philosophy",
@@ -31348,6 +31353,11 @@
     "seo": {
       "title": "Internet Encyclopedia of Philosophy | Sanuwar Web Directory",
       "description": "Read philosophy reference articles and check their suggested further reading."
+    },
+    "related_categories": {
+      "culture": [
+        "philosophy"
+      ]
     }
   },
   {
@@ -31415,6 +31425,12 @@
     "seo": {
       "title": "Gita Supersite | Sanuwar Web Directory",
       "description": "Compare verses, translations and commentaries on the Bhagavad Gita through IIT Kanpur’s portal."
+    },
+    "related_categories": {
+      "culture": [
+        "hindu-resources",
+        "religious-libraries"
+      ]
     }
   },
   {
@@ -37976,5 +37992,6291 @@
       "title": "International Science Council | Sanuwar Web Directory",
       "description": "Explore international scientific programs and reports on the practice of open science."
     }
+  },
+  {
+    "id": "sunnah-com",
+    "slug": "sunnah-com",
+    "name": "Sunnah.com",
+    "url": "https://sunnah.com/",
+    "category": "culture",
+    "subcategories": [
+      "hadith",
+      "islamic-resources",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Hadith",
+      "Islamic resources",
+      "Religious Libraries"
+    ],
+    "description": "Find a narration by collection and book and compare its Arabic text with the available translation.",
+    "detail": "Record the collection, book and narration number when sharing a reference. Translations and numbering can vary between editions.",
+    "features": [
+      "Hadith",
+      "Islamic resources",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Find a narration by collection and book and compare its Arabic text with the available translation."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://sunnah.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://sunnah.com/",
+      "page_title": "Sunnah.com - Sayings and Teachings of Prophet Muhammad (صلى الله عليه و سلم)",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Sunnah.com | Sanuwar Web Directory",
+      "description": "Find a narration by collection and book and compare its Arabic text with the available translation."
+    },
+    "favicon": "/assets/web-directory/sunnah-com.png"
+  },
+  {
+    "id": "hadithenc",
+    "slug": "hadithenc",
+    "name": "HadithEnc",
+    "url": "https://hadeethenc.com/en/home",
+    "category": "culture",
+    "subcategories": [
+      "hadith",
+      "islamic-education"
+    ],
+    "tags": [
+      "Hadith",
+      "Islamic Education"
+    ],
+    "description": "Browse translated narrations and read the accompanying explanations.",
+    "detail": "Record the collection, book and narration number when sharing a reference. Translations and numbering can vary between editions.",
+    "features": [
+      "Hadith",
+      "Islamic Education"
+    ],
+    "advantages": [
+      "Browse translated narrations and read the accompanying explanations."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://hadeethenc.com/en/home"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://hadeethenc.com/en/home",
+      "page_title": "Encyclopedia of Translated Prophetic Hadiths",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "HadithEnc | Sanuwar Web Directory",
+      "description": "Browse translated narrations and read the accompanying explanations."
+    },
+    "favicon": "/assets/web-directory/hadithenc.png"
+  },
+  {
+    "id": "tanzil",
+    "slug": "tanzil",
+    "name": "Tanzil",
+    "url": "https://tanzil.net/",
+    "category": "culture",
+    "subcategories": [
+      "quran",
+      "islamic-resources"
+    ],
+    "tags": [
+      "Quran",
+      "Islamic resources"
+    ],
+    "description": "Compare Quran text with translations and select a reciter for listening practice.",
+    "detail": "Choose a surah and verse, then check the translator or reciter when comparing editions.",
+    "features": [
+      "Quran",
+      "Islamic resources"
+    ],
+    "advantages": [
+      "Compare Quran text with translations and select a reciter for listening practice."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://tanzil.net/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://tanzil.net/",
+      "page_title": "Tanzil - Quran Navigator | القرآن الكريم",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Tanzil | Sanuwar Web Directory",
+      "description": "Compare Quran text with translations and select a reciter for listening practice."
+    }
+  },
+  {
+    "id": "quranic-arabic-corpus",
+    "slug": "quranic-arabic-corpus",
+    "name": "Quranic Arabic Corpus",
+    "url": "https://corpus.quran.com/",
+    "category": "culture",
+    "subcategories": [
+      "quran",
+      "islamic-education"
+    ],
+    "tags": [
+      "Quran",
+      "Islamic Education"
+    ],
+    "description": "Explore word-by-word morphology and grammatical annotations alongside Quranic verses.",
+    "detail": "Choose a surah and verse, then check the translator or reciter when comparing editions.",
+    "features": [
+      "Quran",
+      "Islamic Education"
+    ],
+    "advantages": [
+      "Explore word-by-word morphology and grammatical annotations alongside Quranic verses."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://corpus.quran.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://corpus.quran.com/",
+      "page_title": "The Quranic Arabic Corpus - Word by Word Grammar, Syntax and Morphology of the Holy Quran",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Quranic Arabic Corpus | Sanuwar Web Directory",
+      "description": "Explore word-by-word morphology and grammatical annotations alongside Quranic verses."
+    },
+    "favicon": "/assets/web-directory/quranic-arabic-corpus.png"
+  },
+  {
+    "id": "seekersguidance",
+    "slug": "seekersguidance",
+    "name": "SeekersGuidance",
+    "url": "https://seekersguidance.org/",
+    "category": "culture",
+    "subcategories": [
+      "islamic-education",
+      "islamic-lectures",
+      "religious-education"
+    ],
+    "tags": [
+      "Islamic Education",
+      "Islamic Lectures",
+      "Religious education"
+    ],
+    "description": "Find structured Islamic studies courses and lessons by subject.",
+    "detail": "Compare the syllabus, instructor and prerequisites to find an appropriate course.",
+    "features": [
+      "Islamic Education",
+      "Islamic Lectures",
+      "Religious education"
+    ],
+    "advantages": [
+      "Find structured Islamic studies courses and lessons by subject."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://seekersguidance.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://seekersguidance.org/",
+      "page_title": "Home - SeekersGuidance",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "SeekersGuidance | Sanuwar Web Directory",
+      "description": "Find structured Islamic studies courses and lessons by subject."
+    }
+  },
+  {
+    "id": "yaqeen-institute",
+    "slug": "yaqeen-institute",
+    "name": "Yaqeen Institute",
+    "url": "https://yaqeeninstitute.org/topic/history",
+    "category": "culture",
+    "subcategories": [
+      "islamic-history",
+      "islamic-lectures",
+      "islamic-education"
+    ],
+    "tags": [
+      "Islamic History",
+      "Islamic Lectures",
+      "Islamic Education"
+    ],
+    "description": "Explore Islamic history through research articles and educational series from Yaqeen Institute.",
+    "detail": "Compare historical accounts with dated sources, museum records and the references provided by the author.",
+    "features": [
+      "Islamic History",
+      "Islamic Lectures",
+      "Islamic Education"
+    ],
+    "advantages": [
+      "Explore Islamic history through research articles and educational series from Yaqeen Institute."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://yaqeeninstitute.org/topic/history"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://yaqeeninstitute.org/topic/history",
+      "page_title": "History: Videos and Papers | Yaqeen Institute",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Yaqeen Institute | Sanuwar Web Directory",
+      "description": "Explore Islamic history through research articles and educational series from Yaqeen Institute."
+    },
+    "favicon": "/assets/web-directory/yaqeen-institute.png"
+  },
+  {
+    "id": "cambridge-muslim-college",
+    "slug": "cambridge-muslim-college",
+    "name": "Cambridge Muslim College",
+    "url": "https://www.cambridgemuslimcollege.ac.uk/",
+    "category": "culture",
+    "subcategories": [
+      "islamic-education",
+      "religious-education"
+    ],
+    "tags": [
+      "Islamic Education",
+      "Religious education"
+    ],
+    "description": "Explore the college’s Islamic studies programs and public learning resources.",
+    "detail": "Compare the syllabus, instructor and prerequisites to find an appropriate course.",
+    "features": [
+      "Islamic Education",
+      "Religious education"
+    ],
+    "advantages": [
+      "Explore the college’s Islamic studies programs and public learning resources."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.cambridgemuslimcollege.ac.uk/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.cambridgemuslimcollege.ac.uk/",
+      "page_title": "Cambridge Muslim College",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Cambridge Muslim College | Sanuwar Web Directory",
+      "description": "Explore the college’s Islamic studies programs and public learning resources."
+    }
+  },
+  {
+    "id": "muslim-central",
+    "slug": "muslim-central",
+    "name": "Muslim Central",
+    "url": "https://muslimcentral.com/",
+    "category": "culture",
+    "subcategories": [
+      "islamic-lectures"
+    ],
+    "tags": [
+      "Islamic Lectures"
+    ],
+    "description": "Browse recorded Islamic talks by speaker and series.",
+    "detail": "Browse by speaker, series and topic. Use the full lecture for context when citing a passage.",
+    "features": [
+      "Islamic Lectures"
+    ],
+    "advantages": [
+      "Browse recorded Islamic talks by speaker and series."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://muslimcentral.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://muslimcentral.com/",
+      "page_title": "Muslim Central",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Muslim Central | Sanuwar Web Directory",
+      "description": "Browse recorded Islamic talks by speaker and series."
+    },
+    "favicon": "/assets/web-directory/muslim-central.png"
+  },
+  {
+    "id": "islamicfinder",
+    "slug": "islamicfinder",
+    "name": "IslamicFinder",
+    "url": "https://www.islamicfinder.org/",
+    "category": "culture",
+    "subcategories": [
+      "prayer-times",
+      "hijri-calendars",
+      "qibla-direction-tools"
+    ],
+    "tags": [
+      "Prayer times",
+      "Hijri Calendars",
+      "Qibla Direction Tools"
+    ],
+    "description": "Check local prayer times, the Hijri calendar and the direction of prayer.",
+    "detail": "Set the location, date and calculation method before comparing the schedule with local practice.",
+    "features": [
+      "Prayer times",
+      "Hijri Calendars",
+      "Qibla Direction Tools"
+    ],
+    "advantages": [
+      "Check local prayer times, the Hijri calendar and the direction of prayer."
+    ],
+    "limitations": [
+      "Calculated schedules and lunar dates can differ by local convention."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.islamicfinder.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.islamicfinder.org/",
+      "page_title": "Most Accurate Prayer Times, Quran, Athan and Qibla Direction | IslamicFinder",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "IslamicFinder | Sanuwar Web Directory",
+      "description": "Check local prayer times, the Hijri calendar and the direction of prayer."
+    },
+    "favicon": "/assets/web-directory/islamicfinder.png"
+  },
+  {
+    "id": "aladhan",
+    "slug": "aladhan",
+    "name": "AlAdhan",
+    "url": "https://aladhan.com/",
+    "category": "culture",
+    "subcategories": [
+      "prayer-times",
+      "hijri-calendars"
+    ],
+    "tags": [
+      "Prayer times",
+      "Hijri Calendars"
+    ],
+    "description": "Review prayer schedules and date conversions using the selected calculation method.",
+    "detail": "Set the location, date and calculation method before comparing the schedule with local practice.",
+    "features": [
+      "Prayer times",
+      "Hijri Calendars"
+    ],
+    "advantages": [
+      "Review prayer schedules and date conversions using the selected calculation method."
+    ],
+    "limitations": [
+      "Calculated schedules and lunar dates can differ by local convention."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://aladhan.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://aladhan.com/",
+      "page_title": "AlAdhan - Prayer Times, Adhan Player and Ramadan Calendar",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "AlAdhan | Sanuwar Web Directory",
+      "description": "Review prayer schedules and date conversions using the selected calculation method."
+    },
+    "favicon": "/assets/web-directory/aladhan.png"
+  },
+  {
+    "id": "google-qibla-finder",
+    "slug": "google-qibla-finder",
+    "name": "Google Qibla Finder",
+    "url": "https://qiblafinder.withgoogle.com/",
+    "category": "culture",
+    "subcategories": [
+      "qibla-direction-tools"
+    ],
+    "tags": [
+      "Qibla Direction Tools"
+    ],
+    "description": "Use a device’s location and orientation to find the direction of the Kaaba.",
+    "detail": "Check the selected location and device orientation before using a compass-based direction.",
+    "features": [
+      "Qibla Direction Tools"
+    ],
+    "advantages": [
+      "Use a device’s location and orientation to find the direction of the Kaaba."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://qiblafinder.withgoogle.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://qiblafinder.withgoogle.com/intl/en/",
+      "page_title": "Qibla Finder - Google",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Google Qibla Finder | Sanuwar Web Directory",
+      "description": "Use a device’s location and orientation to find the direction of the Kaaba."
+    }
+  },
+  {
+    "id": "islamic-relief-worldwide",
+    "slug": "islamic-relief-worldwide",
+    "name": "Islamic Relief Worldwide",
+    "url": "https://islamic-relief.org/zakat-calculator/",
+    "category": "culture",
+    "subcategories": [
+      "zakat-calculators",
+      "islamic-resources"
+    ],
+    "tags": [
+      "Zakat Calculators",
+      "Islamic resources"
+    ],
+    "description": "Read the calculator’s assumptions and enter asset totals to estimate zakat.",
+    "detail": "Review the calculator’s treatment of assets, liabilities, threshold and holding period before entering amounts.",
+    "features": [
+      "Zakat Calculators",
+      "Islamic resources"
+    ],
+    "advantages": [
+      "Read the calculator’s assumptions and enter asset totals to estimate zakat."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://islamic-relief.org/zakat-calculator/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://islamic-relief.org/zakat-calculator/",
+      "page_title": "Zakat Calculator - Donate Zakat Today | Islamic Relief",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Islamic Relief Worldwide | Sanuwar Web Directory",
+      "description": "Read the calculator’s assumptions and enter asset totals to estimate zakat."
+    }
+  },
+  {
+    "id": "aga-khan-museum",
+    "slug": "aga-khan-museum",
+    "name": "Aga Khan Museum",
+    "url": "https://agakhanmuseum.org/",
+    "category": "culture",
+    "subcategories": [
+      "museums",
+      "islamic-history",
+      "cultural-heritage"
+    ],
+    "tags": [
+      "Museums",
+      "Islamic History",
+      "Cultural heritage"
+    ],
+    "description": "Explore museum objects and exhibitions on art from Muslim civilizations.",
+    "detail": "Find objects by place, period or material and open the collection record for provenance and credits.",
+    "features": [
+      "Museums",
+      "Islamic History",
+      "Cultural heritage"
+    ],
+    "advantages": [
+      "Explore museum objects and exhibitions on art from Muslim civilizations."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://agakhanmuseum.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://agakhanmuseum.org/",
+      "page_title": "Aga Khan Museum",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Aga Khan Museum | Sanuwar Web Directory",
+      "description": "Explore museum objects and exhibitions on art from Muslim civilizations."
+    }
+  },
+  {
+    "id": "museum-with-no-frontiers",
+    "slug": "museum-with-no-frontiers",
+    "name": "Museum With No Frontiers",
+    "url": "https://islamicart.museumwnf.org/",
+    "category": "culture",
+    "subcategories": [
+      "islamic-history",
+      "museums",
+      "cultural-heritage"
+    ],
+    "tags": [
+      "Islamic History",
+      "Museums",
+      "Cultural heritage"
+    ],
+    "description": "Explore Islamic art and architecture through a virtual museum organized by collection and period.",
+    "detail": "Compare historical accounts with dated sources, museum records and the references provided by the author.",
+    "features": [
+      "Islamic History",
+      "Museums",
+      "Cultural heritage"
+    ],
+    "advantages": [
+      "Explore Islamic art and architecture through a virtual museum organized by collection and period."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://islamicart.museumwnf.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://islamicart.museumwnf.org/",
+      "page_title": "Discover Islamic Art - Virtual Museum",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Museum With No Frontiers | Sanuwar Web Directory",
+      "description": "Explore Islamic art and architecture through a virtual museum organized by collection and period."
+    }
+  },
+  {
+    "id": "belur-math",
+    "slug": "belur-math",
+    "name": "Belur Math",
+    "url": "https://belurmath.org/",
+    "category": "culture",
+    "subcategories": [
+      "hindu-resources",
+      "religious-education"
+    ],
+    "tags": [
+      "Hindu resources",
+      "Religious education"
+    ],
+    "description": "Find the teachings and history of the Ramakrishna Math and Mission.",
+    "detail": "Explore source texts and traditions, noting the author, translator or institution behind each interpretation.",
+    "features": [
+      "Hindu resources",
+      "Religious education"
+    ],
+    "advantages": [
+      "Find the teachings and history of the Ramakrishna Math and Mission."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://belurmath.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://belurmath.org/",
+      "page_title": "Belur Math - Ramakrishna Math and Ramakrishna Mission Home Page",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Belur Math | Sanuwar Web Directory",
+      "description": "Find the teachings and history of the Ramakrishna Math and Mission."
+    }
+  },
+  {
+    "id": "himalayan-academy",
+    "slug": "himalayan-academy",
+    "name": "Himalayan Academy",
+    "url": "https://www.himalayanacademy.com/",
+    "category": "culture",
+    "subcategories": [
+      "hindu-resources",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Hindu resources",
+      "Religious Libraries"
+    ],
+    "description": "Explore publications on Hindu thought and Saivite practice from the academy.",
+    "detail": "Explore source texts and traditions, noting the author, translator or institution behind each interpretation.",
+    "features": [
+      "Hindu resources",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Explore publications on Hindu thought and Saivite practice from the academy."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.himalayanacademy.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.himalayanacademy.com/",
+      "page_title": "Home - Kauai's Hindu Monastery",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Himalayan Academy | Sanuwar Web Directory",
+      "description": "Explore publications on Hindu thought and Saivite practice from the academy."
+    }
+  },
+  {
+    "id": "bible-gateway",
+    "slug": "bible-gateway",
+    "name": "Bible Gateway",
+    "url": "https://www.biblegateway.com/",
+    "category": "culture",
+    "subcategories": [
+      "christian-resources",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Christian resources",
+      "Religious Libraries"
+    ],
+    "description": "Locate biblical passages and compare the wording of different translations.",
+    "detail": "Compare scripture editions, educational materials and institutional sources within their denominational context.",
+    "features": [
+      "Christian resources",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Locate biblical passages and compare the wording of different translations."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.biblegateway.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.biblegateway.com/",
+      "page_title": "BibleGateway.com: A searchable online Bible in over 150 versions and 50 languages.",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Bible Gateway | Sanuwar Web Directory",
+      "description": "Locate biblical passages and compare the wording of different translations."
+    },
+    "favicon": "/assets/web-directory/bible-gateway.png"
+  },
+  {
+    "id": "bibleproject",
+    "slug": "bibleproject",
+    "name": "BibleProject",
+    "url": "https://bibleproject.com/",
+    "category": "culture",
+    "subcategories": [
+      "christian-resources",
+      "religious-education"
+    ],
+    "tags": [
+      "Christian resources",
+      "Religious education"
+    ],
+    "description": "Study biblical books and literary themes through illustrated videos and reading plans.",
+    "detail": "Compare scripture editions, educational materials and institutional sources within their denominational context.",
+    "features": [
+      "Christian resources",
+      "Religious education"
+    ],
+    "advantages": [
+      "Study biblical books and literary themes through illustrated videos and reading plans."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://bibleproject.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://bibleproject.com/",
+      "page_title": "Study the Story of the Bible With Free Tools | BibleProject™",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "BibleProject | Sanuwar Web Directory",
+      "description": "Study biblical books and literary themes through illustrated videos and reading plans."
+    }
+  },
+  {
+    "id": "vatican",
+    "slug": "vatican",
+    "name": "Vatican",
+    "url": "https://www.vatican.va/content/vatican/en.html",
+    "category": "culture",
+    "subcategories": [
+      "christian-resources",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Christian resources",
+      "Religious Libraries"
+    ],
+    "description": "Search official Catholic documents and published papal writings by language and date.",
+    "detail": "Compare scripture editions, educational materials and institutional sources within their denominational context.",
+    "features": [
+      "Christian resources",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Search official Catholic documents and published papal writings by language and date."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.vatican.va/content/vatican/en.html"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.vatican.va/content/vatican/en.html",
+      "page_title": "The Holy See",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Vatican | Sanuwar Web Directory",
+      "description": "Search official Catholic documents and published papal writings by language and date."
+    },
+    "favicon": "/assets/web-directory/vatican.png"
+  },
+  {
+    "id": "access-to-insight",
+    "slug": "access-to-insight",
+    "name": "Access to Insight",
+    "url": "https://www.accesstoinsight.org/",
+    "category": "culture",
+    "subcategories": [
+      "buddhist-resources",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Buddhist resources",
+      "Religious Libraries"
+    ],
+    "description": "Read translated Theravada Buddhist texts and use the author and subject indexes.",
+    "detail": "Identify the language, translation and Buddhist tradition associated with each text.",
+    "features": [
+      "Buddhist resources",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Read translated Theravada Buddhist texts and use the author and subject indexes."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.accesstoinsight.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://accesstoinsight.org/",
+      "page_title": "Access to Insight",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Access to Insight | Sanuwar Web Directory",
+      "description": "Read translated Theravada Buddhist texts and use the author and subject indexes."
+    }
+  },
+  {
+    "id": "84000",
+    "slug": "84000",
+    "name": "84000",
+    "url": "https://84000.co/",
+    "category": "culture",
+    "subcategories": [
+      "buddhist-resources",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Buddhist resources",
+      "Religious Libraries"
+    ],
+    "description": "Explore translations from the Tibetan Buddhist canon and their introductions.",
+    "detail": "Identify the language, translation and Buddhist tradition associated with each text.",
+    "features": [
+      "Buddhist resources",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Explore translations from the Tibetan Buddhist canon and their introductions."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://84000.co/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://84000.co/",
+      "page_title": "84000: Timeless Wisdom for a Changing World",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "84000 | Sanuwar Web Directory",
+      "description": "Explore translations from the Tibetan Buddhist canon and their introductions."
+    }
+  },
+  {
+    "id": "buddhist-digital-resource-center",
+    "slug": "buddhist-digital-resource-center",
+    "name": "Buddhist Digital Resource Center",
+    "url": "https://www.bdrc.io/",
+    "category": "culture",
+    "subcategories": [
+      "buddhist-resources",
+      "religious-libraries",
+      "cultural-heritage"
+    ],
+    "tags": [
+      "Buddhist resources",
+      "Religious Libraries",
+      "Cultural heritage"
+    ],
+    "description": "Locate digitized Buddhist texts and their catalog records.",
+    "detail": "Identify the language, translation and Buddhist tradition associated with each text.",
+    "features": [
+      "Buddhist resources",
+      "Religious Libraries",
+      "Cultural heritage"
+    ],
+    "advantages": [
+      "Locate digitized Buddhist texts and their catalog records."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.bdrc.io/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.bdrc.io/",
+      "page_title": "Home - Buddhist Digital Resource Center",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Buddhist Digital Resource Center | Sanuwar Web Directory",
+      "description": "Locate digitized Buddhist texts and their catalog records."
+    }
+  },
+  {
+    "id": "sikhitothemax",
+    "slug": "sikhitothemax",
+    "name": "SikhiToTheMax",
+    "url": "https://www.sikhitothemax.org/",
+    "category": "culture",
+    "subcategories": [
+      "sikh-religious-resources",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Sikh Religious Resources",
+      "Religious Libraries"
+    ],
+    "description": "Find Sikh scripture passages and compare the available transliterations and translations.",
+    "detail": "Explore Sikh scripture and institutions, checking the difference between original text, transliteration and translation.",
+    "features": [
+      "Sikh Religious Resources",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Find Sikh scripture passages and compare the available transliterations and translations."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.sikhitothemax.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.sikhitothemax.org/",
+      "page_title": "SikhiToTheMax",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "SikhiToTheMax | Sanuwar Web Directory",
+      "description": "Find Sikh scripture passages and compare the available transliterations and translations."
+    },
+    "favicon": "/assets/web-directory/sikhitothemax.png"
+  },
+  {
+    "id": "my-jewish-learning",
+    "slug": "my-jewish-learning",
+    "name": "My Jewish Learning",
+    "url": "https://www.myjewishlearning.com/",
+    "category": "culture",
+    "subcategories": [
+      "jewish-religious-resources",
+      "religious-education"
+    ],
+    "tags": [
+      "Jewish Religious Resources",
+      "Religious education"
+    ],
+    "description": "Explore Jewish holidays, texts and practices through topic-based educational articles.",
+    "detail": "Compare source texts, commentaries and learning resources by topic or historical period.",
+    "features": [
+      "Jewish Religious Resources",
+      "Religious education"
+    ],
+    "advantages": [
+      "Explore Jewish holidays, texts and practices through topic-based educational articles."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.myjewishlearning.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.myjewishlearning.com/",
+      "page_title": "My Jewish Learning - Judaism & Jewish Life | My Jewish Learning",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "My Jewish Learning | Sanuwar Web Directory",
+      "description": "Explore Jewish holidays, texts and practices through topic-based educational articles."
+    }
+  },
+  {
+    "id": "jewish-virtual-library",
+    "slug": "jewish-virtual-library",
+    "name": "Jewish Virtual Library",
+    "url": "https://www.jewishvirtuallibrary.org/",
+    "category": "culture",
+    "subcategories": [
+      "jewish-religious-resources",
+      "world-history",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Jewish Religious Resources",
+      "World history",
+      "Religious Libraries"
+    ],
+    "description": "Search reference entries and historical documents on Jewish life.",
+    "detail": "Compare source texts, commentaries and learning resources by topic or historical period.",
+    "features": [
+      "Jewish Religious Resources",
+      "World history",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Search reference entries and historical documents on Jewish life."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.jewishvirtuallibrary.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://jewishvirtuallibrary.org/",
+      "page_title": "Jewish Virtual Library",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Jewish Virtual Library | Sanuwar Web Directory",
+      "description": "Search reference entries and historical documents on Jewish life."
+    }
+  },
+  {
+    "id": "bah-reference-library",
+    "slug": "bah-reference-library",
+    "name": "Bahá’í Reference Library",
+    "url": "https://www.bahai.org/library/",
+    "category": "culture",
+    "subcategories": [
+      "other-religions",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Other religions",
+      "Religious Libraries"
+    ],
+    "description": "Find authorized editions of Bahá’í writings through the official reference library.",
+    "detail": "Find writings and reference material published by religious communities in their own words.",
+    "features": [
+      "Other religions",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Find authorized editions of Bahá’í writings through the official reference library."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.bahai.org/library/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.bahai.org/library",
+      "page_title": "Bahá’í Reference Library | The Bahá’í Faith",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Bahá’í Reference Library | Sanuwar Web Directory",
+      "description": "Find authorized editions of Bahá’í writings through the official reference library."
+    }
+  },
+  {
+    "id": "victoria-and-albert-museum",
+    "slug": "victoria-and-albert-museum",
+    "name": "Victoria and Albert Museum",
+    "url": "https://www.vam.ac.uk/collections",
+    "category": "culture",
+    "subcategories": [
+      "museums",
+      "cultural-heritage",
+      "cultural-events"
+    ],
+    "tags": [
+      "Museums",
+      "Cultural heritage"
+    ],
+    "description": "Explore art and design collections with object histories and curatorial context.",
+    "detail": "Find objects by place, period or material and open the collection record for provenance and credits.",
+    "features": [
+      "Museums",
+      "Cultural heritage"
+    ],
+    "advantages": [
+      "Explore art and design collections with object histories and curatorial context."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.vam.ac.uk/collections",
+      "https://www.vam.ac.uk/whatson"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.vam.ac.uk/collections",
+      "page_title": "Explore the Collections · V&A",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Victoria and Albert Museum | Sanuwar Web Directory",
+      "description": "Explore art and design collections with object histories and curatorial context."
+    },
+    "favicon": "/assets/web-directory/victoria-and-albert-museum.png"
+  },
+  {
+    "id": "smithsonian-folklife-festival",
+    "slug": "smithsonian-folklife-festival",
+    "name": "Smithsonian Folklife Festival",
+    "url": "https://festival.si.edu/",
+    "category": "culture",
+    "subcategories": [
+      "cultural-events",
+      "cultural-heritage"
+    ],
+    "tags": [
+      "Cultural Events",
+      "Cultural heritage"
+    ],
+    "description": "Explore the festival’s programs and archives on living cultural traditions.",
+    "detail": "Check the organizer’s dates, location and attendance conditions for a particular edition of an event.",
+    "features": [
+      "Cultural Events",
+      "Cultural heritage"
+    ],
+    "advantages": [
+      "Explore the festival’s programs and archives on living cultural traditions."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://festival.si.edu/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://festival.si.edu/",
+      "page_title": "Homepage | Smithsonian Folklife Festival",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Smithsonian Folklife Festival | Sanuwar Web Directory",
+      "description": "Explore the festival’s programs and archives on living cultural traditions."
+    }
+  },
+  {
+    "id": "european-heritage-days",
+    "slug": "european-heritage-days",
+    "name": "European Heritage Days",
+    "url": "https://www.europeanheritagedays.com/",
+    "category": "culture",
+    "subcategories": [
+      "cultural-events",
+      "historical-monuments"
+    ],
+    "tags": [
+      "Cultural Events",
+      "Historical Monuments"
+    ],
+    "description": "Find heritage events and participating places by country and program.",
+    "detail": "Check the organizer’s dates, location and attendance conditions for a particular edition of an event.",
+    "features": [
+      "Cultural Events",
+      "Historical Monuments"
+    ],
+    "advantages": [
+      "Find heritage events and participating places by country and program."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.europeanheritagedays.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.europeanheritagedays.com/",
+      "page_title": "European Heritage Days | European Heritage Days",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "European Heritage Days | Sanuwar Web Directory",
+      "description": "Find heritage events and participating places by country and program."
+    },
+    "favicon": "/assets/web-directory/european-heritage-days.png"
+  },
+  {
+    "id": "world-monuments-fund",
+    "slug": "world-monuments-fund",
+    "name": "World Monuments Fund",
+    "url": "https://www.wmf.org/",
+    "category": "culture",
+    "subcategories": [
+      "historical-monuments",
+      "cultural-heritage"
+    ],
+    "tags": [
+      "Historical Monuments",
+      "Cultural heritage"
+    ],
+    "description": "Explore conservation projects and the histories of significant cultural sites.",
+    "detail": "Find the official site record and check conservation or visitor information before planning a visit.",
+    "features": [
+      "Historical Monuments",
+      "Cultural heritage"
+    ],
+    "advantages": [
+      "Explore conservation projects and the histories of significant cultural sites."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.wmf.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.wmf.org/",
+      "page_title": "World Monuments Fund",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "World Monuments Fund | Sanuwar Web Directory",
+      "description": "Explore conservation projects and the histories of significant cultural sites."
+    }
+  },
+  {
+    "id": "archaeological-survey-of-india",
+    "slug": "archaeological-survey-of-india",
+    "name": "Archaeological Survey of India",
+    "url": "https://asi.nic.in/",
+    "category": "culture",
+    "subcategories": [
+      "historical-monuments",
+      "cultural-heritage"
+    ],
+    "tags": [
+      "Historical Monuments",
+      "Cultural heritage"
+    ],
+    "description": "Find official information on protected monuments and archaeological conservation in India.",
+    "detail": "Find the official site record and check conservation or visitor information before planning a visit.",
+    "features": [
+      "Historical Monuments",
+      "Cultural heritage"
+    ],
+    "advantages": [
+      "Find official information on protected monuments and archaeological conservation in India."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://asi.nic.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://asi.nic.in/",
+      "page_title": "Archaeological Survey of India",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Archaeological Survey of India | Sanuwar Web Directory",
+      "description": "Find official information on protected monuments and archaeological conservation in India."
+    }
+  },
+  {
+    "id": "familysearch",
+    "slug": "familysearch",
+    "name": "FamilySearch",
+    "url": "https://www.familysearch.org/en/",
+    "category": "culture",
+    "subcategories": [
+      "genealogy"
+    ],
+    "tags": [
+      "Genealogy"
+    ],
+    "description": "Search historical records and check dates, places and collection notes before adding a family connection.",
+    "detail": "Trace a family connection back to an original record and compare dates and locations before linking people.",
+    "features": [
+      "Genealogy"
+    ],
+    "advantages": [
+      "Search historical records and check dates, places and collection notes before adding a family connection."
+    ],
+    "limitations": [
+      "Record availability depends on the location, period and access rules of the original collection."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.familysearch.org/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.familysearch.org/en/global",
+      "page_title": "FamilySearch.org",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "FamilySearch | Sanuwar Web Directory",
+      "description": "Search historical records and check dates, places and collection notes before adding a family connection."
+    }
+  },
+  {
+    "id": "cyndi-s-list",
+    "slug": "cyndi-s-list",
+    "name": "Cyndi’s List",
+    "url": "https://www.cyndislist.com/",
+    "category": "culture",
+    "subcategories": [
+      "genealogy"
+    ],
+    "tags": [
+      "Genealogy"
+    ],
+    "description": "Find genealogy resources organized by locality and record type.",
+    "detail": "Trace a family connection back to an original record and compare dates and locations before linking people.",
+    "features": [
+      "Genealogy"
+    ],
+    "advantages": [
+      "Find genealogy resources organized by locality and record type."
+    ],
+    "limitations": [
+      "Record availability depends on the location, period and access rules of the original collection."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.cyndislist.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.cyndislist.com/",
+      "page_title": "Welcome to Cyndi's List",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Cyndi’s List | Sanuwar Web Directory",
+      "description": "Find genealogy resources organized by locality and record type."
+    }
+  },
+  {
+    "id": "the-national-gallery",
+    "slug": "the-national-gallery",
+    "name": "The National Gallery",
+    "url": "https://www.nationalgallery.org.uk/paintings",
+    "category": "culture",
+    "subcategories": [
+      "museums",
+      "cultural-heritage"
+    ],
+    "tags": [
+      "Museums",
+      "Cultural heritage"
+    ],
+    "description": "Look up collection paintings and read about their artists and historical context.",
+    "detail": "Find objects by place, period or material and open the collection record for provenance and credits.",
+    "features": [
+      "Museums",
+      "Cultural heritage"
+    ],
+    "advantages": [
+      "Look up collection paintings and read about their artists and historical context."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.nationalgallery.org.uk/paintings"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.nationalgallery.org.uk/paintings/explore-the-collection",
+      "page_title": "Explore the collection | Paintings | National Gallery, London",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "The National Gallery | Sanuwar Web Directory",
+      "description": "Look up collection paintings and read about their artists and historical context."
+    },
+    "favicon": "/assets/web-directory/the-national-gallery.png"
+  },
+  {
+    "id": "asian-art-museum",
+    "slug": "asian-art-museum",
+    "name": "Asian Art Museum",
+    "url": "https://asianart.org/",
+    "category": "culture",
+    "subcategories": [
+      "museums",
+      "cultural-events"
+    ],
+    "tags": [
+      "Museums",
+      "Cultural Events"
+    ],
+    "description": "Browse exhibitions and public programs on Asian art and cultures.",
+    "detail": "Find objects by place, period or material and open the collection record for provenance and credits.",
+    "features": [
+      "Museums",
+      "Cultural Events"
+    ],
+    "advantages": [
+      "Browse exhibitions and public programs on Asian art and cultures."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://asianart.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://asianart.org/",
+      "page_title": "Asian Art Museum - Home",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Asian Art Museum | Sanuwar Web Directory",
+      "description": "Browse exhibitions and public programs on Asian art and cultures."
+    }
+  },
+  {
+    "id": "unesco-intangible-cultural-heritage",
+    "slug": "unesco-intangible-cultural-heritage",
+    "name": "UNESCO Intangible Cultural Heritage",
+    "url": "https://ich.unesco.org/en/lists",
+    "category": "culture",
+    "subcategories": [
+      "cultural-heritage",
+      "cultural-events"
+    ],
+    "tags": [
+      "Cultural heritage",
+      "Cultural Events"
+    ],
+    "description": "Find documented festivals, performing arts and living traditions in UNESCO’s lists.",
+    "detail": "Follow a tradition or object to its originating community and the institution documenting it.",
+    "features": [
+      "Cultural heritage",
+      "Cultural Events"
+    ],
+    "advantages": [
+      "Find documented festivals, performing arts and living traditions in UNESCO’s lists."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://ich.unesco.org/en/lists"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://ich.unesco.org/en/lists",
+      "page_title": "Browse the Lists of Intangible Cultural Heritage and the Register of good safeguarding practices - UNESCO Intangible Cultural Heritage",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "UNESCO Intangible Cultural Heritage | Sanuwar Web Directory",
+      "description": "Find documented festivals, performing arts and living traditions in UNESCO’s lists."
+    },
+    "favicon": "/assets/web-directory/unesco-intangible-cultural-heritage.png"
+  },
+  {
+    "id": "pew-research-center-religion",
+    "slug": "pew-research-center-religion",
+    "name": "Pew Research Center Religion",
+    "url": "https://www.pewresearch.org/religion/",
+    "category": "culture",
+    "subcategories": [
+      "comparative-religion",
+      "religious-education"
+    ],
+    "tags": [
+      "Comparative Religion",
+      "Religious education"
+    ],
+    "description": "Compare survey findings on religious affiliation and practice across populations and read the methodology.",
+    "detail": "Compare like measures and distinguish community self-description from survey findings and scholarship.",
+    "features": [
+      "Comparative Religion",
+      "Religious education"
+    ],
+    "advantages": [
+      "Compare survey findings on religious affiliation and practice across populations and read the methodology."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.pewresearch.org/religion/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.pewresearch.org/topic/religion/",
+      "page_title": "Religion - Research and data from Pew Research Center",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Pew Research Center Religion | Sanuwar Web Directory",
+      "description": "Compare survey findings on religious affiliation and practice across populations and read the methodology."
+    },
+    "favicon": "/assets/web-directory/pew-research-center-religion.png"
+  },
+  {
+    "id": "yale-library-religion-research-guide",
+    "slug": "yale-library-religion-research-guide",
+    "name": "Yale Library Religion Research Guide",
+    "url": "https://guides.library.yale.edu/religion_research/home",
+    "category": "culture",
+    "subcategories": [
+      "comparative-religion",
+      "religious-libraries"
+    ],
+    "tags": [
+      "Comparative Religion",
+      "Religious Libraries"
+    ],
+    "description": "Find reference works and research collections for the academic study of religion.",
+    "detail": "Compare like measures and distinguish community self-description from survey findings and scholarship.",
+    "features": [
+      "Comparative Religion",
+      "Religious Libraries"
+    ],
+    "advantages": [
+      "Find reference works and research collections for the academic study of religion."
+    ],
+    "limitations": [
+      "Compare the edition, translator or author when citing a passage."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://guides.library.yale.edu/religion_research/home"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://guides.library.yale.edu/religion_research/home",
+      "page_title": "Home - Religious Studies: Getting Started - Yale University Library Research Guides at Yale University",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Yale Library Religion Research Guide | Sanuwar Web Directory",
+      "description": "Find reference works and research collections for the academic study of religion."
+    }
+  },
+  {
+    "id": "the-association-of-religion-data-archives",
+    "slug": "the-association-of-religion-data-archives",
+    "name": "The Association of Religion Data Archives",
+    "url": "https://www.thearda.com/",
+    "category": "culture",
+    "subcategories": [
+      "comparative-religion",
+      "religious-education"
+    ],
+    "tags": [
+      "Comparative Religion",
+      "Religious education"
+    ],
+    "description": "Compare religion datasets by country or survey and check how each measure is defined.",
+    "detail": "Compare like measures and distinguish community self-description from survey findings and scholarship.",
+    "features": [
+      "Comparative Religion",
+      "Religious education"
+    ],
+    "advantages": [
+      "Compare religion datasets by country or survey and check how each measure is defined."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.thearda.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.thearda.com/",
+      "page_title": "Association of Religion Data Archives",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "The Association of Religion Data Archives | Sanuwar Web Directory",
+      "description": "Compare religion datasets by country or survey and check how each measure is defined."
+    },
+    "favicon": "/assets/web-directory/the-association-of-religion-data-archives.png"
+  },
+  {
+    "id": "majuli-district-heritage-guide",
+    "slug": "majuli-district-heritage-guide",
+    "name": "Majuli District Heritage Guide",
+    "url": "https://majuli.assam.gov.in/tourist-place-detail/483",
+    "category": "culture",
+    "subcategories": [
+      "hindu-resources",
+      "cultural-heritage"
+    ],
+    "tags": [
+      "Hindu resources",
+      "Cultural heritage"
+    ],
+    "description": "Consult Majuli district’s official visitor information on a local religious heritage site.",
+    "detail": "Explore source texts and traditions, noting the author, translator or institution behind each interpretation.",
+    "features": [
+      "Hindu resources",
+      "Cultural heritage"
+    ],
+    "advantages": [
+      "Consult Majuli district’s official visitor information on a local religious heritage site."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://majuli.assam.gov.in/tourist-place-detail/483"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://majuli.assam.gov.in/tourist-place-detail/483",
+      "page_title": "Welcome to Majuli | Majuli District | Government Of Assam, India",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Majuli District Heritage Guide | Sanuwar Web Directory",
+      "description": "Consult Majuli district’s official visitor information on a local religious heritage site."
+    }
+  },
+  {
+    "id": "majuli-island",
+    "slug": "majuli-island",
+    "name": "Majuli Island",
+    "url": "https://assamtourism.gov.in/Majuli-Island.php",
+    "category": "culture",
+    "subcategories": [
+      "cultural-heritage",
+      "hindu-resources"
+    ],
+    "tags": [
+      "Cultural heritage",
+      "Hindu resources"
+    ],
+    "description": "Explore Majuli’s Vaishnavite heritage and satra traditions through Assam Tourism.",
+    "detail": "Follow a tradition or object to its originating community and the institution documenting it.",
+    "features": [
+      "Cultural heritage",
+      "Hindu resources"
+    ],
+    "advantages": [
+      "Explore Majuli’s Vaishnavite heritage and satra traditions through Assam Tourism."
+    ],
+    "limitations": [
+      "Check the current program, access conditions and dates on the institution’s site."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://assamtourism.gov.in/Majuli-Island.php"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://assamtourism.gov.in/Majuli-Island.php",
+      "page_title": "Awesome Assam",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Majuli Island | Sanuwar Web Directory",
+      "description": "Explore Majuli’s Vaishnavite heritage and satra traditions through Assam Tourism."
+    }
+  },
+  {
+    "id": "claude",
+    "slug": "claude",
+    "name": "Claude",
+    "url": "https://claude.com/product/overview",
+    "category": "ai",
+    "subcategories": [
+      "ai-chatbots",
+      "ai-writing",
+      "ai-productivity"
+    ],
+    "tags": [
+      "AI chatbots",
+      "AI writing",
+      "AI Productivity"
+    ],
+    "description": "Explore Anthropic’s assistant for discussing documents, drafting and revising written work.",
+    "detail": "Choose an assistant for your task and check factual answers against primary sources.",
+    "features": [
+      "AI chatbots",
+      "AI writing",
+      "AI Productivity"
+    ],
+    "advantages": [
+      "Explore Anthropic’s assistant for discussing documents, drafting and revising written work."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://claude.com/product/overview"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://claude.com/product/overview",
+      "page_title": "Claude | The AI assistant for work",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Claude | Sanuwar Web Directory",
+      "description": "Explore Anthropic’s assistant for discussing documents, drafting and revising written work."
+    },
+    "favicon": "/assets/web-directory/claude.png"
+  },
+  {
+    "id": "mistral-vibe",
+    "slug": "mistral-vibe",
+    "name": "Mistral Vibe",
+    "url": "https://mistral.ai/products/le-chat",
+    "category": "ai",
+    "subcategories": [
+      "ai-chatbots",
+      "ai-productivity"
+    ],
+    "tags": [
+      "AI chatbots",
+      "AI Productivity"
+    ],
+    "description": "Explore Mistral’s conversational assistant, formerly Le Chat, for drafting and document tasks.",
+    "detail": "Choose an assistant for your task and check factual answers against primary sources.",
+    "features": [
+      "AI chatbots",
+      "AI Productivity"
+    ],
+    "advantages": [
+      "Explore Mistral’s conversational assistant, formerly Le Chat, for drafting and document tasks."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://mistral.ai/products/le-chat"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://mistral.ai/products/vibe/",
+      "page_title": "Mistral Vibe (formerly Le Chat) - AI chat and coding agent",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Mistral Vibe | Sanuwar Web Directory",
+      "description": "Explore Mistral’s conversational assistant, formerly Le Chat, for drafting and document tasks."
+    },
+    "favicon": "/assets/web-directory/mistral-vibe.png"
+  },
+  {
+    "id": "you-com",
+    "slug": "you-com",
+    "name": "You.com",
+    "url": "https://you.com/",
+    "category": "ai",
+    "subcategories": [
+      "ai-search-engines",
+      "ai-business-tools"
+    ],
+    "tags": [
+      "AI search engines",
+      "AI Business Tools"
+    ],
+    "description": "Explore web-grounded research and search tools for individual or team work.",
+    "detail": "Follow citations to their original pages and check whether they support the answer.",
+    "features": [
+      "AI search engines",
+      "AI Business Tools"
+    ],
+    "advantages": [
+      "Explore web-grounded research and search tools for individual or team work."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://you.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://you.com/",
+      "page_title": "You.com | Search and inference for AI",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "You.com | Sanuwar Web Directory",
+      "description": "Explore web-grounded research and search tools for individual or team work."
+    },
+    "favicon": "/assets/web-directory/you-com.png"
+  },
+  {
+    "id": "elicit",
+    "slug": "elicit",
+    "name": "Elicit",
+    "url": "https://elicit.com/",
+    "category": "ai",
+    "subcategories": [
+      "ai-research",
+      "ai-search-engines"
+    ],
+    "tags": [
+      "AI research",
+      "AI search engines"
+    ],
+    "description": "Find academic papers and compare extracted research details against the original publications.",
+    "detail": "Check cited papers, model documentation and the underlying data for a research claim.",
+    "features": [
+      "AI research",
+      "AI search engines"
+    ],
+    "advantages": [
+      "Find academic papers and compare extracted research details against the original publications."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://elicit.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://elicit.com/",
+      "page_title": "Elicit: AI for research & decision-making",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Elicit | Sanuwar Web Directory",
+      "description": "Find academic papers and compare extracted research details against the original publications."
+    },
+    "favicon": "/assets/web-directory/elicit.png"
+  },
+  {
+    "id": "consensus",
+    "slug": "consensus",
+    "name": "Consensus",
+    "url": "https://consensus.app/",
+    "category": "ai",
+    "subcategories": [
+      "ai-research",
+      "ai-search-engines"
+    ],
+    "tags": [
+      "AI research",
+      "AI search engines"
+    ],
+    "description": "Search research questions and trace the summaries back to scholarly papers.",
+    "detail": "Check cited papers, model documentation and the underlying data for a research claim.",
+    "features": [
+      "AI research",
+      "AI search engines"
+    ],
+    "advantages": [
+      "Search research questions and trace the summaries back to scholarly papers."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://consensus.app/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://consensus.app/",
+      "page_title": "Consensus: AI for Research",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Consensus | Sanuwar Web Directory",
+      "description": "Search research questions and trace the summaries back to scholarly papers."
+    },
+    "favicon": "/assets/web-directory/consensus.png"
+  },
+  {
+    "id": "allen-institute-for-ai",
+    "slug": "allen-institute-for-ai",
+    "name": "Allen Institute for AI",
+    "url": "https://allenai.org/",
+    "category": "ai",
+    "subcategories": [
+      "ai-research",
+      "ai-models"
+    ],
+    "tags": [
+      "AI research",
+      "AI models"
+    ],
+    "description": "Explore AI research projects, model releases and technical publications.",
+    "detail": "Check cited papers, model documentation and the underlying data for a research claim.",
+    "features": [
+      "AI research",
+      "AI models"
+    ],
+    "advantages": [
+      "Explore AI research projects, model releases and technical publications."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://allenai.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://allenai.org/",
+      "page_title": "Ai2: Truly open breakthrough AI",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Allen Institute for AI | Sanuwar Web Directory",
+      "description": "Explore AI research projects, model releases and technical publications."
+    },
+    "favicon": "/assets/web-directory/allen-institute-for-ai.png"
+  },
+  {
+    "id": "google-deepmind",
+    "slug": "google-deepmind",
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/",
+    "category": "ai",
+    "subcategories": [
+      "ai-research",
+      "ai-models"
+    ],
+    "tags": [
+      "AI research",
+      "AI models"
+    ],
+    "description": "Browse research publications and model descriptions from Google DeepMind.",
+    "detail": "Check cited papers, model documentation and the underlying data for a research claim.",
+    "features": [
+      "AI research",
+      "AI models"
+    ],
+    "advantages": [
+      "Browse research publications and model descriptions from Google DeepMind."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://deepmind.google/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://deepmind.google/",
+      "page_title": "Google DeepMind",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Google DeepMind | Sanuwar Web Directory",
+      "description": "Browse research publications and model descriptions from Google DeepMind."
+    },
+    "favicon": "/assets/web-directory/google-deepmind.png"
+  },
+  {
+    "id": "scikit-learn",
+    "slug": "scikit-learn",
+    "name": "scikit-learn",
+    "url": "https://scikit-learn.org/stable/",
+    "category": "ai",
+    "subcategories": [
+      "open-source-ai",
+      "ai-education",
+      "free-ai-tools"
+    ],
+    "tags": [
+      "Open-Source AI",
+      "AI Education",
+      "Free AI Tools"
+    ],
+    "description": "Explore open-source machine learning estimators and worked examples for tabular data.",
+    "detail": "Check the license of the software and any model weights separately before redistribution.",
+    "features": [
+      "Open-Source AI",
+      "AI Education",
+      "Free AI Tools"
+    ],
+    "advantages": [
+      "Explore open-source machine learning estimators and worked examples for tabular data."
+    ],
+    "limitations": [
+      "Check software, dataset and model licenses separately."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://scikit-learn.org/stable/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://scikit-learn.org/stable/",
+      "page_title": "scikit-learn: machine learning in Python — scikit-learn 1.9.1 documentation",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "scikit-learn | Sanuwar Web Directory",
+      "description": "Explore open-source machine learning estimators and worked examples for tabular data."
+    }
+  },
+  {
+    "id": "pytorch",
+    "slug": "pytorch",
+    "name": "PyTorch",
+    "url": "https://pytorch.org/",
+    "category": "ai",
+    "subcategories": [
+      "open-source-ai",
+      "ai-education"
+    ],
+    "tags": [
+      "Open-Source AI",
+      "AI Education"
+    ],
+    "description": "Find the machine learning framework, tutorials and reference documentation.",
+    "detail": "Check the license of the software and any model weights separately before redistribution.",
+    "features": [
+      "Open-Source AI",
+      "AI Education"
+    ],
+    "advantages": [
+      "Find the machine learning framework, tutorials and reference documentation."
+    ],
+    "limitations": [
+      "Check software, dataset and model licenses separately."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://pytorch.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://pytorch.org/",
+      "page_title": "PyTorch Foundation - PyTorch",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "PyTorch | Sanuwar Web Directory",
+      "description": "Find the machine learning framework, tutorials and reference documentation."
+    }
+  },
+  {
+    "id": "tensorflow",
+    "slug": "tensorflow",
+    "name": "TensorFlow",
+    "url": "https://www.tensorflow.org/",
+    "category": "ai",
+    "subcategories": [
+      "open-source-ai",
+      "ai-education"
+    ],
+    "tags": [
+      "Open-Source AI",
+      "AI Education"
+    ],
+    "description": "Explore open-source machine learning libraries and introductory learning materials.",
+    "detail": "Check the license of the software and any model weights separately before redistribution.",
+    "features": [
+      "Open-Source AI",
+      "AI Education"
+    ],
+    "advantages": [
+      "Explore open-source machine learning libraries and introductory learning materials."
+    ],
+    "limitations": [
+      "Check software, dataset and model licenses separately."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.tensorflow.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.tensorflow.org/",
+      "page_title": "TensorFlow",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "TensorFlow | Sanuwar Web Directory",
+      "description": "Explore open-source machine learning libraries and introductory learning materials."
+    },
+    "favicon": "/assets/web-directory/tensorflow.png"
+  },
+  {
+    "id": "fast-ai",
+    "slug": "fast-ai",
+    "name": "fast.ai",
+    "url": "https://www.fast.ai/",
+    "category": "ai",
+    "subcategories": [
+      "ai-education",
+      "open-source-ai"
+    ],
+    "tags": [
+      "AI Education",
+      "Open-Source AI"
+    ],
+    "description": "Find practical deep learning courses and the open-source teaching library.",
+    "detail": "Check prerequisites and whether a course includes exercises, code or assessed projects.",
+    "features": [
+      "AI Education",
+      "Open-Source AI"
+    ],
+    "advantages": [
+      "Find practical deep learning courses and the open-source teaching library."
+    ],
+    "limitations": [
+      "Check software, dataset and model licenses separately."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.fast.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.fast.ai/",
+      "page_title": "fast.ai—Making neural nets uncool again – fast.ai",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "fast.ai | Sanuwar Web Directory",
+      "description": "Find practical deep learning courses and the open-source teaching library."
+    }
+  },
+  {
+    "id": "google-teachable-machine",
+    "slug": "google-teachable-machine",
+    "name": "Google Teachable Machine",
+    "url": "https://teachablemachine.withgoogle.com/",
+    "category": "ai",
+    "subcategories": [
+      "ai-education",
+      "free-ai-tools"
+    ],
+    "tags": [
+      "AI Education",
+      "Free AI Tools"
+    ],
+    "description": "Train a simple classroom classifier using labeled examples in a browser.",
+    "detail": "Check prerequisites and whether a course includes exercises, code or assessed projects.",
+    "features": [
+      "AI Education",
+      "Free AI Tools"
+    ],
+    "advantages": [
+      "Train a simple classroom classifier using labeled examples in a browser."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://teachablemachine.withgoogle.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://teachablemachine.withgoogle.com/",
+      "page_title": "Teachable Machine",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Google Teachable Machine | Sanuwar Web Directory",
+      "description": "Train a simple classroom classifier using labeled examples in a browser."
+    }
+  },
+  {
+    "id": "ideogram",
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "url": "https://ideogram.ai/",
+    "category": "ai",
+    "subcategories": [
+      "image-generation"
+    ],
+    "tags": [
+      "Image generation"
+    ],
+    "description": "Generate images from text prompts and explore composition and lettering options.",
+    "detail": "Compare the prompt controls, output dimensions and rights for the intended use.",
+    "features": [
+      "Image generation"
+    ],
+    "advantages": [
+      "Generate images from text prompts and explore composition and lettering options."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://ideogram.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://ideogram.ai/",
+      "page_title": "Ideogram | AI image generator, editing apps and video models",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Ideogram | Sanuwar Web Directory",
+      "description": "Generate images from text prompts and explore composition and lettering options."
+    }
+  },
+  {
+    "id": "recraft",
+    "slug": "recraft",
+    "name": "Recraft",
+    "url": "https://www.recraft.ai/",
+    "category": "ai",
+    "subcategories": [
+      "image-generation",
+      "ai-image-editors"
+    ],
+    "tags": [
+      "Image generation",
+      "AI image editors"
+    ],
+    "description": "Create and refine illustrations and graphic assets from a design brief.",
+    "detail": "Compare the prompt controls, output dimensions and rights for the intended use.",
+    "features": [
+      "Image generation",
+      "AI image editors"
+    ],
+    "advantages": [
+      "Create and refine illustrations and graphic assets from a design brief."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.recraft.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.recraft.ai/",
+      "page_title": "Recraft | AI for designers, creatives, sellers, and teams",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Recraft | Sanuwar Web Directory",
+      "description": "Create and refine illustrations and graphic assets from a design brief."
+    }
+  },
+  {
+    "id": "runway",
+    "slug": "runway",
+    "name": "Runway",
+    "url": "https://runway.com/",
+    "category": "ai",
+    "subcategories": [
+      "video-generation",
+      "ai-video-editors"
+    ],
+    "tags": [
+      "Video generation",
+      "AI video editors"
+    ],
+    "description": "Explore tools for generating video and editing visual footage.",
+    "detail": "Test a short scene first and inspect continuity, motion and export options.",
+    "features": [
+      "Video generation",
+      "AI video editors"
+    ],
+    "advantages": [
+      "Explore tools for generating video and editing visual footage."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://runway.com/",
+      "https://runwayml.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://runway.com/",
+      "page_title": "Runway | Intelligent tools for scaling content and teams.",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Runway | Sanuwar Web Directory",
+      "description": "Explore tools for generating video and editing visual footage."
+    }
+  },
+  {
+    "id": "luma-dream-machine",
+    "slug": "luma-dream-machine",
+    "name": "Luma Dream Machine",
+    "url": "https://lumalabs.ai/dream-machine",
+    "category": "ai",
+    "subcategories": [
+      "video-generation"
+    ],
+    "tags": [
+      "Video generation"
+    ],
+    "description": "Generate short video concepts and check the available model and export settings.",
+    "detail": "Test a short scene first and inspect continuity, motion and export options.",
+    "features": [
+      "Video generation"
+    ],
+    "advantages": [
+      "Generate short video concepts and check the available model and export settings."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://lumalabs.ai/dream-machine"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://lumalabs.ai/app",
+      "page_title": "Creative agents for creative professionals | Luma",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Luma Dream Machine | Sanuwar Web Directory",
+      "description": "Generate short video concepts and check the available model and export settings."
+    }
+  },
+  {
+    "id": "pika",
+    "slug": "pika",
+    "name": "Pika",
+    "url": "https://pika.art/",
+    "category": "ai",
+    "subcategories": [
+      "video-generation",
+      "ai-animation-tools"
+    ],
+    "tags": [
+      "Video generation",
+      "AI Animation Tools"
+    ],
+    "description": "Create short animated video clips from text or image inputs.",
+    "detail": "Test a short scene first and inspect continuity, motion and export options.",
+    "features": [
+      "Video generation",
+      "AI Animation Tools"
+    ],
+    "advantages": [
+      "Create short animated video clips from text or image inputs."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://pika.art/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://pika.art/",
+      "page_title": "Pika: AI Creative Tools for Video, Image & Audio",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Pika | Sanuwar Web Directory",
+      "description": "Create short animated video clips from text or image inputs."
+    },
+    "favicon": "/assets/web-directory/pika.png"
+  },
+  {
+    "id": "suno",
+    "slug": "suno",
+    "name": "Suno",
+    "url": "https://suno.com/",
+    "category": "ai",
+    "subcategories": [
+      "music-generation"
+    ],
+    "tags": [
+      "Music generation"
+    ],
+    "description": "Generate a music sketch from a prompt and check plan-specific usage terms.",
+    "detail": "Preview an arrangement and check permissions for publishing or monetizing the track.",
+    "features": [
+      "Music generation"
+    ],
+    "advantages": [
+      "Generate a music sketch from a prompt and check plan-specific usage terms."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://suno.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://suno.com/",
+      "page_title": "Suno | AI Music Generator",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Suno | Sanuwar Web Directory",
+      "description": "Generate a music sketch from a prompt and check plan-specific usage terms."
+    },
+    "favicon": "/assets/web-directory/suno.png"
+  },
+  {
+    "id": "aiva",
+    "slug": "aiva",
+    "name": "AIVA",
+    "url": "https://www.aiva.ai/",
+    "category": "ai",
+    "subcategories": [
+      "music-generation"
+    ],
+    "tags": [
+      "Music generation"
+    ],
+    "description": "Explore AI-assisted composition and inspect track export and licensing options.",
+    "detail": "Preview an arrangement and check permissions for publishing or monetizing the track.",
+    "features": [
+      "Music generation"
+    ],
+    "advantages": [
+      "Explore AI-assisted composition and inspect track export and licensing options."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.aiva.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.aiva.ai/",
+      "page_title": "AIVA, the AI Music Generation Assistant",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "AIVA | Sanuwar Web Directory",
+      "description": "Explore AI-assisted composition and inspect track export and licensing options."
+    }
+  },
+  {
+    "id": "elevenlabs",
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning",
+    "category": "ai",
+    "subcategories": [
+      "voice-generation",
+      "ai-voice-cloning-tools"
+    ],
+    "tags": [
+      "Voice generation",
+      "AI Voice Cloning Tools"
+    ],
+    "description": "Review voice creation options and the consent requirements for using a recorded voice.",
+    "detail": "Compare pronunciation, language support and permitted uses before exporting narration.",
+    "features": [
+      "Voice generation",
+      "AI Voice Cloning Tools"
+    ],
+    "advantages": [
+      "Review voice creation options and the consent requirements for using a recorded voice."
+    ],
+    "limitations": [
+      "Custom voice creation requires appropriate rights and authorization from the speaker."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning",
+      "page_title": "Voice Cloning overview | ElevenLabs Documentation",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ElevenLabs | Sanuwar Web Directory",
+      "description": "Review voice creation options and the consent requirements for using a recorded voice."
+    }
+  },
+  {
+    "id": "resemble-ai",
+    "slug": "resemble-ai",
+    "name": "Resemble AI",
+    "url": "https://www.resemble.ai/",
+    "category": "ai",
+    "subcategories": [
+      "ai-detection"
+    ],
+    "tags": [
+      "AI detection"
+    ],
+    "description": "Explore synthetic media detection and watermarking tools for checking audio and other media.",
+    "detail": "Treat a detector score as an estimate; check its published limitations and the surrounding evidence.",
+    "features": [
+      "AI detection"
+    ],
+    "advantages": [
+      "Explore synthetic media detection and watermarking tools for checking audio and other media."
+    ],
+    "limitations": [
+      "A classifier can produce false positives and false negatives."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.resemble.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.resemble.ai/",
+      "page_title": "Multimodal Deepfake Detection and Watermarking for Enterprise | Resemble AI",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Resemble AI | Sanuwar Web Directory",
+      "description": "Explore synthetic media detection and watermarking tools for checking audio and other media."
+    }
+  },
+  {
+    "id": "murf",
+    "slug": "murf",
+    "name": "Murf",
+    "url": "https://murf.ai/",
+    "category": "ai",
+    "subcategories": [
+      "voice-generation"
+    ],
+    "tags": [
+      "Voice generation"
+    ],
+    "description": "Prepare narration from a script and compare available voice and export options.",
+    "detail": "Compare pronunciation, language support and permitted uses before exporting narration.",
+    "features": [
+      "Voice generation"
+    ],
+    "advantages": [
+      "Prepare narration from a script and compare available voice and export options."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://murf.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://murf.ai/",
+      "page_title": "Leading AI Voice & Conversational Agent Platform - Murf AI",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Murf | Sanuwar Web Directory",
+      "description": "Prepare narration from a script and compare available voice and export options."
+    }
+  },
+  {
+    "id": "cursor",
+    "slug": "cursor",
+    "name": "Cursor",
+    "url": "https://cursor.com/",
+    "category": "ai",
+    "subcategories": [
+      "coding-assistants"
+    ],
+    "tags": [
+      "Coding assistants"
+    ],
+    "description": "Explore a code editor with contextual explanations and assisted edits.",
+    "detail": "Review suggested code in context and run the project’s tests before accepting changes.",
+    "features": [
+      "Coding assistants"
+    ],
+    "advantages": [
+      "Explore a code editor with contextual explanations and assisted edits."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://cursor.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://cursor.com/",
+      "page_title": "AI Coding Agent for Building Ambitious Software | Cursor",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Cursor | Sanuwar Web Directory",
+      "description": "Explore a code editor with contextual explanations and assisted edits."
+    },
+    "favicon": "/assets/web-directory/cursor.png"
+  },
+  {
+    "id": "framer-ai",
+    "slug": "framer-ai",
+    "name": "Framer AI",
+    "url": "https://www.framer.com/ai/",
+    "category": "ai",
+    "subcategories": [
+      "ai-website-builders"
+    ],
+    "tags": [
+      "AI website builders"
+    ],
+    "description": "Use assisted layout and generation tools to start a website design.",
+    "detail": "Compare responsive layouts, hosting options and whether you can export the finished site.",
+    "features": [
+      "AI website builders"
+    ],
+    "advantages": [
+      "Use assisted layout and generation tools to start a website design."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.framer.com/ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.framer.com/ai/",
+      "page_title": "Framer AI: AI agents to design, build, and manage websites",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Framer AI | Sanuwar Web Directory",
+      "description": "Use assisted layout and generation tools to start a website design."
+    }
+  },
+  {
+    "id": "wix-ai-website-builder",
+    "slug": "wix-ai-website-builder",
+    "name": "Wix AI Website Builder",
+    "url": "https://www.wix.com/ai-website-builder",
+    "category": "ai",
+    "subcategories": [
+      "ai-website-builders"
+    ],
+    "tags": [
+      "AI website builders"
+    ],
+    "description": "Create a starting website from a business description and customize its sections.",
+    "detail": "Compare responsive layouts, hosting options and whether you can export the finished site.",
+    "features": [
+      "AI website builders"
+    ],
+    "advantages": [
+      "Create a starting website from a business description and customize its sections."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.wix.com/ai-website-builder"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.wix.com/ai-website-builder",
+      "page_title": "Free AI Website Builder - Create A Website with AI | Wix.com",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Wix AI Website Builder | Sanuwar Web Directory",
+      "description": "Create a starting website from a business description and customize its sections."
+    },
+    "favicon": "/assets/web-directory/wix-ai-website-builder.png"
+  },
+  {
+    "id": "bolt",
+    "slug": "bolt",
+    "name": "Bolt",
+    "url": "https://bolt.new/",
+    "category": "ai",
+    "subcategories": [
+      "ai-app-builders"
+    ],
+    "tags": [
+      "AI App Builders"
+    ],
+    "description": "Build a web app prototype from prompts and inspect the resulting files.",
+    "detail": "Test the application’s main workflow and check how to access or maintain the generated code.",
+    "features": [
+      "AI App Builders"
+    ],
+    "advantages": [
+      "Build a web app prototype from prompts and inspect the resulting files."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://bolt.new/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://bolt.new/",
+      "page_title": "Bolt AI builder: Websites, apps & prototypes",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Bolt | Sanuwar Web Directory",
+      "description": "Build a web app prototype from prompts and inspect the resulting files."
+    }
+  },
+  {
+    "id": "replit-agent",
+    "slug": "replit-agent",
+    "name": "Replit Agent",
+    "url": "https://replit.com/ai",
+    "category": "ai",
+    "subcategories": [
+      "ai-app-builders",
+      "coding-assistants"
+    ],
+    "tags": [
+      "AI App Builders",
+      "Coding assistants"
+    ],
+    "description": "Explore assisted application development in Replit’s hosted workspace.",
+    "detail": "Test the application’s main workflow and check how to access or maintain the generated code.",
+    "features": [
+      "AI App Builders",
+      "Coding assistants"
+    ],
+    "advantages": [
+      "Explore assisted application development in Replit’s hosted workspace."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://replit.com/ai"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://replit.com/products/agent",
+      "page_title": "AI Coding Agent: Build Apps Through Chat | Replit",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Replit Agent | Sanuwar Web Directory",
+      "description": "Explore assisted application development in Replit’s hosted workspace."
+    }
+  },
+  {
+    "id": "grammarly",
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "url": "https://www.grammarly.com/ai-writing-tools",
+    "category": "ai",
+    "subcategories": [
+      "ai-writing",
+      "ai-productivity"
+    ],
+    "tags": [
+      "AI writing",
+      "AI Productivity"
+    ],
+    "description": "Revise a draft for clarity, audience and tone using writing assistance tools.",
+    "detail": "Set the intended audience and revise the output to preserve meaning, sources and voice.",
+    "features": [
+      "AI writing",
+      "AI Productivity"
+    ],
+    "advantages": [
+      "Revise a draft for clarity, audience and tone using writing assistance tools."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.grammarly.com/ai-writing-tools"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.grammarly.com/ai/ai-writing-tools",
+      "page_title": "Free AI Writing & Text Generation Tools | Grammarly",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Grammarly | Sanuwar Web Directory",
+      "description": "Revise a draft for clarity, audience and tone using writing assistance tools."
+    }
+  },
+  {
+    "id": "jasper",
+    "slug": "jasper",
+    "name": "Jasper",
+    "url": "https://www.jasper.ai/",
+    "category": "ai",
+    "subcategories": [
+      "ai-marketing",
+      "ai-writing",
+      "ai-business-tools"
+    ],
+    "tags": [
+      "AI Marketing",
+      "AI writing",
+      "AI Business Tools"
+    ],
+    "description": "Prepare marketing copy and adapt a draft to brand and campaign requirements.",
+    "detail": "Review generated copy for brand consistency, factual claims and audience fit.",
+    "features": [
+      "AI Marketing",
+      "AI writing",
+      "AI Business Tools"
+    ],
+    "advantages": [
+      "Prepare marketing copy and adapt a draft to brand and campaign requirements."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.jasper.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.jasper.ai/",
+      "page_title": "Put AI agents to work for marketing | Jasper",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Jasper | Sanuwar Web Directory",
+      "description": "Prepare marketing copy and adapt a draft to brand and campaign requirements."
+    }
+  },
+  {
+    "id": "copy-ai",
+    "slug": "copy-ai",
+    "name": "Copy.ai",
+    "url": "https://www.copy.ai/",
+    "category": "ai",
+    "subcategories": [
+      "ai-marketing",
+      "ai-business-tools",
+      "automation"
+    ],
+    "tags": [
+      "AI Marketing",
+      "AI Business Tools",
+      "Automation"
+    ],
+    "description": "Explore workflows for producing and reviewing business and marketing content.",
+    "detail": "Review generated copy for brand consistency, factual claims and audience fit.",
+    "features": [
+      "AI Marketing",
+      "AI Business Tools",
+      "Automation"
+    ],
+    "advantages": [
+      "Explore workflows for producing and reviewing business and marketing content."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.copy.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.copy.ai/",
+      "page_title": "Future proof your business with GTM AI",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Copy.ai | Sanuwar Web Directory",
+      "description": "Explore workflows for producing and reviewing business and marketing content."
+    }
+  },
+  {
+    "id": "beautiful-ai",
+    "slug": "beautiful-ai",
+    "name": "Beautiful.ai",
+    "url": "https://www.beautiful.ai/",
+    "category": "ai",
+    "subcategories": [
+      "presentations"
+    ],
+    "tags": [
+      "Presentations"
+    ],
+    "description": "Explore assisted slide layouts and build a presentation from a structured outline.",
+    "detail": "Check the slide structure, editability and export format before sharing a generated deck.",
+    "features": [
+      "Presentations"
+    ],
+    "advantages": [
+      "Explore assisted slide layouts and build a presentation from a structured outline."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.beautiful.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.beautiful.ai/",
+      "page_title": "AI Presentation Software for Teams",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Beautiful.ai | Sanuwar Web Directory",
+      "description": "Explore assisted slide layouts and build a presentation from a structured outline."
+    },
+    "favicon": "/assets/web-directory/beautiful-ai.png"
+  },
+  {
+    "id": "descript",
+    "slug": "descript",
+    "name": "Descript",
+    "url": "https://www.descript.com/",
+    "category": "ai",
+    "subcategories": [
+      "ai-video-editors",
+      "ai-productivity"
+    ],
+    "tags": [
+      "AI video editors",
+      "AI Productivity"
+    ],
+    "description": "Edit recorded media through a transcript and review captions before exporting.",
+    "detail": "Review cuts, captions and audio timing before exporting edited footage.",
+    "features": [
+      "AI video editors",
+      "AI Productivity"
+    ],
+    "advantages": [
+      "Edit recorded media through a transcript and review captions before exporting."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.descript.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.descript.com/",
+      "page_title": "Descript: AI Video & Audio Text-based Editor — Try Free",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Descript | Sanuwar Web Directory",
+      "description": "Edit recorded media through a transcript and review captions before exporting."
+    }
+  },
+  {
+    "id": "kapwing",
+    "slug": "kapwing",
+    "name": "Kapwing",
+    "url": "https://www.kapwing.com/ai",
+    "category": "ai",
+    "subcategories": [
+      "ai-video-editors",
+      "ai-translation"
+    ],
+    "tags": [
+      "AI video editors",
+      "AI Translation"
+    ],
+    "description": "Explore AI-assisted video editing, subtitling and localization.",
+    "detail": "Review cuts, captions and audio timing before exporting edited footage.",
+    "features": [
+      "AI video editors",
+      "AI Translation"
+    ],
+    "advantages": [
+      "Explore AI-assisted video editing, subtitling and localization."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.kapwing.com/ai"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.kapwing.com/ai",
+      "page_title": "AI Video Editor — Free. Online. Fast.",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kapwing | Sanuwar Web Directory",
+      "description": "Explore AI-assisted video editing, subtitling and localization."
+    },
+    "favicon": "/assets/web-directory/kapwing.png"
+  },
+  {
+    "id": "zapier-agents",
+    "slug": "zapier-agents",
+    "name": "Zapier Agents",
+    "url": "https://zapier.com/agents",
+    "category": "ai",
+    "subcategories": [
+      "ai-agents",
+      "automation",
+      "ai-business-tools"
+    ],
+    "tags": [
+      "AI agents",
+      "Automation",
+      "AI Business Tools"
+    ],
+    "description": "Configure agents for routine business tasks across connected applications.",
+    "detail": "Compare supported integrations, task permissions and available review controls.",
+    "features": [
+      "AI agents",
+      "Automation",
+      "AI Business Tools"
+    ],
+    "advantages": [
+      "Configure agents for routine business tasks across connected applications."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://zapier.com/agents"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://zapier.com/agents",
+      "page_title": "Build AI teammates with Zapier Agents",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Zapier Agents | Sanuwar Web Directory",
+      "description": "Configure agents for routine business tasks across connected applications."
+    },
+    "favicon": "/assets/web-directory/zapier-agents.png"
+  },
+  {
+    "id": "n8n",
+    "slug": "n8n",
+    "name": "n8n",
+    "url": "https://n8n.io/ai/",
+    "category": "ai",
+    "subcategories": [
+      "automation",
+      "ai-agents"
+    ],
+    "tags": [
+      "Automation",
+      "AI agents"
+    ],
+    "description": "Explore AI workflow building and connect supported apps for routine tasks.",
+    "detail": "Map the trigger and output of a workflow and test it with a sample record.",
+    "features": [
+      "Automation",
+      "AI agents"
+    ],
+    "advantages": [
+      "Explore AI workflow building and connect supported apps for routine tasks."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://n8n.io/ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://n8n.io/ai-agents/",
+      "page_title": "AI Workflow Automation Platform - n8n",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "n8n | Sanuwar Web Directory",
+      "description": "Explore AI workflow building and connect supported apps for routine tasks."
+    },
+    "favicon": "/assets/web-directory/n8n.png"
+  },
+  {
+    "id": "deepl",
+    "slug": "deepl",
+    "name": "DeepL",
+    "url": "https://www.deepl.com/translator",
+    "category": "ai",
+    "subcategories": [
+      "ai-translation"
+    ],
+    "tags": [
+      "AI Translation"
+    ],
+    "description": "Translate text and compare alternative phrasing while preserving context.",
+    "detail": "Review names, technical terms and tone in both the source and translated text.",
+    "features": [
+      "AI Translation"
+    ],
+    "advantages": [
+      "Translate text and compare alternative phrasing while preserving context."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.deepl.com/translator"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.deepl.com/en/translator",
+      "page_title": "DeepL Translator | World's Most Accurate Translator",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "DeepL | Sanuwar Web Directory",
+      "description": "Translate text and compare alternative phrasing while preserving context."
+    },
+    "favicon": "/assets/web-directory/deepl.png"
+  },
+  {
+    "id": "gptzero",
+    "slug": "gptzero",
+    "name": "GPTZero",
+    "url": "https://gptzero.me/",
+    "category": "ai",
+    "subcategories": [
+      "ai-detection"
+    ],
+    "tags": [
+      "AI detection"
+    ],
+    "description": "Inspect a text classifier’s estimates and read how the provider describes uncertainty.",
+    "detail": "Treat a detector score as an estimate; check its published limitations and the surrounding evidence.",
+    "features": [
+      "AI detection"
+    ],
+    "advantages": [
+      "Inspect a text classifier’s estimates and read how the provider describes uncertainty."
+    ],
+    "limitations": [
+      "A classifier can produce false positives and false negatives."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://gptzero.me/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://gptzero.me/",
+      "page_title": "AI Detector - Free AI Checker for ChatGPT, GPT-6 & Gemini",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "GPTZero | Sanuwar Web Directory",
+      "description": "Inspect a text classifier’s estimates and read how the provider describes uncertainty."
+    },
+    "favicon": "/assets/web-directory/gptzero.png"
+  },
+  {
+    "id": "synthesia",
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "url": "https://www.synthesia.io/",
+    "category": "ai",
+    "subcategories": [
+      "ai-avatars",
+      "video-generation"
+    ],
+    "tags": [
+      "AI avatars",
+      "Video generation"
+    ],
+    "description": "Build presenter-led videos from a script using licensed or authorized avatars.",
+    "detail": "Check presenter permissions, available languages and how the final video can be used.",
+    "features": [
+      "AI avatars",
+      "Video generation"
+    ],
+    "advantages": [
+      "Build presenter-led videos from a script using licensed or authorized avatars."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.synthesia.io/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.synthesia.io/",
+      "page_title": "Synthesia: #1 AI Video Platform for Business",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Synthesia | Sanuwar Web Directory",
+      "description": "Build presenter-led videos from a script using licensed or authorized avatars."
+    },
+    "favicon": "/assets/web-directory/synthesia.png"
+  },
+  {
+    "id": "heygen",
+    "slug": "heygen",
+    "name": "HeyGen",
+    "url": "https://www.heygen.com/",
+    "category": "ai",
+    "subcategories": [
+      "ai-avatars",
+      "ai-translation"
+    ],
+    "tags": [
+      "AI avatars",
+      "AI Translation"
+    ],
+    "description": "Explore avatar videos and translated narration for authorized media.",
+    "detail": "Check presenter permissions, available languages and how the final video can be used.",
+    "features": [
+      "AI avatars",
+      "AI Translation"
+    ],
+    "advantages": [
+      "Explore avatar videos and translated narration for authorized media."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.heygen.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.heygen.com/",
+      "page_title": "HeyGen: Create AI Videos with Your Personal Avatar",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "HeyGen | Sanuwar Web Directory",
+      "description": "Explore avatar videos and translated narration for authorized media."
+    },
+    "favicon": "/assets/web-directory/heygen.png"
+  },
+  {
+    "id": "learn-prompting",
+    "slug": "learn-prompting",
+    "name": "Learn Prompting",
+    "url": "https://learnprompting.org/",
+    "category": "ai",
+    "subcategories": [
+      "ai-education",
+      "prompt-libraries"
+    ],
+    "tags": [
+      "AI Education",
+      "Prompt libraries"
+    ],
+    "description": "Study prompt-writing examples and compare their effect on model responses.",
+    "detail": "Check prerequisites and whether a course includes exercises, code or assessed projects.",
+    "features": [
+      "AI Education",
+      "Prompt libraries"
+    ],
+    "advantages": [
+      "Study prompt-writing examples and compare their effect on model responses."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://learnprompting.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://learnprompting.org/",
+      "page_title": "Learn Prompting: Your Guide to Communicating with AI",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Learn Prompting | Sanuwar Web Directory",
+      "description": "Study prompt-writing examples and compare their effect on model responses."
+    },
+    "favicon": "/assets/web-directory/learn-prompting.png"
+  },
+  {
+    "id": "futurepedia",
+    "slug": "futurepedia",
+    "name": "Futurepedia",
+    "url": "https://www.futurepedia.io/",
+    "category": "ai",
+    "subcategories": [
+      "ai-directories",
+      "ai-education"
+    ],
+    "tags": [
+      "AI directories",
+      "AI Education"
+    ],
+    "description": "Discover AI products by task and follow the provider’s own feature and pricing pages.",
+    "detail": "Follow the listing to the original provider for current features, pricing and availability.",
+    "features": [
+      "AI directories",
+      "AI Education"
+    ],
+    "advantages": [
+      "Discover AI products by task and follow the provider’s own feature and pricing pages."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.futurepedia.io/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.futurepedia.io/",
+      "page_title": "Find The Best AI Tools & Software, Futurepedia.io",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Futurepedia | Sanuwar Web Directory",
+      "description": "Discover AI products by task and follow the provider’s own feature and pricing pages."
+    },
+    "favicon": "/assets/web-directory/futurepedia.png"
+  },
+  {
+    "id": "futuretools",
+    "slug": "futuretools",
+    "name": "FutureTools",
+    "url": "https://www.futuretools.io/",
+    "category": "ai",
+    "subcategories": [
+      "ai-directories"
+    ],
+    "tags": [
+      "AI directories"
+    ],
+    "description": "Browse a curated tool catalog by use case and review the original provider’s listing.",
+    "detail": "Follow the listing to the original provider for current features, pricing and availability.",
+    "features": [
+      "AI directories"
+    ],
+    "advantages": [
+      "Browse a curated tool catalog by use case and review the original provider’s listing."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.futuretools.io/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://futuretools.io/",
+      "page_title": "Future Tools - The Pulse of AI",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "FutureTools | Sanuwar Web Directory",
+      "description": "Browse a curated tool catalog by use case and review the original provider’s listing."
+    }
+  },
+  {
+    "id": "chatpdf",
+    "slug": "chatpdf",
+    "name": "ChatPDF",
+    "url": "https://www.chatpdf.com/",
+    "category": "ai",
+    "subcategories": [
+      "ai-pdf-tools"
+    ],
+    "tags": [
+      "AI PDF Tools"
+    ],
+    "description": "Ask questions about a PDF and verify each answer against the document.",
+    "detail": "Compare answers with the original page and check whether scanned documents are supported.",
+    "features": [
+      "AI PDF Tools"
+    ],
+    "advantages": [
+      "Ask questions about a PDF and verify each answer against the document."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.chatpdf.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.chatpdf.com/",
+      "page_title": "ChatPDF AI | Chat with any PDF | Free",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ChatPDF | Sanuwar Web Directory",
+      "description": "Ask questions about a PDF and verify each answer against the document."
+    },
+    "favicon": "/assets/web-directory/chatpdf.png"
+  },
+  {
+    "id": "gemini-notebook",
+    "slug": "gemini-notebook",
+    "name": "Gemini Notebook",
+    "url": "https://notebook.google/",
+    "category": "ai",
+    "subcategories": [
+      "ai-pdf-tools",
+      "ai-research",
+      "ai-productivity"
+    ],
+    "tags": [
+      "AI PDF Tools",
+      "AI research",
+      "AI Productivity"
+    ],
+    "description": "Explore Google’s source-grounded notebook, formerly NotebookLM, and compare answers with passages in your documents.",
+    "detail": "Compare answers with the original page and check whether scanned documents are supported.",
+    "features": [
+      "AI PDF Tools",
+      "AI research",
+      "AI Productivity"
+    ],
+    "advantages": [
+      "Explore Google’s source-grounded notebook, formerly NotebookLM, and compare answers with passages in your documents."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://notebook.google/",
+      "https://notebooklm.google/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://notebook.google/",
+      "page_title": "Gemini Notebook | AI Research Tool & Thinking Partner",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Gemini Notebook | Sanuwar Web Directory",
+      "description": "Explore Google’s source-grounded notebook, formerly NotebookLM, and compare answers with passages in your documents."
+    }
+  },
+  {
+    "id": "kickresume",
+    "slug": "kickresume",
+    "name": "Kickresume",
+    "url": "https://www.kickresume.com/en/ai-resume-writer/",
+    "category": "ai",
+    "subcategories": [
+      "ai-resume-builders",
+      "ai-writing"
+    ],
+    "tags": [
+      "AI Resume Builders",
+      "AI writing"
+    ],
+    "description": "Draft resume sections and edit each claim to match your own experience.",
+    "detail": "Adjust every suggested skill and achievement to match your own work history.",
+    "features": [
+      "AI Resume Builders",
+      "AI writing"
+    ],
+    "advantages": [
+      "Draft resume sections and edit each claim to match your own experience."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.kickresume.com/en/ai-resume-writer/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.kickresume.com/en/ai-resume-writer/",
+      "page_title": "AI Resume Builder Trusted by 9 Million Job Seekers | Kickresume",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kickresume | Sanuwar Web Directory",
+      "description": "Draft resume sections and edit each claim to match your own experience."
+    },
+    "favicon": "/assets/web-directory/kickresume.png"
+  },
+  {
+    "id": "teal",
+    "slug": "teal",
+    "name": "Teal",
+    "url": "https://www.tealhq.com/tools/resume-builder",
+    "category": "ai",
+    "subcategories": [
+      "ai-resume-builders"
+    ],
+    "tags": [
+      "AI Resume Builders"
+    ],
+    "description": "Build a resume and compare its wording with the requirements in a job posting.",
+    "detail": "Adjust every suggested skill and achievement to match your own work history.",
+    "features": [
+      "AI Resume Builders"
+    ],
+    "advantages": [
+      "Build a resume and compare its wording with the requirements in a job posting."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.tealhq.com/tools/resume-builder"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.tealhq.com/tools/resume-builder",
+      "page_title": "Free AI Resume Builder - Create & Download In Minutes",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Teal | Sanuwar Web Directory",
+      "description": "Build a resume and compare its wording with the requirements in a job posting."
+    }
+  },
+  {
+    "id": "tripo",
+    "slug": "tripo",
+    "name": "Tripo",
+    "url": "https://www.tripo3d.ai/",
+    "category": "ai",
+    "subcategories": [
+      "ai-3d-generators"
+    ],
+    "tags": [
+      "AI 3D Generators"
+    ],
+    "description": "Create a draft 3D asset from a text or image reference.",
+    "detail": "Inspect geometry, texture quality and file formats before moving a generated model into your project.",
+    "features": [
+      "AI 3D Generators"
+    ],
+    "advantages": [
+      "Create a draft 3D asset from a text or image reference."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.tripo3d.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.tripo3d.ai/",
+      "page_title": "Tripo AI 3D model Generator | Text & Images to 3D in Seconds",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Tripo | Sanuwar Web Directory",
+      "description": "Create a draft 3D asset from a text or image reference."
+    },
+    "favicon": "/assets/web-directory/tripo.png"
+  },
+  {
+    "id": "animaker",
+    "slug": "animaker",
+    "name": "Animaker",
+    "url": "https://www.animaker.com/",
+    "category": "ai",
+    "subcategories": [
+      "ai-animation-tools",
+      "ai-avatars"
+    ],
+    "tags": [
+      "AI Animation Tools",
+      "AI avatars"
+    ],
+    "description": "Explore assisted animation and character-based video production tools.",
+    "detail": "Preview character consistency and movement across frames before exporting the animation.",
+    "features": [
+      "AI Animation Tools",
+      "AI avatars"
+    ],
+    "advantages": [
+      "Explore assisted animation and character-based video production tools."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.animaker.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.animaker.com/",
+      "page_title": "Animaker | Animation Maker for Beginners & Pros (Start Free)",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Animaker | Sanuwar Web Directory",
+      "description": "Explore assisted animation and character-based video production tools."
+    }
+  },
+  {
+    "id": "prompting-guide",
+    "slug": "prompting-guide",
+    "name": "Prompting Guide",
+    "url": "https://www.promptingguide.ai/",
+    "category": "ai",
+    "subcategories": [
+      "prompt-libraries",
+      "ai-education"
+    ],
+    "tags": [
+      "Prompt libraries",
+      "AI Education"
+    ],
+    "description": "Compare worked prompt examples and read their explanations.",
+    "detail": "Look for worked examples that explain the task, inputs and expected output.",
+    "features": [
+      "Prompt libraries",
+      "AI Education"
+    ],
+    "advantages": [
+      "Compare worked prompt examples and read their explanations."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.promptingguide.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.promptingguide.ai/",
+      "page_title": "Prompt Engineering Guide | Prompt Engineering Guide<!-- -->",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Prompting Guide | Sanuwar Web Directory",
+      "description": "Compare worked prompt examples and read their explanations."
+    }
+  },
+  {
+    "id": "deeplearning-ai",
+    "slug": "deeplearning-ai",
+    "name": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/",
+    "category": "ai",
+    "subcategories": [
+      "ai-education",
+      "ai-research"
+    ],
+    "tags": [
+      "AI Education",
+      "AI research"
+    ],
+    "description": "Explore machine learning courses and find their prerequisites and learning objectives.",
+    "detail": "Check prerequisites and whether a course includes exercises, code or assessed projects.",
+    "features": [
+      "AI Education",
+      "AI research"
+    ],
+    "advantages": [
+      "Explore machine learning courses and find their prerequisites and learning objectives."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.deeplearning.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.deeplearning.ai/",
+      "page_title": "DeepLearning.AI: Start or Advance Your Career in AI",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "DeepLearning.AI | Sanuwar Web Directory",
+      "description": "Explore machine learning courses and find their prerequisites and learning objectives."
+    },
+    "favicon": "/assets/web-directory/deeplearning-ai.png"
+  },
+  {
+    "id": "krea",
+    "slug": "krea",
+    "name": "Krea",
+    "url": "https://www.krea.ai/",
+    "category": "ai",
+    "subcategories": [
+      "image-generation",
+      "ai-image-editors"
+    ],
+    "tags": [
+      "Image generation",
+      "AI image editors"
+    ],
+    "description": "Explore image creation and enhancement workflows for visual content.",
+    "detail": "Compare the prompt controls, output dimensions and rights for the intended use.",
+    "features": [
+      "Image generation",
+      "AI image editors"
+    ],
+    "advantages": [
+      "Explore image creation and enhancement workflows for visual content."
+    ],
+    "limitations": [
+      "Feature availability and usage limits depend on the selected model, plan and region."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check local availability.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.krea.ai/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.krea.ai/",
+      "page_title": "Krea",
+      "scope": "Official public page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Krea | Sanuwar Web Directory",
+      "description": "Explore image creation and enhancement workflows for visual content."
+    },
+    "favicon": "/assets/web-directory/krea.png"
   }
 ]

@@ -1,7 +1,7 @@
 # Directory completion dashboard
 
-Verified placements: 1,084 / 36,280 (2.988%).
-Published websites: 543. Last verification: 2026-12-01.
+Verified placements: 1,265 / 36,280 (3.487%).
+Published websites: 635. Last verification: 2026-12-01.
 
 The denominator counts eligible subcategory placements. Main rankings reuse the same websites. A complete ranking has 40 reviewed entries. Empty and incomplete topics remain queued for research. A shortage has not been established merely because fewer than 40 sites have been found.
 
@@ -11,14 +11,14 @@ The denominator counts eligible subcategory placements. Main rankings reuse the 
 | Requested subcategories | 918 |
 | Eligible subcategories | 907 |
 | Required placements | 36,280 |
-| Published eligible placements | 1,084 |
-| Missing placements | 35,196 |
-| Unique catalog websites | 568 |
-| Verified websites | 561 |
-| Published websites | 543 |
+| Published eligible placements | 1,265 |
+| Missing placements | 35,015 |
+| Unique catalog websites | 660 |
+| Verified websites | 653 |
+| Published websites | 635 |
 
-Main rankings: complete 6, incomplete 36, empty 0, blocked 1.
-Subcategories: complete 11, incomplete 223, empty 673, blocked 11.
+Main rankings: complete 8, incomplete 34, empty 0, blocked 1.
+Subcategories: complete 11, incomplete 274, empty 622, blocked 11.
 
 ## Main rankings and subcategories
 
@@ -26,7 +26,7 @@ Subcategories: complete 11, incomplete 223, empty 673, blocked 11.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
 | entertainment | 40 | 263 | 263 | 262 | 244 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | downloads | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
-| ai | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| ai | 40 | 54 | 54 | 54 | 54 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | programming | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | hosting | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | education | 40 | 48 | 48 | 48 | 48 | 0 | 0 | 0 | 100% | COMPLETE |  |
@@ -51,7 +51,7 @@ Subcategories: complete 11, incomplete 223, empty 673, blocked 11.
 | utilities | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | cloud | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | lifestyle | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| culture | 40 | 6 | 6 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| culture | 40 | 50 | 50 | 48 | 48 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | agriculture | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | discovery | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | restricted | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | BLOCKED | Held from publication by category policy. |
@@ -126,39 +126,39 @@ Subcategories: complete 11, incomplete 223, empty 673, blocked 11.
 | downloads/firmware-downloads | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | downloads/piracy-and-copyright-education | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | downloads/digital-preservation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-chatbots | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| ai/ai-search-engines | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/image-generation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/video-generation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/music-generation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/voice-generation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/coding-assistants | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-website-builders | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-app-builders | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-writing | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/presentations | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-image-editors | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-video-editors | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-agents | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/automation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-research | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-models | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
-| ai/ai-detection | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/prompt-libraries | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-avatars | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-directories | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-translation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-education | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-pdf-tools | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-productivity | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-marketing | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-resume-builders | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-voice-cloning-tools | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-3d-generators | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-animation-tools | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/ai-business-tools | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| ai/open-source-ai | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| ai/free-ai-tools | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
+| ai/ai-chatbots | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| ai/ai-search-engines | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| ai/image-generation | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| ai/video-generation | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| ai/music-generation | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/voice-generation | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/coding-assistants | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-website-builders | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-app-builders | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-writing | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| ai/presentations | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| ai/ai-image-editors | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-video-editors | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| ai/ai-agents | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/automation | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| ai/ai-research | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| ai/ai-models | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| ai/ai-detection | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/prompt-libraries | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-avatars | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| ai/ai-directories | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-translation | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| ai/ai-education | 40 | 9 | 9 | 9 | 9 | 31 | 0 | 0 | 22.5% | INCOMPLETE |  |
+| ai/ai-pdf-tools | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-productivity | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| ai/ai-marketing | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-resume-builders | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-voice-cloning-tools | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| ai/ai-3d-generators | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| ai/ai-animation-tools | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| ai/ai-business-tools | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| ai/open-source-ai | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| ai/free-ai-tools | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | programming/coding-education | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | programming/code-editors | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | programming/compilers | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
@@ -803,31 +803,31 @@ Subcategories: complete 11, incomplete 223, empty 673, blocked 11.
 | lifestyle/personal-grooming | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | lifestyle/food-nutrition | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | lifestyle/international-cuisine | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/islamic-resources | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/quran | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| culture/hadith | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/prayer-times | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/islamic-education | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/islamic-lectures | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/islamic-history | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/hijri-calendars | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/zakat-calculators | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/qibla-direction-tools | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/hindu-resources | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/christian-resources | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/buddhist-resources | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| culture/sikh-religious-resources | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/jewish-religious-resources | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| culture/religious-education | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/cultural-heritage | 40 | 2 | 2 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| culture/philosophy | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/world-history | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/genealogy | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/museums | 40 | 1 | 1 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/religious-libraries | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/comparative-religion | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/cultural-events | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| culture/historical-monuments | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
+| culture/islamic-resources | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| culture/quran | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| culture/hadith | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| culture/prayer-times | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| culture/islamic-education | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| culture/islamic-lectures | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| culture/islamic-history | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| culture/hijri-calendars | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| culture/zakat-calculators | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| culture/qibla-direction-tools | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| culture/hindu-resources | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| culture/christian-resources | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| culture/buddhist-resources | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| culture/sikh-religious-resources | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| culture/jewish-religious-resources | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| culture/religious-education | 40 | 7 | 7 | 7 | 7 | 33 | 0 | 0 | 17.5% | INCOMPLETE |  |
+| culture/cultural-heritage | 40 | 13 | 13 | 12 | 12 | 28 | 0 | 0 | 30% | INCOMPLETE |  |
+| culture/philosophy | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| culture/world-history | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| culture/genealogy | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| culture/museums | 40 | 6 | 6 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| culture/religious-libraries | 40 | 12 | 12 | 12 | 12 | 28 | 0 | 0 | 30% | INCOMPLETE |  |
+| culture/comparative-religion | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| culture/cultural-events | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| culture/historical-monuments | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | agriculture/agriculture | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
 | agriculture/farming-technology | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | agriculture/crops | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
