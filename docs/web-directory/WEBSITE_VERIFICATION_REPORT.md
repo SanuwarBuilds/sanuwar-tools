@@ -554,3 +554,63 @@ Official portals, course pages and learning resources checked. Payment, enrollme
 | Annenberg Learner | School education, Teacher Resources | [Home — Learner](https://www.learner.org/) |
 | CBSE Academic Repository | Exam Results, Student Resources | [CBSE Academic Repository](https://cbse.digitallocker.gov.in/) |
 | Infoplease | General knowledge, Geography | [Infoplease: An Online Encyclopedia, Almanac, Atlas, Biographies, Dictionary, and Thesaurus](https://www.infoplease.com/) |
+
+## Books and literature, 1 December 2026
+
+Checked official literary collections, publisher catalogs, competition organizers and reading services. Wikisource language editions share one profile. Borrowing, purchases and contest entries were not tested.
+
+| Resource | Subjects | Verified public page |
+|---|---|---|
+| Xahitya | Assamese Literature, Creative writing | [home - সাহিত্য ডট অৰ্গ](https://xahitya.org/) |
+| Bichitra Tagore Online Variorum | Bengali Literature, Digital libraries, Poetry | [বিচিত্রা :: বৈদ্যুতিন রবীন্দ্র-রচনাসম্ভার :: স্কুল অব কালচারাল টেক্সটস অ্যাণ্ড রেকর্ডস, যাদবপুর বিশ্ববিদ্যালয়](https://bichitra.jdvu.ac.in/) |
+| Hindwi | Hindi Literature, Poetry | [Hindi Kavita, Hindi Poems of famous poets — Hindwi](https://www.hindwi.org/) |
+| Rekhta | Poetry, E-books | [Urdu Poetry, Urdu Shayari of Famous Poets - Rekhta](https://www.rekhta.org/) |
+| Assamese Wikisource | Assamese Literature, Digital libraries | [ৱিকিউৎস](https://as.wikisource.org/) |
+| Bengali Wikisource | Bengali Literature, Digital libraries | [উইকিসংকলন একটি মুক্ত পাঠাগার](https://bn.wikisource.org/) |
+| Hindi Wikisource | Hindi Literature, Digital libraries | [विकिस्रोत](https://hi.wikisource.org/) |
+| Pratham Books | Children’s Books, Publishing | [Pratham Books: Nonprofit Publisher — Children's Books](https://prathambooks.org/) |
+| StoryWeaver | Children’s Books, E-books | [Digital Library of Stories for Kids — Stories — Storyweaver](https://storyweaver.org.in/) |
+| Standard Ebooks | E-books, Public-domain books, Novels, English Literature | [Browse Standard Ebooks - Standard Ebooks: Free and liberated ebooks, carefully produced for the true book lover](https://standardebooks.org/ebooks) |
+| LibriVox | Public-domain books, Audiobooks | [LibriVox — free public domain audiobooks](https://librivox.org/) |
+| Libby | Audiobooks, E-books | [Libby](https://libbyapp.com/) |
+| Loyal Books | Audiobooks, Public-domain books | [7,000+ Free Audio Books & eBook Downloads - Loyal Books](https://www.loyalbooks.com/) |
+| OAPEN Library | Academic books, Digital libraries, E-books | [OAPEN Home](https://library.oapen.org/) |
+| Directory of Open Access Books | Academic books, Digital libraries | [Directory of Open Access Books — Directory of Open Access Books](https://www.doabooks.org/) |
+| Project MUSE | Academic books, E-books | [Project MUSE](https://muse.jhu.edu/) |
+| OpenStax | Academic books, E-books | [OpenStax](https://openstax.org/subjects) |
+| Victorian Web | English Literature, Historical Books | [The Victorian Web: Linking Scholarship, Teaching and Learning since 1994](https://victorianweb.org/) |
+| Academy of American Poets | Poetry, English Literature | [Poems — Academy of American Poets](https://poets.org/poems) |
+| Poetry Archive | Poetry | [Poetry Archive](https://poetryarchive.org/) |
+| Poetry Translation Centre | Poetry | [Home - Poetry Translation Centre](https://www.poetrytranslation.org/) |
+| Literary Hub | Book reviews, Book recommendations | [Literary Hub](https://lithub.com/) |
+| Kirkus Reviews | Book reviews, Book recommendations | [Book Reviews & Recommendations — Kirkus Reviews](https://www.kirkusreviews.com/book-reviews/) |
+| Publishers Weekly | Publishing, Book reviews | [Book Reviews, Bestselling Books & Publishing Business News — Publishers Weekly](https://www.publishersweekly.com/) |
+| Five Books | Book recommendations | [Five Books - Expert Book Recommendations](https://fivebooks.com/) |
+| BookBrowse | Book reviews, Book recommendations, Book Communities | [BookBrowse: Your Guide to Exceptional Books](https://www.bookbrowse.com/) |
+| The Booker Prizes | Novels, Book recommendations | [The Booker Prizes](https://thebookerprizes.com/) |
+| Penguin Classics | Novels, English Literature | [Penguin Classics](https://www.penguinclassics.com/) |
+| VIZ | Manga, Comics | [VIZ — Read the Best Manga](https://www.viz.com/read) |
+| MANGA Plus | Manga, Comics | [MANGA Plus by SHUEISHA](https://mangaplus.shueisha.co.jp/) |
+| Kodansha | Manga, Comics | [Kodansha – Manga & Books – Discover Kodansha](https://kodansha.us/) |
+| Dark Horse Comics | Comics | [Home page :: Dark Horse Comics](https://www.darkhorse.com/) |
+| Image Comics | Comics | [Comics Series — Image Comics](https://imagecomics.com/comics) |
+| Xobdo | Dictionaries | [XOBDO Homepage](https://xobdo.org/) |
+| Stanford Encyclopedia of Philosophy | Encyclopedias | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) |
+| Internet Encyclopedia of Philosophy | Encyclopedias | [Internet Encyclopedia of Philosophy — An encyclopedia of philosophy articles written by professional philosophers.](https://iep.utm.edu/) |
+| Infoplease | Encyclopedias | [Infoplease: An Online Encyclopedia, Almanac, Atlas, Biographies, Dictionary, and Thesaurus](https://www.infoplease.com/) |
+| Sefaria | Religious Books, Digital libraries | [Sefaria: a Living Library of Jewish Texts Online](https://www.sefaria.org/texts) |
+| SuttaCentral | Religious Books, Digital libraries | [SuttaCentral](https://suttacentral.net/) |
+| Gita Supersite | Religious Books | [Gita Supersite, IIT Kanpur — the legacy portal and Heritage IITKanpur — Heritage IITKanpur](https://www.gitasupersite.iitk.ac.in/) |
+| Poets & Writers | Writing Competitions, Creative writing | [Writing Contests, Grants & Awards November/December 2026 — Poets & Writers](https://www.pw.org/grants) |
+| Bridport Prize | Writing Competitions, Creative writing | [Short Story - Bridport Prize](https://bridportprize.org.uk/the-competition/short-story/) |
+| Commonwealth Foundation | Writing Competitions | [Commonwealth Short Story Prize - Commonwealth Foundation](https://commonwealthfoundation.com/short-story-prize/) |
+| Reedsy Learning | Creative writing, Publishing | [The Online Novel Writing Course from Reedsy Learning • Reedsy](https://reedsy.com/learning) |
+| Jane Friedman | Publishing, Creative writing | [Jane Friedman — Reporting on the Publishing Industry](https://janefriedman.com/) |
+| FID4SA Assamese Periodicals | Assamese Literature, Digital libraries | [FID für Südasien: Asama Sahitya Sabha Patrika (Jorhat/Guwahati, Asam Sahitya Sabha, c. 1927-1980)](https://www.fid4sa.de/en/resources/digital-text-collections/bengal-assam-periodicals/asama-sahitya-sabha-patrika) |
+| Parabaas | Bengali Literature, Publishing | [Parabaas : Books](https://www.parabaas.com/book.php?pub=Parabaas) |
+| Rajkamal Prakashan | Hindi Literature, Novels, Publishing | [Rajkamal Prakashan Samuh — Hindi Books, Literature & eBooks](https://rajkamalprakashan.com/) |
+| BookTrust | Children’s Books, Book recommendations | [BookTrust — Getting children reading](https://www.booktrust.org.uk/) |
+| Internet Speculative Fiction Database | Novels | [The Internet Speculative Fiction Database](https://www.isfdb.org/) |
+| Folger Digital Texts | English Literature, E-books, Historical Books | [Shakespeare's works — Folger Shakespeare Library](https://www.folger.edu/explore/shakespeares-works/) |
+| The Online Books Page | Digital libraries, Public-domain books | [The Online Books Page](https://onlinebooks.library.upenn.edu/) |
+| Oxford Learner’s Dictionaries | Dictionaries | [Oxford Learner's Dictionaries — Find definitions, translations, and grammar explanations at Oxford Learner's Dictionaries](https://www.oxfordlearnersdictionaries.com/) |

@@ -676,32 +676,32 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Books & Literature
 
-4 published websites.
+52 published websites.
 
-- E-books — —
-- Digital libraries — Open Library, Wikisource
-- Public-domain books — Standard Ebooks
-- Academic books — —
-- Audiobooks — LibriVox
-- Novels — —
-- Comics — —
-- Manga — —
-- Poetry — —
-- Book reviews — —
-- Book recommendations — —
-- Dictionaries — —
-- Encyclopedias — —
-- Creative writing — —
-- Publishing — —
-- Bengali Literature — —
-- Assamese Literature — —
-- English Literature — —
-- Hindi Literature — —
-- Children’s Books — —
-- Historical Books — —
-- Religious Books — —
-- Book Communities — —
-- Writing Competitions — —
+- E-books — OpenStax, Folger Digital Texts, Libby, OAPEN Library, Project MUSE, Rekhta, StoryWeaver, Standard Ebooks
+- Digital libraries — Open Library, Bichitra Tagore Online Variorum, Directory of Open Access Books, FID4SA Assamese Periodicals, OAPEN Library, The Online Books Page, Sefaria, SuttaCentral, Wikisource
+- Public-domain books — LibriVox, Loyal Books, The Online Books Page, Standard Ebooks
+- Academic books — OpenStax, Directory of Open Access Books, OAPEN Library, Project MUSE
+- Audiobooks — LibriVox, Libby, Loyal Books
+- Novels — Internet Speculative Fiction Database, Penguin Classics, Rajkamal Prakashan, The Booker Prizes, Standard Ebooks
+- Comics — Dark Horse Comics, Image Comics, Kodansha, MANGA Plus, VIZ
+- Manga — Kodansha, MANGA Plus, VIZ
+- Poetry — Academy of American Poets, Bichitra Tagore Online Variorum, Hindwi, Poetry Archive, Poetry Translation Centre, Rekhta
+- Book reviews — BookBrowse, Kirkus Reviews, Literary Hub, Publishers Weekly
+- Book recommendations — BookBrowse, BookTrust, Five Books, Kirkus Reviews, Literary Hub, The Booker Prizes
+- Dictionaries — Xobdo, Oxford Learner’s Dictionaries
+- Encyclopedias — Infoplease, Internet Encyclopedia of Philosophy, Stanford Encyclopedia of Philosophy
+- Creative writing — Bridport Prize, Jane Friedman, Poets & Writers, Reedsy Learning, Xahitya
+- Publishing — Jane Friedman, Parabaas, Pratham Books, Publishers Weekly, Rajkamal Prakashan, Reedsy Learning
+- Bengali Literature — Bichitra Tagore Online Variorum, Parabaas, Wikisource
+- Assamese Literature — FID4SA Assamese Periodicals, Xahitya, Wikisource
+- English Literature — Academy of American Poets, Folger Digital Texts, Penguin Classics, Victorian Web, Standard Ebooks
+- Hindi Literature — Hindwi, Rajkamal Prakashan, Wikisource
+- Children’s Books — BookTrust, Pratham Books, StoryWeaver
+- Historical Books — Folger Digital Texts, Victorian Web
+- Religious Books — Gita Supersite, Sefaria, SuttaCentral
+- Book Communities — BookBrowse
+- Writing Competitions — Bridport Prize, Commonwealth Foundation, Poets & Writers
 
 ## Government & Legal
 

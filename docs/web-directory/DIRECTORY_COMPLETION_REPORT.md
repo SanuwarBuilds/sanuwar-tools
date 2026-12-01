@@ -1,7 +1,7 @@
 # Directory completion dashboard
 
-Verified placements: 823 / 36,280 (2.268%).
-Published websites: 417. Last verification: 2026-12-01.
+Verified placements: 918 / 36,280 (2.53%).
+Published websites: 460. Last verification: 2026-12-01.
 
 The denominator counts eligible subcategory placements. Main rankings reuse the same websites. A complete ranking has 40 reviewed entries. Empty and incomplete topics remain queued for research. A shortage has not been established merely because fewer than 40 sites have been found.
 
@@ -11,14 +11,14 @@ The denominator counts eligible subcategory placements. Main rankings reuse the 
 | Requested subcategories | 918 |
 | Eligible subcategories | 907 |
 | Required placements | 36,280 |
-| Published eligible placements | 823 |
-| Missing placements | 35,457 |
-| Unique catalog websites | 442 |
-| Verified websites | 435 |
-| Published websites | 417 |
+| Published eligible placements | 918 |
+| Missing placements | 35,362 |
+| Unique catalog websites | 485 |
+| Verified websites | 478 |
+| Published websites | 460 |
 
-Main rankings: complete 3, incomplete 39, empty 0, blocked 1.
-Subcategories: complete 11, incomplete 154, empty 742, blocked 11.
+Main rankings: complete 4, incomplete 38, empty 0, blocked 1.
+Subcategories: complete 11, incomplete 175, empty 721, blocked 11.
 
 ## Main rankings and subcategories
 
@@ -44,7 +44,7 @@ Subcategories: complete 11, incomplete 154, empty 742, blocked 11.
 | science | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
 | health | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | travel | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
-| books | 40 | 5 | 5 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| books | 40 | 53 | 53 | 52 | 52 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | government | 40 | 3 | 3 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | sports | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | marketing | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
@@ -626,30 +626,30 @@ Subcategories: complete 11, incomplete 154, empty 742, blocked 11.
 | travel/airport-information | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | travel/travel-safety | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | travel/camping-resources | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/e-books | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/digital-libraries | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
-| books/public-domain-books | 40 | 2 | 2 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| books/academic-books | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/audiobooks | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| books/novels | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/comics | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/manga | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/poetry | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/book-reviews | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/book-recommendations | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/dictionaries | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/encyclopedias | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/creative-writing | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/publishing | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/bengali-literature | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/assamese-literature | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/english-literature | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/hindi-literature | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/childrens-books | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/historical-books | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/religious-books | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/book-communities | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| books/writing-competitions | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
+| books/e-books | 40 | 8 | 8 | 8 | 8 | 32 | 0 | 0 | 20% | INCOMPLETE |  |
+| books/digital-libraries | 40 | 9 | 9 | 9 | 9 | 31 | 0 | 0 | 22.5% | INCOMPLETE |  |
+| books/public-domain-books | 40 | 5 | 5 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| books/academic-books | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| books/audiobooks | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| books/novels | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| books/comics | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| books/manga | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| books/poetry | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| books/book-reviews | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| books/book-recommendations | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| books/dictionaries | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| books/encyclopedias | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| books/creative-writing | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| books/publishing | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| books/bengali-literature | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| books/assamese-literature | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| books/english-literature | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| books/hindi-literature | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| books/childrens-books | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| books/historical-books | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| books/religious-books | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| books/book-communities | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| books/writing-competitions | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | government/government-portals | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | government/indian-government-services | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | government/assam-government-services | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |

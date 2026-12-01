@@ -6373,7 +6373,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://www.sefaria.org"
+      "https://www.sefaria.org",
+      "https://www.sefaria.org/texts"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -6385,7 +6386,13 @@
       "title": "Sefaria — Jewish Religious Resources | SanuwarTools",
       "description": "Navigate Jewish texts by work, chapter and linked commentary."
     },
-    "favicon": "/assets/web-directory/sefaria.png"
+    "favicon": "/assets/web-directory/sefaria.png",
+    "related_categories": {
+      "books": [
+        "religious-books",
+        "digital-libraries"
+      ]
+    }
   },
   {
     "id": "suttacentral",
@@ -6440,7 +6447,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://suttacentral.net"
+      "https://suttacentral.net",
+      "https://suttacentral.net/"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -6451,6 +6459,12 @@
     "seo": {
       "title": "SuttaCentral — Buddhist resources | SanuwarTools",
       "description": "Compare early Buddhist discourses with available translations."
+    },
+    "related_categories": {
+      "books": [
+        "religious-books",
+        "digital-libraries"
+      ]
     }
   },
   {
@@ -6460,7 +6474,8 @@
     "url": "https://librivox.org",
     "category": "books",
     "subcategories": [
-      "audiobooks"
+      "audiobooks",
+      "public-domain-books"
     ],
     "tags": [
       "Audiobooks"
@@ -6505,7 +6520,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://librivox.org"
+      "https://librivox.org",
+      "https://librivox.org/"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -6526,7 +6542,10 @@
     "url": "https://standardebooks.org",
     "category": "books",
     "subcategories": [
-      "public-domain-books"
+      "public-domain-books",
+      "e-books",
+      "novels",
+      "english-literature"
     ],
     "tags": [
       "Public-domain books"
@@ -6571,7 +6590,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://standardebooks.org"
+      "https://standardebooks.org",
+      "https://standardebooks.org/ebooks"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -6591,7 +6611,10 @@
     "url": "https://wikisource.org",
     "category": "books",
     "subcategories": [
-      "digital-libraries"
+      "digital-libraries",
+      "assamese-literature",
+      "bengali-literature",
+      "hindi-literature"
     ],
     "tags": [
       "Digital libraries"
@@ -6611,7 +6634,10 @@
     "registration": "Optional for core use",
     "platform": "Web",
     "languages": [
-      "English"
+      "English",
+      "Assamese",
+      "Bengali",
+      "Hindi"
     ],
     "region": "Official web resource; local service availability varies",
     "scores": [
@@ -6636,7 +6662,10 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://wikisource.org"
+      "https://wikisource.org",
+      "https://as.wikisource.org/",
+      "https://bn.wikisource.org/",
+      "https://hi.wikisource.org/"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -26507,7 +26536,12 @@
       "title": "Xobdo | Sanuwar Web Directory",
       "description": "Look up Assamese words and compare meanings across languages in this community dictionary."
     },
-    "favicon": "/assets/web-directory/xobdo.png"
+    "favicon": "/assets/web-directory/xobdo.png",
+    "related_categories": {
+      "books": [
+        "dictionaries"
+      ]
+    }
   },
   {
     "id": "krishna-kanta-handiqui-state-open-university",
@@ -27219,7 +27253,13 @@
       "title": "OpenStax | Sanuwar Web Directory",
       "description": "Choose an openly available textbook by subject for a school or college course."
     },
-    "favicon": "/assets/web-directory/openstax.png"
+    "favicon": "/assets/web-directory/openstax.png",
+    "related_categories": {
+      "books": [
+        "academic-books",
+        "e-books"
+      ]
+    }
   },
   {
     "id": "harvard-professional-and-lifelong-learning",
@@ -29306,6 +29346,2945 @@
     "seo": {
       "title": "Infoplease | Sanuwar Web Directory",
       "description": "Look up world geography, historical timelines and almanac entries by topic."
+    },
+    "related_categories": {
+      "books": [
+        "encyclopedias"
+      ]
+    }
+  },
+  {
+    "id": "xahitya",
+    "slug": "xahitya",
+    "name": "Xahitya",
+    "url": "https://xahitya.org/",
+    "category": "books",
+    "subcategories": [
+      "assamese-literature",
+      "creative-writing"
+    ],
+    "tags": [
+      "Assamese Literature",
+      "Creative writing"
+    ],
+    "description": "Read Assamese essays, stories and literary contributions in this online magazine.",
+    "detail": "Read contemporary Assamese writing or browse historical periodicals. Check the issue date when citing a magazine contribution.",
+    "features": [
+      "Assamese Literature",
+      "Creative writing"
+    ],
+    "advantages": [
+      "Read Assamese essays, stories and literary contributions in this online magazine."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Assamese"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://xahitya.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://xahitya.org/",
+      "page_title": "home - সাহিত্য ডট অৰ্গ",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Xahitya | Sanuwar Web Directory",
+      "description": "Read Assamese essays, stories and literary contributions in this online magazine."
+    }
+  },
+  {
+    "id": "bichitra-tagore-online-variorum",
+    "slug": "bichitra-tagore-online-variorum",
+    "name": "Bichitra Tagore Online Variorum",
+    "url": "https://bichitra.jdvu.ac.in/",
+    "category": "books",
+    "subcategories": [
+      "bengali-literature",
+      "digital-libraries",
+      "poetry"
+    ],
+    "tags": [
+      "Bengali Literature",
+      "Digital libraries",
+      "Poetry"
+    ],
+    "description": "Compare versions of Rabindranath Tagore’s Bengali writings in Jadavpur University’s scholarly archive.",
+    "detail": "Explore Bengali editions and literary archives, including Tagore manuscripts and published texts that can be compared across versions.",
+    "features": [
+      "Bengali Literature",
+      "Digital libraries",
+      "Poetry"
+    ],
+    "advantages": [
+      "Compare versions of Rabindranath Tagore’s Bengali writings in Jadavpur University’s scholarly archive."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Bengali",
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://bichitra.jdvu.ac.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://bichitra.jdvu.ac.in/",
+      "page_title": "বিচিত্রা :: বৈদ্যুতিন রবীন্দ্র-রচনাসম্ভার :: স্কুল অব কালচারাল টেক্সটস অ্যাণ্ড রেকর্ডস, যাদবপুর বিশ্ববিদ্যালয়",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Bichitra Tagore Online Variorum | Sanuwar Web Directory",
+      "description": "Compare versions of Rabindranath Tagore’s Bengali writings in Jadavpur University’s scholarly archive."
+    },
+    "favicon": "/assets/web-directory/bichitra-tagore-online-variorum.png"
+  },
+  {
+    "id": "hindwi",
+    "slug": "hindwi",
+    "name": "Hindwi",
+    "url": "https://www.hindwi.org/",
+    "category": "books",
+    "subcategories": [
+      "hindi-literature",
+      "poetry"
+    ],
+    "tags": [
+      "Hindi Literature",
+      "Poetry"
+    ],
+    "description": "Read Hindi poems and prose by author, form or literary period.",
+    "detail": "Find Hindi stories, poems and books by author or genre through literary collections and publisher catalogs.",
+    "features": [
+      "Hindi Literature",
+      "Poetry"
+    ],
+    "advantages": [
+      "Read Hindi poems and prose by author, form or literary period."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Hindi"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.hindwi.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.hindwi.org/",
+      "page_title": "Hindi Kavita, Hindi Poems of famous poets | Hindwi",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Hindwi | Sanuwar Web Directory",
+      "description": "Read Hindi poems and prose by author, form or literary period."
+    },
+    "favicon": "/assets/web-directory/hindwi.png"
+  },
+  {
+    "id": "rekhta",
+    "slug": "rekhta",
+    "name": "Rekhta",
+    "url": "https://www.rekhta.org/",
+    "category": "books",
+    "subcategories": [
+      "poetry",
+      "e-books"
+    ],
+    "tags": [
+      "Poetry",
+      "E-books"
+    ],
+    "description": "Explore Urdu ghazals, listen to recitations and browse digitized books.",
+    "detail": "Look for a poem by title, poet or first line. Selected archives also offer readings or translations to compare with the text.",
+    "features": [
+      "Poetry",
+      "E-books"
+    ],
+    "advantages": [
+      "Explore Urdu ghazals, listen to recitations and browse digitized books."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Urdu",
+      "Hindi",
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.rekhta.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.rekhta.org/",
+      "page_title": "Urdu Poetry, Urdu Shayari of Famous Poets - Rekhta",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Rekhta | Sanuwar Web Directory",
+      "description": "Explore Urdu ghazals, listen to recitations and browse digitized books."
+    },
+    "favicon": "/assets/web-directory/rekhta.png"
+  },
+  {
+    "id": "pratham-books",
+    "slug": "pratham-books",
+    "name": "Pratham Books",
+    "url": "https://prathambooks.org/",
+    "category": "books",
+    "subcategories": [
+      "childrens-books",
+      "publishing"
+    ],
+    "tags": [
+      "Children’s Books",
+      "Publishing"
+    ],
+    "description": "Explore illustrated books from an Indian children’s publisher and discover its multilingual reading initiatives.",
+    "detail": "Choose stories by reading level, language and illustration style. Look for read-aloud or digital editions when reading together.",
+    "features": [
+      "Children’s Books",
+      "Publishing"
+    ],
+    "advantages": [
+      "Explore illustrated books from an Indian children’s publisher and discover its multilingual reading initiatives."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://prathambooks.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://prathambooks.org/",
+      "page_title": "Pratham Books: Nonprofit Publisher | Children's Books",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Pratham Books | Sanuwar Web Directory",
+      "description": "Explore illustrated books from an Indian children’s publisher and discover its multilingual reading initiatives."
+    }
+  },
+  {
+    "id": "storyweaver",
+    "slug": "storyweaver",
+    "name": "StoryWeaver",
+    "url": "https://storyweaver.org.in/",
+    "category": "books",
+    "subcategories": [
+      "childrens-books",
+      "e-books"
+    ],
+    "tags": [
+      "Children’s Books",
+      "E-books"
+    ],
+    "description": "Choose illustrated children’s stories by reading level and language.",
+    "detail": "Choose stories by reading level, language and illustration style. Look for read-aloud or digital editions when reading together.",
+    "features": [
+      "Children’s Books",
+      "E-books"
+    ],
+    "advantages": [
+      "Choose illustrated children’s stories by reading level and language."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://storyweaver.org.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://storyweaver.org.in/",
+      "page_title": "Digital Library of Stories for Kids | Stories | Storyweaver",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "StoryWeaver | Sanuwar Web Directory",
+      "description": "Choose illustrated children’s stories by reading level and language."
+    },
+    "favicon": "/assets/web-directory/storyweaver.png"
+  },
+  {
+    "id": "libby",
+    "slug": "libby",
+    "name": "Libby",
+    "url": "https://libbyapp.com/",
+    "category": "books",
+    "subcategories": [
+      "audiobooks",
+      "e-books"
+    ],
+    "tags": [
+      "Audiobooks",
+      "E-books"
+    ],
+    "description": "Borrow digital books and audiobooks through participating libraries using a library card.",
+    "detail": "Compare the narrator, language and recording length before choosing a download or library loan.",
+    "features": [
+      "Audiobooks",
+      "E-books"
+    ],
+    "advantages": [
+      "Borrow digital books and audiobooks through participating libraries using a library card."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://libbyapp.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://libbyapp.com/",
+      "page_title": "Libby",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Libby | Sanuwar Web Directory",
+      "description": "Borrow digital books and audiobooks through participating libraries using a library card."
+    },
+    "favicon": "/assets/web-directory/libby.png"
+  },
+  {
+    "id": "loyal-books",
+    "slug": "loyal-books",
+    "name": "Loyal Books",
+    "url": "https://www.loyalbooks.com/",
+    "category": "books",
+    "subcategories": [
+      "audiobooks",
+      "public-domain-books"
+    ],
+    "tags": [
+      "Audiobooks",
+      "Public-domain books"
+    ],
+    "description": "Browse public-domain audiobook recordings by genre and language.",
+    "detail": "Compare the narrator, language and recording length before choosing a download or library loan.",
+    "features": [
+      "Audiobooks",
+      "Public-domain books"
+    ],
+    "advantages": [
+      "Browse public-domain audiobook recordings by genre and language."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.loyalbooks.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.loyalbooks.com/",
+      "page_title": "7,000+ Free Audio Books & eBook Downloads - Loyal Books",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Loyal Books | Sanuwar Web Directory",
+      "description": "Browse public-domain audiobook recordings by genre and language."
+    },
+    "favicon": "/assets/web-directory/loyal-books.png"
+  },
+  {
+    "id": "oapen-library",
+    "slug": "oapen-library",
+    "name": "OAPEN Library",
+    "url": "https://library.oapen.org/",
+    "category": "books",
+    "subcategories": [
+      "academic-books",
+      "digital-libraries",
+      "e-books"
+    ],
+    "tags": [
+      "Academic books",
+      "Digital libraries",
+      "E-books"
+    ],
+    "description": "Search a collection of openly accessible scholarly monographs by subject and publisher.",
+    "detail": "Search scholarly monographs and textbooks by discipline. A publisher’s record usually identifies the edition, license and available formats.",
+    "features": [
+      "Academic books",
+      "Digital libraries",
+      "E-books"
+    ],
+    "advantages": [
+      "Search a collection of openly accessible scholarly monographs by subject and publisher."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://library.oapen.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://library.oapen.org/",
+      "page_title": "OAPEN Home",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "OAPEN Library | Sanuwar Web Directory",
+      "description": "Search a collection of openly accessible scholarly monographs by subject and publisher."
+    }
+  },
+  {
+    "id": "directory-of-open-access-books",
+    "slug": "directory-of-open-access-books",
+    "name": "Directory of Open Access Books",
+    "url": "https://www.doabooks.org/",
+    "category": "books",
+    "subcategories": [
+      "academic-books",
+      "digital-libraries"
+    ],
+    "tags": [
+      "Academic books",
+      "Digital libraries"
+    ],
+    "description": "Discover peer-reviewed open-access books and follow links to their publishers.",
+    "detail": "Search scholarly monographs and textbooks by discipline. A publisher’s record usually identifies the edition, license and available formats.",
+    "features": [
+      "Academic books",
+      "Digital libraries"
+    ],
+    "advantages": [
+      "Discover peer-reviewed open-access books and follow links to their publishers."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.doabooks.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://doabooks.org/",
+      "page_title": "Directory of Open Access Books | Directory of Open Access Books",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Directory of Open Access Books | Sanuwar Web Directory",
+      "description": "Discover peer-reviewed open-access books and follow links to their publishers."
+    }
+  },
+  {
+    "id": "project-muse",
+    "slug": "project-muse",
+    "name": "Project MUSE",
+    "url": "https://muse.jhu.edu/",
+    "category": "books",
+    "subcategories": [
+      "academic-books",
+      "e-books"
+    ],
+    "tags": [
+      "Academic books",
+      "E-books"
+    ],
+    "description": "Look up university press books and check which editions are available through your institution.",
+    "detail": "Search scholarly monographs and textbooks by discipline. A publisher’s record usually identifies the edition, license and available formats.",
+    "features": [
+      "Academic books",
+      "E-books"
+    ],
+    "advantages": [
+      "Look up university press books and check which editions are available through your institution."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://muse.jhu.edu/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://muse.jhu.edu/",
+      "page_title": "Project MUSE",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Project MUSE | Sanuwar Web Directory",
+      "description": "Look up university press books and check which editions are available through your institution."
+    },
+    "favicon": "/assets/web-directory/project-muse.png"
+  },
+  {
+    "id": "victorian-web",
+    "slug": "victorian-web",
+    "name": "Victorian Web",
+    "url": "https://victorianweb.org/",
+    "category": "books",
+    "subcategories": [
+      "english-literature",
+      "historical-books"
+    ],
+    "tags": [
+      "English Literature",
+      "Historical Books"
+    ],
+    "description": "Explore Victorian authors, illustrated editions and the historical setting of their writing.",
+    "detail": "Browse English-language novels, poetry and drama. Compare the editor, notes and historical context when choosing an edition.",
+    "features": [
+      "English Literature",
+      "Historical Books"
+    ],
+    "advantages": [
+      "Explore Victorian authors, illustrated editions and the historical setting of their writing."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://victorianweb.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://victorianweb.org/",
+      "page_title": "The Victorian Web: Linking Scholarship, Teaching and Learning since 1994",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Victorian Web | Sanuwar Web Directory",
+      "description": "Explore Victorian authors, illustrated editions and the historical setting of their writing."
+    }
+  },
+  {
+    "id": "academy-of-american-poets",
+    "slug": "academy-of-american-poets",
+    "name": "Academy of American Poets",
+    "url": "https://poets.org/poems",
+    "category": "books",
+    "subcategories": [
+      "poetry",
+      "english-literature"
+    ],
+    "tags": [
+      "Poetry",
+      "English Literature"
+    ],
+    "description": "Read poems from the academy’s archive and discover the poets behind them.",
+    "detail": "Look for a poem by title, poet or first line. Selected archives also offer readings or translations to compare with the text.",
+    "features": [
+      "Poetry",
+      "English Literature"
+    ],
+    "advantages": [
+      "Read poems from the academy’s archive and discover the poets behind them."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://poets.org/poems"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://poets.org/poems",
+      "page_title": "Poems | Academy of American Poets",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Academy of American Poets | Sanuwar Web Directory",
+      "description": "Read poems from the academy’s archive and discover the poets behind them."
+    }
+  },
+  {
+    "id": "poetry-archive",
+    "slug": "poetry-archive",
+    "name": "Poetry Archive",
+    "url": "https://poetryarchive.org/",
+    "category": "books",
+    "subcategories": [
+      "poetry"
+    ],
+    "tags": [
+      "Poetry"
+    ],
+    "description": "Listen to poets read their own work and follow the text where available.",
+    "detail": "Look for a poem by title, poet or first line. Selected archives also offer readings or translations to compare with the text.",
+    "features": [
+      "Poetry"
+    ],
+    "advantages": [
+      "Listen to poets read their own work and follow the text where available."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://poetryarchive.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://poetryarchive.org/",
+      "page_title": "Poetry Archive",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Poetry Archive | Sanuwar Web Directory",
+      "description": "Listen to poets read their own work and follow the text where available."
+    }
+  },
+  {
+    "id": "poetry-translation-centre",
+    "slug": "poetry-translation-centre",
+    "name": "Poetry Translation Centre",
+    "url": "https://www.poetrytranslation.org/",
+    "category": "books",
+    "subcategories": [
+      "poetry"
+    ],
+    "tags": [
+      "Poetry"
+    ],
+    "description": "Read poems alongside English translations and explore the work of translators.",
+    "detail": "Look for a poem by title, poet or first line. Selected archives also offer readings or translations to compare with the text.",
+    "features": [
+      "Poetry"
+    ],
+    "advantages": [
+      "Read poems alongside English translations and explore the work of translators."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.poetrytranslation.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.poetrytranslation.org/",
+      "page_title": "Home - Poetry Translation Centre",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Poetry Translation Centre | Sanuwar Web Directory",
+      "description": "Read poems alongside English translations and explore the work of translators."
+    }
+  },
+  {
+    "id": "literary-hub",
+    "slug": "literary-hub",
+    "name": "Literary Hub",
+    "url": "https://lithub.com/",
+    "category": "books",
+    "subcategories": [
+      "book-reviews",
+      "book-recommendations"
+    ],
+    "tags": [
+      "Book reviews",
+      "Book recommendations"
+    ],
+    "description": "Find literary criticism, interviews and reading lists from the editors of Literary Hub.",
+    "detail": "Read the review alongside a book’s publication details to see which edition, audience and genre the reviewer discusses.",
+    "features": [
+      "Book reviews",
+      "Book recommendations"
+    ],
+    "advantages": [
+      "Find literary criticism, interviews and reading lists from the editors of Literary Hub."
+    ],
+    "limitations": [
+      "Reviews and catalog descriptions may refer to a different edition from the one available locally."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://lithub.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://lithub.com/",
+      "page_title": "Literary Hub",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Literary Hub | Sanuwar Web Directory",
+      "description": "Find literary criticism, interviews and reading lists from the editors of Literary Hub."
+    }
+  },
+  {
+    "id": "kirkus-reviews",
+    "slug": "kirkus-reviews",
+    "name": "Kirkus Reviews",
+    "url": "https://www.kirkusreviews.com/book-reviews/",
+    "category": "books",
+    "subcategories": [
+      "book-reviews",
+      "book-recommendations"
+    ],
+    "tags": [
+      "Book reviews",
+      "Book recommendations"
+    ],
+    "description": "Browse editorial book reviews by genre and age group before choosing what to read.",
+    "detail": "Read the review alongside a book’s publication details to see which edition, audience and genre the reviewer discusses.",
+    "features": [
+      "Book reviews",
+      "Book recommendations"
+    ],
+    "advantages": [
+      "Browse editorial book reviews by genre and age group before choosing what to read."
+    ],
+    "limitations": [
+      "Reviews and catalog descriptions may refer to a different edition from the one available locally."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.kirkusreviews.com/book-reviews/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.kirkusreviews.com/discover-books/",
+      "page_title": "Book Reviews & Recommendations | Kirkus Reviews",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kirkus Reviews | Sanuwar Web Directory",
+      "description": "Browse editorial book reviews by genre and age group before choosing what to read."
+    }
+  },
+  {
+    "id": "publishers-weekly",
+    "slug": "publishers-weekly",
+    "name": "Publishers Weekly",
+    "url": "https://www.publishersweekly.com/",
+    "category": "books",
+    "subcategories": [
+      "publishing",
+      "book-reviews"
+    ],
+    "tags": [
+      "Publishing",
+      "Book reviews"
+    ],
+    "description": "Follow trade publishing news and look up prepublication book reviews.",
+    "detail": "Find publishers, editorial resources and guidance for authors. Check a publisher’s current submissions policy before sending work.",
+    "features": [
+      "Publishing",
+      "Book reviews"
+    ],
+    "advantages": [
+      "Follow trade publishing news and look up prepublication book reviews."
+    ],
+    "limitations": [
+      "Reviews and catalog descriptions may refer to a different edition from the one available locally."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.publishersweekly.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.publishersweekly.com/",
+      "page_title": "Book Reviews, Bestselling Books & Publishing Business News | Publishers Weekly",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Publishers Weekly | Sanuwar Web Directory",
+      "description": "Follow trade publishing news and look up prepublication book reviews."
+    },
+    "favicon": "/assets/web-directory/publishers-weekly.png"
+  },
+  {
+    "id": "five-books",
+    "slug": "five-books",
+    "name": "Five Books",
+    "url": "https://fivebooks.com/",
+    "category": "books",
+    "subcategories": [
+      "book-recommendations"
+    ],
+    "tags": [
+      "Book recommendations"
+    ],
+    "description": "Explore expert interviews that explain five recommended books on a subject.",
+    "detail": "Start with a book you enjoyed and use read-alikes, prize lists or subject-specific recommendations to choose your next read.",
+    "features": [
+      "Book recommendations"
+    ],
+    "advantages": [
+      "Explore expert interviews that explain five recommended books on a subject."
+    ],
+    "limitations": [
+      "Reviews and catalog descriptions may refer to a different edition from the one available locally."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://fivebooks.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://fivebooks.com/",
+      "page_title": "Five Books - Expert Book Recommendations",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Five Books | Sanuwar Web Directory",
+      "description": "Explore expert interviews that explain five recommended books on a subject."
+    }
+  },
+  {
+    "id": "bookbrowse",
+    "slug": "bookbrowse",
+    "name": "BookBrowse",
+    "url": "https://www.bookbrowse.com/",
+    "category": "books",
+    "subcategories": [
+      "book-reviews",
+      "book-recommendations",
+      "book-communities"
+    ],
+    "tags": [
+      "Book reviews",
+      "Book recommendations",
+      "Book Communities"
+    ],
+    "description": "Find read-alikes, reviews and discussion materials for book clubs.",
+    "detail": "Read the review alongside a book’s publication details to see which edition, audience and genre the reviewer discusses.",
+    "features": [
+      "Book reviews",
+      "Book recommendations",
+      "Book Communities"
+    ],
+    "advantages": [
+      "Find read-alikes, reviews and discussion materials for book clubs."
+    ],
+    "limitations": [
+      "Reviews and catalog descriptions may refer to a different edition from the one available locally."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.bookbrowse.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.bookbrowse.com/",
+      "page_title": "BookBrowse: Your Guide to Exceptional Books",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "BookBrowse | Sanuwar Web Directory",
+      "description": "Find read-alikes, reviews and discussion materials for book clubs."
+    }
+  },
+  {
+    "id": "the-booker-prizes",
+    "slug": "the-booker-prizes",
+    "name": "The Booker Prizes",
+    "url": "https://thebookerprizes.com/",
+    "category": "books",
+    "subcategories": [
+      "novels",
+      "book-recommendations"
+    ],
+    "tags": [
+      "Novels",
+      "Book recommendations"
+    ],
+    "description": "Browse fiction longlists and shortlists by prize year and read about the nominated novels.",
+    "detail": "Discover fiction through prize lists, publisher catalogs and bibliographies. Check the translator and series order before choosing an edition.",
+    "features": [
+      "Novels",
+      "Book recommendations"
+    ],
+    "advantages": [
+      "Browse fiction longlists and shortlists by prize year and read about the nominated novels."
+    ],
+    "limitations": [
+      "Reviews and catalog descriptions may refer to a different edition from the one available locally."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://thebookerprizes.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://thebookerprizes.com/",
+      "page_title": "The Booker Prizes",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "The Booker Prizes | Sanuwar Web Directory",
+      "description": "Browse fiction longlists and shortlists by prize year and read about the nominated novels."
+    }
+  },
+  {
+    "id": "penguin-classics",
+    "slug": "penguin-classics",
+    "name": "Penguin Classics",
+    "url": "https://www.penguinclassics.com/",
+    "category": "books",
+    "subcategories": [
+      "novels",
+      "english-literature"
+    ],
+    "tags": [
+      "Novels",
+      "English Literature"
+    ],
+    "description": "Explore the publisher’s editions of classic novels and literature in translation.",
+    "detail": "Discover fiction through prize lists, publisher catalogs and bibliographies. Check the translator and series order before choosing an edition.",
+    "features": [
+      "Novels",
+      "English Literature"
+    ],
+    "advantages": [
+      "Explore the publisher’s editions of classic novels and literature in translation."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.penguinclassics.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://penguinclassics.com/",
+      "page_title": "Penguin Classics",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Penguin Classics | Sanuwar Web Directory",
+      "description": "Explore the publisher’s editions of classic novels and literature in translation."
+    }
+  },
+  {
+    "id": "viz",
+    "slug": "viz",
+    "name": "VIZ",
+    "url": "https://www.viz.com/read",
+    "category": "books",
+    "subcategories": [
+      "manga",
+      "comics"
+    ],
+    "tags": [
+      "Manga",
+      "Comics"
+    ],
+    "description": "Browse official English editions of manga and check preview chapters and reading plans.",
+    "detail": "Use official publishers to find licensed chapters and collected volumes. Check language and regional availability for each series.",
+    "features": [
+      "Manga",
+      "Comics"
+    ],
+    "advantages": [
+      "Browse official English editions of manga and check preview chapters and reading plans."
+    ],
+    "limitations": [
+      "Preview chapters, digital purchases and release dates vary by territory."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.viz.com/read"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.viz.com/manga-books",
+      "page_title": "VIZ | Read the Best Manga",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "VIZ | Sanuwar Web Directory",
+      "description": "Browse official English editions of manga and check preview chapters and reading plans."
+    },
+    "favicon": "/assets/web-directory/viz.png"
+  },
+  {
+    "id": "manga-plus",
+    "slug": "manga-plus",
+    "name": "MANGA Plus",
+    "url": "https://mangaplus.shueisha.co.jp/",
+    "category": "books",
+    "subcategories": [
+      "manga",
+      "comics"
+    ],
+    "tags": [
+      "Manga",
+      "Comics"
+    ],
+    "description": "Read officially released manga chapters and check title-specific access rules.",
+    "detail": "Use official publishers to find licensed chapters and collected volumes. Check language and regional availability for each series.",
+    "features": [
+      "Manga",
+      "Comics"
+    ],
+    "advantages": [
+      "Read officially released manga chapters and check title-specific access rules."
+    ],
+    "limitations": [
+      "Preview chapters, digital purchases and release dates vary by territory."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://mangaplus.shueisha.co.jp/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://mangaplus.shueisha.co.jp/",
+      "page_title": "MANGA Plus by SHUEISHA",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "MANGA Plus | Sanuwar Web Directory",
+      "description": "Read officially released manga chapters and check title-specific access rules."
+    },
+    "favicon": "/assets/web-directory/manga-plus.png"
+  },
+  {
+    "id": "kodansha",
+    "slug": "kodansha",
+    "name": "Kodansha",
+    "url": "https://kodansha.us/",
+    "category": "books",
+    "subcategories": [
+      "manga",
+      "comics"
+    ],
+    "tags": [
+      "Manga",
+      "Comics"
+    ],
+    "description": "Find English-language manga volumes, preview chapters and publication information.",
+    "detail": "Use official publishers to find licensed chapters and collected volumes. Check language and regional availability for each series.",
+    "features": [
+      "Manga",
+      "Comics"
+    ],
+    "advantages": [
+      "Find English-language manga volumes, preview chapters and publication information."
+    ],
+    "limitations": [
+      "Preview chapters, digital purchases and release dates vary by territory."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://kodansha.us/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://kodansha.us/",
+      "page_title": "Kodansha – Manga & Books – Discover Kodansha",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Kodansha | Sanuwar Web Directory",
+      "description": "Find English-language manga volumes, preview chapters and publication information."
+    },
+    "favicon": "/assets/web-directory/kodansha.png"
+  },
+  {
+    "id": "dark-horse-comics",
+    "slug": "dark-horse-comics",
+    "name": "Dark Horse Comics",
+    "url": "https://www.darkhorse.com/",
+    "category": "books",
+    "subcategories": [
+      "comics"
+    ],
+    "tags": [
+      "Comics"
+    ],
+    "description": "Explore comics and graphic novels through the publisher’s series and issue listings.",
+    "detail": "Browse publisher catalogs by series and issue to find the reading order, previews and release information.",
+    "features": [
+      "Comics"
+    ],
+    "advantages": [
+      "Explore comics and graphic novels through the publisher’s series and issue listings."
+    ],
+    "limitations": [
+      "Preview chapters, digital purchases and release dates vary by territory."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.darkhorse.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.darkhorse.com/",
+      "page_title": "Home page :: Dark Horse Comics",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Dark Horse Comics | Sanuwar Web Directory",
+      "description": "Explore comics and graphic novels through the publisher’s series and issue listings."
+    }
+  },
+  {
+    "id": "image-comics",
+    "slug": "image-comics",
+    "name": "Image Comics",
+    "url": "https://imagecomics.com/comics",
+    "category": "books",
+    "subcategories": [
+      "comics"
+    ],
+    "tags": [
+      "Comics"
+    ],
+    "description": "Look up creator-owned comics by series and check release details for individual issues.",
+    "detail": "Browse publisher catalogs by series and issue to find the reading order, previews and release information.",
+    "features": [
+      "Comics"
+    ],
+    "advantages": [
+      "Look up creator-owned comics by series and check release details for individual issues."
+    ],
+    "limitations": [
+      "Preview chapters, digital purchases and release dates vary by territory."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://imagecomics.com/comics"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://imagecomics.com/comics/series",
+      "page_title": "Comics Series | Image Comics",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Image Comics | Sanuwar Web Directory",
+      "description": "Look up creator-owned comics by series and check release details for individual issues."
+    },
+    "favicon": "/assets/web-directory/image-comics.png"
+  },
+  {
+    "id": "stanford-encyclopedia-of-philosophy",
+    "slug": "stanford-encyclopedia-of-philosophy",
+    "name": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/",
+    "category": "books",
+    "subcategories": [
+      "encyclopedias"
+    ],
+    "tags": [
+      "Encyclopedias"
+    ],
+    "description": "Consult scholarly reference articles and follow bibliographies on philosophy topics.",
+    "detail": "Start with a reference entry for an overview, then follow its bibliography for deeper reading.",
+    "features": [
+      "Encyclopedias",
+      "Academic books"
+    ],
+    "advantages": [
+      "Consult scholarly reference articles and follow bibliographies on philosophy topics."
+    ],
+    "limitations": [
+      "Consult the specific entry for its context before quoting a definition."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://plato.stanford.edu/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://plato.stanford.edu/",
+      "page_title": "Stanford Encyclopedia of Philosophy",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Stanford Encyclopedia of Philosophy | Sanuwar Web Directory",
+      "description": "Consult scholarly reference articles and follow bibliographies on philosophy topics."
+    },
+    "favicon": "/assets/web-directory/stanford-encyclopedia-of-philosophy.png"
+  },
+  {
+    "id": "internet-encyclopedia-of-philosophy",
+    "slug": "internet-encyclopedia-of-philosophy",
+    "name": "Internet Encyclopedia of Philosophy",
+    "url": "https://iep.utm.edu/",
+    "category": "books",
+    "subcategories": [
+      "encyclopedias"
+    ],
+    "tags": [
+      "Encyclopedias"
+    ],
+    "description": "Read philosophy reference articles and check their suggested further reading.",
+    "detail": "Start with a reference entry for an overview, then follow its bibliography for deeper reading.",
+    "features": [
+      "Encyclopedias"
+    ],
+    "advantages": [
+      "Read philosophy reference articles and check their suggested further reading."
+    ],
+    "limitations": [
+      "Consult the specific entry for its context before quoting a definition."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://iep.utm.edu/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://iep.utm.edu/",
+      "page_title": "Internet Encyclopedia of Philosophy | An encyclopedia of philosophy articles written by professional philosophers.",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Internet Encyclopedia of Philosophy | Sanuwar Web Directory",
+      "description": "Read philosophy reference articles and check their suggested further reading."
+    }
+  },
+  {
+    "id": "gita-supersite",
+    "slug": "gita-supersite",
+    "name": "Gita Supersite",
+    "url": "https://www.gitasupersite.iitk.ac.in/",
+    "category": "books",
+    "subcategories": [
+      "religious-books"
+    ],
+    "tags": [
+      "Religious Books"
+    ],
+    "description": "Compare verses, translations and commentaries on the Bhagavad Gita through IIT Kanpur’s portal.",
+    "detail": "Compare the original text with named translations and commentaries. Edition and translator information matter when citing a passage.",
+    "features": [
+      "Religious Books"
+    ],
+    "advantages": [
+      "Compare verses, translations and commentaries on the Bhagavad Gita through IIT Kanpur’s portal."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Sanskrit",
+      "Hindi",
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.gitasupersite.iitk.ac.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://heritage.iitk.ac.in/gitasupersite",
+      "page_title": "Gita Supersite, IIT Kanpur — the legacy portal and Heritage IITKanpur | Heritage IITKanpur",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Gita Supersite | Sanuwar Web Directory",
+      "description": "Compare verses, translations and commentaries on the Bhagavad Gita through IIT Kanpur’s portal."
+    }
+  },
+  {
+    "id": "poets-writers",
+    "slug": "poets-writers",
+    "name": "Poets & Writers",
+    "url": "https://www.pw.org/grants",
+    "category": "books",
+    "subcategories": [
+      "writing-competitions",
+      "creative-writing"
+    ],
+    "tags": [
+      "Writing Competitions",
+      "Creative writing"
+    ],
+    "description": "Search the writing contests database and check individual organizers’ eligibility and fee details.",
+    "detail": "Check the organizer’s current rules for eligibility, closing date, word count, rights and entry fees before submitting.",
+    "features": [
+      "Writing Competitions",
+      "Creative writing"
+    ],
+    "advantages": [
+      "Search the writing contests database and check individual organizers’ eligibility and fee details."
+    ],
+    "limitations": [
+      "Entries are accepted only during the organizer’s published submission window."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.pw.org/grants"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.pw.org/grants",
+      "page_title": "Writing Contests, Grants & Awards November/December 2026 | Poets & Writers",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Poets & Writers | Sanuwar Web Directory",
+      "description": "Search the writing contests database and check individual organizers’ eligibility and fee details."
+    },
+    "favicon": "/assets/web-directory/poets-writers.png"
+  },
+  {
+    "id": "bridport-prize",
+    "slug": "bridport-prize",
+    "name": "Bridport Prize",
+    "url": "https://bridportprize.org.uk/the-competition/short-story/",
+    "category": "books",
+    "subcategories": [
+      "writing-competitions",
+      "creative-writing"
+    ],
+    "tags": [
+      "Writing Competitions",
+      "Creative writing"
+    ],
+    "description": "Read the organizer’s short-story competition rules, word limits and entry conditions.",
+    "detail": "Check the organizer’s current rules for eligibility, closing date, word count, rights and entry fees before submitting.",
+    "features": [
+      "Writing Competitions",
+      "Creative writing"
+    ],
+    "advantages": [
+      "Read the organizer’s short-story competition rules, word limits and entry conditions."
+    ],
+    "limitations": [
+      "Entries are accepted only during the organizer’s published submission window."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://bridportprize.org.uk/the-competition/short-story/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://bridportprize.org.uk/the-competition/short-story/",
+      "page_title": "Short Story - Bridport Prize",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Bridport Prize | Sanuwar Web Directory",
+      "description": "Read the organizer’s short-story competition rules, word limits and entry conditions."
+    },
+    "favicon": "/assets/web-directory/bridport-prize.png"
+  },
+  {
+    "id": "commonwealth-foundation",
+    "slug": "commonwealth-foundation",
+    "name": "Commonwealth Foundation",
+    "url": "https://commonwealthfoundation.com/short-story-prize/",
+    "category": "books",
+    "subcategories": [
+      "writing-competitions"
+    ],
+    "tags": [
+      "Writing Competitions"
+    ],
+    "description": "Find eligibility rules and submission guidance for the Commonwealth Short Story Prize.",
+    "detail": "Check the organizer’s current rules for eligibility, closing date, word count, rights and entry fees before submitting.",
+    "features": [
+      "Writing Competitions"
+    ],
+    "advantages": [
+      "Find eligibility rules and submission guidance for the Commonwealth Short Story Prize."
+    ],
+    "limitations": [
+      "Entries are accepted only during the organizer’s published submission window."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://commonwealthfoundation.com/short-story-prize/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://commonwealthfoundation.com/short-story-prize/",
+      "page_title": "Commonwealth Short Story Prize - Commonwealth Foundation",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Commonwealth Foundation | Sanuwar Web Directory",
+      "description": "Find eligibility rules and submission guidance for the Commonwealth Short Story Prize."
+    }
+  },
+  {
+    "id": "reedsy-learning",
+    "slug": "reedsy-learning",
+    "name": "Reedsy Learning",
+    "url": "https://reedsy.com/learning",
+    "category": "books",
+    "subcategories": [
+      "creative-writing",
+      "publishing"
+    ],
+    "tags": [
+      "Creative writing",
+      "Publishing"
+    ],
+    "description": "Explore lessons on drafting, revising and publishing a book.",
+    "detail": "Explore practical guidance for drafting and revising fiction, poetry or prose, then try an exercise in your own manuscript.",
+    "features": [
+      "Creative writing",
+      "Publishing"
+    ],
+    "advantages": [
+      "Explore lessons on drafting, revising and publishing a book."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://reedsy.com/learning"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://reedsy.com/learning",
+      "page_title": "The Online Novel Writing Course from Reedsy Learning • Reedsy",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Reedsy Learning | Sanuwar Web Directory",
+      "description": "Explore lessons on drafting, revising and publishing a book."
+    },
+    "favicon": "/assets/web-directory/reedsy-learning.png"
+  },
+  {
+    "id": "jane-friedman",
+    "slug": "jane-friedman",
+    "name": "Jane Friedman",
+    "url": "https://janefriedman.com/",
+    "category": "books",
+    "subcategories": [
+      "publishing",
+      "creative-writing"
+    ],
+    "tags": [
+      "Publishing",
+      "Creative writing"
+    ],
+    "description": "Read practical guidance on book proposals, publishing contracts and the author business.",
+    "detail": "Find publishers, editorial resources and guidance for authors. Check a publisher’s current submissions policy before sending work.",
+    "features": [
+      "Publishing",
+      "Creative writing"
+    ],
+    "advantages": [
+      "Read practical guidance on book proposals, publishing contracts and the author business."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://janefriedman.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://janefriedman.com/",
+      "page_title": "Jane Friedman | Reporting on the Publishing Industry",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Jane Friedman | Sanuwar Web Directory",
+      "description": "Read practical guidance on book proposals, publishing contracts and the author business."
+    },
+    "favicon": "/assets/web-directory/jane-friedman.png"
+  },
+  {
+    "id": "fid4sa-assamese-periodicals",
+    "slug": "fid4sa-assamese-periodicals",
+    "name": "FID4SA Assamese Periodicals",
+    "url": "https://www.fid4sa.de/en/resources/digital-text-collections/bengal-assam-periodicals/asama-sahitya-sabha-patrika",
+    "category": "books",
+    "subcategories": [
+      "assamese-literature",
+      "digital-libraries"
+    ],
+    "tags": [
+      "Assamese Literature",
+      "Digital libraries"
+    ],
+    "description": "Find digitized issues of Asama Sahitya Sabha Patrika through a South Asia research library.",
+    "detail": "Read contemporary Assamese writing or browse historical periodicals. Check the issue date when citing a magazine contribution.",
+    "features": [
+      "Assamese Literature",
+      "Digital libraries"
+    ],
+    "advantages": [
+      "Find digitized issues of Asama Sahitya Sabha Patrika through a South Asia research library."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English",
+      "Assamese"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.fid4sa.de/en/resources/digital-text-collections/bengal-assam-periodicals/asama-sahitya-sabha-patrika"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.fid4sa.de/en/resources/digital-text-collections/bengal-assam-periodicals/asama-sahitya-sabha-patrika",
+      "page_title": "FID für Südasien: Asama Sahitya Sabha Patrika (Jorhat/Guwahati, Asam Sahitya Sabha, c. 1927-1980)",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "FID4SA Assamese Periodicals | Sanuwar Web Directory",
+      "description": "Find digitized issues of Asama Sahitya Sabha Patrika through a South Asia research library."
+    }
+  },
+  {
+    "id": "parabaas",
+    "slug": "parabaas",
+    "name": "Parabaas",
+    "url": "https://www.parabaas.com/book.php?pub=Parabaas",
+    "category": "books",
+    "subcategories": [
+      "bengali-literature",
+      "publishing"
+    ],
+    "tags": [
+      "Bengali Literature",
+      "Publishing"
+    ],
+    "description": "Browse Bengali books published by Parabaas and check catalog information for individual titles.",
+    "detail": "Explore Bengali editions and literary archives, including Tagore manuscripts and published texts that can be compared across versions.",
+    "features": [
+      "Bengali Literature",
+      "Publishing"
+    ],
+    "advantages": [
+      "Browse Bengali books published by Parabaas and check catalog information for individual titles."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Bengali",
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.parabaas.com/book.php?pub=Parabaas"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.parabaas.com/book.php?pub=Parabaas",
+      "page_title": "Parabaas : Books",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Parabaas | Sanuwar Web Directory",
+      "description": "Browse Bengali books published by Parabaas and check catalog information for individual titles."
+    },
+    "favicon": "/assets/web-directory/parabaas.png"
+  },
+  {
+    "id": "rajkamal-prakashan",
+    "slug": "rajkamal-prakashan",
+    "name": "Rajkamal Prakashan",
+    "url": "https://rajkamalprakashan.com/",
+    "category": "books",
+    "subcategories": [
+      "hindi-literature",
+      "novels",
+      "publishing"
+    ],
+    "tags": [
+      "Hindi Literature",
+      "Novels",
+      "Publishing"
+    ],
+    "description": "Explore a Hindi publisher’s catalog of novels, poetry and literary criticism.",
+    "detail": "Find Hindi stories, poems and books by author or genre through literary collections and publisher catalogs.",
+    "features": [
+      "Hindi Literature",
+      "Novels",
+      "Publishing"
+    ],
+    "advantages": [
+      "Explore a Hindi publisher’s catalog of novels, poetry and literary criticism."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Hindi"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://rajkamalprakashan.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.rajkamalprakashan.com/",
+      "page_title": "Rajkamal Prakashan Samuh — Hindi Books, Literature & eBooks",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Rajkamal Prakashan | Sanuwar Web Directory",
+      "description": "Explore a Hindi publisher’s catalog of novels, poetry and literary criticism."
+    }
+  },
+  {
+    "id": "booktrust",
+    "slug": "booktrust",
+    "name": "BookTrust",
+    "url": "https://www.booktrust.org.uk/",
+    "category": "books",
+    "subcategories": [
+      "childrens-books",
+      "book-recommendations"
+    ],
+    "tags": [
+      "Children’s Books",
+      "Book recommendations"
+    ],
+    "description": "Find children’s reading recommendations and booklists for different ages.",
+    "detail": "Choose stories by reading level, language and illustration style. Look for read-aloud or digital editions when reading together.",
+    "features": [
+      "Children’s Books",
+      "Book recommendations"
+    ],
+    "advantages": [
+      "Find children’s reading recommendations and booklists for different ages."
+    ],
+    "limitations": [
+      "Reviews and catalog descriptions may refer to a different edition from the one available locally."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.booktrust.org.uk/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.booktrust.org.uk/",
+      "page_title": "BookTrust | Getting children reading",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "BookTrust | Sanuwar Web Directory",
+      "description": "Find children’s reading recommendations and booklists for different ages."
+    }
+  },
+  {
+    "id": "internet-speculative-fiction-database",
+    "slug": "internet-speculative-fiction-database",
+    "name": "Internet Speculative Fiction Database",
+    "url": "https://www.isfdb.org/",
+    "category": "books",
+    "subcategories": [
+      "novels"
+    ],
+    "tags": [
+      "Novels"
+    ],
+    "description": "Look up science fiction and fantasy publications, including editions and series order.",
+    "detail": "Discover fiction through prize lists, publisher catalogs and bibliographies. Check the translator and series order before choosing an edition.",
+    "features": [
+      "Novels"
+    ],
+    "advantages": [
+      "Look up science fiction and fantasy publications, including editions and series order."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.isfdb.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.isfdb.org/",
+      "page_title": "The Internet Speculative Fiction Database",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Internet Speculative Fiction Database | Sanuwar Web Directory",
+      "description": "Look up science fiction and fantasy publications, including editions and series order."
+    },
+    "favicon": "/assets/web-directory/internet-speculative-fiction-database.png"
+  },
+  {
+    "id": "folger-digital-texts",
+    "slug": "folger-digital-texts",
+    "name": "Folger Digital Texts",
+    "url": "https://www.folger.edu/explore/shakespeares-works/",
+    "category": "books",
+    "subcategories": [
+      "english-literature",
+      "e-books",
+      "historical-books"
+    ],
+    "tags": [
+      "English Literature",
+      "E-books",
+      "Historical Books"
+    ],
+    "description": "Read Shakespeare’s plays and poems in the Folger editions and compare notes on individual works.",
+    "detail": "Browse English-language novels, poetry and drama. Compare the editor, notes and historical context when choosing an edition.",
+    "features": [
+      "English Literature",
+      "E-books",
+      "Historical Books"
+    ],
+    "advantages": [
+      "Read Shakespeare’s plays and poems in the Folger editions and compare notes on individual works."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.folger.edu/explore/shakespeares-works/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.folger.edu/explore/shakespeares-works/",
+      "page_title": "Shakespeare's works | Folger Shakespeare Library",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Folger Digital Texts | Sanuwar Web Directory",
+      "description": "Read Shakespeare’s plays and poems in the Folger editions and compare notes on individual works."
+    }
+  },
+  {
+    "id": "the-online-books-page",
+    "slug": "the-online-books-page",
+    "name": "The Online Books Page",
+    "url": "https://onlinebooks.library.upenn.edu/",
+    "category": "books",
+    "subcategories": [
+      "digital-libraries",
+      "public-domain-books"
+    ],
+    "tags": [
+      "Digital libraries",
+      "Public-domain books"
+    ],
+    "description": "Find legally available online books through the University of Pennsylvania’s bibliographic index.",
+    "detail": "Search by author, title or language. Open the catalog record to check the edition, scan quality and access conditions.",
+    "features": [
+      "Digital libraries",
+      "Public-domain books"
+    ],
+    "advantages": [
+      "Find legally available online books through the University of Pennsylvania’s bibliographic index."
+    ],
+    "limitations": [
+      "Availability of full text and the right to reuse it depend on the individual work."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://onlinebooks.library.upenn.edu/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://onlinebooks.library.upenn.edu/",
+      "page_title": "The Online Books Page",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "The Online Books Page | Sanuwar Web Directory",
+      "description": "Find legally available online books through the University of Pennsylvania’s bibliographic index."
+    },
+    "favicon": "/assets/web-directory/the-online-books-page.png"
+  },
+  {
+    "id": "oxford-learner-s-dictionaries",
+    "slug": "oxford-learner-s-dictionaries",
+    "name": "Oxford Learner’s Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/",
+    "category": "books",
+    "subcategories": [
+      "dictionaries"
+    ],
+    "tags": [
+      "Dictionaries"
+    ],
+    "description": "Look up learner definitions, usage examples and pronunciation in Oxford’s English dictionaries.",
+    "detail": "Check the word’s spelling, language and usage examples. Bilingual and learner dictionaries serve different reading needs.",
+    "features": [
+      "Dictionaries"
+    ],
+    "advantages": [
+      "Look up learner definitions, usage examples and pronunciation in Oxford’s English dictionaries."
+    ],
+    "limitations": [
+      "Consult the specific entry for its context before quoting a definition."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Access and rights vary by edition and location.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.oxfordlearnersdictionaries.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.oxfordlearnersdictionaries.com/",
+      "page_title": "Oxford Learner's Dictionaries | Find definitions, translations, and grammar explanations at Oxford Learner's Dictionaries",
+      "scope": "Verified the official public page. Individual loans, purchases and submissions were not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Oxford Learner’s Dictionaries | Sanuwar Web Directory",
+      "description": "Look up learner definitions, usage examples and pronunciation in Oxford’s English dictionaries."
     }
   }
 ]

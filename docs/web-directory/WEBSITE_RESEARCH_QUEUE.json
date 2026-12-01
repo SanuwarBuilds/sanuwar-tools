@@ -2749,123 +2749,123 @@
     },
     {
       "path": "books/e-books",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 32,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/digital-libraries",
-      "missing": 38,
+      "missing": 31,
       "status": "INCOMPLETE"
     },
     {
       "path": "books/public-domain-books",
-      "missing": 39,
+      "missing": 36,
       "status": "INCOMPLETE"
     },
     {
       "path": "books/academic-books",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/audiobooks",
-      "missing": 39,
+      "missing": 37,
       "status": "INCOMPLETE"
     },
     {
       "path": "books/novels",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/comics",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/manga",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/poetry",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 34,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/book-reviews",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/book-recommendations",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 34,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/dictionaries",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/encyclopedias",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/creative-writing",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/publishing",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 34,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/bengali-literature",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/assamese-literature",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/english-literature",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/hindi-literature",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/childrens-books",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/historical-books",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/religious-books",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/book-communities",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "books/writing-competitions",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "government/government-portals",
@@ -6040,6 +6040,244 @@
       "title": "Page not found | State Council of Educational Research and Training (SCERT) | Government of Assam, India",
       "checked": "2026-12-01",
       "reason": "Public destination or page identity needs a repeat check."
+    },
+    {
+      "name": "Storyberries",
+      "source": "https://www.storyberries.com/",
+      "category": "books",
+      "topics": [
+        "childrens-books",
+        "e-books"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.storyberries.com/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Libro.fm",
+      "source": "https://libro.fm/",
+      "category": "books",
+      "topics": [
+        "audiobooks",
+        "book-recommendations"
+      ],
+      "observed_status": 403,
+      "final_url": "https://libro.fm/",
+      "title": "403 Forbidden",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Open Book Publishers",
+      "source": "https://www.openbookpublishers.com/",
+      "category": "books",
+      "topics": [
+        "academic-books",
+        "e-books",
+        "publishing"
+      ],
+      "observed_status": 429,
+      "final_url": "https://www.openbookpublishers.com/",
+      "title": "Vercel Security Checkpoint",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "JSTOR Open Access Books",
+      "source": "https://about.jstor.org/oa-and-free/open-access-books-on-jstor/",
+      "category": "books",
+      "topics": [
+        "academic-books",
+        "e-books"
+      ],
+      "observed_status": 404,
+      "final_url": "https://about.jstor.org/oa-and-free/open-access-books-on-jstor/",
+      "title": "Page not found - About JSTOR",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Perseus Digital Library",
+      "source": "https://www.perseus.tufts.edu/",
+      "category": "books",
+      "topics": [
+        "historical-books",
+        "digital-libraries"
+      ],
+      "observed_status": "ConnectionError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "HathiTrust",
+      "source": "https://www.hathitrust.org/",
+      "category": "books",
+      "topics": [
+        "digital-libraries",
+        "historical-books"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.hathitrust.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Library of Congress Books",
+      "source": "https://www.loc.gov/books/",
+      "category": "books",
+      "topics": [
+        "historical-books",
+        "digital-libraries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.loc.gov/books/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Early English Books Online Text Creation Partnership",
+      "source": "https://textcreationpartnership.org/",
+      "category": "books",
+      "topics": [
+        "historical-books",
+        "english-literature",
+        "digital-libraries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.textpartnership.net/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Poetry Foundation",
+      "source": "https://www.poetryfoundation.org/poems",
+      "category": "books",
+      "topics": [
+        "poetry",
+        "english-literature"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.poetryfoundation.org/poems",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "The Paris Review",
+      "source": "https://www.theparisreview.org/interviews",
+      "category": "books",
+      "topics": [
+        "creative-writing",
+        "english-literature"
+      ],
+      "observed_status": "ReadTimeout",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "LibraryThing",
+      "source": "https://www.librarything.com/",
+      "category": "books",
+      "topics": [
+        "book-communities",
+        "book-recommendations"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.librarything.com/",
+      "title": "LibraryThing | One moment",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "The StoryGraph",
+      "source": "https://www.thestorygraph.com/",
+      "category": "books",
+      "topics": [
+        "book-communities",
+        "book-recommendations"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.thestorygraph.com/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Seven Seas Entertainment",
+      "source": "https://sevenseasentertainment.com/",
+      "category": "books",
+      "topics": [
+        "manga",
+        "novels"
+      ],
+      "observed_status": 403,
+      "final_url": "https://sevenseasentertainment.com/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Merriam-Webster",
+      "source": "https://www.merriam-webster.com/",
+      "category": "books",
+      "topics": [
+        "dictionaries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.merriam-webster.com/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Cambridge Dictionary",
+      "source": "https://dictionary.cambridge.org/",
+      "category": "books",
+      "topics": [
+        "dictionaries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://dictionary.cambridge.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Biodiversity Heritage Library",
+      "source": "https://www.biodiversitylibrary.org/",
+      "category": "books",
+      "topics": [
+        "historical-books",
+        "digital-libraries"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.biodiversitylibrary.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+    },
+    {
+      "name": "Digital Public Library of America",
+      "source": "https://dp.la/",
+      "category": "books",
+      "topics": [
+        "historical-books",
+        "digital-libraries"
+      ],
+      "observed_status": 405,
+      "final_url": "https://dp.la/",
+      "title": "Human Verification",
+      "checked": "2026-12-01",
+      "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
     }
   ],
   "unpublished_catalog_records": [
