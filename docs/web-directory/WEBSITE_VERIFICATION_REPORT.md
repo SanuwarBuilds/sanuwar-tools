@@ -502,3 +502,55 @@ Reviewed official public pages for viewing libraries, distributors and festival 
 | Ji.hlava IDFF | [Ji.hlava IDFF](https://www.ji-hlava.com/) |
 | AFI DOCS | [AFI DOCS Film Festival](https://docs.afi.com/) |
 | Mountainfilm | [Home — Mountainfilm Festival, Telluride CO](https://www.mountainfilm.org/) |
+
+## Education and learning, 1 December 2026
+
+Official portals, course pages and learning resources checked. Payment, enrollment, exam registration and personal result retrieval were outside these checks. Inaccessible or ambiguous candidates remain in the research queue.
+
+| Website | Verified subjects | Source |
+|---|---|---|
+| Xobdo | Assamese Learning, Language learning | [XOBDO Homepage](https://xobdo.org/) |
+| APSC | Assam Competitive Exams, Competitive examinations, Government examinations | [APSC — Assam Public Service Commission](https://apsc.nic.in/) |
+| Krishna Kanta Handiqui State Open University | Universities, Distance Education, College education | [Krishna Kanta Handiqui State Open University](https://kkhsou.ac.in/) |
+| National Testing Agency | Competitive examinations, JEE Preparation, NEET Preparation | [NTA](https://nta.ac.in/Quiz) |
+| UPSC Previous Question Papers | UPSC Preparation, Question papers, Government examinations | [Previous Year Question Papers — UPSC](https://www.upsc.gov.in/exam-documents/question-papers/) |
+| Staff Selection Commission | SSC Preparation, Competitive examinations, Government examinations | [Home — Staff Selection Commission — GoI](https://ssc.gov.in/for-candidates/syllabus) |
+| Institute of Banking Personnel Selection | Banking Exam Preparation, Competitive examinations | [ibps](https://www.ibps.in/) |
+| National Scholarship Portal | Scholarships, Student Resources | [NSP : National Scholarship Portal](https://scholarships.gov.in/) |
+| NPTEL | Engineering, Online courses, Free Courses, Certificates | [NPTEL — Learn from the IITs and IISc](https://nptel.ac.in/) |
+| IGNOU | Distance Education, College education, Universities | [IGNOU](https://www.ignou.ac.in/) |
+| MIT OpenCourseWare | Free Courses, Engineering, Study materials, College education | [MIT OpenCourseWare — Free Online Course Materials](https://ocw.mit.edu/) |
+| OpenStax | Study materials, College education | [OpenStax](https://openstax.org/subjects) |
+| Harvard Professional and Lifelong Learning | Online courses, Free Courses, Paid Courses | [Courses — Harvard University](https://pll.harvard.edu/catalog) |
+| Coursera | Online courses, Paid Courses, Certificates | [Coursera — Online Courses, Certificates, & Degrees](https://www.coursera.org/) |
+| edX | Online courses, Paid Courses, Certificates | [edX — Online Courses, Certificates & Degrees from Leading Institutions](https://www.edx.org/) |
+| Physics Classroom | Physics, School education, Teacher Resources | [The Physics Classroom](https://www.physicsclassroom.com/) |
+| PhET Interactive Simulations | Physics, Chemistry, Mathematics, Teacher Resources | [PhET: Free online physics, chemistry, biology, earth science and math simulations — PhET Simulations](https://phet.colorado.edu/) |
+| Royal Society of Chemistry Education | Chemistry, Teacher Resources | [Education — Royal Society of Chemistry](https://edu.rsc.org/) |
+| Understanding Evolution | Biology, Teacher Resources | [Understanding Evolution – Your one-stop source for information on evolution](https://evolution.berkeley.edu/) |
+| Digital Inquiry Group | History, Teacher Resources | [Digital Inquiry Group](https://inquirygroup.org/) |
+| National Geographic Education | Geography, Teacher Resources | [Education — National Geographic Society](https://education.nationalgeographic.org/) |
+| Hindi Urdu Flagship | Hindi Learning, Language learning | [Resources — The Hindi Urdu Flagship at the University of Texas at Austin](https://hindiurduflagship.org/resources/) |
+| NRICH | Mathematics, School education, Teacher Resources | [Home](https://nrich.maths.org/) |
+| Mathigon | Mathematics, Educational games | [Mathigon – The Mathematical Playground](https://mathigon.org/) |
+| iCivics | Educational games, Teacher Resources | [Teacher Resources for Civics, Social Studies & Government — iCivics Civics Resources for Teachers](https://ed.icivics.org/) |
+| OpenWHO | Medical education, Study materials | [OpenWHO.org - Homepage](https://openwho.org/) |
+| TeachMeAnatomy | Medical education, Biology | [TeachMeAnatomy - Learn Anatomy Online - Question Bank](https://teachmeanatomy.info/) |
+| Khan Academy | School education, Mathematics | [Khan Academy India — Master the India curriculum for free](https://india.khanacademy.org/) |
+| Schoolhouse.world | Online Tutoring, Student Resources | [Schoolhouse — Free Online Tutoring](https://schoolhouse.world/) |
+| National Institute of Open Schooling | School education, Distance Education, Study materials | [Home: The National Institute of Open Schooling (NIOS)](https://www.nios.ac.in/) |
+| National Digital Library of India | Study materials, Student Resources | [National Digital Library of India (NDLI)](https://www.ndl.gov.in/) |
+| Khan Academy | Mathematics, School education | [Khan Academy](https://www.khanacademy.org/) |
+| JEE Advanced Past Papers | JEE Preparation, Competitive examinations, Question papers | [JEE (Advanced) 2027](https://jeeadv.ac.in/archive.html) |
+| NEET UG | NEET Preparation, Competitive examinations | [Archive — NATIONAL ELIGIBILITY CUM ENTRANCE TEST — India](https://neet.nta.nic.in/archive/) |
+| Bharatavani | Assamese Learning, Language learning | [Bharatavani is a project with an objective of delivering knowledge in and about all the languages in India using multimedia (i.e., text, audio, video, images) formats through a portal (websi](https://bharatavani.in/assamese/dictionaries) |
+| Cambridge English Activities | English Learning, Language learning | [Activities for Learners — Learning English — Cambridge English](https://www.cambridgeenglish.org/learning-english/activities-for-learners/) |
+| Geography Games | Geography, Educational games, Quizzes | [World Geography Games Online - Let's play and learn Geography!](https://world-geography-games.com/) |
+| Seterra | Geography, Quizzes, Educational games | [The Ultimate Map Quiz Site - Seterra](https://www.geoguessr.com/quiz/seterra) |
+| Indian Institute of Technology Guwahati | Universities, Engineering, College education | [Indian Institute of Technology Guwahati : भारतीय प्रौद्योगिकी संस्थान गुवाहाटी](https://www.iitg.ac.in/) |
+| Gauhati University | Universities, College education | [Gauhati University — A NAAC A+ Grade Institution](https://gauhati.ac.in/) |
+| University Grants Commission Distance Education Bureau | Distance Education, Student Resources | [Distance Education Bureau](https://deb.ugc.ac.in/) |
+| SBI Careers | Banking Exam Preparation, Competitive examinations | [Current Openings - Careers](https://sbi.bank.in/web/careers/Current-openings) |
+| Annenberg Learner | School education, Teacher Resources | [Home — Learner](https://www.learner.org/) |
+| CBSE Academic Repository | Exam Results, Student Resources | [CBSE Academic Repository](https://cbse.digitallocker.gov.in/) |
+| Infoplease | General knowledge, Geography | [Infoplease: An Online Encyclopedia, Almanac, Atlas, Biographies, Dictionary, and Thesaurus](https://www.infoplease.com/) |

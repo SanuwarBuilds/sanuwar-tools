@@ -184,46 +184,46 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Education & Learning
 
-5 published websites.
+48 published websites.
 
-- Online courses — Khan Academy, SWAYAM
-- School education — —
-- College education — —
-- Universities — —
-- Competitive examinations — —
-- Government examinations — —
-- Medical education — —
-- Engineering — —
-- Mathematics — Desmos Graphing Calculator
-- Physics — —
-- Chemistry — —
-- Biology — —
-- History — —
-- Geography — —
-- General knowledge — —
-- Quizzes — —
-- Question papers — —
-- Study materials — —
-- Scholarships — —
-- Certificates — —
-- Language learning — —
-- Educational games — —
-- Free Courses — Khan Academy
-- Paid Courses — —
-- English Learning — —
-- Hindi Learning — —
-- Assamese Learning — —
-- NEET Preparation — —
-- JEE Preparation — —
-- UPSC Preparation — —
-- SSC Preparation — —
-- Banking Exam Preparation — —
-- Assam Competitive Exams — —
-- Distance Education — —
-- Online Tutoring — —
-- Exam Results — —
-- Student Resources — —
-- Teacher Resources — DIKSHA, MERLOT
+- Online courses — Khan Academy, Coursera, Harvard Professional and Lifelong Learning, NPTEL, edX, SWAYAM
+- School education — Khan Academy, Annenberg Learner, NRICH, National Institute of Open Schooling, Physics Classroom
+- College education — Gauhati University, IGNOU, Indian Institute of Technology Guwahati, Krishna Kanta Handiqui State Open University, MIT OpenCourseWare, OpenStax
+- Universities — Gauhati University, IGNOU, Indian Institute of Technology Guwahati, Krishna Kanta Handiqui State Open University
+- Competitive examinations — Institute of Banking Personnel Selection, JEE Advanced Past Papers, NEET UG, National Testing Agency, SBI Careers, Staff Selection Commission, APSC
+- Government examinations — Staff Selection Commission, UPSC Previous Question Papers, APSC
+- Medical education — OpenWHO, TeachMeAnatomy
+- Engineering — Indian Institute of Technology Guwahati, MIT OpenCourseWare, NPTEL
+- Mathematics — PhET Interactive Simulations, Desmos Graphing Calculator, Khan Academy, Mathigon, NRICH
+- Physics — PhET Interactive Simulations, Physics Classroom
+- Chemistry — PhET Interactive Simulations, Royal Society of Chemistry Education
+- Biology — TeachMeAnatomy, Understanding Evolution
+- History — Digital Inquiry Group
+- Geography — Geography Games, Infoplease, National Geographic Education, Seterra
+- General knowledge — Infoplease
+- Quizzes — Geography Games, Seterra
+- Question papers — JEE Advanced Past Papers, UPSC Previous Question Papers
+- Study materials — MIT OpenCourseWare, National Digital Library of India, National Institute of Open Schooling, OpenStax, OpenWHO
+- Scholarships — National Scholarship Portal
+- Certificates — Coursera, NPTEL, edX
+- Language learning — Bharatavani, Cambridge English Activities, Hindi Urdu Flagship, Xobdo
+- Educational games — Geography Games, Mathigon, Seterra, iCivics
+- Free Courses — Khan Academy, Harvard Professional and Lifelong Learning, MIT OpenCourseWare, NPTEL
+- Paid Courses — Coursera, Harvard Professional and Lifelong Learning, edX
+- English Learning — Cambridge English Activities
+- Hindi Learning — Hindi Urdu Flagship
+- Assamese Learning — Bharatavani, Xobdo
+- NEET Preparation — NEET UG, National Testing Agency
+- JEE Preparation — JEE Advanced Past Papers, National Testing Agency
+- UPSC Preparation — UPSC Previous Question Papers
+- SSC Preparation — Staff Selection Commission
+- Banking Exam Preparation — Institute of Banking Personnel Selection, SBI Careers
+- Assam Competitive Exams — APSC
+- Distance Education — IGNOU, Krishna Kanta Handiqui State Open University, National Institute of Open Schooling, University Grants Commission Distance Education Bureau
+- Online Tutoring — Schoolhouse.world
+- Exam Results — CBSE Academic Repository
+- Student Resources — CBSE Academic Repository, National Digital Library of India, National Scholarship Portal, Schoolhouse.world, University Grants Commission Distance Education Bureau
+- Teacher Resources — PhET Interactive Simulations, Annenberg Learner, Digital Inquiry Group, NRICH, National Geographic Education, Physics Classroom, Royal Society of Chemistry Education, Understanding Evolution, iCivics, DIKSHA, MERLOT
 
 ## Graphic Design & Creative Resources
 

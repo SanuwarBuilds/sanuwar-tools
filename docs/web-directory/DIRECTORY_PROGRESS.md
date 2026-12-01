@@ -6,15 +6,15 @@ The master specification has 43 categories and 918 topics. The live configuratio
 
 | Measure | Count |
 |---|---:|
-| Catalog records | 401 |
-| Published verified websites | 376 |
+| Catalog records | 442 |
+| Published verified websites | 417 |
 | Eligible subjects | 907 |
 | Required assignments | 36280 |
-| Published assignments | 713 |
-| Remaining assignments | 35567 |
-| Overall coverage | 1.965% |
+| Published assignments | 823 |
+| Remaining assignments | 35457 |
+| Overall coverage | 2.268% |
 
-Eleven requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms, Documentaries and PDF Tools. Entertainment and Documents retain full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
+Eleven requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms, Documentaries and PDF Tools. Education & Learning, Entertainment and Documents have full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
 
 Run `python scripts/audit_web_directory.py` after catalog edits. Run the same command with `--check` in CI. The generated [coverage dashboard](DIRECTORY_COMPLETION_REPORT.md) reports every requested topic. The [research queue](WEBSITE_RESEARCH_QUEUE.json) lists each open target, held candidates, and recorded exceptions. The [machine-readable audit](DIRECTORY_COMPLETION_REPORT.json) also identifies missing profile fields and all legacy topics outside the requested denominator.
 
@@ -55,3 +55,7 @@ Nine new profiles and nine additional assignments on existing profiles added 18 
 ### Documentaries
 
 The collection expanded from 9 to 40 distinct public domains, adding 28 new profiles and 3 assignments on existing profiles. It includes viewing libraries, educational distributors and festivals.
+
+### Education & Learning
+
+The main category now offers 48 published websites. All 38 requested subjects have at least one assignment. This intake added 41 profiles and 110 placements. Each subject still needs additional research toward its individual Top 40.

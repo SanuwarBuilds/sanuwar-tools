@@ -1159,5 +1159,350 @@
     "title": "YIDFF Official Site",
     "checked": "2026-12-01",
     "reason": "Additional candidate held after 40 distinct published domains."
+  },
+  {
+    "name": "SCERT Assam",
+    "source": "https://scert.assam.gov.in/portlet-innerpage/textbooks",
+    "category": "education",
+    "topics": [
+      "school-education",
+      "study-materials",
+      "teacher-resources"
+    ],
+    "observed_status": 404,
+    "final_url": "https://scert.assam.gov.in/portlet-innerpage/textbooks",
+    "title": "Page not found | State Council of Educational Research and Training (SCERT) | Government of Assam, India",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "Assam State Portal for Results",
+    "source": "https://resultsassam.nic.in/",
+    "category": "education",
+    "topics": [
+      "exam-results"
+    ],
+    "observed_status": "ConnectTimeout",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "National Council of Educational Research and Training",
+    "source": "https://ncert.nic.in/textbook.php",
+    "category": "education",
+    "topics": [
+      "school-education",
+      "study-materials",
+      "teacher-resources"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "ePathshala",
+    "source": "https://epathshala.nic.in/",
+    "category": "education",
+    "topics": [
+      "school-education",
+      "study-materials",
+      "teacher-resources"
+    ],
+    "observed_status": "ConnectTimeout",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "eGyanKosh",
+    "source": "https://egyankosh.ac.in/",
+    "category": "education",
+    "topics": [
+      "distance-education",
+      "study-materials",
+      "college-education"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "OpenLearn",
+    "source": "https://www.open.edu/openlearn/free-courses",
+    "category": "education",
+    "topics": [
+      "online-courses",
+      "free-courses",
+      "distance-education"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.open.edu/openlearn/free-courses",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "FutureLearn",
+    "source": "https://www.futurelearn.com/",
+    "category": "education",
+    "topics": [
+      "online-courses",
+      "paid-courses",
+      "certificates"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.futurelearn.com/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "HHMI BioInteractive",
+    "source": "https://www.biointeractive.org/",
+    "category": "education",
+    "topics": [
+      "biology",
+      "teacher-resources"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.biointeractive.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "World History Encyclopedia",
+    "source": "https://www.worldhistory.org/",
+    "category": "education",
+    "topics": [
+      "history",
+      "general-knowledge"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.worldhistory.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "USGS Education",
+    "source": "https://www.usgs.gov/educational-resources",
+    "category": "education",
+    "topics": [
+      "geography",
+      "teacher-resources"
+    ],
+    "observed_status": 202,
+    "final_url": "https://www.usgs.gov/educational-resources",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "British Council LearnEnglish",
+    "source": "https://learnenglish.britishcouncil.org/",
+    "category": "education",
+    "topics": [
+      "english-learning",
+      "language-learning",
+      "quizzes"
+    ],
+    "observed_status": "ReadTimeout",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "Smithsonian Learning Lab",
+    "source": "https://learninglab.si.edu/",
+    "category": "education",
+    "topics": [
+      "teacher-resources",
+      "study-materials",
+      "history"
+    ],
+    "observed_status": 403,
+    "final_url": "https://learninglab.si.edu/",
+    "title": "Smithsonian request verification",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "DAAD Scholarship Database",
+    "source": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarship-database/",
+    "category": "education",
+    "topics": [
+      "scholarships",
+      "student-resources"
+    ],
+    "observed_status": 404,
+    "final_url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarship-database/",
+    "title": "DAAD - Deutscher Akademischer Austauschdienst",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "ASSEB Division I Results",
+    "source": "https://site.sebaonline.org/results",
+    "category": "education",
+    "topics": [
+      "exam-results",
+      "school-education"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "BBC Learning English",
+    "source": "https://www.bbc.co.uk/learningenglish/",
+    "category": "education",
+    "topics": [
+      "english-learning",
+      "language-learning"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.bbc.co.uk/learningenglish/",
+    "title": "BBC Learning English - Learn English with BBC Learning English - Homepage",
+    "checked": "2026-12-01",
+    "reason": "The catalog already has a separate service on this domain; review identity before adding a subject."
+  },
+  {
+    "name": "Science Buddies",
+    "source": "https://www.sciencebuddies.org/",
+    "category": "education",
+    "topics": [
+      "school-education",
+      "teacher-resources"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.sciencebuddies.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "National Archives Educator Resources",
+    "source": "https://www.archives.gov/education",
+    "category": "education",
+    "topics": [
+      "history",
+      "teacher-resources"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.archives.gov/education",
+    "title": "Educator Resources | National Archives",
+    "checked": "2026-12-01",
+    "reason": "The catalog already has a separate service on this domain; review identity before adding a subject."
+  },
+  {
+    "name": "Library of Congress Teachers",
+    "source": "https://www.loc.gov/programs/teachers/",
+    "category": "education",
+    "topics": [
+      "history",
+      "teacher-resources"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.loc.gov/programs/teachers/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "The catalog already has a separate service on this domain; review identity before adding a subject."
+  },
+  {
+    "name": "The Open University",
+    "source": "https://www.open.ac.uk/courses",
+    "category": "education",
+    "topics": [
+      "universities",
+      "distance-education",
+      "paid-courses"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.open.ac.uk/courses",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "Britannica Quizzes",
+    "source": "https://www.britannica.com/quiz/browse",
+    "category": "education",
+    "topics": [
+      "quizzes",
+      "general-knowledge"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.britannica.com/quiz/browse",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "JetPunk",
+    "source": "https://www.jetpunk.com/",
+    "category": "education",
+    "topics": [
+      "quizzes",
+      "general-knowledge",
+      "geography"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.jetpunk.com/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "CBSE Results",
+    "source": "https://results.cbse.nic.in/",
+    "category": "education",
+    "topics": [
+      "exam-results",
+      "student-resources"
+    ],
+    "observed_status": "ConnectionError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "Fact Monster",
+    "source": "https://www.factmonster.com/",
+    "category": "education",
+    "topics": [
+      "general-knowledge",
+      "student-resources"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.factmonster.com/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
+  },
+  {
+    "name": "SCERT Assam Books",
+    "source": "https://scert.assam.gov.in/portlet-innerpage/books",
+    "category": "education",
+    "topics": [
+      "school-education",
+      "teacher-resources"
+    ],
+    "observed_status": 404,
+    "final_url": "https://scert.assam.gov.in/portlet-innerpage/books",
+    "title": "Page not found | State Council of Educational Research and Training (SCERT) | Government of Assam, India",
+    "checked": "2026-12-01",
+    "reason": "Public destination or page identity needs a repeat check."
   }
 ]

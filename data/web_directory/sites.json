@@ -59,7 +59,15 @@
     ],
     "advantages": [
       "Variables can be changed and compared within a single activity."
-    ]
+    ],
+    "related_categories": {
+      "education": [
+        "physics",
+        "chemistry",
+        "mathematics",
+        "teacher-resources"
+      ]
+    }
   },
   {
     "id": "desmos-graphing-calculator",
@@ -735,7 +743,9 @@
     "category": "education",
     "subcategories": [
       "online-courses",
-      "free-courses"
+      "free-courses",
+      "school-education",
+      "mathematics"
     ],
     "tags": [
       "lessons",
@@ -777,7 +787,8 @@
     "free_plan": true,
     "favicon": "/assets/web-directory/khan-academy.png",
     "research_sources": [
-      "https://www.khanacademy.org/"
+      "https://www.khanacademy.org/",
+      "https://india.khanacademy.org/"
     ],
     "seo": {
       "title": "Khan Academy | Sanuwar Web Directory",
@@ -6090,7 +6101,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://apsc.nic.in"
+      "https://apsc.nic.in",
+      "https://apsc.nic.in/"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -6102,7 +6114,14 @@
       "title": "APSC — Assam Jobs | SanuwarTools",
       "description": "Match the recruitment advertisement number with the official exam notice."
     },
-    "favicon": "/assets/web-directory/apsc.png"
+    "favicon": "/assets/web-directory/apsc.png",
+    "related_categories": {
+      "education": [
+        "assam-competitive-exams",
+        "competitive-examinations",
+        "government-examinations"
+      ]
+    }
   },
   {
     "id": "digilocker",
@@ -26419,5 +26438,2874 @@
       "description": "Discover documentary films on adventure, environments and communities in the Telluride program."
     },
     "favicon": "/assets/web-directory/mountainfilm.png"
+  },
+  {
+    "id": "xobdo",
+    "slug": "xobdo",
+    "name": "Xobdo",
+    "url": "https://xobdo.org/",
+    "category": "education",
+    "subcategories": [
+      "assamese-learning",
+      "language-learning"
+    ],
+    "tags": [
+      "Assamese Learning",
+      "Language learning"
+    ],
+    "description": "Look up Assamese words and compare meanings across languages in this community dictionary.",
+    "detail": "Look up Assamese words and compare meanings across languages in this community dictionary. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Assamese Learning",
+      "Language learning"
+    ],
+    "advantages": [
+      "Look up Assamese words and compare meanings across languages in this community dictionary."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Assamese",
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://xobdo.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://xobdo.org/",
+      "page_title": "XOBDO Homepage",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Xobdo | Sanuwar Web Directory",
+      "description": "Look up Assamese words and compare meanings across languages in this community dictionary."
+    },
+    "favicon": "/assets/web-directory/xobdo.png"
+  },
+  {
+    "id": "krishna-kanta-handiqui-state-open-university",
+    "slug": "krishna-kanta-handiqui-state-open-university",
+    "name": "Krishna Kanta Handiqui State Open University",
+    "url": "https://kkhsou.ac.in/",
+    "category": "education",
+    "subcategories": [
+      "universities",
+      "distance-education",
+      "college-education"
+    ],
+    "tags": [
+      "Universities",
+      "Distance Education",
+      "College education"
+    ],
+    "description": "Find open and distance degree programs offered by Assam’s state open university.",
+    "detail": "Find open and distance degree programs offered by Assam’s state open university. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "Universities",
+      "Distance Education",
+      "College education"
+    ],
+    "advantages": [
+      "Find open and distance degree programs offered by Assam’s state open university."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://kkhsou.ac.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://kkhsou.ac.in/",
+      "page_title": "Krishna Kanta Handiqui State Open University",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Krishna Kanta Handiqui State Open University | Sanuwar Web Directory",
+      "description": "Find open and distance degree programs offered by Assam’s state open university."
+    }
+  },
+  {
+    "id": "national-testing-agency",
+    "slug": "national-testing-agency",
+    "name": "National Testing Agency",
+    "url": "https://nta.ac.in/Quiz",
+    "category": "education",
+    "subcategories": [
+      "competitive-examinations",
+      "jee-preparation",
+      "neet-preparation"
+    ],
+    "tags": [
+      "Competitive examinations",
+      "JEE Preparation",
+      "NEET Preparation"
+    ],
+    "description": "Practise the computer-based examination interface using NTA’s mock test selection.",
+    "detail": "Practise the computer-based examination interface using NTA’s mock test selection. Check the current notification for eligibility, dates and changes to the examination scheme.",
+    "features": [
+      "Competitive examinations",
+      "JEE Preparation",
+      "NEET Preparation"
+    ],
+    "advantages": [
+      "Practise the computer-based examination interface using NTA’s mock test selection."
+    ],
+    "limitations": [
+      "Check the current notification for eligibility, dates and changes to the examination scheme."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://nta.ac.in/Quiz"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://nta.ac.in/Quiz",
+      "page_title": "NTA",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "National Testing Agency | Sanuwar Web Directory",
+      "description": "Practise the computer-based examination interface using NTA’s mock test selection."
+    }
+  },
+  {
+    "id": "upsc-previous-question-papers",
+    "slug": "upsc-previous-question-papers",
+    "name": "UPSC Previous Question Papers",
+    "url": "https://www.upsc.gov.in/exam-documents/question-papers/",
+    "category": "education",
+    "subcategories": [
+      "upsc-preparation",
+      "question-papers",
+      "government-examinations"
+    ],
+    "tags": [
+      "UPSC Preparation",
+      "Question papers",
+      "Government examinations"
+    ],
+    "description": "Find original UPSC papers by examination and year for timed practice.",
+    "detail": "Find original UPSC papers by examination and year for timed practice. Check the current notification for eligibility, dates and changes to the examination scheme.",
+    "features": [
+      "UPSC Preparation",
+      "Question papers",
+      "Government examinations"
+    ],
+    "advantages": [
+      "Find original UPSC papers by examination and year for timed practice."
+    ],
+    "limitations": [
+      "Check the current notification for eligibility, dates and changes to the examination scheme."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.upsc.gov.in/exam-documents/question-papers/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.upsc.gov.in/exam-documents/question-papers/",
+      "page_title": "Previous Year Question Papers | UPSC",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "UPSC Previous Question Papers | Sanuwar Web Directory",
+      "description": "Find original UPSC papers by examination and year for timed practice."
+    },
+    "favicon": "/assets/web-directory/upsc-previous-question-papers.png"
+  },
+  {
+    "id": "staff-selection-commission",
+    "slug": "staff-selection-commission",
+    "name": "Staff Selection Commission",
+    "url": "https://ssc.gov.in/for-candidates/syllabus",
+    "category": "education",
+    "subcategories": [
+      "ssc-preparation",
+      "competitive-examinations",
+      "government-examinations"
+    ],
+    "tags": [
+      "SSC Preparation",
+      "Competitive examinations",
+      "Government examinations"
+    ],
+    "description": "Find official SSC notices, syllabi and examination schedules for recruitment preparation.",
+    "detail": "Find official SSC notices, syllabi and examination schedules for recruitment preparation. Check the current notification for eligibility, dates and changes to the examination scheme.",
+    "features": [
+      "SSC Preparation",
+      "Competitive examinations",
+      "Government examinations"
+    ],
+    "advantages": [
+      "Find official SSC notices, syllabi and examination schedules for recruitment preparation."
+    ],
+    "limitations": [
+      "Check the current notification for eligibility, dates and changes to the examination scheme."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://ssc.gov.in/for-candidates/syllabus"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://ssc.gov.in/for-candidates/syllabus",
+      "page_title": "Home | Staff Selection Commission | GoI",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Staff Selection Commission | Sanuwar Web Directory",
+      "description": "Find official SSC notices, syllabi and examination schedules for recruitment preparation."
+    },
+    "favicon": "/assets/web-directory/staff-selection-commission.png"
+  },
+  {
+    "id": "institute-of-banking-personnel-selection",
+    "slug": "institute-of-banking-personnel-selection",
+    "name": "Institute of Banking Personnel Selection",
+    "url": "https://www.ibps.in/",
+    "category": "education",
+    "subcategories": [
+      "banking-exam-preparation",
+      "competitive-examinations"
+    ],
+    "tags": [
+      "Banking Exam Preparation",
+      "Competitive examinations"
+    ],
+    "description": "Check the official notices and candidate information for common banking recruitment examinations.",
+    "detail": "Check the official notices and candidate information for common banking recruitment examinations. Check the current notification for eligibility, dates and changes to the examination scheme.",
+    "features": [
+      "Banking Exam Preparation",
+      "Competitive examinations"
+    ],
+    "advantages": [
+      "Check the official notices and candidate information for common banking recruitment examinations."
+    ],
+    "limitations": [
+      "Check the current notification for eligibility, dates and changes to the examination scheme."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ibps.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ibps.in/",
+      "page_title": "ibps",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Institute of Banking Personnel Selection | Sanuwar Web Directory",
+      "description": "Check the official notices and candidate information for common banking recruitment examinations."
+    }
+  },
+  {
+    "id": "national-scholarship-portal",
+    "slug": "national-scholarship-portal",
+    "name": "National Scholarship Portal",
+    "url": "https://scholarships.gov.in/",
+    "category": "education",
+    "subcategories": [
+      "scholarships",
+      "student-resources"
+    ],
+    "tags": [
+      "Scholarships",
+      "Student Resources"
+    ],
+    "description": "Find Indian scholarship schemes and check the official application process.",
+    "detail": "Find Indian scholarship schemes and check the official application process. Check the current notification for eligibility, dates and changes to the examination scheme.",
+    "features": [
+      "Scholarships",
+      "Student Resources"
+    ],
+    "advantages": [
+      "Find Indian scholarship schemes and check the official application process."
+    ],
+    "limitations": [
+      "Check the current notification for eligibility, dates and changes to the examination scheme."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://scholarships.gov.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://scholarships.gov.in/",
+      "page_title": "NSP : National Scholarship Portal",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "National Scholarship Portal | Sanuwar Web Directory",
+      "description": "Find Indian scholarship schemes and check the official application process."
+    }
+  },
+  {
+    "id": "nptel",
+    "slug": "nptel",
+    "name": "NPTEL",
+    "url": "https://nptel.ac.in/",
+    "category": "education",
+    "subcategories": [
+      "engineering",
+      "online-courses",
+      "free-courses",
+      "certificates"
+    ],
+    "tags": [
+      "Engineering",
+      "Online courses",
+      "Free Courses",
+      "Certificates"
+    ],
+    "description": "Study engineering lectures from Indian institutes and check optional certification exam requirements.",
+    "detail": "Study engineering lectures from Indian institutes and check optional certification exam requirements. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "Engineering",
+      "Online courses",
+      "Free Courses",
+      "Certificates"
+    ],
+    "advantages": [
+      "Study engineering lectures from Indian institutes and check optional certification exam requirements."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://nptel.ac.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://nptel.ac.in/",
+      "page_title": "NPTEL | Learn from the IITs and IISc",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "NPTEL | Sanuwar Web Directory",
+      "description": "Study engineering lectures from Indian institutes and check optional certification exam requirements."
+    },
+    "favicon": "/assets/web-directory/nptel.png"
+  },
+  {
+    "id": "ignou",
+    "slug": "ignou",
+    "name": "IGNOU",
+    "url": "https://www.ignou.ac.in/",
+    "category": "education",
+    "subcategories": [
+      "distance-education",
+      "college-education",
+      "universities"
+    ],
+    "tags": [
+      "Distance Education",
+      "College education",
+      "Universities"
+    ],
+    "description": "Explore distance degree programs and find the university’s admission and learner services.",
+    "detail": "Explore distance degree programs and find the university’s admission and learner services. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "Distance Education",
+      "College education",
+      "Universities"
+    ],
+    "advantages": [
+      "Explore distance degree programs and find the university’s admission and learner services."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ignou.ac.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ignou.ac.in/",
+      "page_title": "IGNOU",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "IGNOU | Sanuwar Web Directory",
+      "description": "Explore distance degree programs and find the university’s admission and learner services."
+    }
+  },
+  {
+    "id": "mit-opencourseware",
+    "slug": "mit-opencourseware",
+    "name": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/",
+    "category": "education",
+    "subcategories": [
+      "free-courses",
+      "engineering",
+      "study-materials",
+      "college-education"
+    ],
+    "tags": [
+      "Free Courses",
+      "Engineering",
+      "Study materials",
+      "College education"
+    ],
+    "description": "Use MIT course syllabi, lecture notes and problem sets for independent study.",
+    "detail": "Use MIT course syllabi, lecture notes and problem sets for independent study. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Free Courses",
+      "Engineering",
+      "Study materials",
+      "College education"
+    ],
+    "advantages": [
+      "Use MIT course syllabi, lecture notes and problem sets for independent study."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://ocw.mit.edu/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://ocw.mit.edu/",
+      "page_title": "MIT OpenCourseWare | Free Online Course Materials",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "MIT OpenCourseWare | Sanuwar Web Directory",
+      "description": "Use MIT course syllabi, lecture notes and problem sets for independent study."
+    },
+    "favicon": "/assets/web-directory/mit-opencourseware.png"
+  },
+  {
+    "id": "openstax",
+    "slug": "openstax",
+    "name": "OpenStax",
+    "url": "https://openstax.org/subjects",
+    "category": "education",
+    "subcategories": [
+      "study-materials",
+      "college-education"
+    ],
+    "tags": [
+      "Study materials",
+      "College education"
+    ],
+    "description": "Choose an openly available textbook by subject for a school or college course.",
+    "detail": "Choose an openly available textbook by subject for a school or college course. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Study materials",
+      "College education"
+    ],
+    "advantages": [
+      "Choose an openly available textbook by subject for a school or college course."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://openstax.org/subjects"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://openstax.org/subjects",
+      "page_title": "OpenStax",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "OpenStax | Sanuwar Web Directory",
+      "description": "Choose an openly available textbook by subject for a school or college course."
+    },
+    "favicon": "/assets/web-directory/openstax.png"
+  },
+  {
+    "id": "harvard-professional-and-lifelong-learning",
+    "slug": "harvard-professional-and-lifelong-learning",
+    "name": "Harvard Professional and Lifelong Learning",
+    "url": "https://pll.harvard.edu/catalog",
+    "category": "education",
+    "subcategories": [
+      "online-courses",
+      "free-courses",
+      "paid-courses"
+    ],
+    "tags": [
+      "Online courses",
+      "Free Courses",
+      "Paid Courses"
+    ],
+    "description": "Compare Harvard learning options by subject, format and cost.",
+    "detail": "Compare Harvard learning options by subject, format and cost. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "Online courses",
+      "Free Courses",
+      "Paid Courses"
+    ],
+    "advantages": [
+      "Compare Harvard learning options by subject, format and cost."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://pll.harvard.edu/catalog"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://pll.harvard.edu/catalog",
+      "page_title": "Courses | Harvard University",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Harvard Professional and Lifelong Learning | Sanuwar Web Directory",
+      "description": "Compare Harvard learning options by subject, format and cost."
+    }
+  },
+  {
+    "id": "coursera",
+    "slug": "coursera",
+    "name": "Coursera",
+    "url": "https://www.coursera.org/",
+    "category": "education",
+    "subcategories": [
+      "online-courses",
+      "paid-courses",
+      "certificates"
+    ],
+    "tags": [
+      "Online courses",
+      "Paid Courses",
+      "Certificates"
+    ],
+    "description": "Compare courses and professional certificates by provider and review enrollment terms.",
+    "detail": "Compare courses and professional certificates by provider and review enrollment terms. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "Online courses",
+      "Paid Courses",
+      "Certificates"
+    ],
+    "advantages": [
+      "Compare courses and professional certificates by provider and review enrollment terms."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.coursera.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.coursera.org/",
+      "page_title": "Coursera | Online Courses, Certificates, & Degrees",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Coursera | Sanuwar Web Directory",
+      "description": "Compare courses and professional certificates by provider and review enrollment terms."
+    },
+    "favicon": "/assets/web-directory/coursera.png"
+  },
+  {
+    "id": "edx",
+    "slug": "edx",
+    "name": "edX",
+    "url": "https://www.edx.org/",
+    "category": "education",
+    "subcategories": [
+      "online-courses",
+      "paid-courses",
+      "certificates"
+    ],
+    "tags": [
+      "Online courses",
+      "Paid Courses",
+      "Certificates"
+    ],
+    "description": "Browse university courses and compare certificate tracks and enrollment requirements.",
+    "detail": "Browse university courses and compare certificate tracks and enrollment requirements. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "Online courses",
+      "Paid Courses",
+      "Certificates"
+    ],
+    "advantages": [
+      "Browse university courses and compare certificate tracks and enrollment requirements."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.edx.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.edx.org/",
+      "page_title": "edX | Online Courses, Certificates & Degrees from Leading Institutions",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "edX | Sanuwar Web Directory",
+      "description": "Browse university courses and compare certificate tracks and enrollment requirements."
+    },
+    "favicon": "/assets/web-directory/edx.png"
+  },
+  {
+    "id": "physics-classroom",
+    "slug": "physics-classroom",
+    "name": "Physics Classroom",
+    "url": "https://www.physicsclassroom.com/",
+    "category": "education",
+    "subcategories": [
+      "physics",
+      "school-education",
+      "teacher-resources"
+    ],
+    "tags": [
+      "Physics",
+      "School education",
+      "Teacher Resources"
+    ],
+    "description": "Study physics concepts through tutorials, interactive exercises and classroom resources.",
+    "detail": "Study physics concepts through tutorials, interactive exercises and classroom resources. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Physics",
+      "School education",
+      "Teacher Resources"
+    ],
+    "advantages": [
+      "Study physics concepts through tutorials, interactive exercises and classroom resources."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.physicsclassroom.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.physicsclassroom.com/",
+      "page_title": "The Physics Classroom",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Physics Classroom | Sanuwar Web Directory",
+      "description": "Study physics concepts through tutorials, interactive exercises and classroom resources."
+    }
+  },
+  {
+    "id": "royal-society-of-chemistry-education",
+    "slug": "royal-society-of-chemistry-education",
+    "name": "Royal Society of Chemistry Education",
+    "url": "https://edu.rsc.org/",
+    "category": "education",
+    "subcategories": [
+      "chemistry",
+      "teacher-resources"
+    ],
+    "tags": [
+      "Chemistry",
+      "Teacher Resources"
+    ],
+    "description": "Find chemistry teaching resources, lesson ideas and classroom activities by learner level.",
+    "detail": "Find chemistry teaching resources, lesson ideas and classroom activities by learner level. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Chemistry",
+      "Teacher Resources"
+    ],
+    "advantages": [
+      "Find chemistry teaching resources, lesson ideas and classroom activities by learner level."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://edu.rsc.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://edu.rsc.org/",
+      "page_title": "Education | Royal Society of Chemistry",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Royal Society of Chemistry Education | Sanuwar Web Directory",
+      "description": "Find chemistry teaching resources, lesson ideas and classroom activities by learner level."
+    }
+  },
+  {
+    "id": "understanding-evolution",
+    "slug": "understanding-evolution",
+    "name": "Understanding Evolution",
+    "url": "https://evolution.berkeley.edu/",
+    "category": "education",
+    "subcategories": [
+      "biology",
+      "teacher-resources"
+    ],
+    "tags": [
+      "Biology",
+      "Teacher Resources"
+    ],
+    "description": "Explore evolution concepts using research examples and teaching materials from UC Berkeley.",
+    "detail": "Explore evolution concepts using research examples and teaching materials from UC Berkeley. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Biology",
+      "Teacher Resources"
+    ],
+    "advantages": [
+      "Explore evolution concepts using research examples and teaching materials from UC Berkeley."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://evolution.berkeley.edu/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://evolution.berkeley.edu/",
+      "page_title": "Understanding Evolution – Your one-stop source for information on evolution",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Understanding Evolution | Sanuwar Web Directory",
+      "description": "Explore evolution concepts using research examples and teaching materials from UC Berkeley."
+    },
+    "favicon": "/assets/web-directory/understanding-evolution.png"
+  },
+  {
+    "id": "digital-inquiry-group",
+    "slug": "digital-inquiry-group",
+    "name": "Digital Inquiry Group",
+    "url": "https://inquirygroup.org/",
+    "category": "education",
+    "subcategories": [
+      "history",
+      "teacher-resources"
+    ],
+    "tags": [
+      "History",
+      "Teacher Resources"
+    ],
+    "description": "Use primary-source history lessons and practice evaluating historical evidence.",
+    "detail": "Use primary-source history lessons and practice evaluating historical evidence. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "History",
+      "Teacher Resources"
+    ],
+    "advantages": [
+      "Use primary-source history lessons and practice evaluating historical evidence."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://inquirygroup.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.inquirygroup.org/",
+      "page_title": "Digital Inquiry Group",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Digital Inquiry Group | Sanuwar Web Directory",
+      "description": "Use primary-source history lessons and practice evaluating historical evidence."
+    }
+  },
+  {
+    "id": "national-geographic-education",
+    "slug": "national-geographic-education",
+    "name": "National Geographic Education",
+    "url": "https://education.nationalgeographic.org/",
+    "category": "education",
+    "subcategories": [
+      "geography",
+      "teacher-resources"
+    ],
+    "tags": [
+      "Geography",
+      "Teacher Resources"
+    ],
+    "description": "Browse geography lessons and map-based learning resources for the classroom.",
+    "detail": "Browse geography lessons and map-based learning resources for the classroom. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Geography",
+      "Teacher Resources"
+    ],
+    "advantages": [
+      "Browse geography lessons and map-based learning resources for the classroom."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://education.nationalgeographic.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://education.nationalgeographic.org/",
+      "page_title": "Education | National Geographic Society",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "National Geographic Education | Sanuwar Web Directory",
+      "description": "Browse geography lessons and map-based learning resources for the classroom."
+    },
+    "favicon": "/assets/web-directory/national-geographic-education.png"
+  },
+  {
+    "id": "hindi-urdu-flagship",
+    "slug": "hindi-urdu-flagship",
+    "name": "Hindi Urdu Flagship",
+    "url": "https://hindiurduflagship.org/resources/",
+    "category": "education",
+    "subcategories": [
+      "hindi-learning",
+      "language-learning"
+    ],
+    "tags": [
+      "Hindi Learning",
+      "Language learning"
+    ],
+    "description": "Find Hindi and Urdu listening, reading and grammar materials developed for language learners.",
+    "detail": "Find Hindi and Urdu listening, reading and grammar materials developed for language learners. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Hindi Learning",
+      "Language learning"
+    ],
+    "advantages": [
+      "Find Hindi and Urdu listening, reading and grammar materials developed for language learners."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://hindiurduflagship.org/resources/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://hindiurduflagship.org/resources/",
+      "page_title": "Resources | The Hindi Urdu Flagship at the University of Texas at Austin",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Hindi Urdu Flagship | Sanuwar Web Directory",
+      "description": "Find Hindi and Urdu listening, reading and grammar materials developed for language learners."
+    }
+  },
+  {
+    "id": "nrich",
+    "slug": "nrich",
+    "name": "NRICH",
+    "url": "https://nrich.maths.org/",
+    "category": "education",
+    "subcategories": [
+      "mathematics",
+      "school-education",
+      "teacher-resources"
+    ],
+    "tags": [
+      "Mathematics",
+      "School education",
+      "Teacher Resources"
+    ],
+    "description": "Choose mathematical reasoning problems by age and explore guidance for teachers.",
+    "detail": "Choose mathematical reasoning problems by age and explore guidance for teachers. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Mathematics",
+      "School education",
+      "Teacher Resources"
+    ],
+    "advantages": [
+      "Choose mathematical reasoning problems by age and explore guidance for teachers."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://nrich.maths.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://nrich.maths.org/",
+      "page_title": "Home",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "NRICH | Sanuwar Web Directory",
+      "description": "Choose mathematical reasoning problems by age and explore guidance for teachers."
+    }
+  },
+  {
+    "id": "mathigon",
+    "slug": "mathigon",
+    "name": "Mathigon",
+    "url": "https://mathigon.org/",
+    "category": "education",
+    "subcategories": [
+      "mathematics",
+      "educational-games"
+    ],
+    "tags": [
+      "Mathematics",
+      "Educational games"
+    ],
+    "description": "Explore interactive mathematics through visual puzzles, courses and virtual manipulatives.",
+    "detail": "Explore interactive mathematics through visual puzzles, courses and virtual manipulatives. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Mathematics",
+      "Educational games"
+    ],
+    "advantages": [
+      "Explore interactive mathematics through visual puzzles, courses and virtual manipulatives."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://mathigon.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://mathigon.org/",
+      "page_title": "Mathigon – The Mathematical Playground",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Mathigon | Sanuwar Web Directory",
+      "description": "Explore interactive mathematics through visual puzzles, courses and virtual manipulatives."
+    },
+    "favicon": "/assets/web-directory/mathigon.png"
+  },
+  {
+    "id": "icivics",
+    "slug": "icivics",
+    "name": "iCivics",
+    "url": "https://ed.icivics.org/",
+    "category": "education",
+    "subcategories": [
+      "educational-games",
+      "teacher-resources"
+    ],
+    "tags": [
+      "Educational games",
+      "Teacher Resources"
+    ],
+    "description": "Use classroom civics games and activities to explore government and citizenship.",
+    "detail": "Use classroom civics games and activities to explore government and citizenship. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Educational games",
+      "Teacher Resources"
+    ],
+    "advantages": [
+      "Use classroom civics games and activities to explore government and citizenship."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://ed.icivics.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://ed.icivics.org/",
+      "page_title": "Teacher Resources for Civics, Social Studies & Government | iCivics Civics Resources for Teachers",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "iCivics | Sanuwar Web Directory",
+      "description": "Use classroom civics games and activities to explore government and citizenship."
+    },
+    "favicon": "/assets/web-directory/icivics.png"
+  },
+  {
+    "id": "openwho",
+    "slug": "openwho",
+    "name": "OpenWHO",
+    "url": "https://openwho.org/",
+    "category": "education",
+    "subcategories": [
+      "medical-education",
+      "study-materials"
+    ],
+    "tags": [
+      "Medical education",
+      "Study materials"
+    ],
+    "description": "Find public health learning materials produced by the World Health Organization.",
+    "detail": "Find public health learning materials produced by the World Health Organization. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Medical education",
+      "Study materials"
+    ],
+    "advantages": [
+      "Find public health learning materials produced by the World Health Organization."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://openwho.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://openwho.org/",
+      "page_title": "OpenWHO.org - Homepage",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "OpenWHO | Sanuwar Web Directory",
+      "description": "Find public health learning materials produced by the World Health Organization."
+    },
+    "favicon": "/assets/web-directory/openwho.png"
+  },
+  {
+    "id": "teachmeanatomy",
+    "slug": "teachmeanatomy",
+    "name": "TeachMeAnatomy",
+    "url": "https://teachmeanatomy.info/",
+    "category": "education",
+    "subcategories": [
+      "medical-education",
+      "biology"
+    ],
+    "tags": [
+      "Medical education",
+      "Biology"
+    ],
+    "description": "Study human anatomy by body region and review illustrated anatomical explanations.",
+    "detail": "Study human anatomy by body region and review illustrated anatomical explanations. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Medical education",
+      "Biology"
+    ],
+    "advantages": [
+      "Study human anatomy by body region and review illustrated anatomical explanations."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://teachmeanatomy.info/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://teachmeanatomy.info/",
+      "page_title": "TeachMeAnatomy - Learn Anatomy Online - Question Bank",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "TeachMeAnatomy | Sanuwar Web Directory",
+      "description": "Study human anatomy by body region and review illustrated anatomical explanations."
+    },
+    "favicon": "/assets/web-directory/teachmeanatomy.png"
+  },
+  {
+    "id": "schoolhouse-world",
+    "slug": "schoolhouse-world",
+    "name": "Schoolhouse.world",
+    "url": "https://schoolhouse.world/",
+    "category": "education",
+    "subcategories": [
+      "online-tutoring",
+      "student-resources"
+    ],
+    "tags": [
+      "Online Tutoring",
+      "Student Resources"
+    ],
+    "description": "Find peer-led tutoring sessions and check the subjects and times currently offered.",
+    "detail": "Find peer-led tutoring sessions and check the subjects and times currently offered. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Online Tutoring",
+      "Student Resources"
+    ],
+    "advantages": [
+      "Find peer-led tutoring sessions and check the subjects and times currently offered."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://schoolhouse.world/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://schoolhouse.world/",
+      "page_title": "Schoolhouse | Free Online Tutoring",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Schoolhouse.world | Sanuwar Web Directory",
+      "description": "Find peer-led tutoring sessions and check the subjects and times currently offered."
+    },
+    "favicon": "/assets/web-directory/schoolhouse-world.png"
+  },
+  {
+    "id": "national-institute-of-open-schooling",
+    "slug": "national-institute-of-open-schooling",
+    "name": "National Institute of Open Schooling",
+    "url": "https://www.nios.ac.in/",
+    "category": "education",
+    "subcategories": [
+      "school-education",
+      "distance-education",
+      "study-materials"
+    ],
+    "tags": [
+      "School education",
+      "Distance Education",
+      "Study materials"
+    ],
+    "description": "Find open-school programs and learner resources from India’s national open schooling institute.",
+    "detail": "Find open-school programs and learner resources from India’s national open schooling institute. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "School education",
+      "Distance Education",
+      "Study materials"
+    ],
+    "advantages": [
+      "Find open-school programs and learner resources from India’s national open schooling institute."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.nios.ac.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.nios.ac.in/",
+      "page_title": "Home: The National Institute of Open Schooling (NIOS)",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "National Institute of Open Schooling | Sanuwar Web Directory",
+      "description": "Find open-school programs and learner resources from India’s national open schooling institute."
+    },
+    "favicon": "/assets/web-directory/national-institute-of-open-schooling.png"
+  },
+  {
+    "id": "national-digital-library-of-india",
+    "slug": "national-digital-library-of-india",
+    "name": "National Digital Library of India",
+    "url": "https://www.ndl.gov.in/",
+    "category": "education",
+    "subcategories": [
+      "study-materials",
+      "student-resources"
+    ],
+    "tags": [
+      "Study materials",
+      "Student Resources"
+    ],
+    "description": "Search a national discovery catalog for educational resources across subjects and levels.",
+    "detail": "Search a national discovery catalog for educational resources across subjects and levels. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Study materials",
+      "Student Resources"
+    ],
+    "advantages": [
+      "Search a national discovery catalog for educational resources across subjects and levels."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ndl.gov.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ndl.gov.in/",
+      "page_title": "National Digital Library of India (NDLI)",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "National Digital Library of India | Sanuwar Web Directory",
+      "description": "Search a national discovery catalog for educational resources across subjects and levels."
+    },
+    "favicon": "/assets/web-directory/national-digital-library-of-india.png"
+  },
+  {
+    "id": "jee-advanced-past-papers",
+    "slug": "jee-advanced-past-papers",
+    "name": "JEE Advanced Past Papers",
+    "url": "https://jeeadv.ac.in/archive.html",
+    "category": "education",
+    "subcategories": [
+      "jee-preparation",
+      "competitive-examinations",
+      "question-papers"
+    ],
+    "tags": [
+      "JEE Preparation",
+      "Competitive examinations",
+      "Question papers"
+    ],
+    "description": "Download the original Paper 1 and Paper 2 from earlier JEE Advanced examinations.",
+    "detail": "Download the original Paper 1 and Paper 2 from earlier JEE Advanced examinations. Check the current notification for eligibility, dates and changes to the examination scheme.",
+    "features": [
+      "JEE Preparation",
+      "Competitive examinations",
+      "Question papers"
+    ],
+    "advantages": [
+      "Download the original Paper 1 and Paper 2 from earlier JEE Advanced examinations."
+    ],
+    "limitations": [
+      "Check the current notification for eligibility, dates and changes to the examination scheme."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://jeeadv.ac.in/archive.html"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://jeeadv.ac.in/archive.html",
+      "page_title": "JEE (Advanced) 2027",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "JEE Advanced Past Papers | Sanuwar Web Directory",
+      "description": "Download the original Paper 1 and Paper 2 from earlier JEE Advanced examinations."
+    }
+  },
+  {
+    "id": "neet-ug",
+    "slug": "neet-ug",
+    "name": "NEET UG",
+    "url": "https://neet.nta.nic.in/archive/",
+    "category": "education",
+    "subcategories": [
+      "neet-preparation",
+      "competitive-examinations"
+    ],
+    "tags": [
+      "NEET Preparation",
+      "Competitive examinations"
+    ],
+    "description": "Check past NEET UG notices and information bulletins directly from the exam authority.",
+    "detail": "Check past NEET UG notices and information bulletins directly from the exam authority. Check the current notification for eligibility, dates and changes to the examination scheme.",
+    "features": [
+      "NEET Preparation",
+      "Competitive examinations"
+    ],
+    "advantages": [
+      "Check past NEET UG notices and information bulletins directly from the exam authority."
+    ],
+    "limitations": [
+      "Check the current notification for eligibility, dates and changes to the examination scheme."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://neet.nta.nic.in/archive/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://neet.nta.nic.in/archive/",
+      "page_title": "Archive | NATIONAL ELIGIBILITY CUM ENTRANCE TEST | India",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "NEET UG | Sanuwar Web Directory",
+      "description": "Check past NEET UG notices and information bulletins directly from the exam authority."
+    },
+    "favicon": "/assets/web-directory/neet-ug.png"
+  },
+  {
+    "id": "bharatavani",
+    "slug": "bharatavani",
+    "name": "Bharatavani",
+    "url": "https://bharatavani.in/assamese/dictionaries",
+    "category": "education",
+    "subcategories": [
+      "assamese-learning",
+      "language-learning"
+    ],
+    "tags": [
+      "Assamese Learning",
+      "Language learning"
+    ],
+    "description": "Browse Assamese dictionaries in the multilingual digital collection.",
+    "detail": "Browse Assamese dictionaries in the multilingual digital collection. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Assamese Learning",
+      "Language learning"
+    ],
+    "advantages": [
+      "Browse Assamese dictionaries in the multilingual digital collection."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "Assamese",
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://bharatavani.in/assamese/dictionaries"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://bharatavani.in/assamese/dictionaries",
+      "page_title": "Bharatavani is a project with an objective of delivering knowledge in and about all the languages in India using multimedia (i.e., text, audio, video, images) formats through a portal (websi",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Bharatavani | Sanuwar Web Directory",
+      "description": "Browse Assamese dictionaries in the multilingual digital collection."
+    }
+  },
+  {
+    "id": "cambridge-english-activities",
+    "slug": "cambridge-english-activities",
+    "name": "Cambridge English Activities",
+    "url": "https://www.cambridgeenglish.org/learning-english/activities-for-learners/",
+    "category": "education",
+    "subcategories": [
+      "english-learning",
+      "language-learning"
+    ],
+    "tags": [
+      "English Learning",
+      "Language learning"
+    ],
+    "description": "Choose English practice activities by level, skill and available study time.",
+    "detail": "Choose English practice activities by level, skill and available study time. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "English Learning",
+      "Language learning"
+    ],
+    "advantages": [
+      "Choose English practice activities by level, skill and available study time."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.cambridgeenglish.org/learning-english/activities-for-learners/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.cambridgeenglish.org/learning-english/activities-for-learners/",
+      "page_title": "Activities for Learners | Learning English | Cambridge English",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Cambridge English Activities | Sanuwar Web Directory",
+      "description": "Choose English practice activities by level, skill and available study time."
+    }
+  },
+  {
+    "id": "geography-games",
+    "slug": "geography-games",
+    "name": "Geography Games",
+    "url": "https://world-geography-games.com/",
+    "category": "education",
+    "subcategories": [
+      "geography",
+      "educational-games",
+      "quizzes"
+    ],
+    "tags": [
+      "Geography",
+      "Educational games",
+      "Quizzes"
+    ],
+    "description": "Practise locating countries, capitals and physical features on interactive maps.",
+    "detail": "Practise locating countries, capitals and physical features on interactive maps. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Geography",
+      "Educational games",
+      "Quizzes"
+    ],
+    "advantages": [
+      "Practise locating countries, capitals and physical features on interactive maps."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://world-geography-games.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://world-geography-games.com/",
+      "page_title": "World Geography Games Online - Let's play and learn Geography!",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Geography Games | Sanuwar Web Directory",
+      "description": "Practise locating countries, capitals and physical features on interactive maps."
+    }
+  },
+  {
+    "id": "seterra",
+    "slug": "seterra",
+    "name": "Seterra",
+    "url": "https://www.geoguessr.com/quiz/seterra",
+    "category": "education",
+    "subcategories": [
+      "geography",
+      "quizzes",
+      "educational-games"
+    ],
+    "tags": [
+      "Geography",
+      "Quizzes",
+      "Educational games"
+    ],
+    "description": "Practise identifying countries and regions with geography map quizzes.",
+    "detail": "Practise identifying countries and regions with geography map quizzes. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "Geography",
+      "Quizzes",
+      "Educational games"
+    ],
+    "advantages": [
+      "Practise identifying countries and regions with geography map quizzes."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.geoguessr.com/quiz/seterra"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.geoguessr.com/quiz/seterra",
+      "page_title": "The Ultimate Map Quiz Site - Seterra",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Seterra | Sanuwar Web Directory",
+      "description": "Practise identifying countries and regions with geography map quizzes."
+    },
+    "favicon": "/assets/web-directory/seterra.png"
+  },
+  {
+    "id": "indian-institute-of-technology-guwahati",
+    "slug": "indian-institute-of-technology-guwahati",
+    "name": "Indian Institute of Technology Guwahati",
+    "url": "https://www.iitg.ac.in/",
+    "category": "education",
+    "subcategories": [
+      "universities",
+      "engineering",
+      "college-education"
+    ],
+    "tags": [
+      "Universities",
+      "Engineering",
+      "College education"
+    ],
+    "description": "Find engineering departments and academic programs offered by IIT Guwahati.",
+    "detail": "Find engineering departments and academic programs offered by IIT Guwahati. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "Universities",
+      "Engineering",
+      "College education"
+    ],
+    "advantages": [
+      "Find engineering departments and academic programs offered by IIT Guwahati."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.iitg.ac.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.iitg.ac.in/",
+      "page_title": "Indian Institute of Technology Guwahati : भारतीय प्रौद्योगिकी संस्थान गुवाहाटी",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Indian Institute of Technology Guwahati | Sanuwar Web Directory",
+      "description": "Find engineering departments and academic programs offered by IIT Guwahati."
+    }
+  },
+  {
+    "id": "gauhati-university",
+    "slug": "gauhati-university",
+    "name": "Gauhati University",
+    "url": "https://gauhati.ac.in/",
+    "category": "education",
+    "subcategories": [
+      "universities",
+      "college-education"
+    ],
+    "tags": [
+      "Universities",
+      "College education"
+    ],
+    "description": "Find departments, programs and university notices for students in Assam.",
+    "detail": "Find departments, programs and university notices for students in Assam. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "Universities",
+      "College education"
+    ],
+    "advantages": [
+      "Find departments, programs and university notices for students in Assam."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://gauhati.ac.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://gauhati.ac.in/",
+      "page_title": "Gauhati University | A NAAC A+ Grade Institution",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Gauhati University | Sanuwar Web Directory",
+      "description": "Find departments, programs and university notices for students in Assam."
+    }
+  },
+  {
+    "id": "university-grants-commission-distance-education-bureau",
+    "slug": "university-grants-commission-distance-education-bureau",
+    "name": "University Grants Commission Distance Education Bureau",
+    "url": "https://deb.ugc.ac.in/",
+    "category": "education",
+    "subcategories": [
+      "distance-education",
+      "student-resources"
+    ],
+    "tags": [
+      "Distance Education",
+      "Student Resources"
+    ],
+    "description": "Check the recognition status of Indian distance and online degree programs.",
+    "detail": "Check the recognition status of Indian distance and online degree programs. Program availability, fees and admission requirements depend on the selected course.",
+    "features": [
+      "Distance Education",
+      "Student Resources"
+    ],
+    "advantages": [
+      "Check the recognition status of Indian distance and online degree programs."
+    ],
+    "limitations": [
+      "Program availability, fees and admission requirements depend on the selected course."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://deb.ugc.ac.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://deb.ugc.ac.in/",
+      "page_title": "Distance Education Bureau",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "University Grants Commission Distance Education Bureau | Sanuwar Web Directory",
+      "description": "Check the recognition status of Indian distance and online degree programs."
+    },
+    "favicon": "/assets/web-directory/university-grants-commission-distance-education-bureau.png"
+  },
+  {
+    "id": "sbi-careers",
+    "slug": "sbi-careers",
+    "name": "SBI Careers",
+    "url": "https://sbi.bank.in/web/careers/Current-openings",
+    "category": "education",
+    "subcategories": [
+      "banking-exam-preparation",
+      "competitive-examinations"
+    ],
+    "tags": [
+      "Banking Exam Preparation",
+      "Competitive examinations"
+    ],
+    "description": "Open recruitment notices to check examination patterns, eligibility and candidate instructions.",
+    "detail": "Open recruitment notices to check examination patterns, eligibility and candidate instructions. Check the current notification for eligibility, dates and changes to the examination scheme.",
+    "features": [
+      "Banking Exam Preparation",
+      "Competitive examinations"
+    ],
+    "advantages": [
+      "Open recruitment notices to check examination patterns, eligibility and candidate instructions."
+    ],
+    "limitations": [
+      "Check the current notification for eligibility, dates and changes to the examination scheme."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://sbi.bank.in/web/careers/Current-openings"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://sbi.bank.in/web/careers/Current-openings",
+      "page_title": "Current Openings - Careers",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "SBI Careers | Sanuwar Web Directory",
+      "description": "Open recruitment notices to check examination patterns, eligibility and candidate instructions."
+    }
+  },
+  {
+    "id": "annenberg-learner",
+    "slug": "annenberg-learner",
+    "name": "Annenberg Learner",
+    "url": "https://www.learner.org/",
+    "category": "education",
+    "subcategories": [
+      "school-education",
+      "teacher-resources"
+    ],
+    "tags": [
+      "School education",
+      "Teacher Resources"
+    ],
+    "description": "Browse subject-specific teaching resources and educational video series.",
+    "detail": "Browse subject-specific teaching resources and educational video series. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "School education",
+      "Teacher Resources"
+    ],
+    "advantages": [
+      "Browse subject-specific teaching resources and educational video series."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.learner.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://learner.org/",
+      "page_title": "Home | Learner",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Annenberg Learner | Sanuwar Web Directory",
+      "description": "Browse subject-specific teaching resources and educational video series."
+    }
+  },
+  {
+    "id": "cbse-academic-repository",
+    "slug": "cbse-academic-repository",
+    "name": "CBSE Academic Repository",
+    "url": "https://cbse.digitallocker.gov.in/",
+    "category": "education",
+    "subcategories": [
+      "exam-results",
+      "student-resources"
+    ],
+    "tags": [
+      "Exam Results",
+      "Student Resources"
+    ],
+    "description": "Access CBSE digital marksheets and certificates through the official academic repository.",
+    "detail": "Access CBSE digital marksheets and certificates through the official academic repository. Check the current notification for eligibility, dates and changes to the examination scheme.",
+    "features": [
+      "Exam Results",
+      "Student Resources"
+    ],
+    "advantages": [
+      "Access CBSE digital marksheets and certificates through the official academic repository."
+    ],
+    "limitations": [
+      "Check the current notification for eligibility, dates and changes to the examination scheme."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://cbse.digitallocker.gov.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://cbse.digitallocker.gov.in/",
+      "page_title": "CBSE Academic Repository",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "CBSE Academic Repository | Sanuwar Web Directory",
+      "description": "Access CBSE digital marksheets and certificates through the official academic repository."
+    }
+  },
+  {
+    "id": "infoplease",
+    "slug": "infoplease",
+    "name": "Infoplease",
+    "url": "https://www.infoplease.com/",
+    "category": "education",
+    "subcategories": [
+      "general-knowledge",
+      "geography"
+    ],
+    "tags": [
+      "General knowledge",
+      "Geography"
+    ],
+    "description": "Look up world geography, historical timelines and almanac entries by topic.",
+    "detail": "Look up world geography, historical timelines and almanac entries by topic. Check the language, level and curriculum coverage of individual resources.",
+    "features": [
+      "General knowledge",
+      "Geography"
+    ],
+    "advantages": [
+      "Look up world geography, historical timelines and almanac entries by topic."
+    ],
+    "limitations": [
+      "Check the language, level and curriculum coverage of individual resources."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check individual resource requirements.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      8,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.infoplease.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.infoplease.com/",
+      "page_title": "Infoplease: An Online Encyclopedia, Almanac, Atlas, Biographies, Dictionary, and Thesaurus",
+      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Infoplease | Sanuwar Web Directory",
+      "description": "Look up world geography, historical timelines and almanac entries by topic."
+    }
   }
 ]
