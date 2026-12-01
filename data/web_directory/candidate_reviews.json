@@ -1,0 +1,526 @@
+[
+  {
+    "name": "Kanopy",
+    "source": "https://www.kanopy.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.kanopy.com/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Tubi",
+    "source": "https://tubitv.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://gdpr.tubi.tv",
+    "title": "Tubi is the largest free movie and TV streaming service in the US. We are not available in Europe due to changes in EU laws.",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Pluto TV",
+    "source": "https://pluto.tv",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching",
+      "free-streaming-platforms"
+    ],
+    "observed_status": 200,
+    "final_url": "https://pluto.tv/intl/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "The Roku Channel",
+    "source": "https://therokuchannel.roku.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://app.roku.com/",
+    "title": "Roku",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Criterion Channel",
+    "source": "https://www.criterionchannel.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.criterionchannel.com/geo-block",
+    "title": "Geo Block | Criterion Channel",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "DAFilms",
+    "source": "https://dafilms.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching",
+      "documentaries"
+    ],
+    "observed_status": 200,
+    "final_url": "https://dafilms.com/",
+    "title": "dafilms.com",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Cineverse",
+    "source": "https://www.cineverse.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.cineverse.com/",
+    "title": "Cineverse | Streaming, Podcasts & Next-Gen Entertainment Technology",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Fandango at Home",
+    "source": "https://athome.fandango.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://athome.fandango.com/region-error",
+    "title": "Streaming on Fandango is not available in your region",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Disney+",
+    "source": "https://www.disneyplus.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.hotstar.com/in",
+    "title": "JioHotstar - Watch TV Shows, Movies, Specials, Live Cricket & Football",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Hulu",
+    "source": "https://www.hulu.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.hotstar.com/in",
+    "title": "JioHotstar - Watch TV Shows, Movies, Specials, Live Cricket & Football",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Peacock",
+    "source": "https://www.peacocktv.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.peacocktv.com/unavailable",
+    "title": "Unavailable In Your Region",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "STUDIOCANAL PRESENTS",
+    "source": "https://www.studiocanalpresents.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": "ConnectionError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "ZEE5",
+    "source": "https://www.zee5.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.zee5.com/",
+    "title": "Access Denied",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Sony LIV",
+    "source": "https://www.sonyliv.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": "ReadTimeout",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "IFC Films Unlimited",
+    "source": "https://www.ifcfilmsunlimited.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": "ConnectionError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Sveriges Television Play",
+    "source": "https://www.svtplay.se/film",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 404,
+    "final_url": "https://www.svtplay.se/film",
+    "title": "SVT Play",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "TV5MONDEplus",
+    "source": "https://www.tv5mondeplus.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching",
+      "free-streaming-platforms"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.tv5mondeplus.com/",
+    "title": "Access Denied",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "United Nations Volunteers",
+    "source": "https://www.unv.org",
+    "category": "charities",
+    "topics": [
+      "volunteering-opportunities"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.unv.org/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "SME",
+    "source": "https://www.sme.org",
+    "category": "manufacturing",
+    "topics": [
+      "manufacturing-education"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.sme.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "ePathshala",
+    "source": "https://epathshala.nic.in",
+    "category": "education",
+    "topics": [
+      "school-education"
+    ],
+    "observed_status": "ConnectTimeout",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "India Code",
+    "source": "https://www.indiacode.nic.in",
+    "category": "government",
+    "topics": [
+      "legal-information"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.indiacode.nic.in/",
+    "title": "India Code - Site Migration",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "OpenLearn",
+    "source": "https://www.open.edu/openlearn/",
+    "category": "education",
+    "topics": [
+      "free-courses"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.open.edu/openlearn/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "European Film Factory",
+    "source": "https://www.europeanfilmfactory.eu",
+    "category": "education",
+    "topics": [
+      "teacher-resources"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.europeanfilmfactory.eu/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Filmin",
+    "source": "https://www.filmin.es",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.filmin.es/",
+    "title": "Acceso bloqueado | Filmin",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Mosfilm",
+    "source": "https://www.mosfilm.ru",
+    "category": "entertainment",
+    "topics": [
+      "movie-streaming",
+      "movie-watching"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.mosfilm.ru/",
+    "title": "Официальный сайт Киноконцерна «Мосфильм»: Музей, экскурсии, съемочные павильоны, ретроавтомобили, кинотеатр",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Cineasterna",
+    "source": "https://www.cineasterna.com",
+    "category": "entertainment",
+    "topics": [],
+    "observed_status": 200,
+    "final_url": "https://www.cineasterna.com/",
+    "title": "Cineasterna",
+    "checked": "2026-12-01",
+    "reason": "Capacity reached. Compare with ranked sites during editorial review."
+  },
+  {
+    "name": "The Film Detective",
+    "source": "https://www.thefilmdetective.com",
+    "category": "entertainment",
+    "topics": [
+      "movie-discovery"
+    ],
+    "observed_status": 404,
+    "final_url": "https://www.thefilmdetective.com/",
+    "title": "ConnectYourDomain Error | Wix.com",
+    "checked": "2026-12-01",
+    "reason": "Review destination, regional access or title identity before publication."
+  },
+  {
+    "name": "Eros Now",
+    "source": "https://erosnow.com",
+    "category": "entertainment",
+    "topics": [],
+    "observed_status": 200,
+    "final_url": "https://erosnow.com/",
+    "title": "Eros Now - Watch over 11,000+ HD Movies, TV Shows & Originals Online | Eros Now",
+    "checked": "2026-12-01",
+    "reason": "Capacity reached. Compare with ranked sites during editorial review."
+  },
+  {
+    "name": "AsianCrush",
+    "source": "https://www.asiancrush.com",
+    "category": "entertainment",
+    "topics": [],
+    "observed_status": 200,
+    "final_url": "https://www.asiancrush.com/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Capacity reached. Compare with ranked sites during editorial review."
+  },
+  {
+    "name": "DOAJ",
+    "source": "https://doaj.org",
+    "category": "science",
+    "topics": [
+      "open-access-publications",
+      "scientific-journals"
+    ],
+    "observed_status": 403,
+    "final_url": "https://doaj.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Verify access and suitability of the destination before publishing."
+  },
+  {
+    "name": "Library of Congress National Screening Room",
+    "source": "https://www.loc.gov/collections/national-screening-room/",
+    "category": "entertainment",
+    "topics": [
+      "legal-movie-downloads"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.loc.gov/collections/national-screening-room/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Verify access and suitability of the destination before publishing."
+  },
+  {
+    "name": "National Archives Catalog",
+    "source": "https://catalog.archives.gov",
+    "category": "entertainment",
+    "topics": [
+      "legal-movie-downloads"
+    ],
+    "observed_status": 200,
+    "final_url": "https://catalog.archives.gov/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Verify access and suitability of the destination before publishing."
+  },
+  {
+    "name": "Prelinger Archives",
+    "source": "https://www.prelinger.com",
+    "category": "entertainment",
+    "topics": [
+      "legal-movie-downloads"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Verify access and suitability of the destination before publishing."
+  },
+  {
+    "name": "Australian Screen",
+    "source": "https://aso.gov.au",
+    "category": "entertainment",
+    "topics": [
+      "movie-discovery"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.nfsa.gov.au/curatorial-projects/collecting-partnerships/aso",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Verify access and suitability of the destination before publishing."
+  },
+  {
+    "name": "Wellcome Collection",
+    "source": "https://wellcomecollection.org/collections",
+    "category": "entertainment",
+    "topics": [
+      "legal-movie-downloads"
+    ],
+    "observed_status": 200,
+    "final_url": "https://wellcomecollection.org/collections",
+    "title": "Collections | Wellcome Collection",
+    "checked": "2026-12-01",
+    "reason": "Verify access and suitability of the destination before publishing."
+  },
+  {
+    "name": "Adobe Acrobat online",
+    "source": "https://www.adobe.com/acrobat/online.html",
+    "category": "documents",
+    "topics": [
+      "pdf-tools"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.adobe.com/acrobat/online.html",
+    "title": "Access Denied",
+    "checked": "2026-12-01",
+    "reason": "Recheck access."
+  },
+  {
+    "name": "Skim",
+    "source": "https://skim-app.sourceforge.io",
+    "category": "documents",
+    "topics": [
+      "pdf-tools"
+    ],
+    "observed_status": 200,
+    "final_url": "https://skim-app.sourceforge.io/",
+    "title": "Skim | Home",
+    "checked": "2026-12-01",
+    "reason": "Consider in future ranking review. Current PDF tools selection has 40 websites."
+  },
+  {
+    "name": "Sioyek",
+    "source": "https://sioyek.info",
+    "category": "documents",
+    "topics": [
+      "pdf-tools"
+    ],
+    "observed_status": 200,
+    "final_url": "https://sioyek.info/",
+    "title": "Sioyek",
+    "checked": "2026-12-01",
+    "reason": "Consider in future ranking review. Current PDF tools selection has 40 websites."
+  },
+  {
+    "name": "PDF Association",
+    "source": "https://pdfa.org",
+    "category": "documents",
+    "topics": [
+      "pdf-tools"
+    ],
+    "observed_status": 200,
+    "final_url": "https://pdfa.org/",
+    "title": "PDF Association – PDF’s technical community",
+    "checked": "2026-12-01",
+    "reason": "Consider in future ranking review. Current PDF tools selection has 40 websites."
+  }
+]

@@ -18,9 +18,14 @@ WEIGHTS = (30, 20, 15, 15, 10, 10)
 PAGE_SIZE = 12
 
 
+def memberships(row):
+    yield row['category'], row['subcategories']
+    yield from row.get('related_categories', {}).items()
+
+
 def validate(categories, rows):
     domains, ids, slugs = set(), set(), set()
-    counts = defaultdict(int)
+    counts: dict[tuple[str, str], int] = defaultdict(int)
     pattern = r'[a-z0-9]+(?:-[a-z0-9]+)*'
     for key, cat in categories.items():
         if not all(type(cat.get(flag)) is bool for flag in ('published','enabled')):
@@ -55,11 +60,18 @@ def validate(categories, rows):
                 raise ValueError('Invalid ' + field)
         if row.get('favicon') and not re.fullmatch(r'/assets/web-directory/[a-z0-9-]+\.png', row['favicon']):
             raise ValueError('Favicon must be a local directory asset')
-        if row.get('published') and row.get('enabled'):
-            for sub in row['subcategories']:
-                counts[row['category'], sub] += 1
-                if counts[row['category'], sub] > 40:
-                    raise ValueError('Review category capacity before publishing')
+        if row['category'] in row.get('related_categories', {}):
+            raise ValueError('Primary category repeated as a secondary category')
+        for category, topics in memberships(row):
+            if category not in categories or not topics or len(topics) != len(set(topics)):
+                raise ValueError('Duplicate or missing category assignment')
+            for sub in topics:
+                if sub not in categories[category]['subcategories']:
+                    raise ValueError('Unknown subcategory')
+                if row['published'] and row['enabled']:
+                    counts[category, sub] += 1
+                    if counts[category, sub] > 40:
+                        raise ValueError('Review category capacity before publishing')
         for flag in ('published', 'enabled', 'featured', 'editors_choice', 'hidden_gem', 'ad_eligible'):
             if type(row[flag]) is not bool:
                 raise ValueError('Invalid ' + flag)
@@ -85,11 +97,17 @@ def catalog():
         row['path'] = '/websites/site/' + row['slug'] + '/'
         sites[row['slug']] = row
         groups[''].append(row)
-        groups[row['category']].append(row)
-        for sub in row['subcategories']:
-            groups[row['category'] + '/' + sub].append(row)
-        words = ' '.join([row['name'], row['domain'], row['description'], row['detail'], cat['name'],
-                          *row['tags'], *(cat['subcategories'][s] for s in row['subcategories'])])
+        labels = []
+        for category, topics in memberships(row):
+            group = cats[category]
+            if not group['enabled'] or not group['published']:
+                continue
+            groups[category].append(row)
+            labels.append(group['name'])
+            for sub in topics:
+                groups[category + '/' + sub].append(row)
+                labels.append(group['subcategories'][sub])
+        words = ' '.join([row['name'], row['domain'], row['description'], row['detail'], *row['tags'], *labels])
         for word in re.findall(r'\w+', words.casefold()):
             index[word].add(row['slug'])
     for key, items in groups.items():
@@ -152,6 +170,9 @@ def browse(category='', sub='', slug=''):
     if sub or slug:
         crumbs.append((name, request.path))
     rows = groups.get(key, [])
+    ranked = bool(category and not sub and not site and request.args.get('ranking') == 'top')
+    if ranked:
+        rows = rows[:40]
     query = request.args.get('q', '').strip()[:160]
     if query:
         hits = matches(query, terms)
@@ -166,6 +187,8 @@ def browse(category='', sub='', slug=''):
                       'No registration':lambda r:r['registration']=='Optional for core use', 'Recently added':lambda r:r['added']>=recent,
                       'Featured':lambda r:r['featured'], 'Hidden gems':lambda r:r['hidden_gem'], 'Verified':lambda r:True}
             rows = [r for r in rows if checks.get(value, lambda r:False)(r)]
+        elif field == 'category':
+            rows = [r for r in rows if value in r['_ranks'] and value in cats]
         elif field == 'language':
             rows = [r for r in rows if value in r['languages']]
         else:
@@ -191,5 +214,7 @@ def browse(category='', sub='', slug=''):
         return '?' + urlencode(dict(request.args, page=n))
     return render_template('web_directory.html',site=site, name=name, description=description, crumbs=crumbs,
         ranks={r['slug']:r['_ranks'][key] for r in visible}, rows=visible, total=len(rows), groups=groups, cats=cats, category=category, subs=subs, sub=sub, query=query,
+        platforms=sorted({r["platform"] for r in groups.get(key,[])}),
+        prices=sorted({r["pricing"] for r in groups.get(key,[])}),
         languages=sorted({lang for r in groups.get(key,[]) for lang in r['languages']}),
-        related=[r for r in groups.get(category,[]) if r!=site][:4], page=page, pages=pages, page_url=page_url)
+        ranked=ranked, related=[r for r in groups.get(category,[]) if r!=site][:4], page=page, pages=pages, page_url=page_url)

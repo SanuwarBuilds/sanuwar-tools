@@ -1,290 +1,1814 @@
 [
-  [
-    "phet-interactive-simulations",
-    200,
-    "https://phet.colorado.edu/",
-    true
-  ],
-  [
-    "desmos-graphing-calculator",
-    200,
-    "https://www.desmos.com/calculator",
-    true
-  ],
-  [
-    "mdn-web-docs",
-    200,
-    "https://developer.mozilla.org/en-US/",
-    true
-  ],
-  [
-    "google-fonts",
-    200,
-    "https://fonts.google.com/",
-    true
-  ],
-  [
-    "project-gutenberg",
-    503,
-    "https://www.gutenberg.org/",
-    false
-  ],
-  [
-    "government-of-assam",
-    200,
-    "https://assam.gov.in/",
-    true
-  ],
-  [
-    "wikimedia-commons",
-    200,
-    "https://commons.wikimedia.org/wiki/Main_Page",
-    true
-  ],
-  [
-    "openstreetmap",
-    200,
-    "https://www.openstreetmap.org/",
-    true
-  ],
-  [
-    "photopea",
-    200,
-    "https://www.photopea.com/",
-    true
-  ],
-  [
-    "audacity",
-    200,
-    "https://www.audacityteam.org/",
-    true
-  ],
-  [
-    "zotero",
-    200,
-    "https://www.zotero.org/",
-    true
-  ],
-  [
-    "blender",
-    403,
-    "https://www.blender.org/",
-    false
-  ],
-  [
-    "khan-academy",
-    200,
-    "https://www.khanacademy.org/",
-    true
-  ],
-  [
-    "gimp",
-    200,
-    "https://www.gimp.org/",
-    true
-  ],
-  [
-    "libreoffice",
-    200,
-    "https://www.libreoffice.org/",
-    true
-  ],
-  [
-    "inkscape",
-    200,
-    "https://www.inkscape.org/",
-    true
-  ],
-  [
-    "chatgpt",
-    200,
-    "https://chatgpt.com/overview/",
-    true
-  ],
-  [
-    "hugging-face-models",
-    200,
-    "https://huggingface.co/models",
-    true
-  ],
-  [
-    "ubuntu-alternative-downloads",
-    200,
-    "https://ubuntu.com/download/alternative-downloads",
-    true
-  ],
-  [
-    "national-screening-room",
-    403,
-    "https://www.loc.gov/collections/national-screening-room/",
-    false
-  ],
-  [
-    "chess-com-computer",
-    200,
-    "https://www.chess.com/play/computer",
-    true
-  ],
-  [
-    "lichess",
-    200,
-    "https://lichess.org/",
-    true
-  ],
-  [
-    "world-meteorological-organization",
-    200,
-    "https://wmo.int/",
-    true
-  ],
-  [
-    "nasa",
-    200,
-    "https://www.nasa.gov/",
-    true
-  ],
-  [
-    "timeanddate-world-clock",
-    200,
-    "https://www.timeanddate.com/worldclock/",
-    true
-  ],
-  [
-    "w3c-web-accessibility-initiative",
-    200,
-    "https://www.w3.org/WAI/",
-    true
-  ],
-  [
-    "national-government-services-portal",
-    "ConnectionError",
-    "https://services.india.gov.in/",
-    false
-  ],
-  [
-    "india-post",
-    200,
-    "https://www.indiapost.gov.in/",
-    true
-  ],
-  [
-    "india-post",
-    406,
-    "https://www.indiapost.gov.in/",
-    false
-  ],
-  [
-    "national-film-board-of-canada",
-    200,
-    "https://www.nfb.ca/",
-    true
-  ],
-  [
-    "github-pages-documentation",
-    200,
-    "https://docs.github.com/en/pages",
-    true
-  ],
-  [
-    "have-i-been-pwned",
-    200,
-    "https://haveibeenpwned.com/",
-    true
-  ],
-  [
-    "investor-gov-compound-interest-calculator",
-    200,
-    "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
-    true
-  ],
-  [
-    "usajobs",
-    200,
-    "https://www.usajobs.gov/",
-    true
-  ],
-  [
-    "etsy",
-    403,
-    "https://www.etsy.com/",
-    false
-  ],
-  [
-    "wordpress-org",
-    200,
-    "https://wordpress.org/",
-    true
-  ],
-  [
-    "sciencedaily",
-    200,
-    "https://www.sciencedaily.com/",
-    true
-  ],
-  [
-    "medlineplus",
-    200,
-    "https://medlineplus.gov/",
-    true
-  ],
-  [
-    "open-library",
-    200,
-    "https://openlibrary.org/",
-    true
-  ],
-  [
-    "world-athletics",
-    200,
-    "https://worldathletics.org/",
-    true
-  ],
-  [
-    "google-search-central",
-    200,
-    "https://developers.google.com/search/docs",
-    true
-  ],
-  [
-    "syncthing",
-    200,
-    "https://syncthing.net/",
-    true
-  ],
-  [
-    "good-food",
-    200,
-    "https://www.bbcgoodfood.com/",
-    true
-  ],
-  [
-    "europeana",
-    403,
-    "https://www.europeana.eu/en",
-    false
-  ],
-  [
-    "david-rumsey-map-collection",
-    200,
-    "https://www.davidrumsey.com/",
-    true
-  ],
-  [
-    "the-met-collection",
-    429,
-    "https://www.metmuseum.org/art/collection",
-    false
-  ],
-  [
-    "ikea",
-    200,
-    "https://www.ikea.com/",
-    true
-  ],
-  [
-    "unesco-world-heritage-list",
-    200,
-    "https://whc.unesco.org/en/list/",
-    true
-  ]
+[
+"phet-interactive-simulations",
+200,
+"https://phet.colorado.edu/",
+true
+],
+[
+"desmos-graphing-calculator",
+200,
+"https://www.desmos.com/calculator",
+true
+],
+[
+"mdn-web-docs",
+200,
+"https://developer.mozilla.org/en-US/",
+true
+],
+[
+"google-fonts",
+200,
+"https://fonts.google.com/",
+true
+],
+[
+"project-gutenberg",
+503,
+"https://www.gutenberg.org/",
+false
+],
+[
+"government-of-assam",
+200,
+"https://assam.gov.in/",
+true
+],
+[
+"wikimedia-commons",
+200,
+"https://commons.wikimedia.org/wiki/Main_Page",
+true
+],
+[
+"openstreetmap",
+200,
+"https://www.openstreetmap.org/",
+true
+],
+[
+"photopea",
+200,
+"https://www.photopea.com/",
+true
+],
+[
+"audacity",
+200,
+"https://www.audacityteam.org/",
+true
+],
+[
+"zotero",
+200,
+"https://www.zotero.org/",
+true
+],
+[
+"blender",
+403,
+"https://www.blender.org/",
+false
+],
+[
+"khan-academy",
+200,
+"https://www.khanacademy.org/",
+true
+],
+[
+"gimp",
+200,
+"https://www.gimp.org/",
+true
+],
+[
+"libreoffice",
+200,
+"https://www.libreoffice.org/",
+true
+],
+[
+"inkscape",
+200,
+"https://www.inkscape.org/",
+true
+],
+[
+"chatgpt",
+200,
+"https://chatgpt.com/overview/",
+true
+],
+[
+"hugging-face-models",
+200,
+"https://huggingface.co/models",
+true
+],
+[
+"ubuntu-alternative-downloads",
+200,
+"https://ubuntu.com/download/alternative-downloads",
+true
+],
+[
+"national-screening-room",
+403,
+"https://www.loc.gov/collections/national-screening-room/",
+false
+],
+[
+"chess-com-computer",
+200,
+"https://www.chess.com/play/computer",
+true
+],
+[
+"lichess",
+200,
+"https://lichess.org/",
+true
+],
+[
+"world-meteorological-organization",
+200,
+"https://wmo.int/",
+true
+],
+[
+"nasa",
+200,
+"https://www.nasa.gov/",
+true
+],
+[
+"timeanddate-world-clock",
+200,
+"https://www.timeanddate.com/worldclock/",
+true
+],
+[
+"w3c-web-accessibility-initiative",
+200,
+"https://www.w3.org/WAI/",
+true
+],
+[
+"national-government-services-portal",
+"Review timeout or DNS failure",
+"https://services.india.gov.in/",
+false
+],
+[
+"india-post",
+200,
+"https://www.indiapost.gov.in/",
+true
+],
+[
+"national-film-board-of-canada",
+200,
+"https://www.nfb.ca/",
+true
+],
+[
+"github-pages-documentation",
+200,
+"https://docs.github.com/en/pages",
+true
+],
+[
+"have-i-been-pwned",
+200,
+"https://haveibeenpwned.com/",
+true
+],
+[
+"investor-gov-compound-interest-calculator",
+200,
+"https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+true
+],
+[
+"usajobs",
+200,
+"https://www.usajobs.gov/",
+true
+],
+[
+"etsy",
+403,
+"https://www.etsy.com/",
+false
+],
+[
+"wordpress-org",
+200,
+"https://wordpress.org/",
+true
+],
+[
+"sciencedaily",
+200,
+"https://www.sciencedaily.com/",
+true
+],
+[
+"medlineplus",
+200,
+"https://medlineplus.gov/",
+true
+],
+[
+"open-library",
+200,
+"https://openlibrary.org/",
+true
+],
+[
+"world-athletics",
+200,
+"https://worldathletics.org/",
+true
+],
+[
+"google-search-central",
+200,
+"https://developers.google.com/search/docs",
+true
+],
+[
+"syncthing",
+200,
+"https://syncthing.net/",
+true
+],
+[
+"good-food",
+200,
+"https://www.bbcgoodfood.com/",
+true
+],
+[
+"europeana",
+403,
+"https://www.europeana.eu/en",
+false
+],
+[
+"david-rumsey-map-collection",
+200,
+"https://www.davidrumsey.com/",
+true
+],
+[
+"the-met-collection",
+429,
+"https://www.metmuseum.org/art/collection",
+false
+],
+[
+"ikea",
+200,
+"https://www.ikea.com/",
+true
+],
+[
+"unesco-world-heritage-list",
+200,
+"https://whc.unesco.org/en/list/",
+true
+],
+[
+"hoopla",
+200,
+"https://www.hoopladigital.com/",
+true
+],
+[
+"plex",
+200,
+"https://www.plex.tv/watch-free/",
+true
+],
+[
+"rakuten-tv",
+200,
+"https://www.rakuten.tv/",
+true
+],
+[
+"mubi",
+200,
+"https://mubi.com/en/in",
+true
+],
+[
+"bfi-player",
+200,
+"https://player.bfi.org.uk/",
+true
+],
+[
+"arte",
+200,
+"https://www.arte.tv/en/",
+true
+],
+[
+"filmzie",
+200,
+"https://filmzie.com/home",
+true
+],
+[
+"film-movement-plus",
+200,
+"https://www.filmmovementplus.com/",
+true
+],
+[
+"klassiki",
+200,
+"https://klassiki.online/",
+true
+],
+[
+"ovid",
+200,
+"https://www.ovid.tv/",
+true
+],
+[
+"kino-film-collection",
+200,
+"https://kinofilmcollection.com/",
+true
+],
+[
+"metrograph-at-home",
+200,
+"https://watch.metrograph.com/browse",
+true
+],
+[
+"shout-tv",
+200,
+"https://www.shout-tv.com/",
+true
+],
+[
+"apple-tv",
+200,
+"https://tv.apple.com/",
+true
+],
+[
+"prime-video",
+200,
+"https://www.primevideo.com/",
+true
+],
+[
+"netflix",
+200,
+"https://www.netflix.com/in/",
+true
+],
+[
+"paramount",
+200,
+"https://www.paramountplus.com/intl/",
+true
+],
+[
+"hbo-max",
+200,
+"https://www.hbomax.com/",
+true
+],
+[
+"sun-nxt",
+200,
+"https://www.sunnxt.com/",
+true
+],
+[
+"aha",
+200,
+"https://www.aha.video/",
+true
+],
+[
+"hoichoi",
+200,
+"https://hoichoi.tv/",
+true
+],
+[
+"docubay",
+200,
+"https://www.docubay.com",
+true
+],
+[
+"curiosity-stream",
+200,
+"https://curiositystream.com/",
+true
+],
+[
+"magellantv",
+200,
+"https://www.magellantv.com/",
+true
+],
+[
+"guidedoc",
+200,
+"https://guidedoc.tv/",
+true
+],
+[
+"true-story",
+200,
+"https://www.truestory.film/",
+true
+],
+[
+"filmdoo",
+200,
+"https://www.filmdoo.com/",
+true
+],
+[
+"viaplay",
+200,
+"https://viaplay.com/in/",
+true
+],
+[
+"yle-areena",
+200,
+"https://areena.yle.fi/tv",
+true
+],
+[
+"rtbf-auvio",
+200,
+"https://auvio.rtbf.be/",
+true
+],
+[
+"france-tv",
+200,
+"https://www.france.tv/films/",
+true
+],
+[
+"sbs-on-demand",
+200,
+"https://www.sbs.com.au/ondemand/",
+true
+],
+[
+"filmoteca-unam",
+200,
+"https://cineenlinea.filmoteca.unam.mx/",
+true
+],
+[
+"buildingsmart-international",
+200,
+"https://www.buildingsmart.org/",
+true
+],
+[
+"kicad",
+200,
+"https://www.kicad.org/",
+true
+],
+[
+"webots",
+200,
+"https://cyberbotics.com/",
+true
+],
+[
+"car-care-council",
+200,
+"https://www.carcare.org/",
+true
+],
+[
+"fhfa-house-price-index",
+200,
+"https://www.fhfa.gov/data/hpi",
+true
+],
+[
+"universal-postal-union",
+200,
+"https://www.upu.int/en/home",
+true
+],
+[
+"international-telecommunication-union",
+200,
+"https://www.itu.int/en/Pages/default.aspx",
+true
+],
+[
+"debian",
+200,
+"https://www.debian.org/",
+true
+],
+[
+"nv-access",
+200,
+"https://www.nvaccess.org/",
+true
+],
+[
+"noaa-ocean-exploration",
+200,
+"https://oceanexplorer.noaa.gov/",
+true
+],
+[
+"merlot",
+200,
+"https://www.merlot.org/merlot/index.htm",
+true
+],
+[
+"diksha",
+200,
+"https://diksha.gov.in/",
+true
+],
+[
+"swayam",
+200,
+"https://swayam.gov.in/",
+true
+],
+[
+"apsc",
+200,
+"https://apsc.nic.in/",
+true
+],
+[
+"digilocker",
+200,
+"https://www.digilocker.gov.in/",
+true
+],
+[
+"assam-tourism",
+200,
+"https://tourism.assam.gov.in/",
+true
+],
+[
+"quran-com",
+200,
+"https://quran.com/",
+true
+],
+[
+"sefaria",
+200,
+"https://www.sefaria.org/texts",
+true
+],
+[
+"suttacentral",
+200,
+"https://suttacentral.net/",
+true
+],
+[
+"librivox",
+200,
+"https://librivox.org/",
+true
+],
+[
+"standard-ebooks",
+200,
+"https://standardebooks.org/",
+true
+],
+[
+"wikisource",
+200,
+"https://wikisource.org/wiki/Wikisource:Main_Page",
+true
+],
+[
+"pdfsam-basic",
+200,
+"https://pdfsam.org/pdfsam-basic/",
+true
+],
+[
+"handbrake",
+200,
+"https://handbrake.fr/",
+true
+],
+[
+"musescore-studio",
+200,
+"https://musescore.org/en",
+true
+],
+[
+"musictheory-net",
+200,
+"https://www.musictheory.net/",
+true
+],
+[
+"volunteers-of-america",
+200,
+"https://www.voa.org/",
+true
+],
+[
+"nist-manufacturing-extension-partnership",
+200,
+"https://www.nist.gov/mep",
+true
+],
+[
+"lacinetek",
+200,
+"https://www.lacinetek.com/fr",
+true
+],
+[
+"filmfriend",
+200,
+"https://www.filmfriend.de/en/",
+true
+],
+[
+"filmstriben",
+200,
+"https://filmstriben.dk/",
+true
+],
+[
+"cineteca-milano",
+200,
+"https://www.cinetecamilano.it/",
+true
+],
+[
+"bbc-iplayer-films",
+200,
+"https://www.bbc.co.uk/iplayer/browse/films",
+true
+],
+[
+"rtve-play-cine",
+200,
+"https://www.rtve.es/play/cine/",
+true
+],
+[
+"3sat-film",
+200,
+"https://www.3sat.de/film",
+true
+],
+[
+"film-at-lincoln-center",
+200,
+"https://www.filmlinc.org/",
+true
+],
+[
+"filmrise",
+200,
+"https://filmrise.com/",
+true
+],
+[
+"pbs-independent-lens",
+200,
+"https://www.pbs.org/independentlens/",
+true
+],
+[
+"northwest-film-forum",
+200,
+"https://nwfilmforum.org/",
+true
+],
+[
+"acmi-cinema",
+200,
+"https://www.acmi.net.au/",
+true
+],
+[
+"viki",
+200,
+"https://www.viki.com/",
+true
+],
+[
+"crunchyroll",
+200,
+"https://www.crunchyroll.com/",
+true
+],
+[
+"nhk-world-japan",
+200,
+"https://www3.nhk.or.jp/nhkworld/",
+true
+],
+[
+"national-theatre-at-home",
+200,
+"https://www.ntathome.com/",
+true
+],
+[
+"f-droid",
+200,
+"https://f-droid.org/",
+true
+],
+[
+"ollama",
+200,
+"https://ollama.com/",
+true
+],
+[
+"git",
+200,
+"https://git-scm.com/",
+true
+],
+[
+"let-s-encrypt",
+200,
+"https://letsencrypt.org/",
+true
+],
+[
+"font-library",
+200,
+"https://fontlibrary.org/",
+true
+],
+[
+"signal",
+200,
+"https://signal.org/",
+true
+],
+[
+"godot-engine",
+200,
+"https://godotengine.org/",
+true
+],
+[
+"reserve-bank-of-india",
+200,
+"https://www.rbi.org.in/",
+true
+],
+[
+"keepa",
+200,
+"https://keepa.com/",
+true
+],
+[
+"mastodon",
+200,
+"https://joinmastodon.org/",
+true
+],
+[
+"the-conversation",
+200,
+"https://theconversation.com/global",
+true
+],
+[
+"world-health-organization",
+200,
+"https://www.who.int/",
+true
+],
+[
+"wikivoyage",
+200,
+"https://www.wikivoyage.org/",
+true
+],
+[
+"icc",
+200,
+"https://www.icc-cricket.com/",
+true
+],
+[
+"matomo",
+200,
+"https://matomo.org/",
+true
+],
+[
+"iana-media-types",
+200,
+"https://www.iana.org/assignments/media-types",
+true
+],
+[
+"nextcloud",
+200,
+"https://nextcloud.com/",
+true
+],
+[
+"fao",
+200,
+"https://www.fao.org/home/en/",
+true
+],
+[
+"our-world-in-data",
+200,
+"https://ourworldindata.org/",
+true
+],
+[
+"internet-archive-moving-image-archive",
+200,
+"https://archive.org/details/movies",
+true
+],
+[
+"blender-studio-open-movies",
+200,
+"https://studio.blender.org/films/",
+true
+],
+[
+"european-film-gateway",
+200,
+"https://www.europeanfilmgateway.eu/",
+true
+],
+[
+"public-domain-review-film-collection",
+200,
+"https://publicdomainreview.org/collections/film/",
+true
+],
+[
+"european-southern-observatory-videos",
+200,
+"https://www.eso.org/public/videos/",
+true
+],
+[
+"ilovepdf",
+200,
+"https://www.ilovepdf.com/",
+true
+],
+[
+"smallpdf",
+200,
+"https://smallpdf.com/",
+true
+],
+[
+"pdf24-tools",
+200,
+"https://tools.pdf24.org/en/",
+true
+],
+[
+"sejda",
+200,
+"https://www.sejda.com/",
+true
+],
+[
+"pdf-candy",
+200,
+"https://pdfcandy.com/",
+true
+],
+[
+"pdf2go",
+200,
+"https://www.pdf2go.com/",
+true
+],
+[
+"pdfescape",
+200,
+"https://www.pdfescape.com/",
+true
+],
+[
+"dochub",
+200,
+"https://www.dochub.com/",
+true
+],
+[
+"xodo",
+200,
+"https://xodo.com/",
+true
+],
+[
+"pdfgear",
+200,
+"https://www.pdfgear.com/",
+true
+],
+[
+"foxit-pdf",
+200,
+"https://www.foxit.com/",
+true
+],
+[
+"pdf-xchange",
+200,
+"https://www.pdf-xchange.com/",
+true
+],
+[
+"nitro-pdf",
+200,
+"https://www.gonitro.com/",
+true
+],
+[
+"pdf-expert",
+200,
+"https://pdfexpert.com/",
+true
+],
+[
+"updf",
+200,
+"https://updf.com/",
+true
+],
+[
+"pdf-arranger",
+200,
+"https://github.com/pdfarranger/pdfarranger",
+true
+],
+[
+"stirling-pdf",
+200,
+"https://www.stirling.com/",
+true
+],
+[
+"pdf4me",
+200,
+"https://pdf4me.com/",
+true
+],
+[
+"avepdf",
+200,
+"https://avepdf.com/",
+true
+],
+[
+"pdf-bob",
+200,
+"https://pdfbob.com/",
+true
+],
+[
+"soda-pdf",
+200,
+"https://www.sodapdf.com/",
+true
+],
+[
+"pdf-pro",
+200,
+"https://pdfpro.com/",
+true
+],
+[
+"deftpdf",
+200,
+"https://deftpdf.com/",
+true
+],
+[
+"pdfill",
+200,
+"https://www.pdfill.com/",
+true
+],
+[
+"master-pdf-editor",
+200,
+"https://code-industry.net/masterpdfeditor/",
+true
+],
+[
+"qpdf",
+200,
+"https://qpdf.sourceforge.io/",
+true
+],
+[
+"pypdf",
+200,
+"https://pypdf.readthedocs.io/en/stable/",
+true
+],
+[
+"pymupdf",
+200,
+"https://pymupdf.readthedocs.io/en/latest/",
+true
+],
+[
+"pdf-js",
+200,
+"https://mozilla.github.io/pdf.js/",
+true
+],
+[
+"apache-pdfbox",
+200,
+"https://pdfbox.apache.org/",
+true
+],
+[
+"pdftk-server",
+200,
+"https://www.pdflabs.com/tools/pdftk-server/",
+true
+],
+[
+"pdfcpu",
+200,
+"https://pdfcpu.io/",
+true
+],
+[
+"mupdf",
+200,
+"https://mupdf.com/",
+true
+],
+[
+"poppler",
+200,
+"https://poppler.freedesktop.org/",
+true
+],
+[
+"ghostscript",
+200,
+"https://www.ghostscript.com/",
+true
+],
+[
+"onlyoffice-pdf-editor",
+200,
+"https://www.onlyoffice.com/pdf-editor",
+true
+],
+[
+"okular",
+200,
+"https://okular.kde.org/",
+true
+],
+[
+"sumatrapdf",
+200,
+"https://www.sumatrapdfreader.org/free-pdf-reader",
+true
+],
+[
+"xournal",
+200,
+"https://xournalpp.github.io/",
+true
+],
+[
+"ocrmypdf",
+200,
+"https://ocrmypdf.readthedocs.io/en/latest/",
+true
+],
+[
+"naps2",
+200,
+"https://www.naps2.com/",
+true
+],
+[
+"gotenberg",
+200,
+"https://gotenberg.dev/",
+true
+],
+[
+"pandoc",
+200,
+"https://pandoc.org/",
+true
+],
+[
+"weasyprint",
+200,
+"https://weasyprint.org/",
+true
+],
+[
+"prince",
+200,
+"https://www.princexml.com/",
+true
+],
+[
+"verapdf",
+200,
+"https://verapdf.org/",
+true
+],
+[
+"disney-plus",
+200,
+"https://www.disneyplus.com/",
+true
+],
+[
+"hulu",
+200,
+"https://www.hulu.com/",
+true
+],
+[
+"peacock",
+200,
+"https://www.peacocktv.com/",
+true
+],
+[
+"tubi",
+200,
+"https://tubitv.com/",
+true
+],
+[
+"roku-channel",
+200,
+"https://therokuchannel.roku.com/",
+true
+],
+[
+"youtube",
+200,
+"https://www.youtube.com/",
+true
+],
+[
+"iqiyi",
+200,
+"https://www.iq.com/",
+true
+],
+[
+"wetv",
+200,
+"https://wetv.vip/",
+true
+],
+[
+"youku",
+200,
+"https://www.youku.com/",
+true
+],
+[
+"tencent-video",
+200,
+"https://v.qq.com/",
+true
+],
+[
+"jiohotstar",
+200,
+"https://www.hotstar.com/",
+true
+],
+[
+"amazon-minitv",
+200,
+"https://www.amazon.in/minitv",
+true
+],
+[
+"etv-win",
+200,
+"https://www.etvwin.com/",
+true
+],
+[
+"manoramamax",
+200,
+"https://www.manoramamax.com/",
+true
+],
+[
+"stage",
+200,
+"https://www.stage.in/",
+true
+],
+[
+"altbalaji",
+200,
+"https://www.altbalaji.com/",
+true
+],
+[
+"britbox",
+200,
+"https://www.britbox.com/",
+true
+],
+[
+"acorn-tv",
+302,
+"https://acorn.tv/",
+true
+],
+[
+"amc-plus",
+200,
+"https://www.amcplus.com/",
+true
+],
+[
+"starz",
+200,
+"https://www.starz.com/",
+true
+],
+[
+"mgm-plus",
+200,
+"https://www.mgmplus.com/",
+true
+],
+[
+"bet-plus",
+200,
+"https://www.bet.plus/",
+true
+],
+[
+"allblk",
+200,
+"https://www.allblk.tv/",
+true
+],
+[
+"cbc-gem",
+200,
+"https://gem.cbc.ca/",
+true
+],
+[
+"crave",
+200,
+"https://www.crave.ca/",
+true
+],
+[
+"stan",
+200,
+"https://www.stan.com.au/",
+true
+],
+[
+"binge",
+200,
+"https://binge.com.au/",
+true
+],
+[
+"neon",
+200,
+"https://www.neon.tv/",
+true
+],
+[
+"vimeo",
+200,
+"https://vimeo.com/",
+true
+],
+[
+"dailymotion",
+200,
+"https://www.dailymotion.com/",
+true
+],
+[
+"topic",
+200,
+"https://www.topic.com/",
+true
+],
+[
+"discovery-plus",
+200,
+"https://www.discoveryplus.com/",
+true
+],
+[
+"national-archives",
+200,
+"https://www.archives.gov/",
+true
+],
+[
+"gumroad",
+200,
+"https://gumroad.com/",
+true
+],
+[
+"sky-store",
+200,
+"https://www.skystore.com/",
+true
+],
+[
+"chili",
+200,
+"https://www.chili.com/",
+true
+],
+[
+"videobuster",
+200,
+"https://www.videobuster.de/",
+true
+],
+[
+"sooner",
+200,
+"https://www.sooner.de/",
+true
+],
+[
+"morevna-project",
+200,
+"https://morevnaproject.org/",
+true
+],
+[
+"pluto-tv",
+200,
+"https://pluto.tv/",
+true
+],
+[
+"samsung-tv-plus",
+200,
+"https://www.samsungtvplus.com/",
+true
+],
+[
+"lg-channels",
+200,
+"https://www.lgchannels.com/",
+true
+],
+[
+"xumo-play",
+200,
+"https://www.xumo.com/",
+true
+],
+[
+"youtube-tv",
+200,
+"https://tv.youtube.com/",
+true
+],
+[
+"fubo",
+200,
+"https://www.fubo.tv/",
+true
+],
+[
+"sling-tv",
+200,
+"https://www.sling.com/",
+true
+],
+[
+"philo",
+200,
+"https://www.philo.com/",
+true
+],
+[
+"jiocinema",
+200,
+"https://www.jiocinema.com/",
+true
+],
+[
+"airtel-xstream",
+200,
+"https://www.airtelxstream.in/",
+true
+],
+[
+"al-jazeera",
+200,
+"https://www.aljazeera.com/",
+true
+],
+[
+"dw",
+200,
+"https://www.dw.com/",
+true
+],
+[
+"euronews",
+200,
+"https://www.euronews.com/",
+true
+],
+[
+"channel-news-asia",
+200,
+"https://www.channelnewsasia.com/",
+true
+],
+[
+"arirang",
+200,
+"https://www.arirang.com/",
+true
+],
+[
+"channel-4",
+200,
+"https://www.channel4.com/",
+true
+],
+[
+"my5",
+200,
+"https://www.channel5.com/",
+true
+],
+[
+"rte-player",
+200,
+"https://www.rte.ie/player/",
+true
+],
+[
+"virgin-media-play",
+200,
+"https://www.virginmediatelevision.ie/player/",
+true
+],
+[
+"stv-player",
+200,
+"https://player.stv.tv/",
+true
+],
+[
+"tg4",
+200,
+"https://www.tg4.ie/en/player/",
+true
+],
+[
+"s4c",
+200,
+"https://www.s4c.cymru/en/",
+true
+],
+[
+"zdf",
+200,
+"https://www.zdf.de/",
+true
+],
+[
+"ard",
+200,
+"https://www.ardmediathek.de/",
+true
+],
+[
+"rai-play",
+200,
+"https://www.raiplay.it/",
+true
+],
+[
+"rtp-play",
+200,
+"https://www.rtp.pt/play/",
+true
+],
+[
+"vrt-max",
+200,
+"https://www.vrt.be/vrtmax/",
+true
+],
+[
+"npo-start",
+200,
+"https://npo.nl/start",
+true
+],
+[
+"svt-play",
+200,
+"https://www.svtplay.se/",
+true
+],
+[
+"mtv-katsomo",
+200,
+"https://www.mtv.fi/",
+true
+],
+[
+"nrk-tv",
+200,
+"https://tv.nrk.no/",
+true
+],
+[
+"tv2-play",
+200,
+"https://play.tv2.dk/",
+true
+],
+[
+"drtv",
+200,
+"https://www.dr.dk/drtv",
+true
+],
+[
+"tvnz-plus",
+200,
+"https://www.tvnz.co.nz/",
+true
+],
+[
+"three-now",
+200,
+"https://www.threenow.co.nz/",
+true
+],
+[
+"abc-iview",
+200,
+"https://iview.abc.net.au/",
+true
+],
+[
+"10-play",
+200,
+"https://10play.com.au/",
+true
+],
+[
+"9now",
+200,
+"https://www.9now.com.au/",
+true
+],
+[
+"noovo",
+200,
+"https://www.noovo.ca/",
+true
+],
+[
+"abema",
+200,
+"https://abema.tv/",
+true
+],
+[
+"d-anime-store",
+200,
+"https://animestore.docomo.ne.jp/",
+true
+],
+[
+"u-next",
+200,
+"https://video.unext.jp/",
+true
+],
+[
+"hulu-japan",
+200,
+"https://www.hulu.jp/",
+true
+],
+[
+"fod",
+200,
+"https://fod.fujitv.co.jp/",
+true
+],
+[
+"dmm-tv",
+200,
+"https://tv.dmm.com/",
+true
+],
+[
+"anime-houdai",
+200,
+"https://www.animehodai.jp/",
+true
+],
+[
+"wowow",
+200,
+"https://www.wowow.co.jp/",
+true
+],
+[
+"nhk-plus",
+200,
+"https://plus.nhk.jp/",
+true
+],
+[
+"aniplus",
+200,
+"https://www.aniplustv.com/",
+true
+],
+[
+"wavve",
+200,
+"https://www.wavve.com/",
+true
+],
+[
+"tving",
+200,
+"https://www.tving.com/",
+true
+],
+[
+"watcha",
+200,
+"https://watcha.com/",
+true
+],
+[
+"viu",
+200,
+"https://www.viu.com/",
+true
+],
+[
+"mewatch",
+200,
+"https://www.mewatch.sg/",
+true
+],
+[
+"anime-onegai",
+200,
+"https://www.animeonegai.com/",
+true
+],
+[
+"animebox",
+200,
+"https://www.animebox.es/",
+true
+],
+[
+"retrocrush",
+200,
+"https://www.retrocrush.tv/",
+true
+],
+[
+"midnight-pulp",
+200,
+"https://www.midnightpulp.com/",
+true
+],
+[
+"hidive",
+200,
+"https://www.hidive.com/",
+true
+],
+[
+"nicovideo",
+200,
+"https://www.nicovideo.jp/",
+true
+],
+[
+"lemino",
+200,
+"https://lemino.docomo.ne.jp/",
+true
+],
+[
+"vidio",
+200,
+"https://www.vidio.com/",
+true
+],
+[
+"trueid",
+200,
+"https://www.trueid.net/",
+true
+],
+[
+"acfun",
+200,
+"https://www.acfun.cn/",
+true
+],
+[
+"migu-video",
+200,
+"https://www.miguvideo.com/",
+true
+],
+[
+"sohu-video",
+200,
+"https://tv.sohu.com/",
+true
+],
+[
+"looke",
+200,
+"https://www.looke.com.br/",
+true
+],
+[
+"bilibili-tv",
+200,
+"https://www.bilibili.tv/",
+true
+],
+[
+"telasa",
+200,
+"https://www.telasa.jp/",
+true
+]
 ]

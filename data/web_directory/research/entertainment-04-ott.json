@@ -1,0 +1,13 @@
+[
+  {"augment": "mubi", "add_subs": ["ott-platforms"]},
+  {"augment": "hoopla", "add_subs": ["ott-platforms"]},
+  {"augment": "docubay", "add_subs": ["ott-platforms"]},
+  {"augment": "curiosity-stream", "add_subs": ["ott-platforms"]},
+  {"augment": "magellantv", "add_subs": ["ott-platforms"]},
+  {"augment": "guidedoc", "add_subs": ["ott-platforms"]},
+  {"augment": "true-story", "add_subs": ["ott-platforms"]},
+  {"augment": "filmdoo", "add_subs": ["ott-platforms"]},
+  {"augment": "klassiki", "add_subs": ["ott-platforms"]},
+  {"augment": "film-movement-plus", "add_subs": ["ott-platforms"]},
+  {"augment": "kino-film-collection", "add_subs": ["ott-platforms"]}
+]

@@ -1,0 +1,5100 @@
+{
+  "next_batch": [
+    "entertainment/anime-downloads",
+    "entertainment/cartoons",
+    "entertainment/korean-dramas",
+    "entertainment/chinese-drama",
+    "entertainment/japanese-drama"
+  ],
+  "topics": [
+    {
+      "path": "entertainment/anime-downloads",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/cartoons",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/korean-dramas",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "entertainment/chinese-drama",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/japanese-drama",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/turkish-drama",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/documentaries",
+      "missing": 31,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "entertainment/short-films",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "entertainment/regional-movies",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "entertainment/hollywood",
+      "missing": 28,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "entertainment/bollywood",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/south-indian-movies",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "entertainment/bengali-movies",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "entertainment/assamese-movies",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/international-cinema",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/movie-reviews",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/movie-discovery",
+      "missing": 34,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "entertainment/subtitles",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/public-domain-movies",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/free-streaming-platforms",
+      "missing": 30,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "entertainment/entertainment-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "entertainment/movie-trailers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/torrent-websites",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/torrent-search-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/torrent-clients",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/magnet-link-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/peer-to-peer-file-sharing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/software-downloads",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/windows-software-downloads",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/macos-software-downloads",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/linux-software-downloads",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/apk-downloads",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "downloads/android-app-stores",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "downloads/pc-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/mobile-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/music-downloads",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/video-downloads",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/e-books",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/file-hosting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/file-sharing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/download-managers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/open-source-downloads",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "downloads/freeware",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/internet-archives",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/public-domain-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/software-alternatives",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/old-software-archives",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/driver-downloads",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/firmware-downloads",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/piracy-and-copyright-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "downloads/digital-preservation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-chatbots",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-search-engines",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/image-generation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/video-generation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/music-generation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/voice-generation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/coding-assistants",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-website-builders",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-app-builders",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-writing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/presentations",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-image-editors",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-video-editors",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-agents",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/automation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-models",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/ai-detection",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/prompt-libraries",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-avatars",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-directories",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-translation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-pdf-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-productivity",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-marketing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-resume-builders",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-voice-cloning-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-3d-generators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-animation-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/ai-business-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "ai/open-source-ai",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "ai/free-ai-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/coding-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/code-editors",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/compilers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/git-hosting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/web-development",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/app-development",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/apis",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/api-testing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/code-snippets",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/developer-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/documentation",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "programming/no-code",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/low-code",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/databases",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/backend-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/frontend-frameworks",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/ui-libraries",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/developer-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/website-templates",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/open-source-projects",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/programming-challenges",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/coding-interview-preparation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/software-testing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/devops",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/git-tools",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "programming/mobile-app-development",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/game-development",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/desktop-app-development",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/developer-portfolio-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "programming/regular-expression-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/free-hosting",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "hosting/paid-hosting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/domain-registration",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/free-domains-and-subdomains",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/website-builders",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/wordpress",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/wordpress-themes",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/wordpress-plugins",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/dns",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/cdn",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/ssl",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "hosting/analytics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/performance-testing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/website-monitoring",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/seo-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/keyword-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/backlink-checkers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/technology-detection",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/website-security-checks",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/website-archives",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/domain-information-lookup",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/whois-lookup",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/vps",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/dedicated-servers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/serverless-hosting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/static-website-hosting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/e-commerce-website-builders",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "hosting/website-accessibility-testing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/online-courses",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "education/free-courses",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "education/paid-courses",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/school-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/college-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/universities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/competitive-examinations",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/government-examinations",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/medical-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/engineering",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/mathematics",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "education/physics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/chemistry",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/biology",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/history",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/geography",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/general-knowledge",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/quizzes",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/question-papers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/study-materials",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/scholarships",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/language-learning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/educational-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/certificates",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/english-learning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/hindi-learning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/assamese-learning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/neet-preparation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/jee-preparation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/upsc-preparation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/ssc-preparation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/banking-exam-preparation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/assam-competitive-exams",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/distance-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/online-tutoring",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/exam-results",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/student-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "education/teacher-resources",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "design/graphic-design",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/logo-makers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/posters",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/thumbnails",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/banners",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/ui-ux",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/fonts",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "design/icons",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/svg-resources",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "design/stock-photos",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "design/stock-videos",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/illustrations",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/color-palettes",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/templates",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/mockups",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/3d-design",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/animation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/digital-art",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/wallpapers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/background-removal",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/vector-graphics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/typography",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "design/design-inspiration",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/business-card-design",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/invitation-card-design",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/infographic-makers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/social-media-templates",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/presentation-templates",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "design/free-design-assets",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/photo-editing",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "photography/video-editing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/image-compression",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/video-compression",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "photography/upscaling",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/video-upscaling",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/image-conversion",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/video-conversion",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "photography/restoration",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/screen-recording",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/webcam-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/video-effects",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/photo-filters",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/gif-creation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/video-templates",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/cinematography",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/photo-retouching",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "photography/image-background-editing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/photo-collage-makers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/video-subtitle-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/video-transcription",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/video-trimming",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/image-metadata-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/photography-learning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/camera-reviews",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "photography/photography-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/music-streaming",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/radio",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/podcasts",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/audiobooks",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/audio-editing",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "music/music-production",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "music/royalty-free-music",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/sound-effects",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/audio-conversion",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/voice-recording",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "music/text-to-speech",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/speech-to-text",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/music-identification",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/lyrics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/karaoke",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/instrument-learning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/transcription",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/vocal-removal",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/audio-noise-removal",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/audio-compression",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/music-distribution",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/online-music-studios",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/guitar-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/piano-learning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/music-theory",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "music/independent-music",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "music/audio-samples",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/word-documents",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "documents/spreadsheets",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/presentations",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/document-conversion",
+      "missing": 29,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "documents/ocr",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "documents/e-signatures",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "documents/resume-builders",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/cv-templates",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/note-taking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/task-management",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/project-management",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/time-management",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/calendars",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/mind-mapping",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/whiteboards",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/collaboration",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/grammar-checking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/translation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/typing-practice",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/document-scanning",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "documents/pdf-editing",
+      "missing": 24,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "documents/pdf-compression",
+      "missing": 30,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "documents/pdf-merging",
+      "missing": 25,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "documents/pdf-splitting",
+      "missing": 25,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "documents/document-templates",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/plagiarism-checking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/writing-assistants",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/productivity-dashboards",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "documents/personal-knowledge-management",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/vpns",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/proxies",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/password-managers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/password-generators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/temporary-email",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/secure-email",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/encrypted-messaging",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "privacy/privacy-search-engines",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/ip-lookup",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/dns-lookup",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/malware-scanning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/breach-checking",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "privacy/ethical-hacking-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/cybersecurity-labs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/ctf-platforms",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/osint",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/digital-privacy",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/internet-censorship-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/scam-detection",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/url-safety-checkers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/phishing-awareness",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/antivirus-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/security-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/browser-privacy",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/network-diagnostic-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/cybersecurity-certifications",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/digital-forensics-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "privacy/security-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/browser-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/free-pc-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/mobile-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/cloud-gaming",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/game-stores",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/reviews",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/gaming-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/legal-game-mods",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/emulators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/retro-gaming",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/game-development",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/game-assets",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/esports",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/chess",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/puzzles",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/walkthroughs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/gaming-statistics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/multiplayer-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/educational-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/indie-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/open-source-games",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/gaming-hardware",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/game-price-comparison",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/gaming-benchmarks",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/game-servers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "gaming/gaming-live-streams",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/banking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/personal-finance",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/stock-markets",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/cryptocurrency-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/investment-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/financial-calculators",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "finance/tax-calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/budgeting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/expense-tracking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/accounting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/invoicing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/business-management",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/startup-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/business-ideas",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/market-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/crowdfunding",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/currency-conversion",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/insurance-comparison",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/loan-comparison",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/mutual-fund-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/financial-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/financial-education",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "finance/business-registration",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/gst-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/income-tax-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/business-analytics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/small-business-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/entrepreneurship",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/payment-platforms",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "finance/economic-data",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "careers/government-jobs",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "careers/private-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/international-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/remote-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/freelancing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/internships",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/part-time-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/job-search-engines",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "careers/professional-networking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/interview-preparation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/salary-comparison",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/career-guidance",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/skill-development",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/online-earning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/portfolio-builders",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/assam-jobs",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "careers/indian-railway-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/banking-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/teaching-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/medical-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/engineering-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/technology-jobs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/resume-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/apprenticeships",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/work-from-home",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "careers/professional-certifications",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/online-shopping",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "shopping/electronics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/fashion",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/groceries",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/wholesale",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/second-hand-products",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/price-comparison",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/price-tracking",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "shopping/coupons",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/product-reviews",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/digital-products",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/international-shopping",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "shopping/handmade-products",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/auctions",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/local-marketplaces",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/mobile-shopping",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/computer-shopping",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/home-appliances",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/furniture-shopping",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/book-shopping",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/refurbished-products",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/shopping-deals",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/b2b-marketplaces",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "shopping/e-commerce-platforms",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/social-networks",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/messaging",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/video-calls",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/forums",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/discussion-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/blogging",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "social/microblogging",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "social/photo-sharing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/video-sharing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/live-streaming",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/anonymous-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/q-a-websites",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/social-media-analytics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/social-media-management",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/dating",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/matrimonial-platforms",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/email-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/online-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/creator-platforms",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/newsletter-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/professional-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "social/decentralized-social-media",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "news/world-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/indian-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/regional-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/assam-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/technology-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/science-news",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "news/business-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/politics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/sports-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/entertainment-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/fact-checking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/independent-journalism",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "news/newspapers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/magazines",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/news-aggregators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/wikipedia-alternatives",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/local-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/international-affairs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/economic-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/investigative-journalism",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/news-archives",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "news/current-affairs",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/scientific-journals",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/research-papers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/academic-search-engines",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/research-databases",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/open-access-publications",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/citation-tools",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "science/astronomy",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/space-exploration",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "science/earth-science",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/environmental-science",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/laboratory-simulations",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "science/scientific-calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/public-datasets",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/statistics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/patents",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/research-collaboration",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/biotechnology",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/genetics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/neuroscience",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/medical-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/physics-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/chemistry-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/scientific-visualization",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/scientific-discoveries",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/research-funding",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "science/open-science",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/medical-information",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "health/doctor-consultation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/medicine-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/hospital-discovery",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/mental-health",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/fitness",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/workout-planning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/nutrition",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/calorie-calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/meditation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/yoga",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/sleep",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/health-calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/first-aid-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/public-health",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "health/dental-health",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/eye-health",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/womens-health",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/mens-health",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/child-health",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/medical-dictionaries",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/disease-information",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "health/healthcare-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/healthy-recipes",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/health-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "health/disability-support",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/flight-booking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/train-booking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/bus-booking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/hotels",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/travel-planning",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "travel/travel-guides",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "travel/visas",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/maps",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "travel/satellite-imagery",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/street-view",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/flight-tracking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/train-tracking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/ship-tracking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/car-rentals",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/weather",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/virtual-tours",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/tourism",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/indian-tourism",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/assam-tourism",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "travel/international-tourism",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/public-transportation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/taxi-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/road-trip-planning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/travel-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/travel-price-comparison",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/airport-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/travel-safety",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "travel/camping-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/e-books",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/digital-libraries",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "books/public-domain-books",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "books/academic-books",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/audiobooks",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "books/novels",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/comics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/manga",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/poetry",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/book-reviews",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/book-recommendations",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/dictionaries",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/encyclopedias",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/creative-writing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/publishing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/bengali-literature",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/assamese-literature",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/english-literature",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/hindi-literature",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/childrens-books",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/historical-books",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/religious-books",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/book-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "books/writing-competitions",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/government-portals",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/indian-government-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/assam-government-services",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "government/government-documents",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "government/public-records",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/elections",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/voter-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/legal-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/courts",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/land-records",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/government-schemes",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/rti",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/passports",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/citizen-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/consumer-protection",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/legal-aid",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/aadhaar-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/pan-card-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/government-certificates",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/driving-license-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/vehicle-registration",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/government-tenders",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/public-grievances",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/government-open-data",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/immigration-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "government/international-government-portals",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/legal-live-sports-streaming",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/live-scores",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/cricket",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "sports/football",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/basketball",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/tennis",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/badminton",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/motorsports",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/olympics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/statistics",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "sports/analysis",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/highlights",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/schedules",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "sports/non-wagering-fantasy-sports",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/sports-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/hockey",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/volleyball",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/wrestling",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/boxing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/athletics",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "sports/cycling",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/swimming",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/table-tennis",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/golf",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/sports-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "sports/sports-training",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/email-marketing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/affiliate-marketing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/content-marketing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/social-media-marketing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/advertising",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/seo-analytics",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "marketing/competitor-analysis",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/influencer-marketing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/automation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/lead-generation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/landing-pages",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/e-commerce-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/newsletters",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/link-in-bio-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/keyword-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/website-traffic-analysis",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "marketing/youtube-seo",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/social-media-scheduling",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/conversion-optimization",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/customer-relationship-management",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/brand-monitoring",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/digital-advertising-research",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/content-planning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "marketing/marketing-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/url-shorteners",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/qr-codes",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/barcodes",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/internet-speed-tests",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/website-status-checkers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/file-conversion",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/unit-conversion",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/text-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/random-generators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/clocks",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/time-zones",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "utilities/date-calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/unicode",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/ascii",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/binary",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/json",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/base64",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/hash-generators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/browser-testing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/online-clipboard",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/xml-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/html-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/css-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/javascript-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/color-converters",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/number-converters",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/word-counters",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/character-counters",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/lorem-ipsum-generators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/mime-type-tools",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "utilities/url-encoding",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/online-timers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "utilities/digital-measurement-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/free-cloud-storage",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/paid-cloud-storage",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/online-backup",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/large-file-transfer",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/image-hosting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/video-hosting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/audio-hosting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/cloud-computing",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/virtual-private-servers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/remote-desktop",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/file-synchronization",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "cloud/online-file-management",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/object-storage",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/cloud-databases",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/cloud-development",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/personal-cloud-storage",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "cloud/cloud-collaboration",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "cloud/cloud-security",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "cloud/server-monitoring",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/recipes",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "lifestyle/food-delivery",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/restaurants",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/meal-planning",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "lifestyle/interior-design",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/home-improvement",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/gardening",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/fashion",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/beauty",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/parenting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/pet-care",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/diy",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/life-hacks",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/personal-development",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/home-organization",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/wedding-planning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/event-planning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/home-decoration",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/sustainable-living",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/hobbies",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/crafts",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/personal-grooming",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/food-nutrition",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "lifestyle/international-cuisine",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/islamic-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/quran",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "culture/hadith",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/prayer-times",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/islamic-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/islamic-lectures",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/islamic-history",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/hijri-calendars",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/zakat-calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/qibla-direction-tools",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/hindu-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/christian-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/buddhist-resources",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "culture/sikh-religious-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/jewish-religious-resources",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "culture/religious-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/cultural-heritage",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "culture/philosophy",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/world-history",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/genealogy",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/museums",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/religious-libraries",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/comparative-religion",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/cultural-events",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "culture/historical-monuments",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/agriculture",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "agriculture/farming-technology",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/crops",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/agricultural-market-prices",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/weather",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/livestock",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/fisheries",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/climate-monitoring",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "agriculture/air-quality",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/natural-disasters",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/renewable-energy",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/wildlife",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/conservation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/organic-farming",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/soil-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/irrigation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/agricultural-equipment",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/agricultural-education",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "agriculture/forest-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/water-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/earthquake-tracking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/flood-monitoring",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/satellite-weather",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/sustainability",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "agriculture/recycling",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/people-search",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/reverse-image-search",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/reverse-phone-lookup",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/public-webcams",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/internet-history",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/historical-maps",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "discovery/web-archives",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/digital-museums",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/virtual-reality",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/augmented-reality",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/simulators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/interesting-websites",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/hidden-internet-gems",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/experimental-websites",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/fun-websites",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/interactive-websites",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/useful-unknown-websites",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/internet-safety-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/internet-search-engines",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/alternative-search-engines",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/public-data-visualization",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "discovery/live-satellite-images",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/world-statistics",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "discovery/random-website-discovery",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/optical-illusions",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/online-experiments",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/digital-time-capsules",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/interactive-maps",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "discovery/unusual-educational-websites",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "architecture/architecture",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "architecture/building-design",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "architecture/house-plans",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "architecture/construction-materials",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "architecture/civil-engineering",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "architecture/structural-engineering",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "architecture/construction-calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "architecture/building-information-modeling",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "architecture/architectural-inspiration",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "electronics/electronics-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "electronics/circuit-design",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "electronics/electronic-components",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "electronics/arduino",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "electronics/raspberry-pi",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "electronics/microcontrollers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "electronics/pcb-design",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "electronics/computer-hardware",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "electronics/hardware-reviews",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "electronics/benchmarks",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "electronics/repair-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "robotics/robotics-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "robotics/robot-simulation",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "robotics/industrial-automation",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "robotics/robotics-communities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "robotics/automation-platforms",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "robotics/iot-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "automotive/car-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "automotive/bike-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "automotive/vehicle-reviews",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "automotive/vehicle-comparisons",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "automotive/used-vehicles",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "automotive/vehicle-maintenance",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "automotive/electric-vehicles",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "automotive/vehicle-specifications",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "automotive/automotive-news",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "real-estate/property-search",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "real-estate/property-rentals",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "real-estate/land-listings",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "real-estate/property-valuation",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "real-estate/home-loan-calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "real-estate/commercial-property",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "real-estate/real-estate-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "logistics/parcel-tracking",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "logistics/courier-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "logistics/postal-services",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "logistics/shipping-calculators",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "logistics/freight-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "logistics/international-logistics",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "telecom/mobile-networks",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "telecom/broadband-providers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "telecom/telecom-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "telecom/recharge-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "telecom/network-coverage",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "telecom/internet-connectivity",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "telecom/telecommunications-education",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "systems/windows-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "systems/macos-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "systems/linux-distributions",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "systems/android-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "systems/ios-resources",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "systems/browser-extensions",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "systems/operating-system-documentation",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "systems/computer-troubleshooting",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "systems/software-alternatives",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "accessibility/screen-readers",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "accessibility/accessibility-tools",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "accessibility/assistive-technology",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "accessibility/sign-language-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "accessibility/accessible-learning",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "accessibility/disability-support",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "accessibility/inclusive-design",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "charities/charitable-organizations",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "charities/ngos",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "charities/volunteering-opportunities",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "charities/humanitarian-services",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "charities/fundraising",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "charities/disaster-relief",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "charities/community-development",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "aviation-marine/aviation-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "aviation-marine/aircraft-databases",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "aviation-marine/aviation-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "aviation-marine/marine-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "aviation-marine/ocean-research",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "aviation-marine/ship-databases",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "aviation-marine/maritime-education",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "aviation-marine/port-information",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "manufacturing/industrial-equipment",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "manufacturing/manufacturing-education",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "manufacturing/industrial-suppliers",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "manufacturing/engineering-standards",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "manufacturing/materials-science",
+      "missing": 40,
+      "status": "EMPTY"
+    },
+    {
+      "path": "manufacturing/industrial-design",
+      "missing": 40,
+      "status": "EMPTY"
+    }
+  ],
+  "blocked": [
+    {
+      "path": "discovery/dark-web-education",
+      "reason": "Research educational material under the private restricted-topic review policy."
+    },
+    {
+      "path": "restricted/adult-content",
+      "reason": "Held from publication by category policy."
+    },
+    {
+      "path": "restricted/gambling",
+      "reason": "Held from publication by category policy."
+    },
+    {
+      "path": "restricted/betting",
+      "reason": "Held from publication by category policy."
+    },
+    {
+      "path": "restricted/alcohol",
+      "reason": "Held from publication by category policy."
+    },
+    {
+      "path": "restricted/tobacco",
+      "reason": "Held from publication by category policy."
+    },
+    {
+      "path": "restricted/piracy",
+      "reason": "Held from publication by category policy."
+    },
+    {
+      "path": "restricted/restricted-content-information",
+      "reason": "Held from publication by category policy."
+    },
+    {
+      "path": "restricted/dark-web-education",
+      "reason": "Held from publication by category policy."
+    },
+    {
+      "path": "restricted/online-addiction-support",
+      "reason": "Held from publication by category policy."
+    },
+    {
+      "path": "restricted/digital-safety-education",
+      "reason": "Held from publication by category policy."
+    }
+  ],
+  "candidates_awaiting_review": [
+    {
+      "name": "Kanopy",
+      "source": "https://www.kanopy.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.kanopy.com/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Tubi",
+      "source": "https://tubitv.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://gdpr.tubi.tv",
+      "title": "Tubi is the largest free movie and TV streaming service in the US. We are not available in Europe due to changes in EU laws.",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Pluto TV",
+      "source": "https://pluto.tv",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching",
+        "free-streaming-platforms"
+      ],
+      "observed_status": 200,
+      "final_url": "https://pluto.tv/intl/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "The Roku Channel",
+      "source": "https://therokuchannel.roku.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://app.roku.com/",
+      "title": "Roku",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Criterion Channel",
+      "source": "https://www.criterionchannel.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.criterionchannel.com/geo-block",
+      "title": "Geo Block | Criterion Channel",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "DAFilms",
+      "source": "https://dafilms.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching",
+        "documentaries"
+      ],
+      "observed_status": 200,
+      "final_url": "https://dafilms.com/",
+      "title": "dafilms.com",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Cineverse",
+      "source": "https://www.cineverse.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.cineverse.com/",
+      "title": "Cineverse | Streaming, Podcasts & Next-Gen Entertainment Technology",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Fandango at Home",
+      "source": "https://athome.fandango.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://athome.fandango.com/region-error",
+      "title": "Streaming on Fandango is not available in your region",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Disney+",
+      "source": "https://www.disneyplus.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.hotstar.com/in",
+      "title": "JioHotstar - Watch TV Shows, Movies, Specials, Live Cricket & Football",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Hulu",
+      "source": "https://www.hulu.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.hotstar.com/in",
+      "title": "JioHotstar - Watch TV Shows, Movies, Specials, Live Cricket & Football",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Peacock",
+      "source": "https://www.peacocktv.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.peacocktv.com/unavailable",
+      "title": "Unavailable In Your Region",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "STUDIOCANAL PRESENTS",
+      "source": "https://www.studiocanalpresents.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": "ConnectionError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "ZEE5",
+      "source": "https://www.zee5.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.zee5.com/",
+      "title": "Access Denied",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Sony LIV",
+      "source": "https://www.sonyliv.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": "ReadTimeout",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "IFC Films Unlimited",
+      "source": "https://www.ifcfilmsunlimited.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": "ConnectionError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Sveriges Television Play",
+      "source": "https://www.svtplay.se/film",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 404,
+      "final_url": "https://www.svtplay.se/film",
+      "title": "SVT Play",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "TV5MONDEplus",
+      "source": "https://www.tv5mondeplus.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching",
+        "free-streaming-platforms"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.tv5mondeplus.com/",
+      "title": "Access Denied",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "United Nations Volunteers",
+      "source": "https://www.unv.org",
+      "category": "charities",
+      "topics": [
+        "volunteering-opportunities"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.unv.org/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "SME",
+      "source": "https://www.sme.org",
+      "category": "manufacturing",
+      "topics": [
+        "manufacturing-education"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.sme.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "ePathshala",
+      "source": "https://epathshala.nic.in",
+      "category": "education",
+      "topics": [
+        "school-education"
+      ],
+      "observed_status": "ConnectTimeout",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "India Code",
+      "source": "https://www.indiacode.nic.in",
+      "category": "government",
+      "topics": [
+        "legal-information"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.indiacode.nic.in/",
+      "title": "India Code - Site Migration",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "OpenLearn",
+      "source": "https://www.open.edu/openlearn/",
+      "category": "education",
+      "topics": [
+        "free-courses"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.open.edu/openlearn/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "European Film Factory",
+      "source": "https://www.europeanfilmfactory.eu",
+      "category": "education",
+      "topics": [
+        "teacher-resources"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.europeanfilmfactory.eu/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Filmin",
+      "source": "https://www.filmin.es",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.filmin.es/",
+      "title": "Acceso bloqueado | Filmin",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Mosfilm",
+      "source": "https://www.mosfilm.ru",
+      "category": "entertainment",
+      "topics": [
+        "movie-streaming",
+        "movie-watching"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.mosfilm.ru/",
+      "title": "Официальный сайт Киноконцерна «Мосфильм»: Музей, экскурсии, съемочные павильоны, ретроавтомобили, кинотеатр",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Cineasterna",
+      "source": "https://www.cineasterna.com",
+      "category": "entertainment",
+      "topics": [],
+      "observed_status": 200,
+      "final_url": "https://www.cineasterna.com/",
+      "title": "Cineasterna",
+      "checked": "2026-12-01",
+      "reason": "Capacity reached. Compare with ranked sites during editorial review."
+    },
+    {
+      "name": "The Film Detective",
+      "source": "https://www.thefilmdetective.com",
+      "category": "entertainment",
+      "topics": [
+        "movie-discovery"
+      ],
+      "observed_status": 404,
+      "final_url": "https://www.thefilmdetective.com/",
+      "title": "ConnectYourDomain Error | Wix.com",
+      "checked": "2026-12-01",
+      "reason": "Review destination, regional access or title identity before publication."
+    },
+    {
+      "name": "Eros Now",
+      "source": "https://erosnow.com",
+      "category": "entertainment",
+      "topics": [],
+      "observed_status": 200,
+      "final_url": "https://erosnow.com/",
+      "title": "Eros Now - Watch over 11,000+ HD Movies, TV Shows & Originals Online | Eros Now",
+      "checked": "2026-12-01",
+      "reason": "Capacity reached. Compare with ranked sites during editorial review."
+    },
+    {
+      "name": "AsianCrush",
+      "source": "https://www.asiancrush.com",
+      "category": "entertainment",
+      "topics": [],
+      "observed_status": 200,
+      "final_url": "https://www.asiancrush.com/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Capacity reached. Compare with ranked sites during editorial review."
+    },
+    {
+      "name": "DOAJ",
+      "source": "https://doaj.org",
+      "category": "science",
+      "topics": [
+        "open-access-publications",
+        "scientific-journals"
+      ],
+      "observed_status": 403,
+      "final_url": "https://doaj.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Verify access and suitability of the destination before publishing."
+    },
+    {
+      "name": "Library of Congress National Screening Room",
+      "source": "https://www.loc.gov/collections/national-screening-room/",
+      "category": "entertainment",
+      "topics": [
+        "legal-movie-downloads"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.loc.gov/collections/national-screening-room/",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Verify access and suitability of the destination before publishing."
+    },
+    {
+      "name": "National Archives Catalog",
+      "source": "https://catalog.archives.gov",
+      "category": "entertainment",
+      "topics": [
+        "legal-movie-downloads"
+      ],
+      "observed_status": 200,
+      "final_url": "https://catalog.archives.gov/",
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Verify access and suitability of the destination before publishing."
+    },
+    {
+      "name": "Prelinger Archives",
+      "source": "https://www.prelinger.com",
+      "category": "entertainment",
+      "topics": [
+        "legal-movie-downloads"
+      ],
+      "observed_status": "SSLError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-01",
+      "reason": "Verify access and suitability of the destination before publishing."
+    },
+    {
+      "name": "Australian Screen",
+      "source": "https://aso.gov.au",
+      "category": "entertainment",
+      "topics": [
+        "movie-discovery"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.nfsa.gov.au/curatorial-projects/collecting-partnerships/aso",
+      "title": "Just a moment...",
+      "checked": "2026-12-01",
+      "reason": "Verify access and suitability of the destination before publishing."
+    },
+    {
+      "name": "Wellcome Collection",
+      "source": "https://wellcomecollection.org/collections",
+      "category": "entertainment",
+      "topics": [
+        "legal-movie-downloads"
+      ],
+      "observed_status": 200,
+      "final_url": "https://wellcomecollection.org/collections",
+      "title": "Collections | Wellcome Collection",
+      "checked": "2026-12-01",
+      "reason": "Verify access and suitability of the destination before publishing."
+    },
+    {
+      "name": "Adobe Acrobat online",
+      "source": "https://www.adobe.com/acrobat/online.html",
+      "category": "documents",
+      "topics": [
+        "pdf-tools"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.adobe.com/acrobat/online.html",
+      "title": "Access Denied",
+      "checked": "2026-12-01",
+      "reason": "Recheck access."
+    },
+    {
+      "name": "Skim",
+      "source": "https://skim-app.sourceforge.io",
+      "category": "documents",
+      "topics": [
+        "pdf-tools"
+      ],
+      "observed_status": 200,
+      "final_url": "https://skim-app.sourceforge.io/",
+      "title": "Skim | Home",
+      "checked": "2026-12-01",
+      "reason": "Consider in future ranking review. Current PDF tools selection has 40 websites."
+    },
+    {
+      "name": "Sioyek",
+      "source": "https://sioyek.info",
+      "category": "documents",
+      "topics": [
+        "pdf-tools"
+      ],
+      "observed_status": 200,
+      "final_url": "https://sioyek.info/",
+      "title": "Sioyek",
+      "checked": "2026-12-01",
+      "reason": "Consider in future ranking review. Current PDF tools selection has 40 websites."
+    },
+    {
+      "name": "PDF Association",
+      "source": "https://pdfa.org",
+      "category": "documents",
+      "topics": [
+        "pdf-tools"
+      ],
+      "observed_status": 200,
+      "final_url": "https://pdfa.org/",
+      "title": "PDF Association – PDF’s technical community",
+      "checked": "2026-12-01",
+      "reason": "Consider in future ranking review. Current PDF tools selection has 40 websites."
+    }
+  ],
+  "unpublished_catalog_records": [
+    "project-gutenberg",
+    "blender",
+    "national-screening-room",
+    "national-government-services-portal",
+    "etsy",
+    "europeana",
+    "the-met-collection",
+    "vimeo",
+    "dailymotion",
+    "topic",
+    "discovery-plus",
+    "national-archives",
+    "gumroad",
+    "sky-store",
+    "chili",
+    "videobuster",
+    "sooner",
+    "youtube-tv",
+    "sling-tv",
+    "virgin-media-play",
+    "tv2-play",
+    "vidio",
+    "trueid",
+    "sohu-video",
+    "telasa"
+  ]
+}

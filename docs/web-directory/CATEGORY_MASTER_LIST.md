@@ -1,37 +1,45 @@
 # Category master list
 
-Batch status on 1 December 2026. Counts include only public, enabled websites. A dash indicates an unresearched topic.
+Batch status on 1 December 2026. Counts include only public, enabled websites. A dash indicates no published assignment. The exact requested labels and their existing route keys are recorded in data/web_directory/master_registry.json. Additional Categories and legacy subcategories remain available outside the requested completion target.
 
 ## Entertainment & Streaming
 
-1 published websites.
+55 published websites.
 
-- Movie streaming — —
-- Movie watching — —
-- Legal movie downloads — —
+- Movie streaming — ARTE, France.tv, SBS On Demand, Yle Areena, Netflix, BFI Player, Plex, Apple TV, Curiosity Stream, Filmoteca UNAM, MUBI, Prime Video, HBO Max, RTBF Auvio, hoichoi, 3sat Film, BBC iPlayer Films, Filmfriend, Filmstriben, LaCinetek, PBS Independent Lens, RTVE Play Cine, Hoopla, Kino Film Collection, MagellanTV, OVID, Paramount+, Viaplay, aha, Shout! TV, Film Movement Plus, GuideDoc, Klassiki, Sun NXT, DocuBay, FilmDoo, Metrograph At Home, Rakuten TV, True Story, Filmzie
+- Movie watching — ARTE, France.tv, SBS On Demand, Yle Areena, Netflix, BFI Player, Plex, Apple TV, Curiosity Stream, Filmoteca UNAM, MUBI, Prime Video, HBO Max, RTBF Auvio, hoichoi, 3sat Film, BBC iPlayer Films, Filmfriend, Filmstriben, LaCinetek, PBS Independent Lens, RTVE Play Cine, Hoopla, Kino Film Collection, MagellanTV, OVID, Paramount+, Viaplay, aha, Shout! TV, Film Movement Plus, GuideDoc, Klassiki, Sun NXT, DocuBay, FilmDoo, Metrograph At Home, Rakuten TV, True Story, Filmzie
+- Legal movie downloads — Wikimedia Commons, Blender Studio Open Movies, Internet Archive Moving Image Archive, Public Domain Review Film Collection
 - Web series — —
 - TV shows — —
 - Live TV — —
-- OTT platforms — —
-- Anime streaming — —
+- OTT platforms — National Theatre at Home
+- Anime streaming — Crunchyroll
 - Anime downloads — —
 - Cartoons — —
-- Korean dramas — —
-- Documentaries — National Film Board of Canada
+- Korean dramas — Viki
+- Documentaries — ARTE, Curiosity Stream, National Film Board of Canada, NHK WORLD-JAPAN, MagellanTV, OVID, GuideDoc, DocuBay, True Story
 - Short films — National Film Board of Canada
 - Hollywood — —
 - Bollywood — —
-- Regional movies — —
+- Regional movies — hoichoi, aha, Sun NXT
 - International cinema — —
 - Subtitles — —
 - Movie reviews — —
-- Movie discovery — —
+- Movie discovery — European Film Gateway, ACMI Cinema, Cineteca Milano, Film at Lincoln Center, FilmRise, Northwest Film Forum
 - Public-domain movies — —
-- Free streaming platforms — —
+- Free streaming platforms — ARTE, France.tv, SBS On Demand, Yle Areena, Plex, Filmoteca UNAM, National Film Board of Canada, RTBF Auvio, Shout! TV, Filmzie
+- Chinese Drama — —
+- Japanese Drama — —
+- Turkish Drama — —
+- South Indian Movies — aha, Sun NXT
+- Bengali Movies — hoichoi
+- Assamese Movies — —
+- Entertainment News — —
+- Movie Trailers — —
 
 ## Downloads & File Sharing
 
-1 published websites.
+3 published websites.
 
 - Torrent websites — —
 - Legal torrent indexes — Ubuntu Alternative Downloads
@@ -40,7 +48,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Magnet link tools — —
 - Peer-to-peer file sharing — —
 - Software downloads — —
-- APK downloads — —
+- APK downloads — F-Droid
 - PC games — —
 - Mobile games — —
 - Music downloads — —
@@ -48,15 +56,25 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - E-books — —
 - File hosting — —
 - Download managers — —
-- Open-source downloads — —
+- Open-source downloads — F-Droid, HandBrake
 - Internet archives — —
 - Public-domain resources — —
 - Piracy and copyright education — —
 - File sharing — —
+- Windows Software Downloads — —
+- macOS Software Downloads — —
+- Linux Software Downloads — —
+- Android App Stores — F-Droid
+- Freeware — —
+- Software Alternatives — —
+- Old Software Archives — —
+- Driver Downloads — —
+- Firmware Downloads — —
+- Digital Preservation — —
 
 ## Artificial Intelligence
 
-2 published websites.
+3 published websites.
 
 - AI chatbots — ChatGPT
 - AI search engines — —
@@ -70,7 +88,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - AI writing — —
 - Presentations — —
 - AI website builders — —
-- AI models — Hugging Face Models
+- AI models — Hugging Face Models, Ollama
 - AI research — —
 - AI detection — —
 - Prompt libraries — —
@@ -78,10 +96,23 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - AI directories — —
 - AI image editors — —
 - AI video editors — —
+- AI App Builders — —
+- AI Translation — —
+- AI Education — —
+- AI PDF Tools — —
+- AI Productivity — —
+- AI Marketing — —
+- AI Resume Builders — —
+- AI Voice Cloning Tools — —
+- AI 3D Generators — —
+- AI Animation Tools — —
+- AI Business Tools — —
+- Open-Source AI — Ollama
+- Free AI Tools — —
 
 ## Programming & Development
 
-1 published websites.
+2 published websites.
 
 - Coding education — —
 - Online IDEs — —
@@ -91,7 +122,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - APIs — —
 - API testing — —
 - Code snippets — —
-- Documentation — MDN Web Docs
+- Documentation — MDN Web Docs, Git
 - Web development — —
 - App development — —
 - Databases — —
@@ -104,10 +135,20 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - UI libraries — —
 - Developer tools — —
 - Website templates — —
+- Programming Challenges — —
+- Coding Interview Preparation — —
+- Software Testing — —
+- DevOps — —
+- Git Tools — Git
+- Mobile App Development — —
+- Game Development — —
+- Desktop App Development — —
+- Developer Portfolio Resources — —
+- Regular Expression Tools — —
 
 ## Web Hosting & Domains
 
-1 published websites.
+2 published websites.
 
 - Free hosting — GitHub Pages documentation
 - Paid hosting — —
@@ -118,7 +159,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Cloud hosting — —
 - DNS — —
 - CDN — —
-- SSL — —
+- SSL — Let's Encrypt
 - Website builders — —
 - WordPress — —
 - Analytics — —
@@ -127,12 +168,25 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Technology detection — —
 - Domain information lookup — —
 - Website security checks — —
+- Free Domains & Subdomains — —
+- WordPress Themes — —
+- WordPress Plugins — —
+- SEO Tools — —
+- Keyword Research — —
+- Backlink Checkers — —
+- Website Archives — —
+- WHOIS Lookup — —
+- Dedicated Servers — —
+- Serverless Hosting — —
+- Static Website Hosting — —
+- E-commerce Website Builders — —
+- Website Accessibility Testing — —
 
 ## Education & Learning
 
-2 published websites.
+5 published websites.
 
-- Online courses — Khan Academy
+- Online courses — Khan Academy, SWAYAM
 - School education — —
 - College education — —
 - Universities — —
@@ -154,10 +208,26 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Certificates — —
 - Language learning — —
 - Educational games — —
+- Free Courses — Khan Academy
+- Paid Courses — —
+- English Learning — —
+- Hindi Learning — —
+- Assamese Learning — —
+- NEET Preparation — —
+- JEE Preparation — —
+- UPSC Preparation — —
+- SSC Preparation — —
+- Banking Exam Preparation — —
+- Assam Competitive Exams — —
+- Distance Education — —
+- Online Tutoring — —
+- Exam Results — —
+- Student Resources — —
+- Teacher Resources — DIKSHA, MERLOT
 
 ## Graphic Design & Creative Resources
 
-3 published websites.
+4 published websites.
 
 - Graphic design — —
 - Logo makers — —
@@ -165,7 +235,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Thumbnails — —
 - Banners — —
 - UI/UX — —
-- Fonts — Google Fonts
+- Fonts — Google Fonts, Font Library
 - Icons — —
 - SVG resources — Inkscape
 - Illustrations — —
@@ -179,17 +249,27 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Animation — —
 - 3D design — —
 - Creative assets — —
+- Background Removal — —
+- Vector Graphics — —
+- Typography — Font Library
+- Design Inspiration — —
+- Business Card Design — —
+- Invitation Card Design — —
+- Infographic Makers — —
+- Social Media Templates — —
+- Presentation Templates — —
+- Free Design Assets — —
 
 ## Photography & Video Editing
 
-2 published websites.
+3 published websites.
 
 - Photo editing — GIMP, Photopea
 - Video editing — —
 - Image compression — —
-- Video compression — —
+- Video compression — HandBrake
 - Image conversion — —
-- Video conversion — —
+- Video conversion — HandBrake
 - Upscaling — —
 - Restoration — —
 - Background removal — —
@@ -201,21 +281,31 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Cinematography — —
 - Video upscaling — —
 - Video templates — —
+- Photo Retouching — GIMP
+- Image Background Editing — —
+- Photo Collage Makers — —
+- Video Subtitle Tools — —
+- Video Transcription — —
+- Video Trimming — —
+- Image Metadata Tools — —
+- Photography Learning — —
+- Camera Reviews — —
+- Photography Communities — —
 
 ## Music & Audio
 
-1 published websites.
+3 published websites.
 
 - Music streaming — —
 - Radio — —
 - Podcasts — —
 - Audiobooks — —
-- Music production — —
+- Music production — MuseScore Studio
 - Audio editing — Audacity
 - Royalty-free music — —
 - Sound effects — —
 - Audio conversion — —
-- Voice recording — —
+- Voice recording — Audacity
 - Text-to-speech — —
 - Speech-to-text — —
 - Music identification — —
@@ -224,18 +314,27 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Transcription — —
 - Vocal removal — —
 - Instrument learning — —
+- Audio Noise Removal — —
+- Audio Compression — —
+- Music Distribution — —
+- Online Music Studios — —
+- Guitar Resources — —
+- Piano Learning — —
+- Music Theory — MusicTheory.net
+- Independent Music — —
+- Audio Samples — —
 
 ## Documents & Productivity
 
-1 published websites.
+48 published websites.
 
-- PDF tools — —
+- PDF tools — NAPS2, Okular, PDF.js, PDF24 Tools, iLovePDF, Apache PDFBox, Ghostscript, MuPDF, OCRmyPDF, PyMuPDF, QPDF, Stirling PDF, pypdf, veraPDF, PDF Arranger, Sejda, Smallpdf, SumatraPDF, Foxit PDF, Xournal++, Gotenberg, Poppler, WeasyPrint, PDF Expert, PDF-XChange, PDFgear, PDFcpu, PDFtk Server, ONLYOFFICE PDF Editor, PDFsam Basic, DocHub, Xodo, PDF Candy, PDF2Go, Nitro PDF, Soda PDF, PDFescape, Master PDF Editor, PDF4me, UPDF
 - Word documents — LibreOffice
 - Spreadsheets — —
 - Presentations — —
-- OCR — —
-- Document conversion — —
-- E-signatures — —
+- OCR — NAPS2, OCRmyPDF
+- Document conversion — iLovePDF, Apache PDFBox, Ghostscript, Pandoc, Smallpdf, Gotenberg, WeasyPrint, Prince, PDF Candy, PDF2Go, PDF4me
+- E-signatures — DocHub, Xodo, Nitro PDF
 - Resume builders — —
 - CV templates — —
 - Note-taking — —
@@ -249,10 +348,20 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Grammar checking — —
 - Translation — —
 - Typing practice — —
+- Document Scanning — NAPS2
+- PDF Editing — Sejda, Foxit PDF, PDF Expert, PDF-XChange, PDFgear, ONLYOFFICE PDF Editor, DocHub, Xodo, DeftPDF, Nitro PDF, Soda PDF, PDFescape, Master PDF Editor, PDF Pro, UPDF, PDF Bob
+- PDF Compression — PDF24 Tools, iLovePDF, Ghostscript, Stirling PDF, Sejda, Smallpdf, AvePDF, PDF Candy, PDF2Go, Soda PDF
+- PDF Merging — PDF24 Tools, iLovePDF, Apache PDFBox, QPDF, Stirling PDF, pypdf, PDF Arranger, Sejda, Smallpdf, PDFcpu, PDFtk Server, PDFsam Basic, PDF Candy, PDF2Go, PDFill
+- PDF Splitting — PDF24 Tools, iLovePDF, Apache PDFBox, QPDF, Stirling PDF, pypdf, PDF Arranger, Sejda, Smallpdf, PDFcpu, PDFtk Server, PDFsam Basic, PDF Candy, PDF2Go, PDFill
+- Document Templates — —
+- Plagiarism Checking — —
+- Writing Assistants — —
+- Productivity Dashboards — —
+- Personal Knowledge Management — —
 
 ## Cybersecurity & Privacy
 
-1 published websites.
+2 published websites.
 
 - VPNs — —
 - Proxies — —
@@ -260,7 +369,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Password generators — —
 - Temporary email — —
 - Secure email — —
-- Encrypted messaging — —
+- Encrypted messaging — Signal
 - Privacy search engines — —
 - IP lookup — —
 - DNS lookup — —
@@ -273,10 +382,19 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Scam detection — —
 - Digital privacy — —
 - Internet censorship information — —
+- URL Safety Checkers — —
+- Phishing Awareness — —
+- Antivirus Resources — —
+- Security News — —
+- Browser Privacy — —
+- Network Diagnostic Tools — —
+- Cybersecurity Certifications — —
+- Digital Forensics Education — —
+- Security Research — —
 
 ## Gaming
 
-2 published websites.
+3 published websites.
 
 - Browser games — —
 - Free games — —
@@ -290,17 +408,27 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Legal game mods — —
 - Emulators — —
 - Retro gaming — —
-- Game development — —
+- Game development — Godot Engine
 - Game assets — —
 - Esports — —
 - Chess — Lichess, Chess.com Computer
 - Puzzles — —
 - Walkthroughs — —
 - Gaming statistics — —
+- Free PC Games — —
+- Multiplayer Games — —
+- Educational Games — —
+- Indie Games — —
+- Open-Source Games — —
+- Gaming Hardware — —
+- Game Price Comparison — —
+- Gaming Benchmarks — —
+- Game Servers — —
+- Gaming Live Streams — —
 
 ## Finance & Business
 
-1 published websites.
+2 published websites.
 
 - Banking — —
 - Personal finance — —
@@ -321,10 +449,23 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Currency conversion — —
 - Loan comparison — —
 - Business management — —
+- Tax Calculators — —
+- Insurance Comparison — —
+- Mutual Fund Research — —
+- Financial News — —
+- Financial Education — Reserve Bank of India
+- Business Registration — —
+- GST Resources — —
+- Income Tax Resources — —
+- Business Analytics — —
+- Small Business Tools — —
+- Entrepreneurship — —
+- Payment Platforms — —
+- Economic Data — Reserve Bank of India
 
 ## Jobs & Careers
 
-1 published websites.
+2 published websites.
 
 - Government jobs — USAJOBS
 - Private jobs — —
@@ -341,10 +482,21 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Online earning — —
 - Portfolio builders — —
 - Job search engines — USAJOBS
+- Assam Jobs — APSC
+- Indian Railway Jobs — —
+- Banking Jobs — —
+- Teaching Jobs — —
+- Medical Jobs — —
+- Engineering Jobs — —
+- Technology Jobs — —
+- Resume Resources — —
+- Apprenticeships — —
+- Work From Home — —
+- Professional Certifications — —
 
 ## Shopping & Marketplaces
 
-1 published websites.
+2 published websites.
 
 - Online shopping — IKEA
 - Electronics — —
@@ -353,7 +505,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Wholesale — —
 - Second-hand products — —
 - Price comparison — —
-- Price tracking — —
+- Price tracking — Keepa
 - Coupons — —
 - Product reviews — —
 - Digital products — —
@@ -361,10 +513,19 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Handmade products — —
 - Auctions — —
 - Local marketplaces — —
+- Mobile Shopping — —
+- Computer Shopping — —
+- Home Appliances — —
+- Furniture Shopping — —
+- Book Shopping — —
+- Refurbished Products — —
+- Shopping Deals — —
+- B2B Marketplaces — —
+- E-commerce Platforms — —
 
 ## Social Media & Communication
 
-1 published websites.
+2 published websites.
 
 - Social networks — —
 - Messaging — —
@@ -372,7 +533,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Forums — —
 - Discussion communities — —
 - Blogging — WordPress.org
-- Microblogging — —
+- Microblogging — Mastodon
 - Photo sharing — —
 - Video sharing — —
 - Live streaming — —
@@ -382,30 +543,44 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Dating — —
 - Matrimonial platforms — —
 - Social media analytics — —
+- Email Services — —
+- Online Communities — —
+- Creator Platforms — —
+- Newsletter Communities — —
+- Professional Communities — —
+- Decentralized Social Media — Mastodon
 
 ## News & Information
 
-1 published websites.
+2 published websites.
 
 - World news — —
 - Indian news — —
 - Regional news — —
 - Technology news — —
-- Science news — ScienceDaily
+- Science news — The Conversation, ScienceDaily
 - Business news — —
 - Politics — —
 - Sports news — —
 - Entertainment news — —
 - Fact-checking — —
-- Independent journalism — —
+- Independent journalism — The Conversation
 - Newspapers — —
 - Magazines — —
 - News aggregators — —
 - Encyclopedias — —
+- Assam News — —
+- Wikipedia Alternatives — —
+- Local News — —
+- International Affairs — —
+- Economic News — —
+- Investigative Journalism — —
+- News Archives — —
+- Current Affairs — —
 
 ## Science & Research
 
-3 published websites.
+4 published websites.
 
 - Scientific journals — —
 - Research papers — —
@@ -414,7 +589,7 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Open-access publications — —
 - Citation tools — Zotero
 - Astronomy — —
-- Space exploration — NASA
+- Space exploration — NASA, European Southern Observatory Videos
 - Earth science — —
 - Environmental science — —
 - Laboratory simulations — PhET Interactive Simulations
@@ -423,10 +598,20 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Patents — —
 - Research collaboration — —
 - Scientific calculators — —
+- Biotechnology — —
+- Genetics — —
+- Neuroscience — —
+- Medical Research — —
+- Physics Research — —
+- Chemistry Research — —
+- Scientific Visualization — —
+- Scientific Discoveries — —
+- Research Funding — —
+- Open Science — —
 
 ## Health & Fitness
 
-1 published websites.
+2 published websites.
 
 - Medical information — MedlinePlus
 - Doctor consultation — —
@@ -441,19 +626,30 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Yoga — —
 - Sleep — —
 - First aid education — —
-- Public health — —
+- Public health — World Health Organization
 - Health calculators — —
+- Dental Health — —
+- Eye Health — —
+- Women’s Health — —
+- Men’s Health — —
+- Child Health — —
+- Medical Dictionaries — —
+- Disease Information — World Health Organization
+- Healthcare Education — —
+- Healthy Recipes — —
+- Health Research — —
+- Disability Support — —
 
 ## Travel & Transportation
 
-1 published websites.
+3 published websites.
 
 - Flight booking — —
 - Train booking — —
 - Bus booking — —
 - Hotels — —
-- Travel planning — —
-- Travel guides — —
+- Travel planning — Wikivoyage
+- Travel guides — Wikivoyage
 - Visas — —
 - Maps — OpenStreetMap
 - Navigation — —
@@ -466,16 +662,27 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Weather — —
 - Virtual tours — —
 - Tourism — —
+- Indian Tourism — —
+- Assam Tourism — Assam Tourism
+- International Tourism — —
+- Public Transportation — —
+- Taxi Services — —
+- Road Trip Planning — —
+- Travel Communities — —
+- Travel Price Comparison — —
+- Airport Information — —
+- Travel Safety — —
+- Camping Resources — —
 
 ## Books & Literature
 
-1 published websites.
+4 published websites.
 
 - E-books — —
-- Digital libraries — Open Library
-- Public-domain books — —
+- Digital libraries — Open Library, Wikisource
+- Public-domain books — Standard Ebooks
 - Academic books — —
-- Audiobooks — —
+- Audiobooks — LibriVox
 - Novels — —
 - Comics — —
 - Manga — —
@@ -486,10 +693,19 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Encyclopedias — —
 - Creative writing — —
 - Publishing — —
+- Bengali Literature — —
+- Assamese Literature — —
+- English Literature — —
+- Hindi Literature — —
+- Children’s Books — —
+- Historical Books — —
+- Religious Books — —
+- Book Communities — —
+- Writing Competitions — —
 
 ## Government & Legal
 
-1 published websites.
+2 published websites.
 
 - Government portals — —
 - Indian government services — —
@@ -506,15 +722,25 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Citizen services — —
 - Consumer protection — —
 - Legal aid — —
-- Government documents — —
+- Government documents — DigiLocker
+- Aadhaar Services — —
+- PAN Card Services — —
+- Government Certificates — —
+- Driving License Services — —
+- Vehicle Registration — —
+- Government Tenders — —
+- Public Grievances — —
+- Government Open Data — —
+- Immigration Information — —
+- International Government Portals — —
 
 ## Sports
 
-1 published websites.
+2 published websites.
 
 - Legal live sports streaming — —
 - Live scores — —
-- Cricket — —
+- Cricket — ICC
 - Football — —
 - Basketball — —
 - Tennis — —
@@ -524,13 +750,24 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Statistics — World Athletics
 - Analysis — —
 - Highlights — —
-- Schedules — World Athletics
+- Schedules — World Athletics, ICC
 - Sports communities — —
 - Non-wagering fantasy sports — —
+- Hockey — —
+- Volleyball — —
+- Wrestling — —
+- Boxing — —
+- Athletics — World Athletics
+- Cycling — —
+- Swimming — —
+- Table Tennis — —
+- Golf — —
+- Sports News — —
+- Sports Training — —
 
 ## Digital Marketing & SEO
 
-1 published websites.
+2 published websites.
 
 - SEO tools — Google Search Central
 - Keyword research — —
@@ -549,10 +786,19 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Link-in-bio tools — —
 - SEO analytics — Google Search Central
 - E-commerce tools — —
+- Website Traffic Analysis — Matomo
+- YouTube SEO — —
+- Social Media Scheduling — —
+- Conversion Optimization — —
+- Customer Relationship Management — —
+- Brand Monitoring — —
+- Digital Advertising Research — —
+- Content Planning — —
+- Marketing Education — —
 
 ## Internet Utilities
 
-1 published websites.
+2 published websites.
 
 - URL shorteners — —
 - QR codes — —
@@ -576,10 +822,23 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Browser tools — —
 - Browser testing — —
 - Online clipboard — —
+- XML Tools — —
+- HTML Tools — —
+- CSS Tools — —
+- JavaScript Tools — —
+- Color Converters — —
+- Number Converters — —
+- Word Counters — —
+- Character Counters — —
+- Lorem Ipsum Generators — —
+- MIME Type Tools — IANA Media Types
+- URL Encoding — —
+- Online Timers — —
+- Digital Measurement Tools — —
 
 ## Cloud & Storage
 
-1 published websites.
+2 published websites.
 
 - Cloud storage — —
 - Online backup — —
@@ -589,8 +848,18 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Audio hosting — —
 - Cloud computing — —
 - Remote desktop — —
-- File synchronization — Syncthing
+- File synchronization — Syncthing, Nextcloud
 - Online file management — —
+- Free Cloud Storage — —
+- Paid Cloud Storage — —
+- Virtual Private Servers — —
+- Object Storage — —
+- Cloud Databases — —
+- Cloud Development — —
+- Personal Cloud Storage — Nextcloud
+- Cloud Collaboration — Nextcloud
+- Cloud Security — —
+- Server Monitoring — —
 
 ## Food & Lifestyle
 
@@ -610,18 +879,28 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - DIY — —
 - Life hacks — —
 - Personal development — —
+- Home Organization — —
+- Wedding Planning — —
+- Event Planning — —
+- Home Decoration — —
+- Sustainable Living — —
+- Hobbies — —
+- Crafts — —
+- Personal Grooming — —
+- Food Nutrition — —
+- International Cuisine — —
 
 ## Religion & Culture
 
-1 published websites.
+4 published websites.
 
 - Islamic resources — —
-- Quran — —
+- Quran — Quran.com
 - Hadith — —
 - Prayer times — —
 - Hindu resources — —
 - Christian resources — —
-- Buddhist resources — —
+- Buddhist resources — SuttaCentral
 - Other religions — —
 - Religious education — —
 - Philosophy — —
@@ -629,12 +908,24 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - World history — —
 - Genealogy — —
 - Museums — —
+- Islamic Education — —
+- Islamic Lectures — —
+- Islamic History — —
+- Hijri Calendars — —
+- Zakat Calculators — —
+- Qibla Direction Tools — —
+- Sikh Religious Resources — —
+- Jewish Religious Resources — Sefaria
+- Religious Libraries — —
+- Comparative Religion — —
+- Cultural Events — —
+- Historical Monuments — —
 
 ## Agriculture & Environment
 
-1 published websites.
+2 published websites.
 
-- Agriculture — —
+- Agriculture — FAO
 - Farming technology — —
 - Crops — —
 - Agricultural market prices — —
@@ -647,10 +938,22 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Renewable energy — —
 - Wildlife — —
 - Conservation — —
+- Organic Farming — —
+- Soil Information — —
+- Irrigation — —
+- Agricultural Equipment — —
+- Agricultural Education — FAO
+- Forest Resources — —
+- Water Resources — —
+- Earthquake Tracking — —
+- Flood Monitoring — —
+- Satellite Weather — —
+- Sustainability — —
+- Recycling — —
 
 ## Specialized & Unusual Websites
 
-1 published websites.
+2 published websites.
 
 - Reverse image search — —
 - Public webcams — —
@@ -669,6 +972,19 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 - Internet safety education — —
 - People search — —
 - Reverse phone lookup — —
+- Useful Unknown Websites — —
+- Dark Web Education — —
+- Internet Search Engines — —
+- Alternative Search Engines — —
+- Public Data Visualization — Our World in Data
+- Live Satellite Images — —
+- World Statistics — Our World in Data
+- Random Website Discovery — —
+- Optical Illusions — —
+- Online Experiments — —
+- Digital Time Capsules — —
+- Interactive Maps — —
+- Unusual Educational Websites — —
 
 ## Additional Categories
 
@@ -719,3 +1035,157 @@ Disabled and unpublished.
 - Dark web education — —
 - Restricted content information — —
 - Fantasy sports with stakes — —
+- Online Addiction Support — —
+- Digital Safety Education — —
+
+## Architecture & Construction
+
+1 published websites.
+
+- Architecture — —
+- Building design — —
+- House plans — —
+- Construction materials — —
+- Civil engineering — —
+- Structural engineering — —
+- Construction calculators — —
+- Building information modeling — buildingSMART International
+- Architectural inspiration — —
+
+## Electronics & Hardware
+
+1 published websites.
+
+- Electronics education — —
+- Circuit design — KiCad
+- Electronic components — —
+- Arduino — —
+- Raspberry pi — —
+- Microcontrollers — —
+- Pcb design — KiCad
+- Computer hardware — —
+- Hardware reviews — —
+- Benchmarks — —
+- Repair resources — —
+
+## Robotics & Automation
+
+1 published websites.
+
+- Robotics education — —
+- Robot simulation — Webots
+- Industrial automation — —
+- Robotics communities — —
+- Automation platforms — —
+- Iot resources — —
+
+## Automotive
+
+1 published websites.
+
+- Car information — —
+- Bike information — —
+- Vehicle reviews — —
+- Vehicle comparisons — —
+- Used vehicles — —
+- Vehicle maintenance — Car Care Council
+- Electric vehicles — —
+- Vehicle specifications — —
+- Automotive news — —
+
+## Real Estate
+
+1 published websites.
+
+- Property search — —
+- Property rentals — —
+- Land listings — —
+- Property valuation — FHFA House Price Index
+- Home loan calculators — —
+- Commercial property — —
+- Real estate information — —
+
+## Logistics & Postal Services
+
+1 published websites.
+
+- Parcel tracking — —
+- Courier services — —
+- Postal services — Universal Postal Union
+- Shipping calculators — —
+- Freight services — —
+- International logistics — —
+
+## Telecommunications
+
+1 published websites.
+
+- Mobile networks — —
+- Broadband providers — —
+- Telecom information — —
+- Recharge services — —
+- Network coverage — —
+- Internet connectivity — —
+- Telecommunications education — International Telecommunication Union
+
+## Operating Systems & Computer Resources
+
+2 published websites.
+
+- Windows resources — —
+- Macos resources — —
+- Linux distributions — Ubuntu Alternative Downloads, Debian
+- Android resources — —
+- Ios resources — —
+- Browser extensions — —
+- Operating system documentation — Debian
+- Computer troubleshooting — —
+- Software alternatives — —
+
+## Accessibility & Disability Resources
+
+2 published websites.
+
+- Screen readers — NV Access
+- Accessibility tools — W3C Web Accessibility Initiative
+- Assistive technology — —
+- Sign language education — —
+- Accessible learning — —
+- Disability support — —
+- Inclusive design — W3C Web Accessibility Initiative
+
+## Charities & Volunteering
+
+1 published websites.
+
+- Charitable organizations — Volunteers of America
+- Ngos — —
+- Volunteering opportunities — —
+- Humanitarian services — —
+- Fundraising — —
+- Disaster relief — —
+- Community development — —
+
+## Aviation & Marine Resources
+
+1 published websites.
+
+- Aviation information — —
+- Aircraft databases — —
+- Aviation education — —
+- Marine information — —
+- Ocean research — NOAA Ocean Exploration
+- Ship databases — —
+- Maritime education — —
+- Port information — —
+
+## Manufacturing & Industrial Resources
+
+1 published websites.
+
+- Industrial equipment — —
+- Manufacturing education — NIST Manufacturing Extension Partnership
+- Industrial suppliers — —
+- Engineering standards — —
+- Materials science — —
+- Industrial design — —

@@ -1,0 +1,1408 @@
+[
+  {
+    "augment": "france-tv",
+    "add_subs": [
+      "web-series",
+      "live-tv"
+    ]
+  },
+  {
+    "augment": "yle-areena",
+    "add_subs": [
+      "live-tv"
+    ]
+  },
+  {
+    "augment": "rtbf-auvio",
+    "add_subs": [
+      "live-tv"
+    ]
+  },
+  {
+    "augment": "sbs-on-demand",
+    "add_subs": [
+      "live-tv"
+    ]
+  },
+  {
+    "augment": "nhk-world-japan",
+    "add_subs": [
+      "live-tv"
+    ]
+  },
+  {
+    "slug": "pluto-tv",
+    "name": "Pluto TV",
+    "url": "https://pluto.tv/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Free ad-supported television with themed linear channels and on-demand episodes.",
+    "detail": "Open the channel guide to browse linear streams, then use the on-demand rows for catch-up; line-ups differ by country.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "Selected international markets",
+    "features": [
+      "Linear channel guide",
+      "On-demand episodes and films"
+    ],
+    "advantages": [
+      "Free access without a subscription."
+    ],
+    "limitations": [
+      "Channel line-ups vary by region."
+    ],
+    "tags": [
+      "live-tv",
+      "free",
+      "channels"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "samsung-tv-plus",
+    "name": "Samsung TV Plus",
+    "url": "https://www.samsungtvplus.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Free linear channels on Samsung televisions and supported devices.",
+    "detail": "Open the TV Plus guide on a Samsung device or the web player, and expect the channel line-up to change with the model and region.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and Samsung smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "Selected international markets",
+    "features": [
+      "Free linear channels",
+      "News, sport and entertainment categories"
+    ],
+    "advantages": [
+      "Built into Samsung devices without an extra subscription."
+    ],
+    "limitations": [
+      "Device and regional availability vary."
+    ],
+    "tags": [
+      "live-tv",
+      "free",
+      "samsung"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "lg-channels",
+    "name": "LG Channels",
+    "url": "https://www.lgchannels.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Free streaming channels on LG televisions.",
+    "detail": "Open the LG Channels app on a supported television; the web catalogue and channel numbers vary by model and region.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web and LG smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "Selected international markets",
+    "features": [
+      "Free linear channels",
+      "Genre-based channel groups"
+    ],
+    "advantages": [
+      "No subscription or separate box."
+    ],
+    "limitations": [
+      "Primarily designed for LG televisions."
+    ],
+    "tags": [
+      "live-tv",
+      "free",
+      "lg"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "xumo-play",
+    "name": "Xumo Play",
+    "url": "https://www.xumo.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Free ad-supported live channels and on-demand titles.",
+    "detail": "Use the guide for linear channels and search for a specific show; regional channel line-ups differ between devices and the web.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "United States and selected markets",
+    "features": [
+      "Free live channels",
+      "On-demand films and series"
+    ],
+    "advantages": [
+      "No account required for the main guide."
+    ],
+    "limitations": [
+      "Most channels are licensed for the United States."
+    ],
+    "tags": [
+      "live-tv",
+      "free",
+      "channels"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "youtube-tv",
+    "name": "YouTube TV",
+    "url": "https://tv.youtube.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "US live-TV streaming package with cloud DVR and on-demand programmes.",
+    "detail": "Compare the base plan with sports and entertainment add-ons, and check local channel availability by postcode.",
+    "pricing": "Paid",
+    "registration": "Account and subscription required",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "United States",
+    "features": [
+      "Live channel package",
+      "Cloud DVR"
+    ],
+    "advantages": [
+      "Familiar YouTube interface for live television."
+    ],
+    "limitations": [
+      "Only available in the United States."
+    ],
+    "tags": [
+      "live-tv",
+      "paid",
+      "dvr"
+    ],
+    "tier": "strong",
+    "free": false,
+    "wave": 1
+  },
+  {
+    "slug": "fubo",
+    "name": "Fubo",
+    "url": "https://www.fubo.tv/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Live-TV streaming service focused on sports and entertainment.",
+    "detail": "Check regional sports fees and channel availability for your postcode before choosing a plan.",
+    "pricing": "Paid",
+    "registration": "Account and subscription required",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "United States and Canada",
+    "features": [
+      "Sports-led channel packages",
+      "Cloud DVR"
+    ],
+    "advantages": [
+      "Sports and local channel coverage."
+    ],
+    "limitations": [
+      "Regional sports fees and rights vary."
+    ],
+    "tags": [
+      "live-tv",
+      "sports",
+      "paid"
+    ],
+    "tier": "strong",
+    "free": false,
+    "wave": 1
+  },
+  {
+    "slug": "sling-tv",
+    "name": "Sling TV",
+    "url": "https://www.sling.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Flexible US live-TV packages built from channel packs.",
+    "detail": "Choose the channel packs that matter and check whether local networks are included; pricing changes with add-ons.",
+    "pricing": "Paid",
+    "registration": "Account and subscription required",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "United States",
+    "features": [
+      "Channel packs and add-ons",
+      "Cloud DVR options"
+    ],
+    "advantages": [
+      "Smaller base packages than many competitors."
+    ],
+    "limitations": [
+      "Local channel access depends on the market."
+    ],
+    "tags": [
+      "live-tv",
+      "paid",
+      "packages"
+    ],
+    "tier": "strong",
+    "free": false,
+    "wave": 1
+  },
+  {
+    "slug": "philo",
+    "name": "Philo",
+    "url": "https://www.philo.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Low-cost US live-TV service focused on entertainment channels.",
+    "detail": "Review the channel list for lifestyle and entertainment networks, and confirm whether local broadcast channels are excluded.",
+    "pricing": "Paid",
+    "registration": "Account and subscription required",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "United States",
+    "features": [
+      "Entertainment channel bundle",
+      "Unlimited cloud DVR"
+    ],
+    "advantages": [
+      "Lower price than full sports-led bundles."
+    ],
+    "limitations": [
+      "Local broadcast channels are not included."
+    ],
+    "tags": [
+      "live-tv",
+      "paid",
+      "entertainment"
+    ],
+    "tier": "strong",
+    "free": false,
+    "wave": 1
+  },
+  {
+    "slug": "jiocinema",
+    "name": "JioCinema",
+    "url": "https://www.jiocinema.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Indian streaming platform with live sport and entertainment channels.",
+    "detail": "Check the live schedule for cricket and other events, and confirm whether a title is free or requires a subscription.",
+    "pricing": "Freemium",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "region": "India",
+    "features": [
+      "Live sport and events",
+      "Films and series"
+    ],
+    "advantages": [
+      "Free access to many live events."
+    ],
+    "limitations": [
+      "Some rights are limited to India."
+    ],
+    "tags": [
+      "live-tv",
+      "india",
+      "sports"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "airtel-xstream",
+    "name": "Airtel Xstream",
+    "url": "https://www.airtelxstream.in/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Airtel's Indian streaming and live-TV aggregator.",
+    "detail": "Compare the bundled apps with standalone subscriptions, and check device support before signing in.",
+    "pricing": "Freemium",
+    "registration": "Account required for most viewing",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "region": "India",
+    "features": [
+      "Live TV channels",
+      "Bundled streaming apps"
+    ],
+    "advantages": [
+      "Combines several services in one interface."
+    ],
+    "limitations": [
+      "Some content requires an Airtel connection."
+    ],
+    "tags": [
+      "live-tv",
+      "india",
+      "aggregator"
+    ],
+    "tier": "strong",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "al-jazeera",
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "International news channel with a free live stream.",
+    "detail": "Use the live page for the English or Arabic channel and check the schedule for programme times in your region.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "region": "International",
+    "features": [
+      "Live news channel",
+      "Recorded current-affairs programmes"
+    ],
+    "advantages": [
+      "Free international news stream."
+    ],
+    "limitations": [
+      "Some live events can be restricted by region."
+    ],
+    "tags": [
+      "live-tv",
+      "news",
+      "free"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "dw",
+    "name": "DW",
+    "url": "https://www.dw.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "German public international broadcaster with live streams and on-demand news.",
+    "detail": "Choose the language and region on the live page; some sports streams are geo-blocked.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English",
+      "German"
+    ],
+    "region": "International",
+    "features": [
+      "Live news channels",
+      "Multilingual video archive"
+    ],
+    "advantages": [
+      "Multiple language editions."
+    ],
+    "limitations": [
+      "Some programme rights are region-limited."
+    ],
+    "tags": [
+      "live-tv",
+      "news",
+      "free"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "euronews",
+    "name": "Euronews",
+    "url": "https://www.euronews.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "European news channel with multilingual live streams.",
+    "detail": "Select a language edition before watching live; the available streams differ by edition.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English",
+      "French",
+      "German"
+    ],
+    "region": "International",
+    "features": [
+      "Live news streams",
+      "Language editions"
+    ],
+    "advantages": [
+      "European perspective in multiple languages."
+    ],
+    "limitations": [
+      "Edition line-ups differ."
+    ],
+    "tags": [
+      "live-tv",
+      "news",
+      "free"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "channel-news-asia",
+    "name": "CNA",
+    "url": "https://www.channelnewsasia.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Singapore-based Asian news channel with live and on-demand video.",
+    "detail": "Open the live section for the current bulletin and use topic pages for recorded segments.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "Asia and international",
+    "features": [
+      "Live news bulletins",
+      "Documentaries and explainers"
+    ],
+    "advantages": [
+      "Focused coverage of Asian affairs."
+    ],
+    "limitations": [
+      "Some video is region-restricted."
+    ],
+    "tags": [
+      "live-tv",
+      "news",
+      "asia"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "arirang",
+    "name": "Arirang TV",
+    "url": "https://www.arirang.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Korean international broadcaster with live news and cultural programmes.",
+    "detail": "Check the live schedule and subtitle options; some programmes are region-restricted.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "region": "International",
+    "features": [
+      "Live Korean news and culture",
+      "On-demand programme archive"
+    ],
+    "advantages": [
+      "English-language window on Korean culture."
+    ],
+    "limitations": [
+      "Some programmes are only available in Korea."
+    ],
+    "tags": [
+      "live-tv",
+      "korea",
+      "culture"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "channel-4",
+    "name": "Channel 4",
+    "url": "https://www.channel4.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "UK broadcaster with free streaming, live channels and catch-up.",
+    "detail": "Create a free account for the full catalogue, and check whether a programme is available outside the UK.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "United Kingdom",
+    "features": [
+      "Live Channel 4 streams",
+      "Catch-up and box sets"
+    ],
+    "advantages": [
+      "Free public-service catalogue."
+    ],
+    "limitations": [
+      "Most rights are limited to the UK."
+    ],
+    "tags": [
+      "live-tv",
+      "british",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "my5",
+    "name": "My5",
+    "url": "https://www.channel5.com/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Channel 5's UK catch-up and live service.",
+    "detail": "Use a UK postcode where asked, and check expiry dates on episodes; some titles are geo-restricted.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "United Kingdom",
+    "features": [
+      "Live Channel 5 streams",
+      "Catch-up programmes"
+    ],
+    "advantages": [
+      "Free catch-up for Channel 5 shows."
+    ],
+    "limitations": [
+      "Most programmes are UK-only."
+    ],
+    "tags": [
+      "live-tv",
+      "british",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "rte-player",
+    "name": "RTÉ Player",
+    "url": "https://www.rte.ie/player/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Irish public broadcaster's live and catch-up player.",
+    "detail": "Most live channels and programmes are intended for Ireland; check the availability message on each title.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "region": "Ireland",
+    "features": [
+      "Live RTÉ channels",
+      "Catch-up programmes"
+    ],
+    "advantages": [
+      "Free Irish public-service streaming."
+    ],
+    "limitations": [
+      "Rights are largely limited to Ireland."
+    ],
+    "tags": [
+      "live-tv",
+      "irish",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "virgin-media-play",
+    "name": "Virgin Media Play",
+    "url": "https://www.virginmediatelevision.ie/player/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Irish pay-TV catch-up and live streaming service.",
+    "detail": "Sign in with a Virgin Media Ireland account for the full channel line-up and recordings.",
+    "pricing": "Paid",
+    "registration": "Account required for paid viewing",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "Ireland",
+    "features": [
+      "Live pay-TV channels",
+      "Catch-up and recordings"
+    ],
+    "advantages": [
+      "Bundled with Virgin Media Ireland subscriptions."
+    ],
+    "limitations": [
+      "Requires an eligible Virgin Media account."
+    ],
+    "tags": [
+      "live-tv",
+      "irish",
+      "pay-tv"
+    ],
+    "tier": "strong",
+    "free": false,
+    "wave": 1
+  },
+  {
+    "slug": "stv-player",
+    "name": "STV Player",
+    "url": "https://player.stv.tv/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Scottish broadcaster's free live and catch-up player.",
+    "detail": "Check whether a programme is available across the UK or only in Scotland.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "United Kingdom",
+    "features": [
+      "Live STV streams",
+      "Scottish and network catch-up"
+    ],
+    "advantages": [
+      "Free Scottish public-service programming."
+    ],
+    "limitations": [
+      "Some rights are limited to Scotland."
+    ],
+    "tags": [
+      "live-tv",
+      "scotland",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "tg4",
+    "name": "TG4",
+    "url": "https://www.tg4.ie/en/player/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Irish-language public broadcaster with live and on-demand programming.",
+    "detail": "Use the player for the live channel and the programme archive; subtitles vary by show.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Irish",
+      "English"
+    ],
+    "region": "Ireland",
+    "features": [
+      "Live Irish-language channel",
+      "Programme archive"
+    ],
+    "advantages": [
+      "Free Irish-language public broadcasting."
+    ],
+    "limitations": [
+      "Most rights are limited to Ireland."
+    ],
+    "tags": [
+      "live-tv",
+      "irish-language",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "s4c",
+    "name": "S4C",
+    "url": "https://www.s4c.cymru/en/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Welsh-language public broadcaster with live and catch-up video.",
+    "detail": "Open the Clic player for live S4C and on-demand programmes; English subtitles are available on many titles.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Welsh",
+      "English"
+    ],
+    "region": "United Kingdom",
+    "features": [
+      "Live Welsh-language channel",
+      "Catch-up via Clic"
+    ],
+    "advantages": [
+      "Free Welsh-language public broadcasting."
+    ],
+    "limitations": [
+      "Some rights are limited to the UK."
+    ],
+    "tags": [
+      "live-tv",
+      "welsh",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "zdf",
+    "name": "ZDF",
+    "url": "https://www.zdf.de/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "German public broadcaster's live and on-demand media library.",
+    "detail": "Use the live stream for ZDF and the Mediathek for catch-up; some sports rights are limited to Germany.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "German"
+    ],
+    "region": "Germany",
+    "features": [
+      "Live ZDF channels",
+      "Mediathek catch-up"
+    ],
+    "advantages": [
+      "Broad free public-service catalogue."
+    ],
+    "limitations": [
+      "Some programmes are Germany-only."
+    ],
+    "tags": [
+      "live-tv",
+      "german",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "ard",
+    "name": "ARD Mediathek",
+    "url": "https://www.ardmediathek.de/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "German public broadcasters' shared media library and live streams.",
+    "detail": "Search across the regional broadcasters and check how long each programme stays online.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "German"
+    ],
+    "region": "Germany",
+    "features": [
+      "Live ARD channels",
+      "Regional broadcaster libraries"
+    ],
+    "advantages": [
+      "Combines multiple public broadcasters."
+    ],
+    "limitations": [
+      "Most content is intended for Germany."
+    ],
+    "tags": [
+      "live-tv",
+      "german",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "rai-play",
+    "name": "RaiPlay",
+    "url": "https://www.raiplay.it/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Italian public broadcaster's live and on-demand platform.",
+    "detail": "Select a channel for the live stream or browse programmes by genre; sports availability varies.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Italian"
+    ],
+    "region": "Italy",
+    "features": [
+      "Live Rai channels",
+      "Films, series and documentaries"
+    ],
+    "advantages": [
+      "Free Italian public-service catalogue."
+    ],
+    "limitations": [
+      "Most rights are limited to Italy."
+    ],
+    "tags": [
+      "live-tv",
+      "italian",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "rtp-play",
+    "name": "RTP Play",
+    "url": "https://www.rtp.pt/play/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Portuguese public broadcaster's live and catch-up service.",
+    "detail": "Use the channel guide for live RTP streams and check the availability window for each programme.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Portuguese"
+    ],
+    "region": "Portugal",
+    "features": [
+      "Live RTP channels",
+      "Catch-up programmes"
+    ],
+    "advantages": [
+      "Free Portuguese public broadcasting."
+    ],
+    "limitations": [
+      "Most rights are limited to Portugal."
+    ],
+    "tags": [
+      "live-tv",
+      "portuguese",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "vrt-max",
+    "name": "VRT MAX",
+    "url": "https://www.vrt.be/vrtmax/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Flemish public broadcaster's live and on-demand platform.",
+    "detail": "Sign in for a personalised list and check whether a programme is available outside Belgium.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Dutch"
+    ],
+    "region": "Belgium",
+    "features": [
+      "Live VRT channels",
+      "Series, films and documentaries"
+    ],
+    "advantages": [
+      "Free Flemish public-service catalogue."
+    ],
+    "limitations": [
+      "Most rights are limited to Belgium."
+    ],
+    "tags": [
+      "live-tv",
+      "flemish",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "npo-start",
+    "name": "NPO Start",
+    "url": "https://npo.nl/start",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Dutch public broadcaster's free streaming platform.",
+    "detail": "Browse by broadcaster or programme type and check the expiry date on each episode.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Dutch"
+    ],
+    "region": "Netherlands",
+    "features": [
+      "Live NPO channels",
+      "Public broadcaster catch-up"
+    ],
+    "advantages": [
+      "Free Dutch public-service catalogue."
+    ],
+    "limitations": [
+      "Most rights are limited to the Netherlands."
+    ],
+    "tags": [
+      "live-tv",
+      "dutch",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "svt-play",
+    "name": "SVT Play",
+    "url": "https://www.svtplay.se/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Swedish public broadcaster's live and catch-up service.",
+    "detail": "Use the channel list for live SVT streams; some sports and drama are limited to Sweden.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Swedish"
+    ],
+    "region": "Sweden",
+    "features": [
+      "Live SVT channels",
+      "On-demand series and documentaries"
+    ],
+    "advantages": [
+      "Free Swedish public-service catalogue."
+    ],
+    "limitations": [
+      "Most rights are limited to Sweden."
+    ],
+    "tags": [
+      "live-tv",
+      "swedish",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "mtv-katsomo",
+    "name": "MTV Katsomo",
+    "url": "https://www.mtv.fi/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Finnish commercial broadcaster's streaming service.",
+    "detail": "Compare the free and paid tiers and check whether live channels are included in the plan you choose.",
+    "pricing": "Freemium",
+    "registration": "Account required for most viewing",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Finnish"
+    ],
+    "region": "Finland",
+    "features": [
+      "Live MTV channels",
+      "Series, sport and films"
+    ],
+    "advantages": [
+      "Free tier plus paid packages."
+    ],
+    "limitations": [
+      "Some content is limited to Finland."
+    ],
+    "tags": [
+      "live-tv",
+      "finnish",
+      "commercial"
+    ],
+    "tier": "strong",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "nrk-tv",
+    "name": "NRK TV",
+    "url": "https://tv.nrk.no/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Norwegian public broadcaster's live and on-demand television service.",
+    "detail": "Select a channel or programme category; most content is intended for viewers in Norway.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Norwegian"
+    ],
+    "region": "Norway",
+    "features": [
+      "Live NRK channels",
+      "On-demand programmes"
+    ],
+    "advantages": [
+      "Free Norwegian public-service catalogue."
+    ],
+    "limitations": [
+      "Most rights are limited to Norway."
+    ],
+    "tags": [
+      "live-tv",
+      "norwegian",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "tv2-play",
+    "name": "TV 2 Play",
+    "url": "https://play.tv2.dk/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Danish commercial broadcaster's live and streaming service.",
+    "detail": "Check the subscription tiers for live channels, sport and box sets, and confirm regional access.",
+    "pricing": "Freemium",
+    "registration": "Account required for most viewing",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Danish"
+    ],
+    "region": "Denmark",
+    "features": [
+      "Live TV 2 channels",
+      "Sport and box sets"
+    ],
+    "advantages": [
+      "Combines live television and on-demand."
+    ],
+    "limitations": [
+      "Most rights are limited to Denmark."
+    ],
+    "tags": [
+      "live-tv",
+      "danish",
+      "commercial"
+    ],
+    "tier": "strong",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "drtv",
+    "name": "DRTV",
+    "url": "https://www.dr.dk/drtv",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Danish public broadcaster's free live and on-demand service.",
+    "detail": "Browse by channel or genre and check the availability period for each programme.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "Danish"
+    ],
+    "region": "Denmark",
+    "features": [
+      "Live DR channels",
+      "On-demand series and documentaries"
+    ],
+    "advantages": [
+      "Free Danish public-service catalogue."
+    ],
+    "limitations": [
+      "Most rights are limited to Denmark."
+    ],
+    "tags": [
+      "live-tv",
+      "danish",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "tvnz-plus",
+    "name": "TVNZ+",
+    "url": "https://www.tvnz.co.nz/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "New Zealand public broadcaster's free streaming service.",
+    "detail": "Use the live channel guide and on-demand catalogue; most titles are licensed for New Zealand.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "New Zealand",
+    "features": [
+      "Live TVNZ channels",
+      "On-demand series and sport"
+    ],
+    "advantages": [
+      "Free New Zealand public broadcasting."
+    ],
+    "limitations": [
+      "Most rights are limited to New Zealand."
+    ],
+    "tags": [
+      "live-tv",
+      "new-zealand",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "three-now",
+    "name": "ThreeNow",
+    "url": "https://www.threenow.co.nz/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "New Zealand commercial broadcaster's free streaming service.",
+    "detail": "Check the live channels and catch-up windows; some sport requires a paid pass.",
+    "pricing": "Freemium",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "New Zealand",
+    "features": [
+      "Live Three channels",
+      "Catch-up and sport"
+    ],
+    "advantages": [
+      "Free access to Three programming."
+    ],
+    "limitations": [
+      "Most rights are limited to New Zealand."
+    ],
+    "tags": [
+      "live-tv",
+      "new-zealand",
+      "commercial"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "abc-iview",
+    "name": "ABC iview",
+    "url": "https://iview.abc.net.au/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Australian public broadcaster's free live and catch-up service.",
+    "detail": "Use the live channel list and genre collections; most programmes are limited to Australia.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "Australia",
+    "features": [
+      "Live ABC channels",
+      "Catch-up programmes and documentaries"
+    ],
+    "advantages": [
+      "Free Australian public-service catalogue."
+    ],
+    "limitations": [
+      "Most rights are limited to Australia."
+    ],
+    "tags": [
+      "live-tv",
+      "australia",
+      "free"
+    ],
+    "tier": "broadcaster",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "10-play",
+    "name": "10 Play",
+    "url": "https://10play.com.au/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Australian Network 10 live and catch-up service.",
+    "detail": "Browse live channels, catch-up and exclusive series; some sport is limited by region.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "Australia",
+    "features": [
+      "Live Network 10 channels",
+      "Catch-up and exclusives"
+    ],
+    "advantages": [
+      "Free access to Network 10 programmes."
+    ],
+    "limitations": [
+      "Most rights are limited to Australia."
+    ],
+    "tags": [
+      "live-tv",
+      "australia",
+      "free"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "9now",
+    "name": "9Now",
+    "url": "https://www.9now.com.au/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Australian Nine Network's free live and catch-up service.",
+    "detail": "Check the live channel line-up and programme expiry; news and sport availability varies.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "English"
+    ],
+    "region": "Australia",
+    "features": [
+      "Live Nine channels",
+      "Catch-up programmes"
+    ],
+    "advantages": [
+      "Free access to Nine programming."
+    ],
+    "limitations": [
+      "Most rights are limited to Australia."
+    ],
+    "tags": [
+      "live-tv",
+      "australia",
+      "free"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  },
+  {
+    "slug": "noovo",
+    "name": "Noovo",
+    "url": "https://www.noovo.ca/",
+    "subs": [
+      "live-tv"
+    ],
+    "desc": "Quebec commercial broadcaster's free streaming service.",
+    "detail": "Browse live channels and catch-up programmes; most rights are Canadian.",
+    "pricing": "Free",
+    "registration": "Optional for core use",
+    "platform": "Web, mobile and smart TV",
+    "languages": [
+      "French"
+    ],
+    "region": "Canada",
+    "features": [
+      "Live Quebec channels",
+      "Catch-up series"
+    ],
+    "advantages": [
+      "Free French-language Canadian programming."
+    ],
+    "limitations": [
+      "Most rights are limited to Canada."
+    ],
+    "tags": [
+      "live-tv",
+      "canada",
+      "french"
+    ],
+    "tier": "free",
+    "free": true,
+    "wave": 1
+  }
+]

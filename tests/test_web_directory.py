@@ -36,6 +36,24 @@ class WebDirectoryTests(unittest.TestCase):
         self.assertNotIn(b'data-record="desmos-graphing-calculator"',self.client.get('/websites/?q=Desmos&pricing=Paid').data)
         self.assertIn(self.client.get('/websites/random/').location,public_paths())
 
+    def test_overall_ranking_is_capped_across_pages(self):
+        group = catalog()[2]['entertainment']
+        expected = [site['slug'] for site in group[:40]]
+        results = []
+        for n in range(1, (len(expected) + 11) // 12 + 1):
+            html = self.client.get(f'/websites/entertainment/?ranking=top&page={n}').get_data(as_text=True)
+            results.extend(re.findall(r'<article class="wd-card" data-record="([^"]+)"', html))
+        self.assertEqual(expected, results)
+
+    def test_secondary_membership_is_searchable_and_unique(self):
+        page = self.client.get('/websites/?q=handbrake&category=downloads')
+        self.assertIn(b'data-record="handbrake"', page.data)
+        self.assertEqual(sum(row['slug']=='handbrake' for row in catalog()[2]['']), 1)
+        row = copy.deepcopy(catalog()[1]['handbrake'])
+        row['related_categories'] = {row['category']: row['subcategories']}
+        with self.assertRaises(ValueError):
+            validate(catalog()[0], [row])
+
     def test_ads_require_review_and_configured_slot(self):
         with patch.dict('os.environ',{'ADSENSE_ENABLED':'1','ADSENSE_SLOT_DIRECTORY_DETAIL':'1234567890'}):
             for slug,expected in [('mdn-web-docs',True),('chatgpt',False)]:

@@ -51,3 +51,311 @@ Initial editorial checks on 1 December 2026. HTTP values describe single observa
 | The Met Collection | [Official website](https://www.metmuseum.org/art/collection) | 429 | Pending review |
 | IKEA | [Official website](https://www.ikea.com/) | 200 | Published |
 | UNESCO World Heritage List | [Official website](https://whc.unesco.org/en/list/) | 200 | Published |
+| Hoopla | [Official website](https://www.hoopladigital.com) | 200 | Published |
+| Plex | [Official website](https://www.plex.tv/watch-free/) | 200 | Published |
+| Rakuten TV | [Official website](https://www.rakuten.tv) | 200 | Published |
+| MUBI | [Official website](https://mubi.com) | 200 | Published |
+| BFI Player | [Official website](https://player.bfi.org.uk) | 200 | Published |
+| ARTE | [Official website](https://www.arte.tv/en/) | 200 | Published |
+| Filmzie | [Official website](https://filmzie.com) | 200 | Published |
+| Film Movement Plus | [Official website](https://www.filmmovementplus.com) | 200 | Published |
+| Klassiki | [Official website](https://klassiki.online) | 200 | Published |
+| OVID | [Official website](https://www.ovid.tv) | 200 | Published |
+| Kino Film Collection | [Official website](https://www.kinofilmcollection.com) | 200 | Published |
+| Metrograph At Home | [Official website](https://metrograph.com/at-home/) | 200 | Published |
+| Shout! TV | [Official website](https://shout-tv.com) | 200 | Published |
+| Apple TV | [Official website](https://tv.apple.com) | 200 | Published |
+| Prime Video | [Official website](https://www.primevideo.com) | 200 | Published |
+| Netflix | [Official website](https://www.netflix.com) | 200 | Published |
+| Paramount+ | [Official website](https://www.paramountplus.com) | 200 | Published |
+| HBO Max | [Official website](https://www.hbomax.com) | 200 | Published |
+| Sun NXT | [Official website](https://www.sunnxt.com) | 200 | Published |
+| aha | [Official website](https://www.aha.video) | 200 | Published |
+| hoichoi | [Official website](https://www.hoichoi.tv) | 200 | Published |
+| DocuBay | [Official website](https://docubay.com) | 200 | Published |
+| Curiosity Stream | [Official website](https://curiositystream.com) | 200 | Published |
+| MagellanTV | [Official website](https://www.magellantv.com) | 200 | Published |
+| GuideDoc | [Official website](https://guidedoc.tv) | 200 | Published |
+| True Story | [Official website](https://www.truestory.film) | 200 | Published |
+| FilmDoo | [Official website](https://www.filmdoo.com) | 200 | Published |
+| Viaplay | [Official website](https://viaplay.com) | 200 | Published |
+| Yle Areena | [Official website](https://areena.yle.fi) | 200 | Published |
+| RTBF Auvio | [Official website](https://auvio.rtbf.be) | 200 | Published |
+| France.tv | [Official website](https://www.france.tv/films/) | 200 | Published |
+| SBS On Demand | [Official website](https://www.sbs.com.au/ondemand/) | 200 | Published |
+| Filmoteca UNAM | [Official website](https://www.filmoteca.unam.mx/cine-en-linea/) | 200 | Published |
+| buildingSMART International | [Official website](https://www.buildingsmart.org) | 200 | Published |
+| KiCad | [Official website](https://www.kicad.org) | 200 | Published |
+| Webots | [Official website](https://cyberbotics.com) | 200 | Published |
+| Car Care Council | [Official website](https://carcare.org) | 200 | Published |
+| FHFA House Price Index | [Official website](https://www.fhfa.gov/data/hpi) | 200 | Published |
+| Universal Postal Union | [Official website](https://www.upu.int) | 200 | Published |
+| International Telecommunication Union | [Official website](https://www.itu.int) | 200 | Published |
+| Debian | [Official website](https://www.debian.org) | 200 | Published |
+| NV Access | [Official website](https://www.nvaccess.org) | 200 | Published |
+| NOAA Ocean Exploration | [Official website](https://oceanexplorer.noaa.gov) | 200 | Published |
+| MERLOT | [Official website](https://www.merlot.org) | 200 | Published |
+| DIKSHA | [Official website](https://diksha.gov.in) | 200 | Published |
+| SWAYAM | [Official website](https://swayam.gov.in) | 200 | Published |
+| APSC | [Official website](https://apsc.nic.in) | 200 | Published |
+| DigiLocker | [Official website](https://www.digilocker.gov.in) | 200 | Published |
+| Assam Tourism | [Official website](https://tourism.assam.gov.in) | 200 | Published |
+| Quran.com | [Official website](https://quran.com) | 200 | Published |
+| Sefaria | [Official website](https://www.sefaria.org) | 200 | Published |
+| SuttaCentral | [Official website](https://suttacentral.net) | 200 | Published |
+| LibriVox | [Official website](https://librivox.org) | 200 | Published |
+| Standard Ebooks | [Official website](https://standardebooks.org) | 200 | Published |
+| Wikisource | [Official website](https://wikisource.org) | 200 | Published |
+| PDFsam Basic | [Official website](https://pdfsam.org/pdfsam-basic/) | 200 | Published |
+| HandBrake | [Official website](https://handbrake.fr) | 200 | Published |
+| MuseScore Studio | [Official website](https://musescore.org) | 200 | Published |
+| MusicTheory.net | [Official website](https://www.musictheory.net) | 200 | Published |
+| Volunteers of America | [Official website](https://www.voa.org) | 200 | Published |
+| NIST Manufacturing Extension Partnership | [Official website](https://www.nist.gov/mep) | 200 | Published |
+| LaCinetek | [Official website](https://www.lacinetek.com) | 200 | Published |
+| Filmfriend | [Official website](https://www.filmfriend.de) | 200 | Published |
+| Filmstriben | [Official website](https://filmstriben.dk) | 200 | Published |
+| Cineteca Milano | [Official website](https://www.cinetecamilano.it) | 200 | Published |
+| BBC iPlayer Films | [Official website](https://www.bbc.co.uk/iplayer/categories/films) | 200 | Published |
+| RTVE Play Cine | [Official website](https://www.rtve.es/play/cine/) | 200 | Published |
+| 3sat Film | [Official website](https://www.3sat.de/film) | 200 | Published |
+| Film at Lincoln Center | [Official website](https://www.filmlinc.org) | 200 | Published |
+| FilmRise | [Official website](https://filmrise.com) | 200 | Published |
+| PBS Independent Lens | [Official website](https://www.pbs.org/independentlens/) | 200 | Published |
+| Northwest Film Forum | [Official website](https://nwfilmforum.org) | 200 | Published |
+| ACMI Cinema | [Official website](https://www.acmi.net.au) | 200 | Published |
+| Viki | [Official website](https://www.viki.com) | 200 | Published |
+| Crunchyroll | [Official website](https://www.crunchyroll.com) | 200 | Published |
+| NHK WORLD-JAPAN | [Official website](https://www3.nhk.or.jp/nhkworld/) | 200 | Published |
+| National Theatre at Home | [Official website](https://www.ntathome.com) | 200 | Published |
+| F-Droid | [Official website](https://f-droid.org) | 200 | Published |
+| Ollama | [Official website](https://ollama.com) | 200 | Published |
+| Git | [Official website](https://git-scm.com) | 200 | Published |
+| Let's Encrypt | [Official website](https://letsencrypt.org) | 200 | Published |
+| Font Library | [Official website](https://fontlibrary.org) | 200 | Published |
+| Signal | [Official website](https://signal.org) | 200 | Published |
+| Godot Engine | [Official website](https://godotengine.org) | 200 | Published |
+| Reserve Bank of India | [Official website](https://www.rbi.org.in) | 200 | Published |
+| Keepa | [Official website](https://keepa.com) | 200 | Published |
+| Mastodon | [Official website](https://joinmastodon.org) | 200 | Published |
+| The Conversation | [Official website](https://theconversation.com) | 200 | Published |
+| World Health Organization | [Official website](https://www.who.int) | 200 | Published |
+| Wikivoyage | [Official website](https://www.wikivoyage.org) | 200 | Published |
+| ICC | [Official website](https://www.icc-cricket.com) | 200 | Published |
+| Matomo | [Official website](https://matomo.org) | 200 | Published |
+| IANA Media Types | [Official website](https://www.iana.org/assignments/media-types/media-types.xhtml) | 200 | Published |
+| Nextcloud | [Official website](https://nextcloud.com) | 200 | Published |
+| FAO | [Official website](https://www.fao.org) | 200 | Published |
+| Our World in Data | [Official website](https://ourworldindata.org) | 200 | Published |
+| Internet Archive Moving Image Archive | [Official website](https://archive.org/details/movies) | 200 | Published |
+| Blender Studio Open Movies | [Official website](https://studio.blender.org/films/) | 200 | Published |
+| European Film Gateway | [Official website](https://www.europeanfilmgateway.eu) | 200 | Published |
+| Public Domain Review Film Collection | [Official website](https://publicdomainreview.org/collections/film/) | 200 | Published |
+| European Southern Observatory Videos | [Official website](https://www.eso.org/public/videos/) | 200 | Published |
+| iLovePDF | [Official website](https://www.ilovepdf.com) | 200 | Published |
+| Smallpdf | [Official website](https://smallpdf.com) | 200 | Published |
+| PDF24 Tools | [Official website](https://tools.pdf24.org) | 200 | Published |
+| Sejda | [Official website](https://www.sejda.com) | 200 | Published |
+| PDF Candy | [Official website](https://pdfcandy.com) | 200 | Published |
+| PDF2Go | [Official website](https://www.pdf2go.com) | 200 | Published |
+| PDFescape | [Official website](https://www.pdfescape.com) | 200 | Published |
+| DocHub | [Official website](https://www.dochub.com) | 200 | Published |
+| Xodo | [Official website](https://xodo.com) | 200 | Published |
+| PDFgear | [Official website](https://www.pdfgear.com) | 200 | Published |
+| Foxit PDF | [Official website](https://www.foxit.com) | 200 | Published |
+| PDF-XChange | [Official website](https://www.pdf-xchange.com) | 200 | Published |
+| Nitro PDF | [Official website](https://www.gonitro.com) | 200 | Published |
+| PDF Expert | [Official website](https://pdfexpert.com) | 200 | Published |
+| UPDF | [Official website](https://updf.com) | 200 | Published |
+| PDF Arranger | [Official website](https://github.com/pdfarranger/pdfarranger) | 200 | Published |
+| Stirling PDF | [Official website](https://www.stirling.com) | 200 | Published |
+| PDF4me | [Official website](https://pdf4me.com) | 200 | Published |
+| AvePDF | [Official website](https://avepdf.com) | 200 | Published |
+| PDF Bob | [Official website](https://pdfbob.com) | 200 | Published |
+| Soda PDF | [Official website](https://www.sodapdf.com) | 200 | Published |
+| PDF Pro | [Official website](https://pdfpro.com) | 200 | Published |
+| DeftPDF | [Official website](https://deftpdf.com) | 200 | Published |
+| PDFill | [Official website](https://www.pdfill.com) | 200 | Published |
+| Master PDF Editor | [Official website](https://code-industry.net/masterpdfeditor/) | 200 | Published |
+| QPDF | [Official website](https://qpdf.sourceforge.io) | 200 | Published |
+| pypdf | [Official website](https://pypdf.readthedocs.io) | 200 | Published |
+| PyMuPDF | [Official website](https://pymupdf.readthedocs.io) | 200 | Published |
+| PDF.js | [Official website](https://mozilla.github.io/pdf.js/) | 200 | Published |
+| Apache PDFBox | [Official website](https://pdfbox.apache.org) | 200 | Published |
+| PDFtk Server | [Official website](https://www.pdflabs.com/tools/pdftk-server/) | 200 | Published |
+| PDFcpu | [Official website](https://pdfcpu.io) | 200 | Published |
+| MuPDF | [Official website](https://mupdf.com) | 200 | Published |
+| Poppler | [Official website](https://poppler.freedesktop.org) | 200 | Published |
+| Ghostscript | [Official website](https://www.ghostscript.com) | 200 | Published |
+| ONLYOFFICE PDF Editor | [Official website](https://www.onlyoffice.com/pdf-editor.aspx) | 200 | Published |
+| Okular | [Official website](https://okular.kde.org) | 200 | Published |
+| SumatraPDF | [Official website](https://www.sumatrapdfreader.org) | 200 | Published |
+| Xournal++ | [Official website](https://xournalpp.github.io) | 200 | Published |
+| OCRmyPDF | [Official website](https://ocrmypdf.readthedocs.io) | 200 | Published |
+| NAPS2 | [Official website](https://www.naps2.com) | 200 | Published |
+| Gotenberg | [Official website](https://gotenberg.dev) | 200 | Published |
+| Pandoc | [Official website](https://pandoc.org) | 200 | Published |
+| WeasyPrint | [Official website](https://weasyprint.org) | 200 | Published |
+| Prince | [Official website](https://www.princexml.com) | 200 | Published |
+| veraPDF | [Official website](https://verapdf.org) | 200 | Published |
+
+## Held candidates and follow-up checks
+
+These candidates include blocked probes, redirects, uncertain relevance and alternatives reviewed after a list reached capacity. Some have multiple observations or an existing unpublished profile. Review evidence before publishing.
+
+| Candidate | HTTP observation | Official page | Decision |
+|---|---|---|---|
+| Kanopy | 200 | [Source](https://www.kanopy.com) | Review destination, regional access or title identity before publication. |
+| Tubi | 200 | [Source](https://tubitv.com) | Review destination, regional access or title identity before publication. |
+| Pluto TV | 200 | [Source](https://pluto.tv) | Review destination, regional access or title identity before publication. |
+| The Roku Channel | 200 | [Source](https://therokuchannel.roku.com) | Review destination, regional access or title identity before publication. |
+| Criterion Channel | 200 | [Source](https://www.criterionchannel.com) | Review destination, regional access or title identity before publication. |
+| DAFilms | 200 | [Source](https://dafilms.com) | Review destination, regional access or title identity before publication. |
+| Cineverse | 200 | [Source](https://www.cineverse.com) | Review destination, regional access or title identity before publication. |
+| Fandango at Home | 200 | [Source](https://athome.fandango.com) | Review destination, regional access or title identity before publication. |
+| Disney+ | 200 | [Source](https://www.disneyplus.com) | Review destination, regional access or title identity before publication. |
+| Hulu | 200 | [Source](https://www.hulu.com) | Review destination, regional access or title identity before publication. |
+| Peacock | 200 | [Source](https://www.peacocktv.com) | Review destination, regional access or title identity before publication. |
+| STUDIOCANAL PRESENTS | ConnectionError | [Source](https://www.studiocanalpresents.com) | Review destination, regional access or title identity before publication. |
+| ZEE5 | 403 | [Source](https://www.zee5.com) | Review destination, regional access or title identity before publication. |
+| Sony LIV | ReadTimeout | [Source](https://www.sonyliv.com) | Review destination, regional access or title identity before publication. |
+| IFC Films Unlimited | ConnectionError | [Source](https://www.ifcfilmsunlimited.com) | Review destination, regional access or title identity before publication. |
+| Sveriges Television Play | 404 | [Source](https://www.svtplay.se/film) | Review destination, regional access or title identity before publication. |
+| TV5MONDEplus | 403 | [Source](https://www.tv5mondeplus.com) | Review destination, regional access or title identity before publication. |
+| United Nations Volunteers | 403 | [Source](https://www.unv.org) | Review destination, regional access or title identity before publication. |
+| SME | 403 | [Source](https://www.sme.org) | Review destination, regional access or title identity before publication. |
+| ePathshala | ConnectTimeout | [Source](https://epathshala.nic.in) | Review destination, regional access or title identity before publication. |
+| India Code | 200 | [Source](https://www.indiacode.nic.in) | Review destination, regional access or title identity before publication. |
+| OpenLearn | 403 | [Source](https://www.open.edu/openlearn/) | Review destination, regional access or title identity before publication. |
+| European Film Factory | 403 | [Source](https://www.europeanfilmfactory.eu) | Review destination, regional access or title identity before publication. |
+| Filmin | 403 | [Source](https://www.filmin.es) | Review destination, regional access or title identity before publication. |
+| Mosfilm | 200 | [Source](https://www.mosfilm.ru) | Review destination, regional access or title identity before publication. |
+| Cineasterna | 200 | [Source](https://www.cineasterna.com) | Capacity reached. Compare with ranked sites during editorial review. |
+| The Film Detective | 404 | [Source](https://www.thefilmdetective.com) | Review destination, regional access or title identity before publication. |
+| Eros Now | 200 | [Source](https://erosnow.com) | Capacity reached. Compare with ranked sites during editorial review. |
+| AsianCrush | 200 | [Source](https://www.asiancrush.com) | Capacity reached. Compare with ranked sites during editorial review. |
+| DOAJ | 403 | [Source](https://doaj.org) | Verify access and suitability of the destination before publishing. |
+| Library of Congress National Screening Room | 403 | [Source](https://www.loc.gov/collections/national-screening-room/) | Verify access and suitability of the destination before publishing. |
+| National Archives Catalog | 200 | [Source](https://catalog.archives.gov) | Verify access and suitability of the destination before publishing. |
+| Prelinger Archives | SSLError | [Source](https://www.prelinger.com) | Verify access and suitability of the destination before publishing. |
+| Australian Screen | 403 | [Source](https://aso.gov.au) | Verify access and suitability of the destination before publishing. |
+| Wellcome Collection | 200 | [Source](https://wellcomecollection.org/collections) | Verify access and suitability of the destination before publishing. |
+| Adobe Acrobat online | 403 | [Source](https://www.adobe.com/acrobat/online.html) | Recheck access. |
+| Skim | 200 | [Source](https://skim-app.sourceforge.io) | Consider in future ranking review. Current PDF tools selection has 40 websites. |
+| Sioyek | 200 | [Source](https://sioyek.info) | Consider in future ranking review. Current PDF tools selection has 40 websites. |
+| PDF Association | 200 | [Source](https://pdfa.org) | Consider in future ranking review. Current PDF tools selection has 40 websites. |
+
+## Entertainment intake batch, 1 December 2026
+
+A focused intake covered lawful downloads, web series, television, live channels, anime and OTT services. All 108 new profiles were probed once against their official pages; 90 entered the public catalog and 18 verified profiles wait behind the 40-entry cap. Failures and bot challenges remain in the review queue and no profile was removed for a failed probe.
+
+| Site | Official source | HTTP observation | Editorial decision |
+|---|---|---|---|
+| 10 Play | [Official website](https://10play.com.au/) | 200 | Published |
+| 9Now | [Official website](https://www.9now.com.au/) | 200 | Published |
+| ABC iview | [Official website](https://iview.abc.net.au/) | 200 | Published |
+| ABEMA | [Official website](https://abema.tv/) | 200 | Published |
+| AcFun | [Official website](https://www.acfun.cn/) | 200 | Published |
+| Acorn TV | [Official website](https://acorn.tv/) | 302 | Published |
+| Airtel Xstream | [Official website](https://www.airtelxstream.in/) | 200 | Published |
+| Al Jazeera | [Official website](https://www.aljazeera.com/) | 200 | Published |
+| ALLBLK | [Official website](https://www.allblk.tv/) | 200 | Published |
+| ALTBalaji | [Official website](https://www.altbalaji.com/) | 200 | Published |
+| Amazon miniTV | [Official website](https://www.amazon.in/minitv) | 200 | Published |
+| AMC+ | [Official website](https://www.amcplus.com/) | 200 | Published |
+| Anime Houdai | [Official website](https://www.animehodai.jp/) | 200 | Published |
+| Anime Onegai | [Official website](https://www.animeonegai.com/) | 200 | Published |
+| AnimeBox | [Official website](https://www.animebox.es/) | 200 | Published |
+| Aniplus | [Official website](https://www.aniplustv.com/) | 200 | Published |
+| ARD Mediathek | [Official website](https://www.ardmediathek.de/) | 200 | Published |
+| Arirang TV | [Official website](https://www.arirang.com/) | 200 | Published |
+| BET+ | [Official website](https://www.bet.plus/) | 200 | Published |
+| Bilibili | [Official website](https://www.bilibili.tv/) | 200 | Published |
+| Binge | [Official website](https://binge.com.au/) | 200 | Published |
+| BritBox | [Official website](https://www.britbox.com/) | 200 | Published |
+| CBC Gem | [Official website](https://gem.cbc.ca/) | 200 | Published |
+| Channel 4 | [Official website](https://www.channel4.com/) | 200 | Published |
+| Chili | [Official website](https://www.chili.com/) | 200 | Verified; capacity held |
+| CNA | [Official website](https://www.channelnewsasia.com/) | 200 | Published |
+| Crave | [Official website](https://www.crave.ca/) | 200 | Published |
+| d Anime Store | [Official website](https://animestore.docomo.ne.jp/) | 200 | Published |
+| Dailymotion | [Official website](https://www.dailymotion.com/) | 200 | Verified; capacity held |
+| Discovery+ | [Official website](https://www.discoveryplus.com/) | 200 | Verified; capacity held |
+| Disney+ | [Official website](https://www.disneyplus.com/) | 200 | Published |
+| DMM TV | [Official website](https://tv.dmm.com/) | 200 | Published |
+| DRTV | [Official website](https://www.dr.dk/drtv) | 200 | Published |
+| DW | [Official website](https://www.dw.com/) | 200 | Published |
+| ETV Win | [Official website](https://www.etvwin.com/) | 200 | Published |
+| Euronews | [Official website](https://www.euronews.com/) | 200 | Published |
+| FOD | [Official website](https://fod.fujitv.co.jp/) | 200 | Published |
+| Fubo | [Official website](https://www.fubo.tv/) | 200 | Published |
+| Gumroad | [Official website](https://gumroad.com/) | 200 | Verified; capacity held |
+| HIDIVE | [Official website](https://www.hidive.com/) | 200 | Published |
+| Hulu | [Official website](https://www.hulu.com/) | 200 | Published |
+| Hulu Japan | [Official website](https://www.hulu.jp/) | 200 | Published |
+| iQIYI | [Official website](https://www.iq.com/) | 200 | Published |
+| JioCinema | [Official website](https://www.jiocinema.com/) | 200 | Published |
+| JioHotstar | [Official website](https://www.hotstar.com/) | 200 | Published |
+| Lemino | [Official website](https://lemino.docomo.ne.jp/) | 200 | Published |
+| LG Channels | [Official website](https://www.lgchannels.com/) | 200 | Published |
+| Looke | [Official website](https://www.looke.com.br/) | 200 | Published |
+| ManoramaMAX | [Official website](https://www.manoramamax.com/) | 200 | Published |
+| meWATCH | [Official website](https://www.mewatch.sg/) | 200 | Published |
+| MGM+ | [Official website](https://www.mgmplus.com/) | 200 | Published |
+| Midnight Pulp | [Official website](https://www.midnightpulp.com/) | 200 | Published |
+| Migu Video | [Official website](https://www.miguvideo.com/) | 200 | Published |
+| Morevna Project | [Official website](https://morevnaproject.org/) | 200 | Published |
+| MTV Katsomo | [Official website](https://www.mtv.fi/) | 200 | Published |
+| My5 | [Official website](https://www.channel5.com/) | 200 | Published |
+| Neon | [Official website](https://www.neon.tv/) | 200 | Published |
+| NHK+ | [Official website](https://plus.nhk.jp/) | 200 | Published |
+| Niconico | [Official website](https://www.nicovideo.jp/) | 200 | Published |
+| Noovo | [Official website](https://www.noovo.ca/) | 200 | Published |
+| NPO Start | [Official website](https://npo.nl/start) | 200 | Published |
+| NRK TV | [Official website](https://tv.nrk.no/) | 200 | Published |
+| Peacock | [Official website](https://www.peacocktv.com/) | 200 | Published |
+| Philo | [Official website](https://www.philo.com/) | 200 | Published |
+| Pluto TV | [Official website](https://pluto.tv/) | 200 | Published |
+| RaiPlay | [Official website](https://www.raiplay.it/) | 200 | Published |
+| RetroCrush | [Official website](https://www.retrocrush.tv/) | 200 | Published |
+| RTP Play | [Official website](https://www.rtp.pt/play/) | 200 | Published |
+| RTÉ Player | [Official website](https://www.rte.ie/player/) | 200 | Published |
+| S4C | [Official website](https://www.s4c.cymru/en/) | 200 | Published |
+| Samsung TV Plus | [Official website](https://www.samsungtvplus.com/) | 200 | Published |
+| Sky Store | [Official website](https://www.skystore.com/) | 200 | Verified; capacity held |
+| Sling TV | [Official website](https://www.sling.com/) | 200 | Verified; capacity held |
+| Sohu Video | [Official website](https://tv.sohu.com/) | 200 | Verified; capacity held |
+| Sooner | [Official website](https://www.sooner.de/) | 200 | Verified; capacity held |
+| Stage | [Official website](https://www.stage.in/) | 200 | Published |
+| Stan | [Official website](https://www.stan.com.au/) | 200 | Published |
+| STARZ | [Official website](https://www.starz.com/) | 200 | Published |
+| STV Player | [Official website](https://player.stv.tv/) | 200 | Published |
+| SVT Play | [Official website](https://www.svtplay.se/) | 200 | Published |
+| TELASA | [Official website](https://www.telasa.jp/) | 200 | Verified; capacity held |
+| Tencent Video | [Official website](https://v.qq.com/) | 200 | Published |
+| TG4 | [Official website](https://www.tg4.ie/en/player/) | 200 | Published |
+| The Roku Channel | [Official website](https://therokuchannel.roku.com/) | 200 | Published |
+| ThreeNow | [Official website](https://www.threenow.co.nz/) | 200 | Published |
+| Topic | [Official website](https://www.topic.com/) | 200 | Verified; capacity held |
+| TrueID | [Official website](https://www.trueid.net/) | 200 | Verified; capacity held |
+| Tubi | [Official website](https://tubitv.com/) | 200 | Published |
+| TV 2 Play | [Official website](https://play.tv2.dk/) | 200 | Verified; capacity held |
+| TVING | [Official website](https://www.tving.com/) | 200 | Published |
+| TVNZ+ | [Official website](https://www.tvnz.co.nz/) | 200 | Published |
+| U-NEXT | [Official website](https://video.unext.jp/) | 200 | Published |
+| US National Archives | [Official website](https://www.archives.gov/) | 200 | Verified; capacity held |
+| Videobuster | [Official website](https://www.videobuster.de/) | 200 | Verified; capacity held |
+| Vidio | [Official website](https://www.vidio.com/) | 200 | Verified; capacity held |
+| Vimeo | [Official website](https://vimeo.com/) | 200 | Verified; capacity held |
+| Virgin Media Play | [Official website](https://www.virginmediatelevision.ie/player/) | 200 | Verified; capacity held |
+| Viu | [Official website](https://www.viu.com/) | 200 | Published |
+| VRT MAX | [Official website](https://www.vrt.be/vrtmax/) | 200 | Published |
+| Watcha | [Official website](https://watcha.com/) | 200 | Published |
+| Wavve | [Official website](https://www.wavve.com/) | 200 | Published |
+| WeTV | [Official website](https://wetv.vip/) | 200 | Published |
+| WOWOW | [Official website](https://www.wowow.co.jp/) | 200 | Published |
+| Xumo Play | [Official website](https://www.xumo.com/) | 200 | Published |
+| Youku | [Official website](https://www.youku.com/) | 200 | Published |
+| YouTube | [Official website](https://www.youtube.com/) | 200 | Published |
+| YouTube TV | [Official website](https://tv.youtube.com/) | 200 | Verified; capacity held |
+| ZDF | [Official website](https://www.zdf.de/) | 200 | Published |

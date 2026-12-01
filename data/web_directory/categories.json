@@ -25,7 +25,15 @@
       "movie-reviews": "Movie reviews",
       "movie-discovery": "Movie discovery",
       "public-domain-movies": "Public-domain movies",
-      "free-streaming-platforms": "Free streaming platforms"
+      "free-streaming-platforms": "Free streaming platforms",
+      "chinese-drama": "Chinese Drama",
+      "japanese-drama": "Japanese Drama",
+      "turkish-drama": "Turkish Drama",
+      "south-indian-movies": "South Indian Movies",
+      "bengali-movies": "Bengali Movies",
+      "assamese-movies": "Assamese Movies",
+      "entertainment-news": "Entertainment News",
+      "movie-trailers": "Movie Trailers"
     }
   },
   "downloads": {
@@ -52,7 +60,17 @@
       "internet-archives": "Internet archives",
       "public-domain-resources": "Public-domain resources",
       "piracy-and-copyright-education": "Piracy and copyright education",
-      "file-sharing": "File sharing"
+      "file-sharing": "File sharing",
+      "windows-software-downloads": "Windows Software Downloads",
+      "macos-software-downloads": "macOS Software Downloads",
+      "linux-software-downloads": "Linux Software Downloads",
+      "android-app-stores": "Android App Stores",
+      "freeware": "Freeware",
+      "software-alternatives": "Software Alternatives",
+      "old-software-archives": "Old Software Archives",
+      "driver-downloads": "Driver Downloads",
+      "firmware-downloads": "Firmware Downloads",
+      "digital-preservation": "Digital Preservation"
     }
   },
   "ai": {
@@ -79,7 +97,20 @@
       "ai-avatars": "AI avatars",
       "ai-directories": "AI directories",
       "ai-image-editors": "AI image editors",
-      "ai-video-editors": "AI video editors"
+      "ai-video-editors": "AI video editors",
+      "ai-app-builders": "AI App Builders",
+      "ai-translation": "AI Translation",
+      "ai-education": "AI Education",
+      "ai-pdf-tools": "AI PDF Tools",
+      "ai-productivity": "AI Productivity",
+      "ai-marketing": "AI Marketing",
+      "ai-resume-builders": "AI Resume Builders",
+      "ai-voice-cloning-tools": "AI Voice Cloning Tools",
+      "ai-3d-generators": "AI 3D Generators",
+      "ai-animation-tools": "AI Animation Tools",
+      "ai-business-tools": "AI Business Tools",
+      "open-source-ai": "Open-Source AI",
+      "free-ai-tools": "Free AI Tools"
     }
   },
   "programming": {
@@ -107,7 +138,17 @@
       "open-source-projects": "Open-source projects",
       "ui-libraries": "UI libraries",
       "developer-tools": "Developer tools",
-      "website-templates": "Website templates"
+      "website-templates": "Website templates",
+      "programming-challenges": "Programming Challenges",
+      "coding-interview-preparation": "Coding Interview Preparation",
+      "software-testing": "Software Testing",
+      "devops": "DevOps",
+      "git-tools": "Git Tools",
+      "mobile-app-development": "Mobile App Development",
+      "game-development": "Game Development",
+      "desktop-app-development": "Desktop App Development",
+      "developer-portfolio-resources": "Developer Portfolio Resources",
+      "regular-expression-tools": "Regular Expression Tools"
     }
   },
   "hosting": {
@@ -132,7 +173,20 @@
       "performance-testing": "Performance testing",
       "technology-detection": "Technology detection",
       "domain-information-lookup": "Domain information lookup",
-      "website-security-checks": "Website security checks"
+      "website-security-checks": "Website security checks",
+      "free-domains-and-subdomains": "Free Domains & Subdomains",
+      "wordpress-themes": "WordPress Themes",
+      "wordpress-plugins": "WordPress Plugins",
+      "seo-tools": "SEO Tools",
+      "keyword-research": "Keyword Research",
+      "backlink-checkers": "Backlink Checkers",
+      "website-archives": "Website Archives",
+      "whois-lookup": "WHOIS Lookup",
+      "dedicated-servers": "Dedicated Servers",
+      "serverless-hosting": "Serverless Hosting",
+      "static-website-hosting": "Static Website Hosting",
+      "e-commerce-website-builders": "E-commerce Website Builders",
+      "website-accessibility-testing": "Website Accessibility Testing"
     }
   },
   "education": {
@@ -161,7 +215,23 @@
       "scholarships": "Scholarships",
       "certificates": "Certificates",
       "language-learning": "Language learning",
-      "educational-games": "Educational games"
+      "educational-games": "Educational games",
+      "free-courses": "Free Courses",
+      "paid-courses": "Paid Courses",
+      "english-learning": "English Learning",
+      "hindi-learning": "Hindi Learning",
+      "assamese-learning": "Assamese Learning",
+      "neet-preparation": "NEET Preparation",
+      "jee-preparation": "JEE Preparation",
+      "upsc-preparation": "UPSC Preparation",
+      "ssc-preparation": "SSC Preparation",
+      "banking-exam-preparation": "Banking Exam Preparation",
+      "assam-competitive-exams": "Assam Competitive Exams",
+      "distance-education": "Distance Education",
+      "online-tutoring": "Online Tutoring",
+      "exam-results": "Exam Results",
+      "student-resources": "Student Resources",
+      "teacher-resources": "Teacher Resources"
     }
   },
   "design": {
@@ -188,7 +258,17 @@
       "digital-art": "Digital art",
       "animation": "Animation",
       "3d-design": "3D design",
-      "creative-assets": "Creative assets"
+      "creative-assets": "Creative assets",
+      "background-removal": "Background Removal",
+      "vector-graphics": "Vector Graphics",
+      "typography": "Typography",
+      "design-inspiration": "Design Inspiration",
+      "business-card-design": "Business Card Design",
+      "invitation-card-design": "Invitation Card Design",
+      "infographic-makers": "Infographic Makers",
+      "social-media-templates": "Social Media Templates",
+      "presentation-templates": "Presentation Templates",
+      "free-design-assets": "Free Design Assets"
     }
   },
   "photography": {
@@ -212,7 +292,17 @@
       "gif-creation": "GIF creation",
       "cinematography": "Cinematography",
       "video-upscaling": "Video upscaling",
-      "video-templates": "Video templates"
+      "video-templates": "Video templates",
+      "photo-retouching": "Photo Retouching",
+      "image-background-editing": "Image Background Editing",
+      "photo-collage-makers": "Photo Collage Makers",
+      "video-subtitle-tools": "Video Subtitle Tools",
+      "video-transcription": "Video Transcription",
+      "video-trimming": "Video Trimming",
+      "image-metadata-tools": "Image Metadata Tools",
+      "photography-learning": "Photography Learning",
+      "camera-reviews": "Camera Reviews",
+      "photography-communities": "Photography Communities"
     }
   },
   "music": {
@@ -237,7 +327,16 @@
       "karaoke": "Karaoke",
       "transcription": "Transcription",
       "vocal-removal": "Vocal removal",
-      "instrument-learning": "Instrument learning"
+      "instrument-learning": "Instrument learning",
+      "audio-noise-removal": "Audio Noise Removal",
+      "audio-compression": "Audio Compression",
+      "music-distribution": "Music Distribution",
+      "online-music-studios": "Online Music Studios",
+      "guitar-resources": "Guitar Resources",
+      "piano-learning": "Piano Learning",
+      "music-theory": "Music Theory",
+      "independent-music": "Independent Music",
+      "audio-samples": "Audio Samples"
     }
   },
   "documents": {
@@ -264,7 +363,17 @@
       "collaboration": "Collaboration",
       "grammar-checking": "Grammar checking",
       "translation": "Translation",
-      "typing-practice": "Typing practice"
+      "typing-practice": "Typing practice",
+      "document-scanning": "Document Scanning",
+      "pdf-editing": "PDF Editing",
+      "pdf-compression": "PDF Compression",
+      "pdf-merging": "PDF Merging",
+      "pdf-splitting": "PDF Splitting",
+      "document-templates": "Document Templates",
+      "plagiarism-checking": "Plagiarism Checking",
+      "writing-assistants": "Writing Assistants",
+      "productivity-dashboards": "Productivity Dashboards",
+      "personal-knowledge-management": "Personal Knowledge Management"
     }
   },
   "privacy": {
@@ -290,7 +399,16 @@
       "osint": "OSINT",
       "scam-detection": "Scam detection",
       "digital-privacy": "Digital privacy",
-      "internet-censorship-information": "Internet censorship information"
+      "internet-censorship-information": "Internet censorship information",
+      "url-safety-checkers": "URL Safety Checkers",
+      "phishing-awareness": "Phishing Awareness",
+      "antivirus-resources": "Antivirus Resources",
+      "security-news": "Security News",
+      "browser-privacy": "Browser Privacy",
+      "network-diagnostic-tools": "Network Diagnostic Tools",
+      "cybersecurity-certifications": "Cybersecurity Certifications",
+      "digital-forensics-education": "Digital Forensics Education",
+      "security-research": "Security Research"
     }
   },
   "gaming": {
@@ -316,7 +434,17 @@
       "chess": "Chess",
       "puzzles": "Puzzles",
       "walkthroughs": "Walkthroughs",
-      "gaming-statistics": "Gaming statistics"
+      "gaming-statistics": "Gaming statistics",
+      "free-pc-games": "Free PC Games",
+      "multiplayer-games": "Multiplayer Games",
+      "educational-games": "Educational Games",
+      "indie-games": "Indie Games",
+      "open-source-games": "Open-Source Games",
+      "gaming-hardware": "Gaming Hardware",
+      "game-price-comparison": "Game Price Comparison",
+      "gaming-benchmarks": "Gaming Benchmarks",
+      "game-servers": "Game Servers",
+      "gaming-live-streams": "Gaming Live Streams"
     }
   },
   "finance": {
@@ -342,7 +470,20 @@
       "insurance": "Insurance",
       "currency-conversion": "Currency conversion",
       "loan-comparison": "Loan comparison",
-      "business-management": "Business management"
+      "business-management": "Business management",
+      "tax-calculators": "Tax Calculators",
+      "insurance-comparison": "Insurance Comparison",
+      "mutual-fund-research": "Mutual Fund Research",
+      "financial-news": "Financial News",
+      "financial-education": "Financial Education",
+      "business-registration": "Business Registration",
+      "gst-resources": "GST Resources",
+      "income-tax-resources": "Income Tax Resources",
+      "business-analytics": "Business Analytics",
+      "small-business-tools": "Small Business Tools",
+      "entrepreneurship": "Entrepreneurship",
+      "payment-platforms": "Payment Platforms",
+      "economic-data": "Economic Data"
     }
   },
   "careers": {
@@ -364,7 +505,18 @@
       "skill-development": "Skill development",
       "online-earning": "Online earning",
       "portfolio-builders": "Portfolio builders",
-      "job-search-engines": "Job search engines"
+      "job-search-engines": "Job search engines",
+      "assam-jobs": "Assam Jobs",
+      "indian-railway-jobs": "Indian Railway Jobs",
+      "banking-jobs": "Banking Jobs",
+      "teaching-jobs": "Teaching Jobs",
+      "medical-jobs": "Medical Jobs",
+      "engineering-jobs": "Engineering Jobs",
+      "technology-jobs": "Technology Jobs",
+      "resume-resources": "Resume Resources",
+      "apprenticeships": "Apprenticeships",
+      "work-from-home": "Work From Home",
+      "professional-certifications": "Professional Certifications"
     }
   },
   "shopping": {
@@ -386,7 +538,16 @@
       "international-shopping": "International shopping",
       "handmade-products": "Handmade products",
       "auctions": "Auctions",
-      "local-marketplaces": "Local marketplaces"
+      "local-marketplaces": "Local marketplaces",
+      "mobile-shopping": "Mobile Shopping",
+      "computer-shopping": "Computer Shopping",
+      "home-appliances": "Home Appliances",
+      "furniture-shopping": "Furniture Shopping",
+      "book-shopping": "Book Shopping",
+      "refurbished-products": "Refurbished Products",
+      "shopping-deals": "Shopping Deals",
+      "b2b-marketplaces": "B2B Marketplaces",
+      "e-commerce-platforms": "E-commerce Platforms"
     }
   },
   "social": {
@@ -409,7 +570,13 @@
       "social-media-management": "Social media management",
       "dating": "Dating",
       "matrimonial-platforms": "Matrimonial platforms",
-      "social-media-analytics": "Social media analytics"
+      "social-media-analytics": "Social media analytics",
+      "email-services": "Email Services",
+      "online-communities": "Online Communities",
+      "creator-platforms": "Creator Platforms",
+      "newsletter-communities": "Newsletter Communities",
+      "professional-communities": "Professional Communities",
+      "decentralized-social-media": "Decentralized Social Media"
     }
   },
   "news": {
@@ -431,7 +598,15 @@
       "newspapers": "Newspapers",
       "magazines": "Magazines",
       "news-aggregators": "News aggregators",
-      "encyclopedias": "Encyclopedias"
+      "encyclopedias": "Encyclopedias",
+      "assam-news": "Assam News",
+      "wikipedia-alternatives": "Wikipedia Alternatives",
+      "local-news": "Local News",
+      "international-affairs": "International Affairs",
+      "economic-news": "Economic News",
+      "investigative-journalism": "Investigative Journalism",
+      "news-archives": "News Archives",
+      "current-affairs": "Current Affairs"
     }
   },
   "science": {
@@ -454,7 +629,17 @@
       "statistics": "Statistics",
       "patents": "Patents",
       "research-collaboration": "Research collaboration",
-      "scientific-calculators": "Scientific calculators"
+      "scientific-calculators": "Scientific calculators",
+      "biotechnology": "Biotechnology",
+      "genetics": "Genetics",
+      "neuroscience": "Neuroscience",
+      "medical-research": "Medical Research",
+      "physics-research": "Physics Research",
+      "chemistry-research": "Chemistry Research",
+      "scientific-visualization": "Scientific Visualization",
+      "scientific-discoveries": "Scientific Discoveries",
+      "research-funding": "Research Funding",
+      "open-science": "Open Science"
     }
   },
   "health": {
@@ -476,7 +661,18 @@
       "sleep": "Sleep",
       "first-aid-education": "First aid education",
       "public-health": "Public health",
-      "health-calculators": "Health calculators"
+      "health-calculators": "Health calculators",
+      "dental-health": "Dental Health",
+      "eye-health": "Eye Health",
+      "womens-health": "Women’s Health",
+      "mens-health": "Men’s Health",
+      "child-health": "Child Health",
+      "medical-dictionaries": "Medical Dictionaries",
+      "disease-information": "Disease Information",
+      "healthcare-education": "Healthcare Education",
+      "healthy-recipes": "Healthy Recipes",
+      "health-research": "Health Research",
+      "disability-support": "Disability Support"
     }
   },
   "travel": {
@@ -501,7 +697,18 @@
       "car-rentals": "Car rentals",
       "weather": "Weather",
       "virtual-tours": "Virtual tours",
-      "tourism": "Tourism"
+      "tourism": "Tourism",
+      "indian-tourism": "Indian Tourism",
+      "assam-tourism": "Assam Tourism",
+      "international-tourism": "International Tourism",
+      "public-transportation": "Public Transportation",
+      "taxi-services": "Taxi Services",
+      "road-trip-planning": "Road Trip Planning",
+      "travel-communities": "Travel Communities",
+      "travel-price-comparison": "Travel Price Comparison",
+      "airport-information": "Airport Information",
+      "travel-safety": "Travel Safety",
+      "camping-resources": "Camping Resources"
     }
   },
   "books": {
@@ -523,7 +730,16 @@
       "dictionaries": "Dictionaries",
       "encyclopedias": "Encyclopedias",
       "creative-writing": "Creative writing",
-      "publishing": "Publishing"
+      "publishing": "Publishing",
+      "bengali-literature": "Bengali Literature",
+      "assamese-literature": "Assamese Literature",
+      "english-literature": "English Literature",
+      "hindi-literature": "Hindi Literature",
+      "childrens-books": "Children’s Books",
+      "historical-books": "Historical Books",
+      "religious-books": "Religious Books",
+      "book-communities": "Book Communities",
+      "writing-competitions": "Writing Competitions"
     }
   },
   "government": {
@@ -546,7 +762,17 @@
       "citizen-services": "Citizen services",
       "consumer-protection": "Consumer protection",
       "legal-aid": "Legal aid",
-      "government-documents": "Government documents"
+      "government-documents": "Government documents",
+      "aadhaar-services": "Aadhaar Services",
+      "pan-card-services": "PAN Card Services",
+      "government-certificates": "Government Certificates",
+      "driving-license-services": "Driving License Services",
+      "vehicle-registration": "Vehicle Registration",
+      "government-tenders": "Government Tenders",
+      "public-grievances": "Public Grievances",
+      "government-open-data": "Government Open Data",
+      "immigration-information": "Immigration Information",
+      "international-government-portals": "International Government Portals"
     }
   },
   "sports": {
@@ -568,7 +794,18 @@
       "highlights": "Highlights",
       "schedules": "Schedules",
       "sports-communities": "Sports communities",
-      "non-wagering-fantasy-sports": "Non-wagering fantasy sports"
+      "non-wagering-fantasy-sports": "Non-wagering fantasy sports",
+      "hockey": "Hockey",
+      "volleyball": "Volleyball",
+      "wrestling": "Wrestling",
+      "boxing": "Boxing",
+      "athletics": "Athletics",
+      "cycling": "Cycling",
+      "swimming": "Swimming",
+      "table-tennis": "Table Tennis",
+      "golf": "Golf",
+      "sports-news": "Sports News",
+      "sports-training": "Sports Training"
     }
   },
   "marketing": {
@@ -592,7 +829,16 @@
       "newsletters": "Newsletters",
       "link-in-bio-tools": "Link-in-bio tools",
       "seo-analytics": "SEO analytics",
-      "e-commerce-tools": "E-commerce tools"
+      "e-commerce-tools": "E-commerce tools",
+      "website-traffic-analysis": "Website Traffic Analysis",
+      "youtube-seo": "YouTube SEO",
+      "social-media-scheduling": "Social Media Scheduling",
+      "conversion-optimization": "Conversion Optimization",
+      "customer-relationship-management": "Customer Relationship Management",
+      "brand-monitoring": "Brand Monitoring",
+      "digital-advertising-research": "Digital Advertising Research",
+      "content-planning": "Content Planning",
+      "marketing-education": "Marketing Education"
     }
   },
   "utilities": {
@@ -621,7 +867,20 @@
       "hash-generators": "Hash generators",
       "browser-tools": "Browser tools",
       "browser-testing": "Browser testing",
-      "online-clipboard": "Online clipboard"
+      "online-clipboard": "Online clipboard",
+      "xml-tools": "XML Tools",
+      "html-tools": "HTML Tools",
+      "css-tools": "CSS Tools",
+      "javascript-tools": "JavaScript Tools",
+      "color-converters": "Color Converters",
+      "number-converters": "Number Converters",
+      "word-counters": "Word Counters",
+      "character-counters": "Character Counters",
+      "lorem-ipsum-generators": "Lorem Ipsum Generators",
+      "mime-type-tools": "MIME Type Tools",
+      "url-encoding": "URL Encoding",
+      "online-timers": "Online Timers",
+      "digital-measurement-tools": "Digital Measurement Tools"
     }
   },
   "cloud": {
@@ -638,7 +897,17 @@
       "cloud-computing": "Cloud computing",
       "remote-desktop": "Remote desktop",
       "file-synchronization": "File synchronization",
-      "online-file-management": "Online file management"
+      "online-file-management": "Online file management",
+      "free-cloud-storage": "Free Cloud Storage",
+      "paid-cloud-storage": "Paid Cloud Storage",
+      "virtual-private-servers": "Virtual Private Servers",
+      "object-storage": "Object Storage",
+      "cloud-databases": "Cloud Databases",
+      "cloud-development": "Cloud Development",
+      "personal-cloud-storage": "Personal Cloud Storage",
+      "cloud-collaboration": "Cloud Collaboration",
+      "cloud-security": "Cloud Security",
+      "server-monitoring": "Server Monitoring"
     }
   },
   "lifestyle": {
@@ -659,7 +928,17 @@
       "pet-care": "Pet care",
       "diy": "DIY",
       "life-hacks": "Life hacks",
-      "personal-development": "Personal development"
+      "personal-development": "Personal development",
+      "home-organization": "Home Organization",
+      "wedding-planning": "Wedding Planning",
+      "event-planning": "Event Planning",
+      "home-decoration": "Home Decoration",
+      "sustainable-living": "Sustainable Living",
+      "hobbies": "Hobbies",
+      "crafts": "Crafts",
+      "personal-grooming": "Personal Grooming",
+      "food-nutrition": "Food Nutrition",
+      "international-cuisine": "International Cuisine"
     }
   },
   "culture": {
@@ -680,7 +959,19 @@
       "cultural-heritage": "Cultural heritage",
       "world-history": "World history",
       "genealogy": "Genealogy",
-      "museums": "Museums"
+      "museums": "Museums",
+      "islamic-education": "Islamic Education",
+      "islamic-lectures": "Islamic Lectures",
+      "islamic-history": "Islamic History",
+      "hijri-calendars": "Hijri Calendars",
+      "zakat-calculators": "Zakat Calculators",
+      "qibla-direction-tools": "Qibla Direction Tools",
+      "sikh-religious-resources": "Sikh Religious Resources",
+      "jewish-religious-resources": "Jewish Religious Resources",
+      "religious-libraries": "Religious Libraries",
+      "comparative-religion": "Comparative Religion",
+      "cultural-events": "Cultural Events",
+      "historical-monuments": "Historical Monuments"
     }
   },
   "agriculture": {
@@ -700,7 +991,19 @@
       "natural-disasters": "Natural disasters",
       "renewable-energy": "Renewable energy",
       "wildlife": "Wildlife",
-      "conservation": "Conservation"
+      "conservation": "Conservation",
+      "organic-farming": "Organic Farming",
+      "soil-information": "Soil Information",
+      "irrigation": "Irrigation",
+      "agricultural-equipment": "Agricultural Equipment",
+      "agricultural-education": "Agricultural Education",
+      "forest-resources": "Forest Resources",
+      "water-resources": "Water Resources",
+      "earthquake-tracking": "Earthquake Tracking",
+      "flood-monitoring": "Flood Monitoring",
+      "satellite-weather": "Satellite Weather",
+      "sustainability": "Sustainability",
+      "recycling": "Recycling"
     }
   },
   "discovery": {
@@ -724,7 +1027,20 @@
       "interactive-websites": "Interactive websites",
       "internet-safety-education": "Internet safety education",
       "people-search": "People search",
-      "reverse-phone-lookup": "Reverse phone lookup"
+      "reverse-phone-lookup": "Reverse phone lookup",
+      "useful-unknown-websites": "Useful Unknown Websites",
+      "dark-web-education": "Dark Web Education",
+      "internet-search-engines": "Internet Search Engines",
+      "alternative-search-engines": "Alternative Search Engines",
+      "public-data-visualization": "Public Data Visualization",
+      "live-satellite-images": "Live Satellite Images",
+      "world-statistics": "World Statistics",
+      "random-website-discovery": "Random Website Discovery",
+      "optical-illusions": "Optical Illusions",
+      "online-experiments": "Online Experiments",
+      "digital-time-capsules": "Digital Time Capsules",
+      "interactive-maps": "Interactive Maps",
+      "unusual-educational-websites": "Unusual Educational Websites"
     }
   },
   "additional": {
@@ -778,7 +1094,185 @@
       "tobacco": "Tobacco",
       "dark-web-education": "Dark web education",
       "restricted-content-information": "Restricted content information",
-      "fantasy-sports-with-stakes": "Fantasy sports with stakes"
+      "fantasy-sports-with-stakes": "Fantasy sports with stakes",
+      "online-addiction-support": "Online Addiction Support",
+      "digital-safety-education": "Digital Safety Education"
+    }
+  },
+  "architecture": {
+    "name": "Architecture & Construction",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "architecture": "Architecture",
+      "building-design": "Building design",
+      "house-plans": "House plans",
+      "construction-materials": "Construction materials",
+      "civil-engineering": "Civil engineering",
+      "structural-engineering": "Structural engineering",
+      "construction-calculators": "Construction calculators",
+      "building-information-modeling": "Building information modeling",
+      "architectural-inspiration": "Architectural inspiration"
+    }
+  },
+  "electronics": {
+    "name": "Electronics & Hardware",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "electronics-education": "Electronics education",
+      "circuit-design": "Circuit design",
+      "electronic-components": "Electronic components",
+      "arduino": "Arduino",
+      "raspberry-pi": "Raspberry pi",
+      "microcontrollers": "Microcontrollers",
+      "pcb-design": "Pcb design",
+      "computer-hardware": "Computer hardware",
+      "hardware-reviews": "Hardware reviews",
+      "benchmarks": "Benchmarks",
+      "repair-resources": "Repair resources"
+    }
+  },
+  "robotics": {
+    "name": "Robotics & Automation",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "robotics-education": "Robotics education",
+      "robot-simulation": "Robot simulation",
+      "industrial-automation": "Industrial automation",
+      "robotics-communities": "Robotics communities",
+      "automation-platforms": "Automation platforms",
+      "iot-resources": "Iot resources"
+    }
+  },
+  "automotive": {
+    "name": "Automotive",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "car-information": "Car information",
+      "bike-information": "Bike information",
+      "vehicle-reviews": "Vehicle reviews",
+      "vehicle-comparisons": "Vehicle comparisons",
+      "used-vehicles": "Used vehicles",
+      "vehicle-maintenance": "Vehicle maintenance",
+      "electric-vehicles": "Electric vehicles",
+      "vehicle-specifications": "Vehicle specifications",
+      "automotive-news": "Automotive news"
+    }
+  },
+  "real-estate": {
+    "name": "Real Estate",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "property-search": "Property search",
+      "property-rentals": "Property rentals",
+      "land-listings": "Land listings",
+      "property-valuation": "Property valuation",
+      "home-loan-calculators": "Home loan calculators",
+      "commercial-property": "Commercial property",
+      "real-estate-information": "Real estate information"
+    }
+  },
+  "logistics": {
+    "name": "Logistics & Postal Services",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "parcel-tracking": "Parcel tracking",
+      "courier-services": "Courier services",
+      "postal-services": "Postal services",
+      "shipping-calculators": "Shipping calculators",
+      "freight-services": "Freight services",
+      "international-logistics": "International logistics"
+    }
+  },
+  "telecom": {
+    "name": "Telecommunications",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "mobile-networks": "Mobile networks",
+      "broadband-providers": "Broadband providers",
+      "telecom-information": "Telecom information",
+      "recharge-services": "Recharge services",
+      "network-coverage": "Network coverage",
+      "internet-connectivity": "Internet connectivity",
+      "telecommunications-education": "Telecommunications education"
+    }
+  },
+  "systems": {
+    "name": "Operating Systems & Computer Resources",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "windows-resources": "Windows resources",
+      "macos-resources": "Macos resources",
+      "linux-distributions": "Linux distributions",
+      "android-resources": "Android resources",
+      "ios-resources": "Ios resources",
+      "browser-extensions": "Browser extensions",
+      "operating-system-documentation": "Operating system documentation",
+      "computer-troubleshooting": "Computer troubleshooting",
+      "software-alternatives": "Software alternatives"
+    }
+  },
+  "accessibility": {
+    "name": "Accessibility & Disability Resources",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "screen-readers": "Screen readers",
+      "accessibility-tools": "Accessibility tools",
+      "assistive-technology": "Assistive technology",
+      "sign-language-education": "Sign language education",
+      "accessible-learning": "Accessible learning",
+      "disability-support": "Disability support",
+      "inclusive-design": "Inclusive design"
+    }
+  },
+  "charities": {
+    "name": "Charities & Volunteering",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "charitable-organizations": "Charitable organizations",
+      "ngos": "Ngos",
+      "volunteering-opportunities": "Volunteering opportunities",
+      "humanitarian-services": "Humanitarian services",
+      "fundraising": "Fundraising",
+      "disaster-relief": "Disaster relief",
+      "community-development": "Community development"
+    }
+  },
+  "aviation-marine": {
+    "name": "Aviation & Marine Resources",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "aviation-information": "Aviation information",
+      "aircraft-databases": "Aircraft databases",
+      "aviation-education": "Aviation education",
+      "marine-information": "Marine information",
+      "ocean-research": "Ocean research",
+      "ship-databases": "Ship databases",
+      "maritime-education": "Maritime education",
+      "port-information": "Port information"
+    }
+  },
+  "manufacturing": {
+    "name": "Manufacturing & Industrial Resources",
+    "enabled": true,
+    "published": true,
+    "subcategories": {
+      "industrial-equipment": "Industrial equipment",
+      "manufacturing-education": "Manufacturing education",
+      "industrial-suppliers": "Industrial suppliers",
+      "engineering-standards": "Engineering standards",
+      "materials-science": "Materials science",
+      "industrial-design": "Industrial design"
     }
   }
 }
