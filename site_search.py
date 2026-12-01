@@ -7,7 +7,6 @@ from tool_guides import GUIDES
 PAGES = [
     ('Home', '/', 'Tools and downloads'),
     ('All browser tools', '/tools', 'Calculators converters text image PDF tools'),
-    ('Directories', '/directory', 'Movies anime music websites'),
     ('Eduhelp', '/eduhelp', 'Exams results admission notes study'),
     ('Assam Previous-year Papers', '/eduhelp/papers', 'Previous year board question papers PYQ HSLC SEBA class 10 HS Final AHSEC ASSEB class 12 Arts Science Commerce 2015 2026'),
     ('Ask a Doubt', '/eduhelp/doubts', 'AI tutor study questions Assamese English create notes PDF EduHelp'),
@@ -57,7 +56,11 @@ def build_index(config, catalog, downloads, directory, eduhelp, admin=False, wid
     for name, href, description in PAGES:
         add(name, href, 'Page', description)
     add("Web Directory", "/websites/", "Directory", "Browse verified websites by subject")
-    for site in web_catalog()[2].get('', [])[:100]:
+    categories, _, groups, _ = web_catalog()
+    for key, category in categories.items():
+        if groups.get(key):
+            add(category['name'], '/websites/' + key + '/', 'Directory', 'Browse verified websites in ' + category['name'])
+    for site in groups.get('', [])[:100]:
         add(site["name"], site["path"], "Website", site["description"], " ".join([site["domain"], *site["tags"]]))
     for slug, guide in GUIDES.items():
         add(guide['title'], '/guides/' + slug, 'Guide', guide['intro'], slug.replace('-', ' '))

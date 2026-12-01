@@ -224,7 +224,13 @@ def public_directories(data):
             if isinstance(category, dict) and category.get('slug') and category.get('name') and is_public(category)]
 
 
-@app.get('/directory')
+@app.get('/directory', strict_slashes=False)
+def directory_entry():
+    query = request.query_string.decode('latin-1')
+    return redirect('/websites/' + ('?' + query if query else ''), code=301)
+
+
+@app.get('/resource-directories')
 def directory_index():
     data = load_directory()
     directories = []

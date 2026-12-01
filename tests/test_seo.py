@@ -79,7 +79,7 @@ class SearchDiscoveryTests(unittest.TestCase):
                           'https://sanuwartools.online/photo-tools',
                           *(f'https://sanuwartools.online/guides/{slug}' for slug in GUIDES),
                           'https://sanuwartools.online/about','https://sanuwartools.online/contact','https://sanuwartools.online/privacy',
-                          'https://sanuwartools.online/directory','https://sanuwartools.online/eduhelp','https://sanuwartools.online/eduhelp/labs','https://sanuwartools.online/eduhelp/papers',
+                          'https://sanuwartools.online/resource-directories','https://sanuwartools.online/eduhelp','https://sanuwartools.online/eduhelp/labs','https://sanuwartools.online/eduhelp/papers',
                           *(f'https://sanuwartools.online{path}' for path in seo.EDUHELP_RESOURCES),
                           'https://sanuwartools.online/players','https://sanuwartools.online/directory/anime'])
         self.records[module.TOOLS_CONFIG_REL]['downloadPage']['enabled']=False
@@ -128,7 +128,7 @@ class SearchDiscoveryTests(unittest.TestCase):
         categories.append({**categories[0], 'slug': 'unpublished-directory', 'name': 'Unpublished directory', 'enabled': False})
         self.assertEqual(self.client.get('/directory/unpublished-directory').status_code, 404)
         self.assertNotIn(b'unpublished-directory', self.client.get('/sitemap.xml').data)
-        self.assertNotIn(b'unpublished-directory', self.client.get('/directory').data)
+        self.assertNotIn(b'unpublished-directory', self.client.get('/resource-directories').data)
         self.assertNotIn(b'unpublished-directory', self.client.get('/directory/anime').data)
 
     def test_robots_preserves_resources_needed_for_rendering(self):
@@ -186,7 +186,10 @@ class SearchDiscoveryTests(unittest.TestCase):
         self.assertEqual(sitemap.count('<lastmod>'+seo.SITE_UPDATED+'</lastmod>'),12 + len(seo.EDUHELP_RESOURCES))
 
     def test_directory_hub_and_category_pages_are_indexable(self):
-        hub=self.client.get('/directory')
+        redirect = self.client.get('/directory/?q=animation')
+        self.assertEqual(redirect.status_code, 301)
+        self.assertEqual(redirect.location, '/websites/?q=animation')
+        hub=self.client.get('/resource-directories')
         self.assertEqual(hub.status_code,200)
         self.assertIn('Anime',hub.get_data(as_text=True))
         self.assertNotIn('noindex',hub.headers.get('X-Robots-Tag',''))
@@ -420,7 +423,7 @@ class ToolHubTests(unittest.TestCase):
 
     def test_api_directory_ships_search_metadata_and_filter_controls(self):
         self.records[module.DIRECTORY_REL] = json.loads((ROOT / 'data/directory.json').read_text())
-        self.assertEqual(self.client.get('/directory').status_code, 200)
+        self.assertEqual(self.client.get('/resource-directories').status_code, 200)
         response = self.client.get('/directory/public-apis')
         body = response.get_data(as_text=True)
         self.assertEqual(response.status_code, 200)

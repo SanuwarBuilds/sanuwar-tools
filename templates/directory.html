@@ -4,7 +4,7 @@
 {% block content %}
 {% set api_directory = category.slug == 'public-apis' %}
 <section class="wb-page wrap wb-directory">
-  <nav class="tp-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/directory">Directories</a><span aria-hidden="true">/</span><span>{{ category.name }}</span></nav>
+  <nav class="tp-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/resource-directories">Directories</a><span aria-hidden="true">/</span><span>{{ category.name }}</span></nav>
 
   <header class="wb-page-head">
     <div class="wb-page-head-copy">
@@ -13,7 +13,7 @@
       <p class="wb-page-lede">{{ category.description }}</p>
       <div class="wb-page-actions">
         <a class="button button-dark" href="#sites">Browse {{ total_sites }} sources</a>
-        <a class="button button-light" href="/directory">All directories <span aria-hidden="true">→</span></a>
+        <a class="button button-light" href="/resource-directories">All directories <span aria-hidden="true">→</span></a>
       </div>
     </div>
     <aside class="wb-page-aside" aria-label="Directory summary">

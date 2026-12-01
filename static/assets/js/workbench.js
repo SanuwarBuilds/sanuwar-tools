@@ -217,10 +217,7 @@
     if (kind === "guides") return tools.filter(item => item.category === "Guide");
     if (kind === "categories") return tools.filter(item => item.category === "Category");
     if (kind === "directories") {
-      const seen = new Set();
-      const directories = tools.filter(item => item.category === "Directory" || (item.category === "Tool" && item.href.startsWith("/directory/")))
-        .filter(item => { if (seen.has(item.href)) return false; seen.add(item.href); return true; });
-      return [...directories, ...tools.filter(item => item.category === "Website")];
+      return tools.filter(item => item.category === "Directory" && item.href.startsWith("/websites/") && item.href !== "/websites/");
     }
     if (kind === "downloads") return tools.filter(item => ["Download", "Album", "File"].includes(item.category));
     if (kind === "eduhelp") return tools.filter(item => item.category === "Eduhelp" || item.href.startsWith("/eduhelp/"));

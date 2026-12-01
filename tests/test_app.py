@@ -104,7 +104,7 @@ class WorkspaceTests(unittest.TestCase):
         page = self.client.get('/directory/movies')
         self.assertEqual(page.status_code, 200)
         self.assertIn(b'Example', page.data)
-        self.assertIn(b'Be careful out there.', self.client.get('/directory').data)
+        self.assertIn(b'Be careful out there.', self.client.get('/resource-directories').data)
 
     def test_directory_rejects_invalid_documents(self):
         self.login()

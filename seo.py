@@ -28,7 +28,7 @@ PAGES = {
                  'Contact SanuwarTools for support, download issues, corrections, privacy requests or content concerns.'),
     '/downloads': ('Downloads — Android Apps & Files | SanuwarTools',
                    'Browse Android apps, files and albums on SanuwarTools. Preview available downloads, check versions and choose the files you need.'),
-    '/directory': ('External Resource Directories | SanuwarTools',
+    '/resource-directories': ('External Resource Directories | SanuwarTools',
                    'Browse the published directories of external services and tools.'),
     '/eduhelp': ('Eduhelp — Exam, Result, Admission & Scholarship Updates | SanuwarTools',
                  'Follow education updates in one place: exam notices, board and university results, admission dates, scholarships and career alerts with links to official sources.'),
@@ -57,7 +57,7 @@ PAGE_TYPES = {
     '/about': 'AboutPage',
     '/contact': 'ContactPage',
     '/downloads': 'CollectionPage',
-    '/directory': 'CollectionPage',
+    '/resource-directories': 'CollectionPage',
     '/eduhelp': 'CollectionPage',
     '/eduhelp/labs': 'CollectionPage',
     '/eduhelp/papers': 'CollectionPage',
@@ -73,7 +73,7 @@ BREADCRUMBS = {
     '/about': 'About',
     '/contact': 'Contact',
     '/privacy': 'Privacy',
-    '/directory': 'Directories',
+    '/resource-directories': 'Directories',
     '/eduhelp': 'Eduhelp',
     '/eduhelp/labs': 'Lab library',
     '/eduhelp/papers': 'Previous-year papers',
@@ -273,7 +273,7 @@ def install(app, load_config, load_directory=None, load_tool_catalog=None, load_
                         'contactPoint': {'@type': 'ContactPoint', 'contactType': 'customer support',
                                          'url': TELEGRAM_URL},
                         'sameAs': ['https://github.com/SanuwarBuilds', 'https://www.instagram.com/iam.sanuwar/']}
-        page_type = 'CollectionPage' if path.startswith('/directory') or path in ('/tools', '/tools/') else PAGE_TYPES.get(path, 'WebPage')
+        page_type = 'CollectionPage' if path.startswith('/directory/') or path in ('/tools', '/tools/') else PAGE_TYPES.get(path, 'WebPage')
         webpage = {'@type': page_type, '@id': canonical + '#webpage',
                    'url': canonical, 'name': title, 'description': description,
                    'isPartOf': {'@id': ORIGIN + '/#website'}, 'inLanguage': 'en',
@@ -307,7 +307,7 @@ def install(app, load_config, load_directory=None, load_tool_catalog=None, load_
                 crumb_name = str(category.get('name'))
                 crumb_items = [
                     {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': ORIGIN + '/'},
-                    {'@type': 'ListItem', 'position': 2, 'name': 'Directories', 'item': ORIGIN + '/directory'},
+                    {'@type': 'ListItem', 'position': 2, 'name': 'Directories', 'item': ORIGIN + '/resource-directories'},
                     {'@type': 'ListItem', 'position': 3, 'name': crumb_name, 'item': canonical},
                 ]
             elif path in EDUHELP_RESOURCES:
@@ -460,7 +460,7 @@ def install(app, load_config, load_directory=None, load_tool_catalog=None, load_
             paths.append('/photo-tools')
         guide_dates = {'/guides/' + slug: guide.get('updated', '2026-11-15') for slug, guide in GUIDES.items()}
         paths.extend(guide_dates)
-        paths.extend(['/about', '/contact', '/privacy', '/directory', '/eduhelp', '/eduhelp/labs', '/eduhelp/papers', *EDUHELP_RESOURCES, '/players'])
+        paths.extend(['/about', '/contact', '/privacy', '/resource-directories', '/eduhelp', '/eduhelp/labs', '/eduhelp/papers', *EDUHELP_RESOURCES, '/players'])
         for category in directory_categories():
             slug = category.get('slug')
             if isinstance(slug, str) and re.fullmatch(r'[a-z0-9-]{1,80}', slug):

@@ -1,4 +1,4 @@
-{% set public_ui = request.path in ('/', '/downloads', '/download.html', '/photo-tools', '/signin', '/account', '/privacy', '/about', '/contact', '/tools', '/bypass', '/payment-demo', '/eduhelp', '/eduhelp/labs', '/eduhelp/papers', '/eduhelp/videos', '/eduhelp/doubts', '/eduhelp/study', '/eduhelp/calendar', '/eduhelp/scholarships', '/players') or request.path.startswith('/eduhelp/study/') or request.path.startswith('/websites/') or request.path.startswith('/guides/') or request.path.startswith('/downloads/') or request.path.startswith('/directory') or request.path.startswith('/tools/') or request.path.startswith('/players/') or request.path.startswith('/purchase') %}
+{% set public_ui = request.path in ('/', '/downloads', '/download.html', '/photo-tools', '/signin', '/account', '/privacy', '/about', '/contact', '/tools', '/bypass', '/payment-demo', '/eduhelp', '/eduhelp/labs', '/eduhelp/papers', '/eduhelp/videos', '/eduhelp/doubts', '/eduhelp/study', '/eduhelp/calendar', '/eduhelp/scholarships', '/players') or request.path.startswith('/eduhelp/study/') or request.path.startswith('/websites/') or request.path.startswith('/guides/') or request.path.startswith('/downloads/') or (request.path.startswith('/directory') or request.path == '/resource-directories') or request.path.startswith('/tools/') or request.path.startswith('/players/') or request.path.startswith('/purchase') %}
 {% set default_theme = public_config.get('site', {}).get('defaultTheme', 'dark') %}
 <!doctype html>
 <html lang="en" data-theme="{{ 'light' if public_ui else default_theme }}">
@@ -66,7 +66,7 @@
 <link rel="stylesheet" href="/assets/css/site-search.css?v=3">
 <script nonce="{{ csp_nonce }}" src="/assets/js/site-search.js?v=1" defer></script>
 <script nonce="{{ csp_nonce }}" src="/assets/js/tools/smart-search.js?v=1" defer></script>
-<script nonce="{{ csp_nonce }}" src="/assets/js/workbench.js?v=9" defer></script>
+<script nonce="{{ csp_nonce }}" src="/assets/js/workbench.js?v=10" defer></script>
 {% if public_ui %}<link rel="stylesheet" href="/assets/css/workspace.css?v=5">{% endif %}
 {% if public_ui %}
 <script nonce="{{ csp_nonce }}" src="/assets/js/saved-tools.js?v=3" defer></script>{% endif %}
@@ -99,7 +99,7 @@
 {% else %}
 <header class="site-header wrap">
 <a class="brand" href="/" aria-label="SanuwarTools home"><span class="brand-symbol" aria-hidden="true">s</span><span>{{ public_config.get('site', {}).get('name', 'SanuwarTools') }}<span class="brand-dot">.</span></span></a>
-<nav id="site-nav" aria-label="Main navigation"><a href="/eduhelp" {% if request.path.startswith('/eduhelp') %}class="active"{% endif %}>Eduhelp</a><a href="/#tools" {% if request.path == '/' %}class="active"{% endif %}>Tools</a><a href="/tools" {% if request.path.startswith('/tools') %}class="active"{% endif %}>Browser tools</a><a href="/directory" {% if request.path.startswith('/directory') %}class="active"{% endif %}>Directories</a>{% if public_config.get('downloadPage', {}).get('enabled', True) %}<a href="/#downloads" {% if request.path in ('/downloads', '/download.html') %}class="active"{% endif %}>Downloads</a>{% endif %}<a href="/#how-it-works">How it works</a></nav>
+<nav id="site-nav" aria-label="Main navigation"><a href="/eduhelp" {% if request.path.startswith('/eduhelp') %}class="active"{% endif %}>Eduhelp</a><a href="/#tools" {% if request.path == '/' %}class="active"{% endif %}>Tools</a><a href="/tools" {% if request.path.startswith('/tools') %}class="active"{% endif %}>Browser tools</a><a href="/websites/" {% if request.path.startswith('/websites/') %}class="active"{% endif %}>Web Directory</a>{% if public_config.get('downloadPage', {}).get('enabled', True) %}<a href="/#downloads" {% if request.path in ('/downloads', '/download.html') %}class="active"{% endif %}>Downloads</a>{% endif %}<a href="/#how-it-works">How it works</a></nav>
 <div class="nav-actions"><button type="button" data-site-search-open>Search</button><button type="button" class="icon-button" id="theme-toggle" aria-label="Switch color theme">◐</button>{% if visitor %}<a class="button button-light visitor-nav" href="/account" aria-label="My account">My account</a>{% else %}<a class="button button-light visitor-nav" href="/signin">Sign in</a>{% endif %}<button type="button" class="icon-button menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation">☰</button></div>
 </header>
 {% endif %}
@@ -124,7 +124,6 @@
 <a href="/eduhelp">Eduhelp <small>Updates &amp; labs</small></a>
 <a href="/players">Players <small>Video, audio &amp; streams</small></a>
 <a href="/websites/">Web Directory <small>Verified websites</small></a>
-<a href="/directory">Directories <small>Sources</small></a>
 {% if public_config.get('downloadPage', {}).get('enabled', True) %}<a href="/downloads">Downloads <small>Apps &amp; files</small></a>{% endif %}
 <a href="/#how-it-works">How it works</a>
 <a href="/about">About</a>

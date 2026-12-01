@@ -1576,7 +1576,7 @@
             ),
             el(
               "a",
-              { class: "text-link", href: "/directory", target: "_blank", rel: "noopener" },
+              { class: "text-link", href: "/resource-directories", target: "_blank", rel: "noopener" },
               "View live ↗",
             ),
           ),
