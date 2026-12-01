@@ -6,15 +6,15 @@ The master specification has 43 categories and 918 topics. The live configuratio
 
 | Measure | Count |
 |---|---:|
-| Catalog records | 485 |
-| Published verified websites | 460 |
+| Catalog records | 568 |
+| Published verified websites | 543 |
 | Eligible subjects | 907 |
 | Required assignments | 36280 |
-| Published assignments | 918 |
-| Remaining assignments | 35362 |
-| Overall coverage | 2.53% |
+| Published assignments | 1084 |
+| Remaining assignments | 35196 |
+| Overall coverage | 2.988% |
 
-Eleven requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms, Documentaries and PDF Tools. Books & Literature, Education & Learning, Entertainment and Documents have full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
+Eleven requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms, Documentaries and PDF Tools. Graphic Design & Creative Resources, Science & Research, Books & Literature, Education & Learning, Entertainment and Documents have full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
 
 Run `python scripts/audit_web_directory.py` after catalog edits. Run the same command with `--check` in CI. The generated [coverage dashboard](DIRECTORY_COMPLETION_REPORT.md) reports every requested topic. The [research queue](WEBSITE_RESEARCH_QUEUE.json) lists each open target, held candidates, and recorded exceptions. The [machine-readable audit](DIRECTORY_COMPLETION_REPORT.json) also identifies missing profile fields and all legacy topics outside the requested denominator.
 
@@ -63,3 +63,11 @@ The main category now offers 48 published websites. All 38 requested subjects ha
 ### Books & Literature
 
 All 24 subjects have published resources. The category expanded from 4 to 52 websites, including 43 new directory profiles. The 24 subject selections still need further research toward their individual Top 40.
+
+### Graphic Design & Creative Resources
+
+49 published websites cover the 29 requested subjects and the existing Creative Assets collection. The main ranking contains 40 resources.
+
+### Science & Research
+
+45 published websites cover all 26 requested subjects. The main ranking contains 40 resources. Individual subject rankings in both categories still need further research.

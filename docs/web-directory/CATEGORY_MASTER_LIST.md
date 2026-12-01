@@ -227,38 +227,38 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Graphic Design & Creative Resources
 
-4 published websites.
+49 published websites.
 
-- Graphic design — —
-- Logo makers — —
-- Posters — —
-- Thumbnails — —
-- Banners — —
-- UI/UX — —
-- Fonts — Google Fonts, Font Library
-- Icons — —
-- SVG resources — Inkscape
-- Illustrations — —
-- Stock photos — Wikimedia Commons
-- Stock videos — —
-- Templates — —
-- Mockups — —
-- Color palettes — —
-- Wallpapers — —
-- Digital art — —
-- Animation — —
-- 3D design — —
-- Creative assets — —
-- Background Removal — —
-- Vector Graphics — —
-- Typography — Font Library
-- Design Inspiration — —
-- Business Card Design — —
-- Invitation Card Design — —
-- Infographic Makers — —
-- Social Media Templates — —
-- Presentation Templates — —
-- Free Design Assets — —
+- Graphic design — Photopea, Vectr, Visme
+- Logo makers — Vectr, LOGO.com
+- Posters — PosterMyWall
+- Thumbnails — Fotor, Snappa
+- Banners — PosterMyWall, Snappa
+- UI/UX — Awwwards, Penpot, Laws of UX, Nielsen Norman Group
+- Fonts — Google Fonts, Fontshare, The League of Moveable Type, Font Library
+- Icons — Heroicons, Lucide, OpenMoji, Simple Icons, Tabler Icons
+- SVG resources — Inkscape, Heroicons, Lucide, OpenMoji, Simple Icons, unDraw, Tabler Icons
+- Illustrations — OpenMoji, unDraw, ManyPixels
+- Stock photos — Wikimedia Commons, StockSnap
+- Stock videos — Coverr, Mixkit
+- Templates — Greetings Island, SlidesCarnival, Venngage
+- Mockups — Mockup World, Shots
+- Color palettes — Color Hunt, ColorBrewer
+- Wallpapers — Smashing Magazine Wallpapers
+- Digital art — Krita, Pencil2D, Photopea
+- Animation — Krita, Pencil2D, Synfig Studio, Spline, OpenToonz
+- 3D design — Poly Haven, ambientCG, Spline, Tinkercad
+- Creative assets — Heroicons, Poly Haven, ambientCG, unDraw, Mockup World
+- Background Removal — PhotoRoom
+- Vector Graphics — Synfig Studio, ManyPixels, Penpot, Vectr
+- Typography — Fontshare, The League of Moveable Type, Font Library, Fonts In Use
+- Design Inspiration — Color Hunt, Smashing Magazine Wallpapers, Awwwards, Fonts In Use, Designspiration
+- Business Card Design — MOO Business Cards
+- Invitation Card Design — Greetings Island
+- Infographic Makers — Venngage, Visme, Piktochart
+- Social Media Templates — PosterMyWall
+- Presentation Templates — SlidesCarnival, Venngage, Slidesgo
+- Free Design Assets — Heroicons, Lucide, Poly Haven, ambientCG, unDraw
 
 ## Photography & Video Editing
 
@@ -580,34 +580,34 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Science & Research
 
-4 published websites.
+45 published websites.
 
-- Scientific journals — —
-- Research papers — —
-- Academic search engines — —
-- Research databases — —
-- Open-access publications — —
-- Citation tools — Zotero
-- Astronomy — —
-- Space exploration — NASA, European Southern Observatory Videos
-- Earth science — —
-- Environmental science — —
-- Laboratory simulations — PhET Interactive Simulations
-- Public datasets — —
-- Statistics — —
-- Patents — —
-- Research collaboration — —
-- Scientific calculators — —
-- Biotechnology — —
-- Genetics — —
-- Neuroscience — —
-- Medical Research — —
-- Physics Research — —
-- Chemistry Research — —
-- Scientific Visualization — —
-- Scientific Discoveries — —
-- Research Funding — —
-- Open Science — —
+- Scientific journals — Earth System Science Data, SciELO, American Physical Society Journals
+- Research papers — Semantic Scholar, arXiv, American Physical Society Journals
+- Academic search engines — CORE, Crossref, OpenAlex, PubMed, Semantic Scholar
+- Research databases — Crossref, Google Patents, NIST Chemistry WebBook, NIST Physical Measurement Laboratory, OpenAlex, PubMed
+- Open-access publications — CORE, SciELO, arXiv, Directory of Open Access Books
+- Citation tools — Zotero, Crossref, Overleaf, Citation Style Language, JabRef
+- Astronomy — ESA Hubble, European Space Agency, NASA Science, Stellarium
+- Space exploration — NASA, ESA Hubble, European Space Agency, ISRO, NASA Science, Science India ISRO Data Centre, European Southern Observatory Videos
+- Earth science — British Geological Survey, Copernicus Climate Data Store, NASA Science
+- Environmental science — Copernicus Climate Data Store, Earth System Science Data
+- Laboratory simulations — PhET Interactive Simulations, Concord Consortium STEM Resource Finder
+- Public datasets — British Geological Survey, Copernicus Climate Data Store, Dryad, Earth System Science Data, Science India ISRO Data Centre, Zenodo, Our World in Data
+- Statistics — R Project, Our World in Data
+- Patents — Google Patents
+- Research collaboration — International Science Council, Open Science Framework, Society for Neuroscience, Zenodo, Overleaf, ORCID
+- Scientific calculators — GeoGebra Scientific Calculator
+- Biotechnology — National Human Genome Research Institute
+- Genetics — National Human Genome Research Institute
+- Neuroscience — BrainFacts, Society for Neuroscience
+- Medical Research — PubMed
+- Physics Research — CERN, NIST Physical Measurement Laboratory, arXiv, American Physical Society Journals
+- Chemistry Research — NIST Chemistry WebBook
+- Scientific Visualization — PhET Interactive Simulations, Concord Consortium STEM Resource Finder, ESA Hubble, R Project, Stellarium, Our World in Data, ParaView
+- Scientific Discoveries — BrainFacts, CERN, European Space Agency, ISRO
+- Research Funding — Anusandhan National Research Foundation, National Science Foundation Funding, UK Research and Innovation Funding Finder
+- Open Science — Dryad, International Science Council, Open Science Framework, OpenAlex, Zenodo
 
 ## Health & Fitness
 

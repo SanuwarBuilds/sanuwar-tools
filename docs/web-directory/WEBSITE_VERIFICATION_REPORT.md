@@ -614,3 +614,106 @@ Checked official literary collections, publisher catalogs, competition organizer
 | Folger Digital Texts | English Literature, E-books, Historical Books | [Shakespeare's works — Folger Shakespeare Library](https://www.folger.edu/explore/shakespeares-works/) |
 | The Online Books Page | Digital libraries, Public-domain books | [The Online Books Page](https://onlinebooks.library.upenn.edu/) |
 | Oxford Learner’s Dictionaries | Dictionaries | [Oxford Learner's Dictionaries — Find definitions, translations, and grammar explanations at Oxford Learner's Dictionaries](https://www.oxfordlearnersdictionaries.com/) |
+
+## Graphic Design & Creative Resources, 1 December 2026
+
+Official public pages inspected. Individual downloads, subscriptions, submissions and funding applications were outside these checks.
+
+| Resource | Subjects | Source |
+|---|---|---|
+| Visme | Infographic Makers, Graphic design | [無料のインフォグラフィッククリエイター-700以上の美しいテンプレート — Visme](https://www.visme.co/infographic-maker/) |
+| Piktochart | Infographic Makers | [Free Infographic Maker — Create Infographics Online — Piktochart](https://piktochart.com/formats/infographics/) |
+| Venngage | Templates, Infographic Makers, Presentation Templates | [Infographic Templates & Designs - Venngage](https://venngage.com/templates) |
+| Slidesgo | Presentation Templates | [Free Google Slides themes and Powerpoint templates — Slidesgo](https://slidesgo.com/) |
+| SlidesCarnival | Presentation Templates, Templates | [SlidesCarnival: Free PowerPoint & Google Slides Templates That Stand Out](https://www.slidescarnival.com/) |
+| Greetings Island | Invitation Card Design, Templates | [Free Online Invitation Maker — Greetings Island](https://www.greetingsisland.com/invitations) |
+| Snappa | Thumbnails | [AI YouTube Thumbnail Maker — Snappa](https://snappa.com/create/youtube-thumbnails) |
+| Photopea | Graphic design, Digital art | [Photopea — Online Photo Editor](https://www.photopea.com/) |
+| Penpot | UI/UX, Vector Graphics | [Penpot: The open-source design platform for teams.](https://penpot.app/) |
+| Laws of UX | UI/UX | [Home — Laws of UX](https://lawsofux.com/) |
+| Nielsen Norman Group | UI/UX | [UX & Usability Articles from Nielsen Norman Group - NN/G](https://www.nngroup.com/articles/) |
+| The League of Moveable Type | Fonts, Typography | [The League of Moveable Type — The League of Moveable Type](https://www.theleagueofmoveabletype.com/) |
+| Fontshare | Fonts, Typography | [Fontshare: Quality Fonts. Free.](https://www.fontshare.com/) |
+| Fonts In Use | Typography, Design Inspiration | [Fonts In Use - Fonts In Use](https://fontsinuse.com/) |
+| Lucide | Icons, SVG resources, Free Design Assets | [Icons – Lucide](https://lucide.dev/icons/) |
+| Heroicons | Icons, SVG resources, Free Design Assets | [Heroicons](https://heroicons.com/) |
+| Tabler Icons | Icons, SVG resources | [Tabler Icons: 6550+ free vector icons for web design](https://tabler.io/icons) |
+| Simple Icons | Icons, SVG resources | [Simple Icons](https://simpleicons.org/) |
+| unDraw | Illustrations, SVG resources, Free Design Assets | [Illustrations — unDraw](https://undraw.co/illustrations) |
+| ManyPixels | Illustrations, Vector Graphics | [ManyPixels — Free Illustrations & Clip Art](https://www.manypixels.co/gallery) |
+| OpenMoji | Illustrations, SVG resources, Icons | [OpenMoji](https://openmoji.org/) |
+| Mixkit | Stock videos | [Download Free Stock Video & Footage — No Watermark](https://mixkit.co/free-stock-video/) |
+| Coverr | Stock videos | [Download Free HD & 4K Stock Videos, Music & AI Tools](https://coverr.co/) |
+| ColorBrewer | Color palettes | [ColorBrewer: Color Advice for Maps](https://colorbrewer2.org/) |
+| Color Hunt | Color palettes, Design Inspiration | [Color Hunt - Color Palettes for Designers and Artists](https://colorhunt.co/) |
+| Mockup World | Mockups | [Free Mockups & PSD Mockups — Mockup World](https://www.mockupworld.co/) |
+| Shots | Mockups | [Shots - Create Amazing Mockups](https://shots.so/) |
+| Spline | 3D design, Animation | [Spline - Free 3D Design Tool in Your Browser](https://spline.design/) |
+| Tinkercad | 3D design | [Tinkercad](https://www.tinkercad.com/) |
+| Poly Haven | 3D design, Free Design Assets | [Poly Haven](https://polyhaven.com/) |
+| ambientCG | 3D design, Free Design Assets | [ambientCG - Free Textures, HDRIs and Models](https://ambientcg.com/) |
+| Krita | Digital art, Animation | [Krita — Digital Painting. Creative Freedom.](https://krita.org/en/) |
+| Pencil2D | Animation, Digital art | [Pencil2D Animation — Open Source animation software](https://www.pencil2d.org/) |
+| Synfig Studio | Animation, Vector Graphics | [Synfig – Free and open-source animation software](https://www.synfig.org/) |
+| OpenToonz | Animation | [OpenToonz](https://opentoonz.github.io/e/) |
+| Vectr | Vector Graphics, Graphic design | [Vectr - AI Vector Graphics Editor and Logo Maker — Background Remover & SVG Converter](https://vectr.com/) |
+| PhotoRoom | Background Removal | [Instant Background Remover - Remove Bg for Free Online — Photoroom](https://www.photoroom.com/tools/background-remover) |
+| Awwwards | Design Inspiration, UI/UX | [Awwwards - Website Awards - Best Web Design Trends](https://www.awwwards.com/) |
+| Designspiration | Design Inspiration | [Designspiration - Design Inspiration — Inspirational Art, Photography & Typography Images](https://www.designspiration.com/) |
+| Fotor | Thumbnails | [Free YouTube Thumbnail Maker: Make Custom YT Thumbnails — Fotor](https://www.fotor.com/design/youtube-thumbnail) |
+| PosterMyWall | Posters, Banners, Social Media Templates | [PosterMyWall: AI Marketing & Design for Small Businesses](https://www.postermywall.com/) |
+| MOO Business Cards | Business Card Design | [Custom Business Cards - Design & Print Online](https://www.moo.com/us/business-cards) |
+| LOGO.com | Logo makers | [Free Logo Maker — Generate a Custom Logo Design — LOGO.com](https://logo.com/) |
+| Smashing Magazine Wallpapers | Wallpapers, Design Inspiration | [Desktop Wallpapers — Smashing Magazine](https://www.smashingmagazine.com/category/wallpapers/) |
+| StockSnap | Stock photos | [Free Stock Photos and Images - StockSnap.io](https://stocksnap.io/) |
+| Snappa Banners | Banners | [Snappa - AI Graphic Design Software](https://snappa.com/create/banners) |
+| PosterMyWall Posters | Posters | [Free custom posters — PosterMyWall](https://www.postermywall.com/index.php/l/custom-posters) |
+
+## Science & Research, 1 December 2026
+
+Official public pages inspected. Individual downloads, subscriptions, submissions and funding applications were outside these checks.
+
+| Resource | Subjects | Source |
+|---|---|---|
+| arXiv | Research papers, Physics Research, Open-access publications | [arXiv.org e-Print archive](https://arxiv.org/) |
+| OpenAlex | Academic search engines, Research databases, Open Science | [OpenAlex: The open catalog to the global research system](https://openalex.org/) |
+| Semantic Scholar | Academic search engines, Research papers | [Semantic Scholar — AI-Powered Research Tool](https://www.semanticscholar.org/) |
+| Crossref | Academic search engines, Research databases, Citation tools | [Crossref Metadata Search](https://search.crossref.org/) |
+| CORE | Academic search engines, Open-access publications | [The world’s largest collection of open access research papers](https://core.ac.uk/) |
+| PubMed | Medical Research, Academic search engines, Research databases | [PubMed](https://pubmed.ncbi.nlm.nih.gov/) |
+| Our World in Data | Statistics, Public datasets, Scientific Visualization | [Our World in Data](https://ourworldindata.org/) |
+| Zenodo | Public datasets, Open Science, Research collaboration | [Zenodo](https://zenodo.org/) |
+| Dryad | Public datasets, Open Science | [Dryad — Publish and preserve your data](https://datadryad.org/) |
+| Open Science Framework | Open Science, Research collaboration | [OSF](https://osf.io/) |
+| ORCID | Research collaboration | [ORCID](https://orcid.org/) |
+| Overleaf | Research collaboration, Citation tools | [Overleaf, Online LaTeX Editor](https://www.overleaf.com/) |
+| JabRef | Citation tools | [JabRef — Reference manager](https://www.jabref.org/) |
+| Citation Style Language | Citation tools | [Citation Style Language - Citation Style Language](https://citationstyles.org/) |
+| European Space Agency | Space exploration, Astronomy, Scientific Discoveries | [Homepage](https://www.esa.int/) |
+| ISRO | Space exploration, Scientific Discoveries | [Indian Space Research Organisation](https://www.isro.gov.in/) |
+| ESA Hubble | Astronomy, Space exploration, Scientific Visualization | [ESA/Hubble](https://esahubble.org/) |
+| NASA Science | Astronomy, Earth science, Space exploration | [NASA Science](https://science.nasa.gov/) |
+| Stellarium | Astronomy, Scientific Visualization | [Stellarium Astronomy Software](https://stellarium.org/) |
+| British Geological Survey | Earth science, Public datasets | [Welcome to BGS - British Geological Survey](https://www.bgs.ac.uk/) |
+| Copernicus Climate Data Store | Earth science, Environmental science, Public datasets | [Climate Data Store](https://cds.climate.copernicus.eu/) |
+| PhET Interactive Simulations | Laboratory simulations, Scientific Visualization | [PhET: Free online physics, chemistry, biology, earth science and math simulations — PhET Simulations](https://phet.colorado.edu/) |
+| Concord Consortium STEM Resource Finder | Laboratory simulations, Scientific Visualization | [learn.concord.org](https://learn.concord.org/) |
+| GeoGebra Scientific Calculator | Scientific calculators | [Scientific Calculator - GeoGebra](https://www.geogebra.org/scientific) |
+| NIST Physical Measurement Laboratory | Physics Research, Research databases | [Fundamental Physical Constants from NIST](https://physics.nist.gov/cuu/Constants/) |
+| CERN | Physics Research, Scientific Discoveries | [Science – Home — CERN](https://home.cern/science) |
+| American Physical Society Journals | Physics Research, Scientific journals, Research papers | [APS Journals](https://journals.aps.org/) |
+| National Human Genome Research Institute | Genetics, Biotechnology | [Talking Glossary of Genetic Terms — NHGRI](https://www.genome.gov/genetics-glossary) |
+| BrainFacts | Neuroscience, Scientific Discoveries | [BrainFacts](https://www.brainfacts.org/) |
+| Society for Neuroscience | Neuroscience, Research collaboration | [Society for Neuroscience - Society for Neuroscience - Advancing the Understanding of the Brain and Nervous System](https://www.sfn.org/) |
+| Google Patents | Patents, Research databases | [Google Patents](https://patents.google.com/) |
+| ParaView | Scientific Visualization | [ParaView - Open-source, multi-platform data analysis and visualization application](https://www.paraview.org/) |
+| R Project | Statistics, Scientific Visualization | [R: The R Project for Statistical Computing](https://www.r-project.org/) |
+| UK Research and Innovation Funding Finder | Research Funding | [Opportunities – UKRI](https://www.ukri.org/opportunity/) |
+| Anusandhan National Research Foundation | Research Funding | [ANRF Home](https://www.anrf.gov.in/) |
+| National Science Foundation Funding | Research Funding | [Funding at NSF — NSF - U.S. National Science Foundation](https://www.nsf.gov/funding) |
+| NIST Chemistry WebBook | Chemistry Research, Research databases | [NIST Chemistry WebBook](https://webbook.nist.gov/chemistry/) |
+| SciELO | Open-access publications, Scientific journals | [Home](https://scielo.org/en/) |
+| Science India ISRO Data Centre | Space exploration, Public datasets | [ISSDC](https://www.issdc.gov.in/) |
+| Earth System Science Data | Scientific journals, Environmental science, Public datasets | [ESSD - Recent](https://essd.copernicus.org/) |
+| DOAB | Open-access publications | [Directory of Open Access Books — Directory of Open Access Books](https://www.doabooks.org/) |
+| International Science Council | Research collaboration, Open Science | [Homepage – International Science Council - International Science Council](https://council.science/) |

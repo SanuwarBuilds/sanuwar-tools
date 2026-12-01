@@ -6,7 +6,8 @@
     "url": "https://phet.colorado.edu/",
     "category": "science",
     "subcategories": [
-      "laboratory-simulations"
+      "laboratory-simulations",
+      "scientific-visualization"
     ],
     "tags": [
       "simulations",
@@ -555,7 +556,13 @@
     ],
     "advantages": [
       "Layered files can be opened in the browser."
-    ]
+    ],
+    "related_categories": {
+      "design": [
+        "graphic-design",
+        "digital-art"
+      ]
+    }
   },
   {
     "id": "audacity",
@@ -9446,7 +9453,8 @@
     "availability": "online",
     "free_plan": true,
     "research_sources": [
-      "https://ourworldindata.org"
+      "https://ourworldindata.org",
+      "https://ourworldindata.org/"
     ],
     "verification_evidence": {
       "http_status": 200,
@@ -9458,7 +9466,14 @@
       "title": "Our World in Data | Sanuwar Web Directory",
       "description": "Interactive charts with source notes and downloadable data."
     },
-    "favicon": "/assets/web-directory/our-world-in-data.png"
+    "favicon": "/assets/web-directory/our-world-in-data.png",
+    "related_categories": {
+      "science": [
+        "statistics",
+        "public-datasets",
+        "scientific-visualization"
+      ]
+    }
   },
   {
     "id": "internet-archive-moving-image-archive",
@@ -30046,6 +30061,11 @@
     "seo": {
       "title": "Directory of Open Access Books | Sanuwar Web Directory",
       "description": "Discover peer-reviewed open-access books and follow links to their publishers."
+    },
+    "related_categories": {
+      "science": [
+        "open-access-publications"
+      ]
     }
   },
   {
@@ -32285,6 +32305,5676 @@
     "seo": {
       "title": "Oxford Learner’s Dictionaries | Sanuwar Web Directory",
       "description": "Look up learner definitions, usage examples and pronunciation in Oxford’s English dictionaries."
+    }
+  },
+  {
+    "id": "visme",
+    "slug": "visme",
+    "name": "Visme",
+    "url": "https://www.visme.co/infographic-maker/",
+    "category": "design",
+    "subcategories": [
+      "infographic-makers",
+      "graphic-design"
+    ],
+    "tags": [
+      "Infographic Makers",
+      "Graphic design"
+    ],
+    "description": "Build an infographic from editable charts, illustrations and layouts.",
+    "detail": "Start from the data and select a chart that makes the comparison clear before styling it.",
+    "features": [
+      "Infographic Makers",
+      "Graphic design"
+    ],
+    "advantages": [
+      "Build an infographic from editable charts, illustrations and layouts."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.visme.co/infographic-maker/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.visme.co/ja/infographic-maker/",
+      "page_title": "無料のインフォグラフィッククリエイター-700以上の美しいテンプレート | Visme",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Visme | Sanuwar Web Directory",
+      "description": "Build an infographic from editable charts, illustrations and layouts."
+    }
+  },
+  {
+    "id": "piktochart",
+    "slug": "piktochart",
+    "name": "Piktochart",
+    "url": "https://piktochart.com/formats/infographics/",
+    "category": "design",
+    "subcategories": [
+      "infographic-makers"
+    ],
+    "tags": [
+      "Infographic Makers"
+    ],
+    "description": "Organize data and text into an infographic using editable blocks.",
+    "detail": "Start from the data and select a chart that makes the comparison clear before styling it.",
+    "features": [
+      "Infographic Makers"
+    ],
+    "advantages": [
+      "Organize data and text into an infographic using editable blocks."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://piktochart.com/formats/infographics/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://piktochart.com/infographic-maker/",
+      "page_title": "Free Infographic Maker — Create Infographics Online | Piktochart",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Piktochart | Sanuwar Web Directory",
+      "description": "Organize data and text into an infographic using editable blocks."
+    }
+  },
+  {
+    "id": "venngage",
+    "slug": "venngage",
+    "name": "Venngage",
+    "url": "https://venngage.com/templates",
+    "category": "design",
+    "subcategories": [
+      "templates",
+      "infographic-makers",
+      "presentation-templates"
+    ],
+    "tags": [
+      "Templates",
+      "Infographic Makers",
+      "Presentation Templates"
+    ],
+    "description": "Find editable infographic and presentation layouts by use case.",
+    "detail": "Choose an editable layout that supports your software and intended output dimensions.",
+    "features": [
+      "Templates",
+      "Infographic Makers",
+      "Presentation Templates"
+    ],
+    "advantages": [
+      "Find editable infographic and presentation layouts by use case."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://venngage.com/templates"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://venngage.com/templates",
+      "page_title": "Infographic Templates & Designs - Venngage",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Venngage | Sanuwar Web Directory",
+      "description": "Find editable infographic and presentation layouts by use case."
+    }
+  },
+  {
+    "id": "slidesgo",
+    "slug": "slidesgo",
+    "name": "Slidesgo",
+    "url": "https://slidesgo.com/",
+    "category": "design",
+    "subcategories": [
+      "presentation-templates"
+    ],
+    "tags": [
+      "Presentation Templates"
+    ],
+    "description": "Find a presentation theme and check whether the PowerPoint or Google Slides edition fits your project.",
+    "detail": "Check slide dimensions, fonts and chart editability in the presentation software you will use.",
+    "features": [
+      "Presentation Templates"
+    ],
+    "advantages": [
+      "Find a presentation theme and check whether the PowerPoint or Google Slides edition fits your project."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://slidesgo.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://slidesgo.com/",
+      "page_title": "Free Google Slides themes and Powerpoint templates | Slidesgo",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Slidesgo | Sanuwar Web Directory",
+      "description": "Find a presentation theme and check whether the PowerPoint or Google Slides edition fits your project."
+    }
+  },
+  {
+    "id": "slidescarnival",
+    "slug": "slidescarnival",
+    "name": "SlidesCarnival",
+    "url": "https://www.slidescarnival.com/",
+    "category": "design",
+    "subcategories": [
+      "presentation-templates",
+      "templates"
+    ],
+    "tags": [
+      "Presentation Templates",
+      "Templates"
+    ],
+    "description": "Browse slide decks by style, topic and presentation software.",
+    "detail": "Check slide dimensions, fonts and chart editability in the presentation software you will use.",
+    "features": [
+      "Presentation Templates",
+      "Templates"
+    ],
+    "advantages": [
+      "Browse slide decks by style, topic and presentation software."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.slidescarnival.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.slidescarnival.com/",
+      "page_title": "SlidesCarnival: Free PowerPoint & Google Slides Templates That Stand Out",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "SlidesCarnival | Sanuwar Web Directory",
+      "description": "Browse slide decks by style, topic and presentation software."
+    }
+  },
+  {
+    "id": "greetings-island",
+    "slug": "greetings-island",
+    "name": "Greetings Island",
+    "url": "https://www.greetingsisland.com/invitations",
+    "category": "design",
+    "subcategories": [
+      "invitation-card-design",
+      "templates"
+    ],
+    "tags": [
+      "Invitation Card Design",
+      "Templates"
+    ],
+    "description": "Choose an invitation by occasion and personalize the wording before printing or sharing.",
+    "detail": "Choose a layout by occasion and check how names, dates and venue details fit before sharing.",
+    "features": [
+      "Invitation Card Design",
+      "Templates"
+    ],
+    "advantages": [
+      "Choose an invitation by occasion and personalize the wording before printing or sharing."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.greetingsisland.com/invitations"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.greetingsisland.com/invitations",
+      "page_title": "Free Online Invitation Maker | Greetings Island",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Greetings Island | Sanuwar Web Directory",
+      "description": "Choose an invitation by occasion and personalize the wording before printing or sharing."
+    },
+    "favicon": "/assets/web-directory/greetings-island.png"
+  },
+  {
+    "id": "snappa",
+    "slug": "snappa",
+    "name": "Snappa",
+    "url": "https://snappa.com/create/youtube-thumbnails",
+    "category": "design",
+    "subcategories": [
+      "thumbnails",
+      "banners"
+    ],
+    "tags": [
+      "Thumbnails"
+    ],
+    "description": "Design a YouTube thumbnail using preset canvas dimensions and editable graphics.",
+    "detail": "Check the design at its smallest display size so the subject and headline stay legible.",
+    "features": [
+      "Thumbnails"
+    ],
+    "advantages": [
+      "Design a YouTube thumbnail using preset canvas dimensions and editable graphics."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://snappa.com/create/youtube-thumbnails",
+      "https://snappa.com/create/banners"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://snappa.com/create/youtube-thumbnails",
+      "page_title": "AI YouTube Thumbnail Maker | Snappa",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Snappa | Sanuwar Web Directory",
+      "description": "Design a YouTube thumbnail using preset canvas dimensions and editable graphics."
+    },
+    "favicon": "/assets/web-directory/snappa.png"
+  },
+  {
+    "id": "penpot",
+    "slug": "penpot",
+    "name": "Penpot",
+    "url": "https://penpot.app/",
+    "category": "design",
+    "subcategories": [
+      "ui-ux",
+      "vector-graphics"
+    ],
+    "tags": [
+      "UI/UX",
+      "Vector Graphics"
+    ],
+    "description": "Design interface components and test interactive prototypes with a team.",
+    "detail": "Find interface design tools and usability research for prototyping and testing a user flow.",
+    "features": [
+      "UI/UX",
+      "Vector Graphics"
+    ],
+    "advantages": [
+      "Design interface components and test interactive prototypes with a team."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://penpot.app/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://penpot.app/",
+      "page_title": "Penpot: The open-source design platform for teams.",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Penpot | Sanuwar Web Directory",
+      "description": "Design interface components and test interactive prototypes with a team."
+    },
+    "favicon": "/assets/web-directory/penpot.png"
+  },
+  {
+    "id": "laws-of-ux",
+    "slug": "laws-of-ux",
+    "name": "Laws of UX",
+    "url": "https://lawsofux.com/",
+    "category": "design",
+    "subcategories": [
+      "ui-ux"
+    ],
+    "tags": [
+      "UI/UX"
+    ],
+    "description": "Explore design principles and read examples of their application to an interface.",
+    "detail": "Find interface design tools and usability research for prototyping and testing a user flow.",
+    "features": [
+      "UI/UX"
+    ],
+    "advantages": [
+      "Explore design principles and read examples of their application to an interface."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://lawsofux.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://lawsofux.com/",
+      "page_title": "Home | Laws of UX",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Laws of UX | Sanuwar Web Directory",
+      "description": "Explore design principles and read examples of their application to an interface."
+    }
+  },
+  {
+    "id": "nielsen-norman-group",
+    "slug": "nielsen-norman-group",
+    "name": "Nielsen Norman Group",
+    "url": "https://www.nngroup.com/articles/",
+    "category": "design",
+    "subcategories": [
+      "ui-ux"
+    ],
+    "tags": [
+      "UI/UX"
+    ],
+    "description": "Find usability research and practical guidance on navigation, forms and interface testing.",
+    "detail": "Find interface design tools and usability research for prototyping and testing a user flow.",
+    "features": [
+      "UI/UX"
+    ],
+    "advantages": [
+      "Find usability research and practical guidance on navigation, forms and interface testing."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.nngroup.com/articles/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.nngroup.com/articles/",
+      "page_title": "UX & Usability Articles from Nielsen Norman Group - NN/G",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Nielsen Norman Group | Sanuwar Web Directory",
+      "description": "Find usability research and practical guidance on navigation, forms and interface testing."
+    }
+  },
+  {
+    "id": "the-league-of-moveable-type",
+    "slug": "the-league-of-moveable-type",
+    "name": "The League of Moveable Type",
+    "url": "https://www.theleagueofmoveabletype.com/",
+    "category": "design",
+    "subcategories": [
+      "fonts",
+      "typography"
+    ],
+    "tags": [
+      "Fonts",
+      "Typography"
+    ],
+    "description": "Find open-source type families and review their specimen pages and licenses.",
+    "detail": "Compare language coverage, weights and licensing before using a typeface in a project.",
+    "features": [
+      "Fonts",
+      "Typography"
+    ],
+    "advantages": [
+      "Find open-source type families and review their specimen pages and licenses."
+    ],
+    "limitations": [
+      "License conditions can differ for distribution, embedding and use of protected brand marks."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.theleagueofmoveabletype.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.theleagueofmoveabletype.com/",
+      "page_title": "The League of Moveable Type | The League of Moveable Type",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "The League of Moveable Type | Sanuwar Web Directory",
+      "description": "Find open-source type families and review their specimen pages and licenses."
+    },
+    "favicon": "/assets/web-directory/the-league-of-moveable-type.png"
+  },
+  {
+    "id": "fontshare",
+    "slug": "fontshare",
+    "name": "Fontshare",
+    "url": "https://www.fontshare.com/",
+    "category": "design",
+    "subcategories": [
+      "fonts",
+      "typography"
+    ],
+    "tags": [
+      "Fonts",
+      "Typography"
+    ],
+    "description": "Preview type families and compare weights before downloading font files.",
+    "detail": "Compare language coverage, weights and licensing before using a typeface in a project.",
+    "features": [
+      "Fonts",
+      "Typography"
+    ],
+    "advantages": [
+      "Preview type families and compare weights before downloading font files."
+    ],
+    "limitations": [
+      "License conditions can differ for distribution, embedding and use of protected brand marks."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.fontshare.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.fontshare.com/",
+      "page_title": "Fontshare: Quality Fonts. Free.",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Fontshare | Sanuwar Web Directory",
+      "description": "Preview type families and compare weights before downloading font files."
+    }
+  },
+  {
+    "id": "fonts-in-use",
+    "slug": "fonts-in-use",
+    "name": "Fonts In Use",
+    "url": "https://fontsinuse.com/",
+    "category": "design",
+    "subcategories": [
+      "typography",
+      "design-inspiration"
+    ],
+    "tags": [
+      "Typography",
+      "Design Inspiration"
+    ],
+    "description": "See which typefaces were used in published books, packaging, signage and websites.",
+    "detail": "Compare specimens and real-world usage to judge spacing, hierarchy and readability.",
+    "features": [
+      "Typography",
+      "Design Inspiration"
+    ],
+    "advantages": [
+      "See which typefaces were used in published books, packaging, signage and websites."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://fontsinuse.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://fontsinuse.com/",
+      "page_title": "Fonts In Use - Fonts In Use",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Fonts In Use | Sanuwar Web Directory",
+      "description": "See which typefaces were used in published books, packaging, signage and websites."
+    },
+    "favicon": "/assets/web-directory/fonts-in-use.png"
+  },
+  {
+    "id": "lucide",
+    "slug": "lucide",
+    "name": "Lucide",
+    "url": "https://lucide.dev/icons/",
+    "category": "design",
+    "subcategories": [
+      "icons",
+      "svg-resources",
+      "free-design-assets"
+    ],
+    "tags": [
+      "Icons",
+      "SVG resources",
+      "Free Design Assets"
+    ],
+    "description": "Search line icons and copy an SVG or use the corresponding package component.",
+    "detail": "Check that icons share a stroke weight and remain legible at the intended size.",
+    "features": [
+      "Icons",
+      "SVG resources",
+      "Free Design Assets"
+    ],
+    "advantages": [
+      "Search line icons and copy an SVG or use the corresponding package component."
+    ],
+    "limitations": [
+      "License conditions can differ for distribution, embedding and use of protected brand marks."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://lucide.dev/icons/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://lucide.dev/icons/",
+      "page_title": "Icons – Lucide",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Lucide | Sanuwar Web Directory",
+      "description": "Search line icons and copy an SVG or use the corresponding package component."
+    },
+    "favicon": "/assets/web-directory/lucide.png"
+  },
+  {
+    "id": "heroicons",
+    "slug": "heroicons",
+    "name": "Heroicons",
+    "url": "https://heroicons.com/",
+    "category": "design",
+    "subcategories": [
+      "icons",
+      "svg-resources",
+      "free-design-assets",
+      "creative-assets"
+    ],
+    "tags": [
+      "Icons",
+      "SVG resources",
+      "Free Design Assets"
+    ],
+    "description": "Browse outline and solid interface icons and copy the SVG markup.",
+    "detail": "Check that icons share a stroke weight and remain legible at the intended size.",
+    "features": [
+      "Icons",
+      "SVG resources",
+      "Free Design Assets"
+    ],
+    "advantages": [
+      "Browse outline and solid interface icons and copy the SVG markup."
+    ],
+    "limitations": [
+      "License conditions can differ for distribution, embedding and use of protected brand marks."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://heroicons.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://heroicons.com/",
+      "page_title": "Heroicons",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Heroicons | Sanuwar Web Directory",
+      "description": "Browse outline and solid interface icons and copy the SVG markup."
+    },
+    "favicon": "/assets/web-directory/heroicons.png"
+  },
+  {
+    "id": "tabler-icons",
+    "slug": "tabler-icons",
+    "name": "Tabler Icons",
+    "url": "https://tabler.io/icons",
+    "category": "design",
+    "subcategories": [
+      "icons",
+      "svg-resources"
+    ],
+    "tags": [
+      "Icons",
+      "SVG resources"
+    ],
+    "description": "Choose an icon by name, stroke style and size before exporting it.",
+    "detail": "Check that icons share a stroke weight and remain legible at the intended size.",
+    "features": [
+      "Icons",
+      "SVG resources"
+    ],
+    "advantages": [
+      "Choose an icon by name, stroke style and size before exporting it."
+    ],
+    "limitations": [
+      "License conditions can differ for distribution, embedding and use of protected brand marks."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://tabler.io/icons"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://tabler.io/icons",
+      "page_title": "Tabler Icons: 6550+ free vector icons for web design",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Tabler Icons | Sanuwar Web Directory",
+      "description": "Choose an icon by name, stroke style and size before exporting it."
+    },
+    "favicon": "/assets/web-directory/tabler-icons.png"
+  },
+  {
+    "id": "simple-icons",
+    "slug": "simple-icons",
+    "name": "Simple Icons",
+    "url": "https://simpleicons.org/",
+    "category": "design",
+    "subcategories": [
+      "icons",
+      "svg-resources"
+    ],
+    "tags": [
+      "Icons",
+      "SVG resources"
+    ],
+    "description": "Find SVG brand marks and check the brand’s current usage guidance.",
+    "detail": "Check that icons share a stroke weight and remain legible at the intended size.",
+    "features": [
+      "Icons",
+      "SVG resources"
+    ],
+    "advantages": [
+      "Find SVG brand marks and check the brand’s current usage guidance."
+    ],
+    "limitations": [
+      "License conditions can differ for distribution, embedding and use of protected brand marks."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://simpleicons.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://simpleicons.org/",
+      "page_title": "Simple Icons",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Simple Icons | Sanuwar Web Directory",
+      "description": "Find SVG brand marks and check the brand’s current usage guidance."
+    }
+  },
+  {
+    "id": "undraw",
+    "slug": "undraw",
+    "name": "unDraw",
+    "url": "https://undraw.co/illustrations",
+    "category": "design",
+    "subcategories": [
+      "illustrations",
+      "svg-resources",
+      "free-design-assets",
+      "creative-assets"
+    ],
+    "tags": [
+      "Illustrations",
+      "SVG resources",
+      "Free Design Assets"
+    ],
+    "description": "Browse themed illustrations and adapt the accent color before export.",
+    "detail": "Choose an illustration by subject and compare the editable and raster formats offered.",
+    "features": [
+      "Illustrations",
+      "SVG resources",
+      "Free Design Assets"
+    ],
+    "advantages": [
+      "Browse themed illustrations and adapt the accent color before export."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://undraw.co/illustrations"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://undraw.co/illustrations",
+      "page_title": "Illustrations | unDraw",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "unDraw | Sanuwar Web Directory",
+      "description": "Browse themed illustrations and adapt the accent color before export."
+    },
+    "favicon": "/assets/web-directory/undraw.png"
+  },
+  {
+    "id": "manypixels",
+    "slug": "manypixels",
+    "name": "ManyPixels",
+    "url": "https://www.manypixels.co/gallery",
+    "category": "design",
+    "subcategories": [
+      "illustrations",
+      "vector-graphics"
+    ],
+    "tags": [
+      "Illustrations",
+      "Vector Graphics"
+    ],
+    "description": "Find illustrations by topic for websites, slides and editorial graphics.",
+    "detail": "Choose an illustration by subject and compare the editable and raster formats offered.",
+    "features": [
+      "Illustrations",
+      "Vector Graphics"
+    ],
+    "advantages": [
+      "Find illustrations by topic for websites, slides and editorial graphics."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.manypixels.co/gallery"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.manypixels.co/gallery",
+      "page_title": "ManyPixels | Free Illustrations & Clip Art",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ManyPixels | Sanuwar Web Directory",
+      "description": "Find illustrations by topic for websites, slides and editorial graphics."
+    }
+  },
+  {
+    "id": "openmoji",
+    "slug": "openmoji",
+    "name": "OpenMoji",
+    "url": "https://openmoji.org/",
+    "category": "design",
+    "subcategories": [
+      "illustrations",
+      "svg-resources",
+      "icons"
+    ],
+    "tags": [
+      "Illustrations",
+      "SVG resources",
+      "Icons"
+    ],
+    "description": "Find openly licensed emoji artwork and review attribution requirements for reuse.",
+    "detail": "Choose an illustration by subject and compare the editable and raster formats offered.",
+    "features": [
+      "Illustrations",
+      "SVG resources",
+      "Icons"
+    ],
+    "advantages": [
+      "Find openly licensed emoji artwork and review attribution requirements for reuse."
+    ],
+    "limitations": [
+      "License conditions can differ for distribution, embedding and use of protected brand marks."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://openmoji.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://openmoji.org/",
+      "page_title": "OpenMoji",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "OpenMoji | Sanuwar Web Directory",
+      "description": "Find openly licensed emoji artwork and review attribution requirements for reuse."
+    }
+  },
+  {
+    "id": "mixkit",
+    "slug": "mixkit",
+    "name": "Mixkit",
+    "url": "https://mixkit.co/free-stock-video/",
+    "category": "design",
+    "subcategories": [
+      "stock-videos"
+    ],
+    "tags": [
+      "Stock videos"
+    ],
+    "description": "Browse video clips by subject and check the license attached to the selected clip.",
+    "detail": "Preview the full clip and check its resolution, frame rate and usage terms.",
+    "features": [
+      "Stock videos"
+    ],
+    "advantages": [
+      "Browse video clips by subject and check the license attached to the selected clip."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://mixkit.co/free-stock-video/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://mixkit.co/free-stock-video/",
+      "page_title": "Download Free Stock Video & Footage | No Watermark",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Mixkit | Sanuwar Web Directory",
+      "description": "Browse video clips by subject and check the license attached to the selected clip."
+    },
+    "favicon": "/assets/web-directory/mixkit.png"
+  },
+  {
+    "id": "coverr",
+    "slug": "coverr",
+    "name": "Coverr",
+    "url": "https://coverr.co/",
+    "category": "design",
+    "subcategories": [
+      "stock-videos"
+    ],
+    "tags": [
+      "Stock videos"
+    ],
+    "description": "Preview stock video footage and check resolution and access options.",
+    "detail": "Preview the full clip and check its resolution, frame rate and usage terms.",
+    "features": [
+      "Stock videos"
+    ],
+    "advantages": [
+      "Preview stock video footage and check resolution and access options."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://coverr.co/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://coverr.co/",
+      "page_title": "Download Free HD & 4K Stock Videos, Music & AI Tools",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Coverr | Sanuwar Web Directory",
+      "description": "Preview stock video footage and check resolution and access options."
+    },
+    "favicon": "/assets/web-directory/coverr.png"
+  },
+  {
+    "id": "colorbrewer",
+    "slug": "colorbrewer",
+    "name": "ColorBrewer",
+    "url": "https://colorbrewer2.org/",
+    "category": "design",
+    "subcategories": [
+      "color-palettes"
+    ],
+    "tags": [
+      "Color palettes"
+    ],
+    "description": "Choose color schemes for maps by data type, class count and accessibility needs.",
+    "detail": "Compare colors in context and test text contrast before adopting a palette.",
+    "features": [
+      "Color palettes"
+    ],
+    "advantages": [
+      "Choose color schemes for maps by data type, class count and accessibility needs."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://colorbrewer2.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://colorbrewer2.org/",
+      "page_title": "ColorBrewer: Color Advice for Maps",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ColorBrewer | Sanuwar Web Directory",
+      "description": "Choose color schemes for maps by data type, class count and accessibility needs."
+    },
+    "favicon": "/assets/web-directory/colorbrewer.png"
+  },
+  {
+    "id": "color-hunt",
+    "slug": "color-hunt",
+    "name": "Color Hunt",
+    "url": "https://colorhunt.co/",
+    "category": "design",
+    "subcategories": [
+      "color-palettes",
+      "design-inspiration"
+    ],
+    "tags": [
+      "Color palettes",
+      "Design Inspiration"
+    ],
+    "description": "Explore hand-picked palettes and copy individual color values.",
+    "detail": "Compare colors in context and test text contrast before adopting a palette.",
+    "features": [
+      "Color palettes",
+      "Design Inspiration"
+    ],
+    "advantages": [
+      "Explore hand-picked palettes and copy individual color values."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://colorhunt.co/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://colorhunt.co/",
+      "page_title": "Color Hunt - Color Palettes for Designers and Artists",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Color Hunt | Sanuwar Web Directory",
+      "description": "Explore hand-picked palettes and copy individual color values."
+    }
+  },
+  {
+    "id": "mockup-world",
+    "slug": "mockup-world",
+    "name": "Mockup World",
+    "url": "https://www.mockupworld.co/",
+    "category": "design",
+    "subcategories": [
+      "mockups",
+      "creative-assets"
+    ],
+    "tags": [
+      "Mockups"
+    ],
+    "description": "Find product and stationery mockups and follow the original creator’s download conditions.",
+    "detail": "Match a product or screen mockup to your aspect ratio and check its editing requirements.",
+    "features": [
+      "Mockups"
+    ],
+    "advantages": [
+      "Find product and stationery mockups and follow the original creator’s download conditions."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.mockupworld.co/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.mockupworld.co/",
+      "page_title": "Free Mockups & PSD Mockups | Mockup World",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Mockup World | Sanuwar Web Directory",
+      "description": "Find product and stationery mockups and follow the original creator’s download conditions."
+    },
+    "favicon": "/assets/web-directory/mockup-world.png"
+  },
+  {
+    "id": "shots",
+    "slug": "shots",
+    "name": "Shots",
+    "url": "https://shots.so/",
+    "category": "design",
+    "subcategories": [
+      "mockups"
+    ],
+    "tags": [
+      "Mockups"
+    ],
+    "description": "Place a screenshot into a presentation mockup and adjust its background and framing.",
+    "detail": "Match a product or screen mockup to your aspect ratio and check its editing requirements.",
+    "features": [
+      "Mockups"
+    ],
+    "advantages": [
+      "Place a screenshot into a presentation mockup and adjust its background and framing."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://shots.so/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://shots.so/",
+      "page_title": "Shots - Create Amazing Mockups",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Shots | Sanuwar Web Directory",
+      "description": "Place a screenshot into a presentation mockup and adjust its background and framing."
+    }
+  },
+  {
+    "id": "spline",
+    "slug": "spline",
+    "name": "Spline",
+    "url": "https://spline.design/",
+    "category": "design",
+    "subcategories": [
+      "3d-design",
+      "animation"
+    ],
+    "tags": [
+      "3D design",
+      "Animation"
+    ],
+    "description": "Create three-dimensional scenes for the web and preview interactions.",
+    "detail": "Choose between a scene editor, a model builder and downloadable materials according to your project.",
+    "features": [
+      "3D design",
+      "Animation"
+    ],
+    "advantages": [
+      "Create three-dimensional scenes for the web and preview interactions."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://spline.design/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://spline.design/",
+      "page_title": "Spline - Free 3D Design Tool in Your Browser",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Spline | Sanuwar Web Directory",
+      "description": "Create three-dimensional scenes for the web and preview interactions."
+    }
+  },
+  {
+    "id": "tinkercad",
+    "slug": "tinkercad",
+    "name": "Tinkercad",
+    "url": "https://www.tinkercad.com/",
+    "category": "design",
+    "subcategories": [
+      "3d-design"
+    ],
+    "tags": [
+      "3D design"
+    ],
+    "description": "Build simple three-dimensional models from shapes in a browser.",
+    "detail": "Choose between a scene editor, a model builder and downloadable materials according to your project.",
+    "features": [
+      "3D design"
+    ],
+    "advantages": [
+      "Build simple three-dimensional models from shapes in a browser."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.tinkercad.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.tinkercad.com/",
+      "page_title": "Tinkercad",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Tinkercad | Sanuwar Web Directory",
+      "description": "Build simple three-dimensional models from shapes in a browser."
+    },
+    "favicon": "/assets/web-directory/tinkercad.png"
+  },
+  {
+    "id": "poly-haven",
+    "slug": "poly-haven",
+    "name": "Poly Haven",
+    "url": "https://polyhaven.com/",
+    "category": "design",
+    "subcategories": [
+      "3d-design",
+      "free-design-assets",
+      "creative-assets"
+    ],
+    "tags": [
+      "3D design",
+      "Free Design Assets"
+    ],
+    "description": "Download HDR environments, textures and 3D models with published license details.",
+    "detail": "Choose between a scene editor, a model builder and downloadable materials according to your project.",
+    "features": [
+      "3D design",
+      "Free Design Assets"
+    ],
+    "advantages": [
+      "Download HDR environments, textures and 3D models with published license details."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://polyhaven.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://polyhaven.com/",
+      "page_title": "Poly Haven",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Poly Haven | Sanuwar Web Directory",
+      "description": "Download HDR environments, textures and 3D models with published license details."
+    },
+    "favicon": "/assets/web-directory/poly-haven.png"
+  },
+  {
+    "id": "ambientcg",
+    "slug": "ambientcg",
+    "name": "ambientCG",
+    "url": "https://ambientcg.com/",
+    "category": "design",
+    "subcategories": [
+      "3d-design",
+      "free-design-assets",
+      "creative-assets"
+    ],
+    "tags": [
+      "3D design",
+      "Free Design Assets"
+    ],
+    "description": "Find physically based materials and inspect texture maps and resolution before downloading.",
+    "detail": "Choose between a scene editor, a model builder and downloadable materials according to your project.",
+    "features": [
+      "3D design",
+      "Free Design Assets"
+    ],
+    "advantages": [
+      "Find physically based materials and inspect texture maps and resolution before downloading."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://ambientcg.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://ambientcg.com/",
+      "page_title": "ambientCG - Free Textures, HDRIs and Models",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ambientCG | Sanuwar Web Directory",
+      "description": "Find physically based materials and inspect texture maps and resolution before downloading."
+    },
+    "favicon": "/assets/web-directory/ambientcg.png"
+  },
+  {
+    "id": "krita",
+    "slug": "krita",
+    "name": "Krita",
+    "url": "https://krita.org/en/",
+    "category": "design",
+    "subcategories": [
+      "digital-art",
+      "animation"
+    ],
+    "tags": [
+      "Digital art",
+      "Animation"
+    ],
+    "description": "Use the painting application for brush-based illustration and frame-by-frame animation.",
+    "detail": "Test brush response, layer handling and file compatibility when choosing a painting tool.",
+    "features": [
+      "Digital art",
+      "Animation"
+    ],
+    "advantages": [
+      "Use the painting application for brush-based illustration and frame-by-frame animation."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://krita.org/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://krita.org/en/",
+      "page_title": "Krita | Digital Painting. Creative Freedom.",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Krita | Sanuwar Web Directory",
+      "description": "Use the painting application for brush-based illustration and frame-by-frame animation."
+    },
+    "favicon": "/assets/web-directory/krita.png"
+  },
+  {
+    "id": "pencil2d",
+    "slug": "pencil2d",
+    "name": "Pencil2D",
+    "url": "https://www.pencil2d.org/",
+    "category": "design",
+    "subcategories": [
+      "animation",
+      "digital-art"
+    ],
+    "tags": [
+      "Animation",
+      "Digital art"
+    ],
+    "description": "Create hand-drawn animation using bitmap or vector layers and a timeline.",
+    "detail": "Compare frame-by-frame and keyframe tools and check which output formats they support.",
+    "features": [
+      "Animation",
+      "Digital art"
+    ],
+    "advantages": [
+      "Create hand-drawn animation using bitmap or vector layers and a timeline."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.pencil2d.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.pencil2d.org/",
+      "page_title": "Pencil2D Animation | Open Source animation software",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Pencil2D | Sanuwar Web Directory",
+      "description": "Create hand-drawn animation using bitmap or vector layers and a timeline."
+    },
+    "favicon": "/assets/web-directory/pencil2d.png"
+  },
+  {
+    "id": "synfig-studio",
+    "slug": "synfig-studio",
+    "name": "Synfig Studio",
+    "url": "https://www.synfig.org/",
+    "category": "design",
+    "subcategories": [
+      "animation",
+      "vector-graphics"
+    ],
+    "tags": [
+      "Animation",
+      "Vector Graphics"
+    ],
+    "description": "Create vector-based 2D animation with keyframes and interpolation.",
+    "detail": "Compare frame-by-frame and keyframe tools and check which output formats they support.",
+    "features": [
+      "Animation",
+      "Vector Graphics"
+    ],
+    "advantages": [
+      "Create vector-based 2D animation with keyframes and interpolation."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.synfig.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.synfig.org/",
+      "page_title": "Synfig – Free and open-source animation software",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Synfig Studio | Sanuwar Web Directory",
+      "description": "Create vector-based 2D animation with keyframes and interpolation."
+    },
+    "favicon": "/assets/web-directory/synfig-studio.png"
+  },
+  {
+    "id": "opentoonz",
+    "slug": "opentoonz",
+    "name": "OpenToonz",
+    "url": "https://opentoonz.github.io/e/",
+    "category": "design",
+    "subcategories": [
+      "animation"
+    ],
+    "tags": [
+      "Animation"
+    ],
+    "description": "Find the official animation software downloads and documentation for production workflows.",
+    "detail": "Compare frame-by-frame and keyframe tools and check which output formats they support.",
+    "features": [
+      "Animation"
+    ],
+    "advantages": [
+      "Find the official animation software downloads and documentation for production workflows."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://opentoonz.github.io/e/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://opentoonz.github.io/e/",
+      "page_title": "OpenToonz",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "OpenToonz | Sanuwar Web Directory",
+      "description": "Find the official animation software downloads and documentation for production workflows."
+    }
+  },
+  {
+    "id": "vectr",
+    "slug": "vectr",
+    "name": "Vectr",
+    "url": "https://vectr.com/",
+    "category": "design",
+    "subcategories": [
+      "vector-graphics",
+      "graphic-design",
+      "logo-makers"
+    ],
+    "tags": [
+      "Vector Graphics",
+      "Graphic design"
+    ],
+    "description": "Create and edit scalable vector shapes and graphics in a browser.",
+    "detail": "Use editable paths for artwork that needs to scale cleanly between screen and print.",
+    "features": [
+      "Vector Graphics",
+      "Graphic design"
+    ],
+    "advantages": [
+      "Create and edit scalable vector shapes and graphics in a browser."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://vectr.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://vectr.com/",
+      "page_title": "Vectr - AI Vector Graphics Editor and Logo Maker | Background Remover & SVG Converter",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Vectr | Sanuwar Web Directory",
+      "description": "Create and edit scalable vector shapes and graphics in a browser."
+    },
+    "favicon": "/assets/web-directory/vectr.png"
+  },
+  {
+    "id": "photoroom",
+    "slug": "photoroom",
+    "name": "PhotoRoom",
+    "url": "https://www.photoroom.com/tools/background-remover",
+    "category": "design",
+    "subcategories": [
+      "background-removal"
+    ],
+    "tags": [
+      "Background Removal"
+    ],
+    "description": "Isolate a subject from its background and export a cutout for a design.",
+    "detail": "Inspect the cutout around hair, text and translucent edges before exporting at full resolution.",
+    "features": [
+      "Background Removal"
+    ],
+    "advantages": [
+      "Isolate a subject from its background and export a cutout for a design."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.photoroom.com/tools/background-remover"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.photoroom.com/tools/background-remover",
+      "page_title": "Instant Background Remover - Remove Bg for Free Online | Photoroom",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "PhotoRoom | Sanuwar Web Directory",
+      "description": "Isolate a subject from its background and export a cutout for a design."
+    },
+    "favicon": "/assets/web-directory/photoroom.png"
+  },
+  {
+    "id": "awwwards",
+    "slug": "awwwards",
+    "name": "Awwwards",
+    "url": "https://www.awwwards.com/",
+    "category": "design",
+    "subcategories": [
+      "design-inspiration",
+      "ui-ux"
+    ],
+    "tags": [
+      "Design Inspiration",
+      "UI/UX"
+    ],
+    "description": "Explore curated websites and compare navigation, typography and interaction choices.",
+    "detail": "Explore credited examples and trace an interesting layout or type choice back to its creator.",
+    "features": [
+      "Design Inspiration",
+      "UI/UX"
+    ],
+    "advantages": [
+      "Explore curated websites and compare navigation, typography and interaction choices."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.awwwards.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.awwwards.com/",
+      "page_title": "Awwwards - Website Awards - Best Web Design Trends",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Awwwards | Sanuwar Web Directory",
+      "description": "Explore curated websites and compare navigation, typography and interaction choices."
+    },
+    "favicon": "/assets/web-directory/awwwards.png"
+  },
+  {
+    "id": "designspiration",
+    "slug": "designspiration",
+    "name": "Designspiration",
+    "url": "https://www.designspiration.com/",
+    "category": "design",
+    "subcategories": [
+      "design-inspiration"
+    ],
+    "tags": [
+      "Design Inspiration"
+    ],
+    "description": "Browse visual references and collect examples for a design project.",
+    "detail": "Explore credited examples and trace an interesting layout or type choice back to its creator.",
+    "features": [
+      "Design Inspiration"
+    ],
+    "advantages": [
+      "Browse visual references and collect examples for a design project."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.designspiration.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.designspiration.com/",
+      "page_title": "Designspiration - Design Inspiration | Inspirational Art, Photography & Typography Images",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Designspiration | Sanuwar Web Directory",
+      "description": "Browse visual references and collect examples for a design project."
+    },
+    "favicon": "/assets/web-directory/designspiration.png"
+  },
+  {
+    "id": "fotor",
+    "slug": "fotor",
+    "name": "Fotor",
+    "url": "https://www.fotor.com/design/youtube-thumbnail",
+    "category": "design",
+    "subcategories": [
+      "thumbnails"
+    ],
+    "tags": [
+      "Thumbnails"
+    ],
+    "description": "Start a thumbnail design with a preset layout and customize the headline and imagery.",
+    "detail": "Check the design at its smallest display size so the subject and headline stay legible.",
+    "features": [
+      "Thumbnails"
+    ],
+    "advantages": [
+      "Start a thumbnail design with a preset layout and customize the headline and imagery."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.fotor.com/design/youtube-thumbnail"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.fotor.com/design/youtube-thumbnail.html",
+      "page_title": "Free YouTube Thumbnail Maker: Make Custom YT Thumbnails | Fotor",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Fotor | Sanuwar Web Directory",
+      "description": "Start a thumbnail design with a preset layout and customize the headline and imagery."
+    },
+    "favicon": "/assets/web-directory/fotor.png"
+  },
+  {
+    "id": "postermywall",
+    "slug": "postermywall",
+    "name": "PosterMyWall",
+    "url": "https://www.postermywall.com/",
+    "category": "design",
+    "subcategories": [
+      "posters",
+      "banners",
+      "social-media-templates"
+    ],
+    "tags": [
+      "Posters",
+      "Banners",
+      "Social Media Templates"
+    ],
+    "description": "Browse editable event posters, banners and social graphics by format.",
+    "detail": "Set the print dimensions first and leave space for trim before exporting a poster.",
+    "features": [
+      "Posters",
+      "Banners",
+      "Social Media Templates"
+    ],
+    "advantages": [
+      "Browse editable event posters, banners and social graphics by format."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.postermywall.com/",
+      "https://www.postermywall.com/index.php/l/custom-posters"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.postermywall.com/",
+      "page_title": "PosterMyWall: AI Marketing & Design for Small Businesses",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "PosterMyWall | Sanuwar Web Directory",
+      "description": "Browse editable event posters, banners and social graphics by format."
+    },
+    "favicon": "/assets/web-directory/postermywall.png"
+  },
+  {
+    "id": "moo-business-cards",
+    "slug": "moo-business-cards",
+    "name": "MOO Business Cards",
+    "url": "https://www.moo.com/us/business-cards",
+    "category": "design",
+    "subcategories": [
+      "business-card-design"
+    ],
+    "tags": [
+      "Business Card Design"
+    ],
+    "description": "Select a card format and explore design templates and print specifications.",
+    "detail": "Choose the print format first and check bleed and safe margins before placing contact details.",
+    "features": [
+      "Business Card Design"
+    ],
+    "advantages": [
+      "Select a card format and explore design templates and print specifications."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.moo.com/us/business-cards"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.moo.com/us/business-cards",
+      "page_title": "Custom Business Cards - Design & Print Online",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "MOO Business Cards | Sanuwar Web Directory",
+      "description": "Select a card format and explore design templates and print specifications."
+    }
+  },
+  {
+    "id": "logo-com",
+    "slug": "logo-com",
+    "name": "LOGO.com",
+    "url": "https://logo.com/",
+    "category": "design",
+    "subcategories": [
+      "logo-makers"
+    ],
+    "tags": [
+      "Logo makers"
+    ],
+    "description": "Create a logo concept and check which design and download features are included.",
+    "detail": "Preview the mark at small sizes and check whether the download includes a scalable version.",
+    "features": [
+      "Logo makers"
+    ],
+    "advantages": [
+      "Create a logo concept and check which design and download features are included."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://logo.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://logo.com/",
+      "page_title": "Free Logo Maker | Generate a Custom Logo Design | LOGO.com",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "LOGO.com | Sanuwar Web Directory",
+      "description": "Create a logo concept and check which design and download features are included."
+    },
+    "favicon": "/assets/web-directory/logo-com.png"
+  },
+  {
+    "id": "smashing-magazine-wallpapers",
+    "slug": "smashing-magazine-wallpapers",
+    "name": "Smashing Magazine Wallpapers",
+    "url": "https://www.smashingmagazine.com/category/wallpapers/",
+    "category": "design",
+    "subcategories": [
+      "wallpapers",
+      "design-inspiration"
+    ],
+    "tags": [
+      "Wallpapers",
+      "Design Inspiration"
+    ],
+    "description": "Browse monthly desktop wallpaper collections with credits for each contributing designer.",
+    "detail": "Choose a design that fits the screen resolution and check the creator’s credit.",
+    "features": [
+      "Wallpapers",
+      "Design Inspiration"
+    ],
+    "advantages": [
+      "Browse monthly desktop wallpaper collections with credits for each contributing designer."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.smashingmagazine.com/category/wallpapers/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.smashingmagazine.com/category/wallpapers/",
+      "page_title": "Desktop Wallpapers — Smashing Magazine",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Smashing Magazine Wallpapers | Sanuwar Web Directory",
+      "description": "Browse monthly desktop wallpaper collections with credits for each contributing designer."
+    }
+  },
+  {
+    "id": "stocksnap",
+    "slug": "stocksnap",
+    "name": "StockSnap",
+    "url": "https://stocksnap.io/",
+    "category": "design",
+    "subcategories": [
+      "stock-photos"
+    ],
+    "tags": [
+      "Stock photos"
+    ],
+    "description": "Search stock photos by subject and inspect the usage terms for the selected image.",
+    "detail": "Check the photo’s source, license and attribution requirements before publishing it.",
+    "features": [
+      "Stock photos"
+    ],
+    "advantages": [
+      "Search stock photos by subject and inspect the usage terms for the selected image."
+    ],
+    "limitations": [
+      "Check the terms for the selected asset, export format and intended use."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://stocksnap.io/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://stocksnap.io/",
+      "page_title": "Free Stock Photos and Images - StockSnap.io",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "StockSnap | Sanuwar Web Directory",
+      "description": "Search stock photos by subject and inspect the usage terms for the selected image."
+    }
+  },
+  {
+    "id": "arxiv",
+    "slug": "arxiv",
+    "name": "arXiv",
+    "url": "https://arxiv.org/",
+    "category": "science",
+    "subcategories": [
+      "research-papers",
+      "physics-research",
+      "open-access-publications"
+    ],
+    "tags": [
+      "Research papers",
+      "Physics Research",
+      "Open-access publications"
+    ],
+    "description": "Browse research preprints by subject and compare the versions listed on a paper’s record.",
+    "detail": "Locate the full record and distinguish a preprint from a peer-reviewed version when citing it.",
+    "features": [
+      "Research papers",
+      "Physics Research",
+      "Open-access publications"
+    ],
+    "advantages": [
+      "Browse research preprints by subject and compare the versions listed on a paper’s record."
+    ],
+    "limitations": [
+      "The license and review status apply to the individual record and version."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://arxiv.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://arxiv.org/",
+      "page_title": "arXiv.org e-Print archive",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "arXiv | Sanuwar Web Directory",
+      "description": "Browse research preprints by subject and compare the versions listed on a paper’s record."
+    },
+    "favicon": "/assets/web-directory/arxiv.png"
+  },
+  {
+    "id": "openalex",
+    "slug": "openalex",
+    "name": "OpenAlex",
+    "url": "https://openalex.org/",
+    "category": "science",
+    "subcategories": [
+      "academic-search-engines",
+      "research-databases",
+      "open-science"
+    ],
+    "tags": [
+      "Academic search engines",
+      "Research databases",
+      "Open Science"
+    ],
+    "description": "Find scholarly works and follow links between authors, institutions and publications.",
+    "detail": "Search by title, DOI or author and follow the result to the publisher or repository.",
+    "features": [
+      "Academic search engines",
+      "Research databases",
+      "Open Science"
+    ],
+    "advantages": [
+      "Find scholarly works and follow links between authors, institutions and publications."
+    ],
+    "limitations": [
+      "A search result may link to a paper that requires subscription access."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://openalex.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://openalex.org/",
+      "page_title": "OpenAlex: The open catalog to the global research system",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "OpenAlex | Sanuwar Web Directory",
+      "description": "Find scholarly works and follow links between authors, institutions and publications."
+    }
+  },
+  {
+    "id": "semantic-scholar",
+    "slug": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "url": "https://www.semanticscholar.org/",
+    "category": "science",
+    "subcategories": [
+      "academic-search-engines",
+      "research-papers"
+    ],
+    "tags": [
+      "Academic search engines",
+      "Research papers"
+    ],
+    "description": "Find papers by topic or author and explore citations and related publications.",
+    "detail": "Search by title, DOI or author and follow the result to the publisher or repository.",
+    "features": [
+      "Academic search engines",
+      "Research papers"
+    ],
+    "advantages": [
+      "Find papers by topic or author and explore citations and related publications."
+    ],
+    "limitations": [
+      "A search result may link to a paper that requires subscription access."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.semanticscholar.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.semanticscholar.org/",
+      "page_title": "Semantic Scholar | AI-Powered Research Tool",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Semantic Scholar | Sanuwar Web Directory",
+      "description": "Find papers by topic or author and explore citations and related publications."
+    },
+    "favicon": "/assets/web-directory/semantic-scholar.png"
+  },
+  {
+    "id": "crossref",
+    "slug": "crossref",
+    "name": "Crossref",
+    "url": "https://search.crossref.org/",
+    "category": "science",
+    "subcategories": [
+      "academic-search-engines",
+      "research-databases",
+      "citation-tools"
+    ],
+    "tags": [
+      "Academic search engines",
+      "Research databases",
+      "Citation tools"
+    ],
+    "description": "Look up a scholarly work’s DOI and verify its title, authors and publication details.",
+    "detail": "Search by title, DOI or author and follow the result to the publisher or repository.",
+    "features": [
+      "Academic search engines",
+      "Research databases",
+      "Citation tools"
+    ],
+    "advantages": [
+      "Look up a scholarly work’s DOI and verify its title, authors and publication details."
+    ],
+    "limitations": [
+      "A search result may link to a paper that requires subscription access."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://search.crossref.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://search.crossref.org/",
+      "page_title": "Crossref Metadata Search",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Crossref | Sanuwar Web Directory",
+      "description": "Look up a scholarly work’s DOI and verify its title, authors and publication details."
+    }
+  },
+  {
+    "id": "core",
+    "slug": "core",
+    "name": "CORE",
+    "url": "https://core.ac.uk/",
+    "category": "science",
+    "subcategories": [
+      "academic-search-engines",
+      "open-access-publications"
+    ],
+    "tags": [
+      "Academic search engines",
+      "Open-access publications"
+    ],
+    "description": "Search open research gathered from repositories and follow links to full text where available.",
+    "detail": "Search by title, DOI or author and follow the result to the publisher or repository.",
+    "features": [
+      "Academic search engines",
+      "Open-access publications"
+    ],
+    "advantages": [
+      "Search open research gathered from repositories and follow links to full text where available."
+    ],
+    "limitations": [
+      "The license and review status apply to the individual record and version."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://core.ac.uk/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://core.ac.uk/",
+      "page_title": "The world’s largest collection of open access research papers",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "CORE | Sanuwar Web Directory",
+      "description": "Search open research gathered from repositories and follow links to full text where available."
+    }
+  },
+  {
+    "id": "pubmed",
+    "slug": "pubmed",
+    "name": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "category": "science",
+    "subcategories": [
+      "medical-research",
+      "academic-search-engines",
+      "research-databases"
+    ],
+    "tags": [
+      "Medical Research",
+      "Academic search engines",
+      "Research databases"
+    ],
+    "description": "Find biomedical publication records, abstracts and links to publisher or repository copies.",
+    "detail": "Read study design and publication details when searching for biomedical research.",
+    "features": [
+      "Medical Research",
+      "Academic search engines",
+      "Research databases"
+    ],
+    "advantages": [
+      "Find biomedical publication records, abstracts and links to publisher or repository copies."
+    ],
+    "limitations": [
+      "A search result may link to a paper that requires subscription access."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "page_title": "PubMed",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "PubMed | Sanuwar Web Directory",
+      "description": "Find biomedical publication records, abstracts and links to publisher or repository copies."
+    },
+    "favicon": "/assets/web-directory/pubmed.png"
+  },
+  {
+    "id": "zenodo",
+    "slug": "zenodo",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/",
+    "category": "science",
+    "subcategories": [
+      "public-datasets",
+      "open-science",
+      "research-collaboration"
+    ],
+    "tags": [
+      "Public datasets",
+      "Open Science",
+      "Research collaboration"
+    ],
+    "description": "Discover shared research datasets and software and cite the version-specific record.",
+    "detail": "Read the data dictionary, version and license before comparing or reusing observations.",
+    "features": [
+      "Public datasets",
+      "Open Science",
+      "Research collaboration"
+    ],
+    "advantages": [
+      "Discover shared research datasets and software and cite the version-specific record."
+    ],
+    "limitations": [
+      "Definitions, units and coverage differ between datasets and releases."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://zenodo.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://zenodo.org/",
+      "page_title": "Zenodo",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Zenodo | Sanuwar Web Directory",
+      "description": "Discover shared research datasets and software and cite the version-specific record."
+    },
+    "favicon": "/assets/web-directory/zenodo.png"
+  },
+  {
+    "id": "dryad",
+    "slug": "dryad",
+    "name": "Dryad",
+    "url": "https://datadryad.org/",
+    "category": "science",
+    "subcategories": [
+      "public-datasets",
+      "open-science"
+    ],
+    "tags": [
+      "Public datasets",
+      "Open Science"
+    ],
+    "description": "Find research datasets associated with publications and read the deposit’s documentation.",
+    "detail": "Read the data dictionary, version and license before comparing or reusing observations.",
+    "features": [
+      "Public datasets",
+      "Open Science"
+    ],
+    "advantages": [
+      "Find research datasets associated with publications and read the deposit’s documentation."
+    ],
+    "limitations": [
+      "Definitions, units and coverage differ between datasets and releases."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://datadryad.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://datadryad.org/",
+      "page_title": "Dryad | Publish and preserve your data",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Dryad | Sanuwar Web Directory",
+      "description": "Find research datasets associated with publications and read the deposit’s documentation."
+    }
+  },
+  {
+    "id": "open-science-framework",
+    "slug": "open-science-framework",
+    "name": "Open Science Framework",
+    "url": "https://osf.io/",
+    "category": "science",
+    "subcategories": [
+      "open-science",
+      "research-collaboration"
+    ],
+    "tags": [
+      "Open Science",
+      "Research collaboration"
+    ],
+    "description": "Find research project materials, registrations and shared files in one project record.",
+    "detail": "Look for persistent identifiers, version history and clear reuse conditions for shared research outputs.",
+    "features": [
+      "Open Science",
+      "Research collaboration"
+    ],
+    "advantages": [
+      "Find research project materials, registrations and shared files in one project record."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://osf.io/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://osf.io/",
+      "page_title": "OSF",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Open Science Framework | Sanuwar Web Directory",
+      "description": "Find research project materials, registrations and shared files in one project record."
+    },
+    "favicon": "/assets/web-directory/open-science-framework.png"
+  },
+  {
+    "id": "orcid",
+    "slug": "orcid",
+    "name": "ORCID",
+    "url": "https://orcid.org/",
+    "category": "science",
+    "subcategories": [
+      "research-collaboration"
+    ],
+    "tags": [
+      "Research collaboration"
+    ],
+    "description": "Identify researchers through persistent author identifiers and inspect their public research outputs.",
+    "detail": "Find author identifiers, shared project spaces and manuscript tools suited to your collaborators.",
+    "features": [
+      "Research collaboration"
+    ],
+    "advantages": [
+      "Identify researchers through persistent author identifiers and inspect their public research outputs."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://orcid.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://orcid.org/",
+      "page_title": "ORCID",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ORCID | Sanuwar Web Directory",
+      "description": "Identify researchers through persistent author identifiers and inspect their public research outputs."
+    },
+    "favicon": "/assets/web-directory/orcid.png"
+  },
+  {
+    "id": "overleaf",
+    "slug": "overleaf",
+    "name": "Overleaf",
+    "url": "https://www.overleaf.com/",
+    "category": "science",
+    "subcategories": [
+      "research-collaboration",
+      "citation-tools"
+    ],
+    "tags": [
+      "Research collaboration",
+      "Citation tools"
+    ],
+    "description": "Collaborate on scientific manuscripts in LaTeX and manage bibliography files alongside the text.",
+    "detail": "Find author identifiers, shared project spaces and manuscript tools suited to your collaborators.",
+    "features": [
+      "Research collaboration",
+      "Citation tools"
+    ],
+    "advantages": [
+      "Collaborate on scientific manuscripts in LaTeX and manage bibliography files alongside the text."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.overleaf.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.overleaf.com/",
+      "page_title": "Overleaf, Online LaTeX Editor",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Overleaf | Sanuwar Web Directory",
+      "description": "Collaborate on scientific manuscripts in LaTeX and manage bibliography files alongside the text."
+    },
+    "favicon": "/assets/web-directory/overleaf.png"
+  },
+  {
+    "id": "jabref",
+    "slug": "jabref",
+    "name": "JabRef",
+    "url": "https://www.jabref.org/",
+    "category": "science",
+    "subcategories": [
+      "citation-tools"
+    ],
+    "tags": [
+      "Citation tools"
+    ],
+    "description": "Organize a research bibliography and edit BibTeX and BibLaTeX records.",
+    "detail": "Check imported titles, author order and identifiers before formatting the bibliography.",
+    "features": [
+      "Citation tools"
+    ],
+    "advantages": [
+      "Organize a research bibliography and edit BibTeX and BibLaTeX records."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.jabref.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.jabref.org/",
+      "page_title": "JabRef — Reference manager",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "JabRef | Sanuwar Web Directory",
+      "description": "Organize a research bibliography and edit BibTeX and BibLaTeX records."
+    },
+    "favicon": "/assets/web-directory/jabref.png"
+  },
+  {
+    "id": "citation-style-language",
+    "slug": "citation-style-language",
+    "name": "Citation Style Language",
+    "url": "https://citationstyles.org/",
+    "category": "science",
+    "subcategories": [
+      "citation-tools"
+    ],
+    "tags": [
+      "Citation tools"
+    ],
+    "description": "Find style documentation for consistent formatting of references and bibliographies.",
+    "detail": "Check imported titles, author order and identifiers before formatting the bibliography.",
+    "features": [
+      "Citation tools"
+    ],
+    "advantages": [
+      "Find style documentation for consistent formatting of references and bibliographies."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://citationstyles.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://citationstyles.org/",
+      "page_title": "Citation Style Language - Citation Style Language",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Citation Style Language | Sanuwar Web Directory",
+      "description": "Find style documentation for consistent formatting of references and bibliographies."
+    }
+  },
+  {
+    "id": "european-space-agency",
+    "slug": "european-space-agency",
+    "name": "European Space Agency",
+    "url": "https://www.esa.int/",
+    "category": "science",
+    "subcategories": [
+      "space-exploration",
+      "astronomy",
+      "scientific-discoveries"
+    ],
+    "tags": [
+      "Space exploration",
+      "Astronomy",
+      "Scientific Discoveries"
+    ],
+    "description": "Follow mission pages for observatory objectives, instruments and scientific results.",
+    "detail": "Start with the mission page for its objectives and instruments, then follow links to science results.",
+    "features": [
+      "Space exploration",
+      "Astronomy",
+      "Scientific Discoveries"
+    ],
+    "advantages": [
+      "Follow mission pages for observatory objectives, instruments and scientific results."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.esa.int/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.esa.int/",
+      "page_title": "Homepage",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "European Space Agency | Sanuwar Web Directory",
+      "description": "Follow mission pages for observatory objectives, instruments and scientific results."
+    },
+    "favicon": "/assets/web-directory/european-space-agency.png"
+  },
+  {
+    "id": "isro",
+    "slug": "isro",
+    "name": "ISRO",
+    "url": "https://www.isro.gov.in/",
+    "category": "science",
+    "subcategories": [
+      "space-exploration",
+      "scientific-discoveries"
+    ],
+    "tags": [
+      "Space exploration",
+      "Scientific Discoveries"
+    ],
+    "description": "Explore Indian space missions, spacecraft and official science updates.",
+    "detail": "Start with the mission page for its objectives and instruments, then follow links to science results.",
+    "features": [
+      "Space exploration",
+      "Scientific Discoveries"
+    ],
+    "advantages": [
+      "Explore Indian space missions, spacecraft and official science updates."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.isro.gov.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.isro.gov.in/",
+      "page_title": "Indian Space Research Organisation",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ISRO | Sanuwar Web Directory",
+      "description": "Explore Indian space missions, spacecraft and official science updates."
+    }
+  },
+  {
+    "id": "esa-hubble",
+    "slug": "esa-hubble",
+    "name": "ESA Hubble",
+    "url": "https://esahubble.org/",
+    "category": "science",
+    "subcategories": [
+      "astronomy",
+      "space-exploration",
+      "scientific-visualization"
+    ],
+    "tags": [
+      "Astronomy",
+      "Space exploration",
+      "Scientific Visualization"
+    ],
+    "description": "Explore Hubble observations with captions, science context and image credits.",
+    "detail": "Explore observations and sky models, noting the instrument, date or observing location.",
+    "features": [
+      "Astronomy",
+      "Space exploration",
+      "Scientific Visualization"
+    ],
+    "advantages": [
+      "Explore Hubble observations with captions, science context and image credits."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://esahubble.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://esahubble.org/",
+      "page_title": "ESA/Hubble",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ESA Hubble | Sanuwar Web Directory",
+      "description": "Explore Hubble observations with captions, science context and image credits."
+    }
+  },
+  {
+    "id": "nasa-science",
+    "slug": "nasa-science",
+    "name": "NASA Science",
+    "url": "https://science.nasa.gov/",
+    "category": "science",
+    "subcategories": [
+      "astronomy",
+      "earth-science",
+      "space-exploration"
+    ],
+    "tags": [
+      "Astronomy",
+      "Earth science",
+      "Space exploration"
+    ],
+    "description": "Find mission explainers and observational results across planetary, Earth and space science.",
+    "detail": "Explore observations and sky models, noting the instrument, date or observing location.",
+    "features": [
+      "Astronomy",
+      "Earth science",
+      "Space exploration"
+    ],
+    "advantages": [
+      "Find mission explainers and observational results across planetary, Earth and space science."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://science.nasa.gov/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://science.nasa.gov/",
+      "page_title": "NASA Science",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "NASA Science | Sanuwar Web Directory",
+      "description": "Find mission explainers and observational results across planetary, Earth and space science."
+    },
+    "favicon": "/assets/web-directory/nasa-science.png"
+  },
+  {
+    "id": "stellarium",
+    "slug": "stellarium",
+    "name": "Stellarium",
+    "url": "https://stellarium.org/",
+    "category": "science",
+    "subcategories": [
+      "astronomy",
+      "scientific-visualization"
+    ],
+    "tags": [
+      "Astronomy",
+      "Scientific Visualization"
+    ],
+    "description": "Visualize the sky for a chosen location and time using the planetarium software.",
+    "detail": "Explore observations and sky models, noting the instrument, date or observing location.",
+    "features": [
+      "Astronomy",
+      "Scientific Visualization"
+    ],
+    "advantages": [
+      "Visualize the sky for a chosen location and time using the planetarium software."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://stellarium.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://stellarium.org/",
+      "page_title": "Stellarium Astronomy Software",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Stellarium | Sanuwar Web Directory",
+      "description": "Visualize the sky for a chosen location and time using the planetarium software."
+    }
+  },
+  {
+    "id": "british-geological-survey",
+    "slug": "british-geological-survey",
+    "name": "British Geological Survey",
+    "url": "https://www.bgs.ac.uk/",
+    "category": "science",
+    "subcategories": [
+      "earth-science",
+      "public-datasets"
+    ],
+    "tags": [
+      "Earth science",
+      "Public datasets"
+    ],
+    "description": "Find geological maps and data and check coverage, scale and licensing for each product.",
+    "detail": "Match a dataset’s geographic coverage, scale and collection date to the question you are studying.",
+    "features": [
+      "Earth science",
+      "Public datasets"
+    ],
+    "advantages": [
+      "Find geological maps and data and check coverage, scale and licensing for each product."
+    ],
+    "limitations": [
+      "Definitions, units and coverage differ between datasets and releases."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.bgs.ac.uk/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.bgs.ac.uk/",
+      "page_title": "Welcome to BGS - British Geological Survey",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "British Geological Survey | Sanuwar Web Directory",
+      "description": "Find geological maps and data and check coverage, scale and licensing for each product."
+    }
+  },
+  {
+    "id": "copernicus-climate-data-store",
+    "slug": "copernicus-climate-data-store",
+    "name": "Copernicus Climate Data Store",
+    "url": "https://cds.climate.copernicus.eu/",
+    "category": "science",
+    "subcategories": [
+      "earth-science",
+      "environmental-science",
+      "public-datasets"
+    ],
+    "tags": [
+      "Earth science",
+      "Environmental science",
+      "Public datasets"
+    ],
+    "description": "Find climate datasets and inspect temporal coverage, variables and retrieval requirements.",
+    "detail": "Match a dataset’s geographic coverage, scale and collection date to the question you are studying.",
+    "features": [
+      "Earth science",
+      "Environmental science",
+      "Public datasets"
+    ],
+    "advantages": [
+      "Find climate datasets and inspect temporal coverage, variables and retrieval requirements."
+    ],
+    "limitations": [
+      "Definitions, units and coverage differ between datasets and releases."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://cds.climate.copernicus.eu/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://cds.climate.copernicus.eu/",
+      "page_title": "Climate Data Store",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Copernicus Climate Data Store | Sanuwar Web Directory",
+      "description": "Find climate datasets and inspect temporal coverage, variables and retrieval requirements."
+    }
+  },
+  {
+    "id": "concord-consortium-stem-resource-finder",
+    "slug": "concord-consortium-stem-resource-finder",
+    "name": "Concord Consortium STEM Resource Finder",
+    "url": "https://learn.concord.org/",
+    "category": "science",
+    "subcategories": [
+      "laboratory-simulations",
+      "scientific-visualization"
+    ],
+    "tags": [
+      "Laboratory simulations",
+      "Scientific Visualization"
+    ],
+    "description": "Find classroom models and simulations by subject and grade level.",
+    "detail": "Vary one input at a time and note which assumptions the simulation makes.",
+    "features": [
+      "Laboratory simulations",
+      "Scientific Visualization"
+    ],
+    "advantages": [
+      "Find classroom models and simulations by subject and grade level."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://learn.concord.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://learn.concord.org/",
+      "page_title": "learn.concord.org",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Concord Consortium STEM Resource Finder | Sanuwar Web Directory",
+      "description": "Find classroom models and simulations by subject and grade level."
+    },
+    "favicon": "/assets/web-directory/concord-consortium-stem-resource-finder.png"
+  },
+  {
+    "id": "geogebra-scientific-calculator",
+    "slug": "geogebra-scientific-calculator",
+    "name": "GeoGebra Scientific Calculator",
+    "url": "https://www.geogebra.org/scientific",
+    "category": "science",
+    "subcategories": [
+      "scientific-calculators"
+    ],
+    "tags": [
+      "Scientific calculators"
+    ],
+    "description": "Evaluate scientific expressions and explore the calculator’s functions in a browser.",
+    "detail": "Set angle units and check the expression grouping before relying on a calculated value.",
+    "features": [
+      "Scientific calculators"
+    ],
+    "advantages": [
+      "Evaluate scientific expressions and explore the calculator’s functions in a browser."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.geogebra.org/scientific"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.geogebra.org/scientific",
+      "page_title": "Scientific Calculator - GeoGebra",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "GeoGebra Scientific Calculator | Sanuwar Web Directory",
+      "description": "Evaluate scientific expressions and explore the calculator’s functions in a browser."
+    },
+    "favicon": "/assets/web-directory/geogebra-scientific-calculator.png"
+  },
+  {
+    "id": "nist-physical-measurement-laboratory",
+    "slug": "nist-physical-measurement-laboratory",
+    "name": "NIST Physical Measurement Laboratory",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "category": "science",
+    "subcategories": [
+      "physics-research",
+      "research-databases"
+    ],
+    "tags": [
+      "Physics Research",
+      "Research databases"
+    ],
+    "description": "Look up recommended physical constants with their units and measurement uncertainties.",
+    "detail": "Check the experimental context and units when comparing measurements or published results.",
+    "features": [
+      "Physics Research",
+      "Research databases"
+    ],
+    "advantages": [
+      "Look up recommended physical constants with their units and measurement uncertainties."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://physics.nist.gov/cuu/Constants/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://physics.nist.gov/cuu/Constants/",
+      "page_title": "Fundamental Physical Constants from NIST",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "NIST Physical Measurement Laboratory | Sanuwar Web Directory",
+      "description": "Look up recommended physical constants with their units and measurement uncertainties."
+    },
+    "favicon": "/assets/web-directory/nist-physical-measurement-laboratory.png"
+  },
+  {
+    "id": "cern",
+    "slug": "cern",
+    "name": "CERN",
+    "url": "https://home.cern/science",
+    "category": "science",
+    "subcategories": [
+      "physics-research",
+      "scientific-discoveries"
+    ],
+    "tags": [
+      "Physics Research",
+      "Scientific Discoveries"
+    ],
+    "description": "Explore particle physics results, experiments and accelerator science through CERN’s research pages.",
+    "detail": "Check the experimental context and units when comparing measurements or published results.",
+    "features": [
+      "Physics Research",
+      "Scientific Discoveries"
+    ],
+    "advantages": [
+      "Explore particle physics results, experiments and accelerator science through CERN’s research pages."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://home.cern/science"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://home.cern/science",
+      "page_title": "Science – Home | CERN",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "CERN | Sanuwar Web Directory",
+      "description": "Explore particle physics results, experiments and accelerator science through CERN’s research pages."
+    }
+  },
+  {
+    "id": "american-physical-society-journals",
+    "slug": "american-physical-society-journals",
+    "name": "American Physical Society Journals",
+    "url": "https://journals.aps.org/",
+    "category": "science",
+    "subcategories": [
+      "physics-research",
+      "scientific-journals",
+      "research-papers"
+    ],
+    "tags": [
+      "Physics Research",
+      "Scientific journals",
+      "Research papers"
+    ],
+    "description": "Browse Physical Review journals and inspect publication records and article abstracts.",
+    "detail": "Check the experimental context and units when comparing measurements or published results.",
+    "features": [
+      "Physics Research",
+      "Scientific journals",
+      "Research papers"
+    ],
+    "advantages": [
+      "Browse Physical Review journals and inspect publication records and article abstracts."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Varies",
+    "free_plan": null,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://journals.aps.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://journals.aps.org/",
+      "page_title": "APS Journals",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "American Physical Society Journals | Sanuwar Web Directory",
+      "description": "Browse Physical Review journals and inspect publication records and article abstracts."
+    }
+  },
+  {
+    "id": "national-human-genome-research-institute",
+    "slug": "national-human-genome-research-institute",
+    "name": "National Human Genome Research Institute",
+    "url": "https://www.genome.gov/genetics-glossary",
+    "category": "science",
+    "subcategories": [
+      "genetics",
+      "biotechnology"
+    ],
+    "tags": [
+      "Genetics",
+      "Biotechnology"
+    ],
+    "description": "Look up genetics and genomics terms in the institute’s illustrated glossary.",
+    "detail": "Look up inheritance and genomics terms in a curated glossary before reading specialist papers.",
+    "features": [
+      "Genetics",
+      "Biotechnology"
+    ],
+    "advantages": [
+      "Look up genetics and genomics terms in the institute’s illustrated glossary."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.genome.gov/genetics-glossary"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.genome.gov/genetics-glossary",
+      "page_title": "Talking Glossary of Genetic Terms | NHGRI",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "National Human Genome Research Institute | Sanuwar Web Directory",
+      "description": "Look up genetics and genomics terms in the institute’s illustrated glossary."
+    }
+  },
+  {
+    "id": "brainfacts",
+    "slug": "brainfacts",
+    "name": "BrainFacts",
+    "url": "https://www.brainfacts.org/",
+    "category": "science",
+    "subcategories": [
+      "neuroscience",
+      "scientific-discoveries"
+    ],
+    "tags": [
+      "Neuroscience",
+      "Scientific Discoveries"
+    ],
+    "description": "Explore introductory neuroscience articles and illustrated explanations of brain functions.",
+    "detail": "Explore brain structures and functions, then follow the cited literature for the underlying evidence.",
+    "features": [
+      "Neuroscience",
+      "Scientific Discoveries"
+    ],
+    "advantages": [
+      "Explore introductory neuroscience articles and illustrated explanations of brain functions."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.brainfacts.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.brainfacts.org/",
+      "page_title": "BrainFacts",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "BrainFacts | Sanuwar Web Directory",
+      "description": "Explore introductory neuroscience articles and illustrated explanations of brain functions."
+    }
+  },
+  {
+    "id": "society-for-neuroscience",
+    "slug": "society-for-neuroscience",
+    "name": "Society for Neuroscience",
+    "url": "https://www.sfn.org/",
+    "category": "science",
+    "subcategories": [
+      "neuroscience",
+      "research-collaboration"
+    ],
+    "tags": [
+      "Neuroscience",
+      "Research collaboration"
+    ],
+    "description": "Find neuroscience publications, scientific meetings and professional community resources.",
+    "detail": "Explore brain structures and functions, then follow the cited literature for the underlying evidence.",
+    "features": [
+      "Neuroscience",
+      "Research collaboration"
+    ],
+    "advantages": [
+      "Find neuroscience publications, scientific meetings and professional community resources."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.sfn.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.sfn.org/",
+      "page_title": "Society for Neuroscience - Society for Neuroscience - Advancing the Understanding of the Brain and Nervous System",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Society for Neuroscience | Sanuwar Web Directory",
+      "description": "Find neuroscience publications, scientific meetings and professional community resources."
+    }
+  },
+  {
+    "id": "google-patents",
+    "slug": "google-patents",
+    "name": "Google Patents",
+    "url": "https://patents.google.com/",
+    "category": "science",
+    "subcategories": [
+      "patents",
+      "research-databases"
+    ],
+    "tags": [
+      "Patents",
+      "Research databases"
+    ],
+    "description": "Look up published patents by number, inventor or keyword and review cited documents.",
+    "detail": "Search by publication number or inventor and inspect the original filing and related patent family.",
+    "features": [
+      "Patents",
+      "Research databases"
+    ],
+    "advantages": [
+      "Look up published patents by number, inventor or keyword and review cited documents."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://patents.google.com/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://patents.google.com/",
+      "page_title": "Google Patents",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Google Patents | Sanuwar Web Directory",
+      "description": "Look up published patents by number, inventor or keyword and review cited documents."
+    },
+    "favicon": "/assets/web-directory/google-patents.png"
+  },
+  {
+    "id": "paraview",
+    "slug": "paraview",
+    "name": "ParaView",
+    "url": "https://www.paraview.org/",
+    "category": "science",
+    "subcategories": [
+      "scientific-visualization"
+    ],
+    "tags": [
+      "Scientific Visualization"
+    ],
+    "description": "Explore open-source tools for rendering and analyzing scientific datasets.",
+    "detail": "Choose a visualization suited to the data’s geometry, units and range.",
+    "features": [
+      "Scientific Visualization"
+    ],
+    "advantages": [
+      "Explore open-source tools for rendering and analyzing scientific datasets."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.paraview.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.paraview.org/",
+      "page_title": "ParaView - Open-source, multi-platform data analysis and visualization application",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "ParaView | Sanuwar Web Directory",
+      "description": "Explore open-source tools for rendering and analyzing scientific datasets."
+    },
+    "favicon": "/assets/web-directory/paraview.png"
+  },
+  {
+    "id": "r-project",
+    "slug": "r-project",
+    "name": "R Project",
+    "url": "https://www.r-project.org/",
+    "category": "science",
+    "subcategories": [
+      "statistics",
+      "scientific-visualization"
+    ],
+    "tags": [
+      "Statistics",
+      "Scientific Visualization"
+    ],
+    "description": "Find the statistical computing environment, documentation and links to package repositories.",
+    "detail": "Choose a statistical method or indicator and check its assumptions and definitions.",
+    "features": [
+      "Statistics",
+      "Scientific Visualization"
+    ],
+    "advantages": [
+      "Find the statistical computing environment, documentation and links to package repositories."
+    ],
+    "limitations": [
+      "Definitions, units and coverage differ between datasets and releases."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Desktop",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.r-project.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.r-project.org/",
+      "page_title": "R: The R Project for Statistical Computing",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "R Project | Sanuwar Web Directory",
+      "description": "Find the statistical computing environment, documentation and links to package repositories."
+    },
+    "favicon": "/assets/web-directory/r-project.png"
+  },
+  {
+    "id": "uk-research-and-innovation-funding-finder",
+    "slug": "uk-research-and-innovation-funding-finder",
+    "name": "UK Research and Innovation Funding Finder",
+    "url": "https://www.ukri.org/opportunity/",
+    "category": "science",
+    "subcategories": [
+      "research-funding"
+    ],
+    "tags": [
+      "Research Funding"
+    ],
+    "description": "Search funding opportunities by research council and review the call’s eligibility and deadline.",
+    "detail": "Read the funder’s original call for applicant eligibility, dates and the permitted budget.",
+    "features": [
+      "Research Funding"
+    ],
+    "advantages": [
+      "Search funding opportunities by research council and review the call’s eligibility and deadline."
+    ],
+    "limitations": [
+      "Availability depends on the call’s deadline, eligibility rules and funding cycle."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.ukri.org/opportunity/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.ukri.org/opportunity/",
+      "page_title": "Opportunities – UKRI",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "UK Research and Innovation Funding Finder | Sanuwar Web Directory",
+      "description": "Search funding opportunities by research council and review the call’s eligibility and deadline."
+    }
+  },
+  {
+    "id": "anusandhan-national-research-foundation",
+    "slug": "anusandhan-national-research-foundation",
+    "name": "Anusandhan National Research Foundation",
+    "url": "https://www.anrf.gov.in/",
+    "category": "science",
+    "subcategories": [
+      "research-funding"
+    ],
+    "tags": [
+      "Research Funding"
+    ],
+    "description": "Find Indian research funding programs and check scheme-specific requirements on the foundation’s portal.",
+    "detail": "Read the funder’s original call for applicant eligibility, dates and the permitted budget.",
+    "features": [
+      "Research Funding"
+    ],
+    "advantages": [
+      "Find Indian research funding programs and check scheme-specific requirements on the foundation’s portal."
+    ],
+    "limitations": [
+      "Availability depends on the call’s deadline, eligibility rules and funding cycle."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.anrf.gov.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.anrf.gov.in/",
+      "page_title": "ANRF Home",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Anusandhan National Research Foundation | Sanuwar Web Directory",
+      "description": "Find Indian research funding programs and check scheme-specific requirements on the foundation’s portal."
+    }
+  },
+  {
+    "id": "national-science-foundation-funding",
+    "slug": "national-science-foundation-funding",
+    "name": "National Science Foundation Funding",
+    "url": "https://www.nsf.gov/funding",
+    "category": "science",
+    "subcategories": [
+      "research-funding"
+    ],
+    "tags": [
+      "Research Funding"
+    ],
+    "description": "Browse funding opportunities by program and read the original solicitation.",
+    "detail": "Read the funder’s original call for applicant eligibility, dates and the permitted budget.",
+    "features": [
+      "Research Funding"
+    ],
+    "advantages": [
+      "Browse funding opportunities by program and read the original solicitation."
+    ],
+    "limitations": [
+      "Availability depends on the call’s deadline, eligibility rules and funding cycle."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      8,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.nsf.gov/funding"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.nsf.gov/funding",
+      "page_title": "Funding at NSF | NSF - U.S. National Science Foundation",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "National Science Foundation Funding | Sanuwar Web Directory",
+      "description": "Browse funding opportunities by program and read the original solicitation."
+    },
+    "favicon": "/assets/web-directory/national-science-foundation-funding.png"
+  },
+  {
+    "id": "nist-chemistry-webbook",
+    "slug": "nist-chemistry-webbook",
+    "name": "NIST Chemistry WebBook",
+    "url": "https://webbook.nist.gov/chemistry/",
+    "category": "science",
+    "subcategories": [
+      "chemistry-research",
+      "research-databases"
+    ],
+    "tags": [
+      "Chemistry Research",
+      "Research databases"
+    ],
+    "description": "Look up reference thermochemical and spectroscopic measurements by chemical name or formula.",
+    "detail": "Match a reference value to the substance, units and measurement conditions recorded by the source.",
+    "features": [
+      "Chemistry Research",
+      "Research databases"
+    ],
+    "advantages": [
+      "Look up reference thermochemical and spectroscopic measurements by chemical name or formula."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://webbook.nist.gov/chemistry/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://webbook.nist.gov/chemistry/",
+      "page_title": "NIST Chemistry WebBook",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "NIST Chemistry WebBook | Sanuwar Web Directory",
+      "description": "Look up reference thermochemical and spectroscopic measurements by chemical name or formula."
+    },
+    "favicon": "/assets/web-directory/nist-chemistry-webbook.png"
+  },
+  {
+    "id": "scielo",
+    "slug": "scielo",
+    "name": "SciELO",
+    "url": "https://scielo.org/en/",
+    "category": "science",
+    "subcategories": [
+      "open-access-publications",
+      "scientific-journals"
+    ],
+    "tags": [
+      "Open-access publications",
+      "Scientific journals"
+    ],
+    "description": "Discover open-access scientific journals from participating national collections.",
+    "detail": "Look for the version of record and read the license before reusing text or figures.",
+    "features": [
+      "Open-access publications",
+      "Scientific journals"
+    ],
+    "advantages": [
+      "Discover open-access scientific journals from participating national collections."
+    ],
+    "limitations": [
+      "The license and review status apply to the individual record and version."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://scielo.org/en/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.scielo.org/en/",
+      "page_title": "Home",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "SciELO | Sanuwar Web Directory",
+      "description": "Discover open-access scientific journals from participating national collections."
+    }
+  },
+  {
+    "id": "science-india-isro-data-centre",
+    "slug": "science-india-isro-data-centre",
+    "name": "Science India ISRO Data Centre",
+    "url": "https://www.issdc.gov.in/",
+    "category": "science",
+    "subcategories": [
+      "space-exploration",
+      "public-datasets"
+    ],
+    "tags": [
+      "Space exploration",
+      "Public datasets"
+    ],
+    "description": "Find Indian space science mission archives and instructions for accessing their released datasets.",
+    "detail": "Start with the mission page for its objectives and instruments, then follow links to science results.",
+    "features": [
+      "Space exploration",
+      "Public datasets"
+    ],
+    "advantages": [
+      "Find Indian space science mission archives and instructions for accessing their released datasets."
+    ],
+    "limitations": [
+      "Definitions, units and coverage differ between datasets and releases."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://www.issdc.gov.in/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://www.issdc.gov.in/",
+      "page_title": "ISSDC",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Science India ISRO Data Centre | Sanuwar Web Directory",
+      "description": "Find Indian space science mission archives and instructions for accessing their released datasets."
+    }
+  },
+  {
+    "id": "earth-system-science-data",
+    "slug": "earth-system-science-data",
+    "name": "Earth System Science Data",
+    "url": "https://essd.copernicus.org/",
+    "category": "science",
+    "subcategories": [
+      "scientific-journals",
+      "environmental-science",
+      "public-datasets"
+    ],
+    "tags": [
+      "Scientific journals",
+      "Environmental science",
+      "Public datasets"
+    ],
+    "description": "Find peer-reviewed descriptions of earth science datasets and follow links to the underlying observations.",
+    "detail": "Browse journals by field and check the article type, publication date and journal policies.",
+    "features": [
+      "Scientific journals",
+      "Environmental science",
+      "Public datasets"
+    ],
+    "advantages": [
+      "Find peer-reviewed descriptions of earth science datasets and follow links to the underlying observations."
+    ],
+    "limitations": [
+      "Definitions, units and coverage differ between datasets and releases."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://essd.copernicus.org/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://essd.copernicus.org/",
+      "page_title": "ESSD - Recent",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "Earth System Science Data | Sanuwar Web Directory",
+      "description": "Find peer-reviewed descriptions of earth science datasets and follow links to the underlying observations."
+    }
+  },
+  {
+    "id": "international-science-council",
+    "slug": "international-science-council",
+    "name": "International Science Council",
+    "url": "https://council.science/",
+    "category": "science",
+    "subcategories": [
+      "research-collaboration",
+      "open-science"
+    ],
+    "tags": [
+      "Research collaboration",
+      "Open Science"
+    ],
+    "description": "Explore international scientific programs and reports on the practice of open science.",
+    "detail": "Find author identifiers, shared project spaces and manuscript tools suited to your collaborators.",
+    "features": [
+      "Research collaboration",
+      "Open Science"
+    ],
+    "advantages": [
+      "Explore international scientific programs and reports on the practice of open science."
+    ],
+    "limitations": [
+      "The public record can link to third-party material with separate access conditions."
+    ],
+    "pricing": "Free",
+    "free_plan": true,
+    "registration": "Varies by activity",
+    "platform": "Web",
+    "languages": [
+      "English"
+    ],
+    "region": "Check the individual provider’s access conditions.",
+    "scores": [
+      9,
+      8,
+      9,
+      8,
+      9,
+      8
+    ],
+    "featured": false,
+    "editors_choice": false,
+    "hidden_gem": false,
+    "verified": "verified",
+    "last_verified": "2026-12-01",
+    "published": true,
+    "enabled": true,
+    "availability": "online",
+    "safety": "general",
+    "ad_eligible": false,
+    "research_sources": [
+      "https://council.science/"
+    ],
+    "verification_evidence": {
+      "http_status": 200,
+      "final_url": "https://council.science/",
+      "page_title": "Homepage – International Science Council - International Science Council",
+      "scope": "Official public resource page checked."
+    },
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "seo": {
+      "title": "International Science Council | Sanuwar Web Directory",
+      "description": "Explore international scientific programs and reports on the practice of open science."
     }
   }
 ]

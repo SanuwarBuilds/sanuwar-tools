@@ -1,7 +1,7 @@
 # Directory completion dashboard
 
-Verified placements: 918 / 36,280 (2.53%).
-Published websites: 460. Last verification: 2026-12-01.
+Verified placements: 1,084 / 36,280 (2.988%).
+Published websites: 543. Last verification: 2026-12-01.
 
 The denominator counts eligible subcategory placements. Main rankings reuse the same websites. A complete ranking has 40 reviewed entries. Empty and incomplete topics remain queued for research. A shortage has not been established merely because fewer than 40 sites have been found.
 
@@ -11,14 +11,14 @@ The denominator counts eligible subcategory placements. Main rankings reuse the 
 | Requested subcategories | 918 |
 | Eligible subcategories | 907 |
 | Required placements | 36,280 |
-| Published eligible placements | 918 |
-| Missing placements | 35,362 |
-| Unique catalog websites | 485 |
-| Verified websites | 478 |
-| Published websites | 460 |
+| Published eligible placements | 1,084 |
+| Missing placements | 35,196 |
+| Unique catalog websites | 568 |
+| Verified websites | 561 |
+| Published websites | 543 |
 
-Main rankings: complete 4, incomplete 38, empty 0, blocked 1.
-Subcategories: complete 11, incomplete 175, empty 721, blocked 11.
+Main rankings: complete 6, incomplete 36, empty 0, blocked 1.
+Subcategories: complete 11, incomplete 223, empty 673, blocked 11.
 
 ## Main rankings and subcategories
 
@@ -30,7 +30,7 @@ Subcategories: complete 11, incomplete 175, empty 721, blocked 11.
 | programming | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | hosting | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | education | 40 | 48 | 48 | 48 | 48 | 0 | 0 | 0 | 100% | COMPLETE |  |
-| design | 40 | 5 | 5 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| design | 40 | 50 | 50 | 49 | 49 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | photography | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | music | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | documents | 40 | 48 | 48 | 48 | 48 | 0 | 0 | 0 | 100% | COMPLETE |  |
@@ -41,7 +41,7 @@ Subcategories: complete 11, incomplete 175, empty 721, blocked 11.
 | shopping | 40 | 3 | 3 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | social | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | news | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
-| science | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| science | 40 | 45 | 45 | 45 | 45 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | health | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | travel | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | books | 40 | 53 | 53 | 52 | 52 | 0 | 0 | 0 | 100% | COMPLETE |  |
@@ -255,35 +255,35 @@ Subcategories: complete 11, incomplete 175, empty 721, blocked 11.
 | education/exam-results | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
 | education/student-resources | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
 | education/teacher-resources | 40 | 11 | 11 | 11 | 11 | 29 | 0 | 0 | 27.5% | INCOMPLETE |  |
-| design/graphic-design | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/logo-makers | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/posters | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/thumbnails | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/banners | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/ui-ux | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/fonts | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
-| design/icons | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/svg-resources | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| design/stock-photos | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| design/stock-videos | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/illustrations | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/color-palettes | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/templates | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/mockups | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/3d-design | 40 | 1 | 1 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/animation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/digital-art | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/wallpapers | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/background-removal | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/vector-graphics | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/typography | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| design/design-inspiration | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/business-card-design | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/invitation-card-design | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/infographic-makers | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/social-media-templates | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/presentation-templates | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| design/free-design-assets | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
+| design/graphic-design | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| design/logo-makers | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| design/posters | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| design/thumbnails | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| design/banners | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| design/ui-ux | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| design/fonts | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| design/icons | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| design/svg-resources | 40 | 7 | 7 | 7 | 7 | 33 | 0 | 0 | 17.5% | INCOMPLETE |  |
+| design/stock-photos | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| design/stock-videos | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| design/illustrations | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| design/color-palettes | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| design/templates | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| design/mockups | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| design/3d-design | 40 | 5 | 5 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| design/animation | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| design/digital-art | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| design/wallpapers | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| design/background-removal | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| design/vector-graphics | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| design/typography | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| design/design-inspiration | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| design/business-card-design | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| design/invitation-card-design | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| design/infographic-makers | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| design/social-media-templates | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| design/presentation-templates | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| design/free-design-assets | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
 | photography/photo-editing | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | photography/video-editing | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | photography/image-compression | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
@@ -546,32 +546,32 @@ Subcategories: complete 11, incomplete 175, empty 721, blocked 11.
 | news/investigative-journalism | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | news/news-archives | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | news/current-affairs | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/scientific-journals | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/research-papers | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/academic-search-engines | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/research-databases | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/open-access-publications | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/citation-tools | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| science/astronomy | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/space-exploration | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
-| science/earth-science | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/environmental-science | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/laboratory-simulations | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| science/scientific-calculators | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/public-datasets | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/statistics | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/patents | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/research-collaboration | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/biotechnology | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/genetics | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/neuroscience | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/medical-research | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/physics-research | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/chemistry-research | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/scientific-visualization | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/scientific-discoveries | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/research-funding | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| science/open-science | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
+| science/scientific-journals | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| science/research-papers | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| science/academic-search-engines | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| science/research-databases | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| science/open-access-publications | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| science/citation-tools | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| science/astronomy | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| science/space-exploration | 40 | 7 | 7 | 7 | 7 | 33 | 0 | 0 | 17.5% | INCOMPLETE |  |
+| science/earth-science | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| science/environmental-science | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| science/laboratory-simulations | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| science/scientific-calculators | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| science/public-datasets | 40 | 7 | 7 | 7 | 7 | 33 | 0 | 0 | 17.5% | INCOMPLETE |  |
+| science/statistics | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| science/patents | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| science/research-collaboration | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| science/biotechnology | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| science/genetics | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| science/neuroscience | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| science/medical-research | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| science/physics-research | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| science/chemistry-research | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| science/scientific-visualization | 40 | 7 | 7 | 7 | 7 | 33 | 0 | 0 | 17.5% | INCOMPLETE |  |
+| science/scientific-discoveries | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| science/research-funding | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| science/open-science | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
 | health/medical-information | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
 | health/doctor-consultation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | health/medicine-information | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |

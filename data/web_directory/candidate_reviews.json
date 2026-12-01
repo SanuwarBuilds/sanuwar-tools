@@ -1742,5 +1742,552 @@
     "title": "Human Verification",
     "checked": "2026-12-01",
     "reason": "Direct check could not confirm the public catalog or this service needs a separate identity review."
+  },
+  {
+    "name": "Adobe Express",
+    "source": "https://www.adobe.com/express/graphic-design",
+    "category": "design",
+    "topics": [
+      "graphic-design",
+      "templates",
+      "social-media-templates"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.adobe.com/express/graphic-design",
+    "title": "Access Denied",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Canva",
+    "source": "https://www.canva.com/create/",
+    "category": "design",
+    "topics": [
+      "graphic-design",
+      "templates",
+      "posters",
+      "banners"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.canva.com/create/",
+    "title": "Canva",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "VistaCreate",
+    "source": "https://create.vista.com/templates/",
+    "category": "design",
+    "topics": [
+      "templates",
+      "social-media-templates",
+      "graphic-design"
+    ],
+    "observed_status": 403,
+    "final_url": "https://create.vista.com/templates/",
+    "title": "Attention Required! | Cloudflare",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "MOO",
+    "source": "https://www.moo.com/us/business-cards/templates",
+    "category": "design",
+    "topics": [
+      "business-card-design",
+      "templates"
+    ],
+    "observed_status": 404,
+    "final_url": "https://www.moo.com/us/business-cards/templates/",
+    "title": "Oh no, a 404! | MOO (United States)",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Looka",
+    "source": "https://looka.com/logo-maker/",
+    "category": "design",
+    "topics": [
+      "logo-makers"
+    ],
+    "observed_status": 403,
+    "final_url": "https://looka.com/logo-maker/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Namecheap Logo Maker",
+    "source": "https://www.namecheap.com/logo-maker/",
+    "category": "design",
+    "topics": [
+      "logo-makers"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.namecheap.com/logo-maker/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Figma",
+    "source": "https://www.figma.com/community",
+    "category": "design",
+    "topics": [
+      "ui-ux",
+      "templates",
+      "design-inspiration"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.figma.com/community",
+    "title": "ERROR: The request could not be satisfied",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Unsplash",
+    "source": "https://unsplash.com/wallpapers",
+    "category": "design",
+    "topics": [
+      "stock-photos",
+      "wallpapers"
+    ],
+    "observed_status": 401,
+    "final_url": "https://unsplash.com/.within.website?redir=%2Fwallpapers",
+    "title": "Checking your browser before accessing unsplash.com",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Pexels",
+    "source": "https://www.pexels.com/videos/",
+    "category": "design",
+    "topics": [
+      "stock-videos",
+      "stock-photos"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.pexels.com/videos/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Coolors",
+    "source": "https://coolors.co/generate",
+    "category": "design",
+    "topics": [
+      "color-palettes"
+    ],
+    "observed_status": 403,
+    "final_url": "https://coolors.co/generate",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "remove.bg",
+    "source": "https://www.remove.bg/",
+    "category": "design",
+    "topics": [
+      "background-removal"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting",
+    "title": "Canva",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Freepik",
+    "source": "https://www.freepik.com/",
+    "category": "design",
+    "topics": [
+      "graphic-design",
+      "mockups",
+      "templates"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.freepik.com/",
+    "title": "That request didn't go through. Our security filter flagged something. You don't have permission to access this page.",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "JPL Jupiter Wallpaper",
+    "source": "https://www.jpl.nasa.gov/images/pia21385-jupiter-wallpaper/",
+    "category": "design",
+    "topics": [
+      "wallpapers"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.jpl.nasa.gov/images/pia21385-jupiter-wallpaper/",
+    "title": "ERROR: The request could not be satisfied",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Rawpixel",
+    "source": "https://www.rawpixel.com/public-domain",
+    "category": "design",
+    "topics": [
+      "stock-photos",
+      "illustrations"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.rawpixel.com/public-domain",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "SVG Backgrounds",
+    "source": "https://www.svgbackgrounds.com/",
+    "category": "design",
+    "topics": [
+      "svg-resources",
+      "graphic-design"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.svgbackgrounds.com/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Business Card Land",
+    "source": "https://www.businesscardland.com/",
+    "category": "design",
+    "topics": [
+      "business-card-design"
+    ],
+    "observed_status": "SSLError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "PosterMyWall Banners",
+    "source": "https://www.postermywall.com/index.php/l/banner-maker",
+    "category": "design",
+    "topics": [
+      "banners"
+    ],
+    "observed_status": 404,
+    "final_url": "https://www.postermywall.com/index.php/l/banner-maker",
+    "title": "Oops! | PosterMyWall",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Indian Academy of Sciences Journals",
+    "source": "https://www.ias.ac.in/Journals/Overview/",
+    "category": "science",
+    "topics": [
+      "scientific-journals",
+      "research-papers"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.ias.ac.in/Journals/Overview/",
+    "title": "403 Forbidden",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "PLOS",
+    "source": "https://plos.org/",
+    "category": "science",
+    "topics": [
+      "scientific-journals",
+      "open-access-publications"
+    ],
+    "observed_status": 403,
+    "final_url": "https://plos.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "DOAJ",
+    "source": "https://doaj.org/",
+    "category": "science",
+    "topics": [
+      "scientific-journals",
+      "academic-search-engines",
+      "open-access-publications"
+    ],
+    "observed_status": 403,
+    "final_url": "https://doaj.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Europe PMC",
+    "source": "https://europepmc.org/",
+    "category": "science",
+    "topics": [
+      "medical-research",
+      "research-papers",
+      "open-access-publications"
+    ],
+    "observed_status": 403,
+    "final_url": "https://europepmc.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Cochrane Library",
+    "source": "https://www.cochranelibrary.com/",
+    "category": "science",
+    "topics": [
+      "medical-research",
+      "research-databases"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.cochranelibrary.com/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "World Bank Open Data",
+    "source": "https://data.worldbank.org/",
+    "category": "science",
+    "topics": [
+      "public-datasets",
+      "statistics"
+    ],
+    "observed_status": 403,
+    "final_url": "https://data.worldbank.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Harvard Dataverse",
+    "source": "https://dataverse.harvard.edu/",
+    "category": "science",
+    "topics": [
+      "public-datasets",
+      "open-science",
+      "research-databases"
+    ],
+    "observed_status": 202,
+    "final_url": "https://dataverse.harvard.edu/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Figshare",
+    "source": "https://figshare.com/",
+    "category": "science",
+    "topics": [
+      "public-datasets",
+      "open-science",
+      "research-collaboration"
+    ],
+    "observed_status": 202,
+    "final_url": "https://figshare.com/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "European Southern Observatory",
+    "source": "https://www.eso.org/public/science/",
+    "category": "science",
+    "topics": [
+      "astronomy"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.eso.org/public/science/",
+    "title": "Science with ESO Telescopes | ESO",
+    "checked": "2026-12-01",
+    "reason": "This host already has a profile for another product. Review the destination before cross-listing."
+  },
+  {
+    "name": "US Geological Survey",
+    "source": "https://www.usgs.gov/",
+    "category": "science",
+    "topics": [
+      "earth-science",
+      "environmental-science",
+      "public-datasets"
+    ],
+    "observed_status": 202,
+    "final_url": "https://www.usgs.gov/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "NOAA Climate.gov",
+    "source": "https://www.climate.gov/",
+    "category": "science",
+    "topics": [
+      "earth-science",
+      "environmental-science"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.noaa.gov/climate",
+    "title": "ERROR: The request could not be satisfied",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "IPCC",
+    "source": "https://www.ipcc.ch/reports/",
+    "category": "science",
+    "topics": [
+      "environmental-science",
+      "open-access-publications"
+    ],
+    "observed_status": 403,
+    "final_url": "https://www.ipcc.ch/reports/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Desmos Scientific Calculator",
+    "source": "https://www.desmos.com/scientific",
+    "category": "science",
+    "topics": [
+      "scientific-calculators"
+    ],
+    "observed_status": 200,
+    "final_url": "https://www.desmos.com/scientific",
+    "title": "Desmos | Scientific Calculator",
+    "checked": "2026-12-01",
+    "reason": "This host already has a profile for another product. Review the destination before cross-listing."
+  },
+  {
+    "name": "Royal Society of Chemistry Journals",
+    "source": "https://pubs.rsc.org/",
+    "category": "science",
+    "topics": [
+      "chemistry-research",
+      "scientific-journals",
+      "research-papers"
+    ],
+    "observed_status": 403,
+    "final_url": "https://pubs.rsc.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "IUPAC Gold Book",
+    "source": "https://goldbook.iupac.org/",
+    "category": "science",
+    "topics": [
+      "chemistry-research",
+      "research-databases"
+    ],
+    "observed_status": 403,
+    "final_url": "https://goldbook.iupac.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "YourGenome",
+    "source": "https://www.yourgenome.org/",
+    "category": "science",
+    "topics": [
+      "genetics",
+      "biotechnology"
+    ],
+    "observed_status": "ConnectionError",
+    "final_url": null,
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "European Patent Office Espacenet",
+    "source": "https://worldwide.espacenet.com/",
+    "category": "science",
+    "topics": [
+      "patents",
+      "research-databases"
+    ],
+    "observed_status": 403,
+    "final_url": "https://worldwide.espacenet.com/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "WIPO PATENTSCOPE",
+    "source": "https://patentscope.wipo.int/",
+    "category": "science",
+    "topics": [
+      "patents"
+    ],
+    "observed_status": 200,
+    "final_url": "https://patentscope.wipo.int/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "JASP",
+    "source": "https://jasp-stats.org/",
+    "category": "science",
+    "topics": [
+      "statistics"
+    ],
+    "observed_status": 403,
+    "final_url": "https://jasp-stats.org/",
+    "title": "",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Research Organization Registry",
+    "source": "https://ror.org/",
+    "category": "science",
+    "topics": [
+      "research-databases",
+      "open-science"
+    ],
+    "observed_status": 429,
+    "final_url": "https://ror.org/",
+    "title": "Vercel Security Checkpoint",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "IUCr Journals",
+    "source": "https://journals.iucr.org/",
+    "category": "science",
+    "topics": [
+      "chemistry-research",
+      "scientific-journals"
+    ],
+    "observed_status": 403,
+    "final_url": "https://journals.iucr.org/",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
+  },
+  {
+    "name": "Royal Society Open Science",
+    "source": "https://royalsocietypublishing.org/journal/rsos",
+    "category": "science",
+    "topics": [
+      "scientific-journals",
+      "open-access-publications"
+    ],
+    "observed_status": 403,
+    "final_url": "https://royalsocietypublishing.org/journal/rsos",
+    "title": "Just a moment...",
+    "checked": "2026-12-01",
+    "reason": "Repeat the access and identity check before publication."
   }
 ]
