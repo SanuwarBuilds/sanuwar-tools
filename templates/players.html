@@ -2,12 +2,12 @@
 {% block bodyclass %}wb-players-page{% endblock %}
 {% block page_styles %}<link rel="stylesheet" href="/assets/css/players.css?v=5">{% endblock %}
 {% block content %}
-{% set streaming = ['m3u8-player', 'dash-player', 'cloud-video-player'] %}
+{% set streaming = ['m3u8-player', 'dash-player', 'cloud-video-player', 'terabox-player'] %}
 <section class="pl-hub wrap" aria-labelledby="players-title">
   <header class="pl-hub-hero">
     <span class="pl-hub-kicker">Player suite</span>
     <h1 id="players-title">Every player. <em>One shelf.</em></h1>
-    <p>Video, audio, HLS, DASH, MKV, subtitles and authorized cloud links. Your files are opened in the browser, not uploaded, and nothing needs an account or an install.</p>
+    <p>Video, audio, HLS, DASH, MKV, subtitles and authorized cloud links. Open local files in your browser or play public TeraBox links with iTeraPlay.</p>
     <div class="pl-hub-stats">
       <div class="pl-hub-stat"><strong>{{ players | length }}</strong><span>players</span></div>
       <div class="pl-hub-stat"><strong>0</strong><span>uploads</span></div>
@@ -38,7 +38,7 @@
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.4c0 4.4 3.1 8.1 7.5 9.6 4.4-1.5 7.5-5.2 7.5-9.6V6z"/><path d="m9 12 2.1 2.1L15.4 10"/></svg>
     <div>
       <strong>Private by default.</strong>
-      <p>Local files are decoded on this device and never leave it. Streaming players fetch only the link you paste; nothing is stored on our servers. Only play media you own or are allowed to access.</p>
+      <p>Local files are decoded on this device and never leave it. The TeraBox player sends your submitted share link to iTeraPlay for playback. Only play media you own or are allowed to access.</p>
     </div>
   </aside>
 </section>

@@ -31,6 +31,7 @@
     {"slug": "mp3-player", "name": "MP3 Player Online", "category": "Players", "icon": "MP3", "bundle": "players", "description": "Build a local MP3 playlist with shuffle, repeat and a live beat visualizer."},
     {"slug": "online-audio-player", "name": "Online Audio Player", "category": "Players", "icon": "AUD", "bundle": "players", "description": "Play an audio file or direct audio link with a waveform-style visualizer and speed control."},
     {"slug": "subtitle-player", "name": "Subtitle Player", "category": "Players", "icon": "SUB", "bundle": "players", "description": "Play a video with SRT or VTT subtitles, adjust timing and resize captions as they run."},
+    {"slug": "terabox-player", "name": "TeraBox Video Player", "category": "Players", "icon": "▶", "bundle": "players", "description": "Play a public TeraBox video share link with iTeraPlay."},
     {"slug": "cloud-video-player", "name": "Cloud Video Player", "category": "Players", "icon": "☁", "bundle": "players", "description": "Turn an authorized Google Drive, Dropbox or OneDrive share link into a playable media link."},
     {"slug": "base64", "name": "Base64 Encode / Decode", "category": "Encoding & Hashing", "icon": "64", "bundle": "text", "popular": true, "description": "Encode text to Base64 or decode Base64 back to readable text, with a URL-safe option."},
     {"slug": "base64-file-converter", "name": "Base64 File Converter", "category": "Encoding & Hashing", "icon": "⇄", "bundle": "text", "description": "Turn any file into a Base64 data URL, or decode a data URL back into a file."},

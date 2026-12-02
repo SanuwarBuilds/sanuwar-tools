@@ -729,3 +729,9 @@ html[data-theme="dark"] .pl-hub-tag { background: #1d2027; border-color: #2b303a
 }
 .pl-screen.pl-audio.is-native .pl-artwork { padding-bottom: 118px; }
 .pl-screen.pl-audio.is-native .pl-viz { bottom: 76px; }
+
+.pl-tera-form { display: grid; gap: .75rem; }
+.pl-tera-form label { font-weight: 650; }
+.pl-tera-form .tp-btn { justify-self: start; }
+.pl-tera-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.pl-tera-frame { display: block; width: 100%; height: clamp(420px, 76vh, 780px); border: 0; border-radius: 12px; }

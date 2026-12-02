@@ -206,6 +206,8 @@ def install(app):
                 f"connect-src {connect}; "
                 "worker-src 'self' blob:; media-src 'self' https: data: blob:; "
                 "object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'")
+        if request.path == '/tools/terabox-player' and response.status_code == 200:
+            response.headers['Content-Security-Policy'] += '; frame-src https://iteraplay.in'
         if request.path == '/signin' and response.status_code == 200:
             response.headers['Content-Security-Policy'] = (
                 "default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; "

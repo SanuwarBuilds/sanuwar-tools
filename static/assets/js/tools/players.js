@@ -1248,6 +1248,7 @@
       extras.append(T.panel("Authorized cloud links", el("div", { class: "pl-cloud-body" },
         el("p", { class: "tp-hint", text: "Only play media you own or are allowed to access. This player never stores the link or the file." }),
         providers,
+        el("a", { href: "/tools/terabox-player", text: "Open the TeraBox video player" }),
         el("div", { class: "pl-cloud-flags" }, cloudChip, cloudNote))));
     }
 
@@ -1521,6 +1522,43 @@
     visualizer: false,
     subtitles: true,
   }));
+
+  T.register("terabox-player", (root) => {
+    const input = el("input", { id: "terabox-share", class: "tp-input", type: "url", required: true,
+      placeholder: "https://www.terabox.com/s/…", autocomplete: "off", spellcheck: "false" });
+    const form = el("form", { class: "pl-tera-form" },
+      el("label", { for: input.id, text: "Public TeraBox video link" }), input,
+      el("small", { text: "Selecting Play sends this link to iTeraPlay." }),
+      el("button", { type: "submit", class: "tp-btn tp-btn-primary", text: "Play with iTeraPlay" }));
+    const output = el("div");
+    const domains = ["terabox.com", "1024tera.com", "1024terabox.com", "teraboxapp.com", "terasharelink.com",
+      "teraboxlink.com", "terafileshare.com", "freeterabox.com", "teraboxshare.com"];
+    input.addEventListener("input", () => input.setCustomValidity(""));
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      let share;
+      try { share = new URL(input.value.trim()); } catch { /* Handled by the validation below. */ }
+      const validHost = share && domains.some(domain => share.hostname === domain || share.hostname.endsWith("." + domain));
+      const validPath = share && (/^\/s\/[\w-]+\/?$/.test(share.pathname) ||
+        (/^\/(?:sharing\/(?:link|embed)|share\/link)\/?$/.test(share.pathname) && /^[\w-]+$/.test(share.searchParams.get("surl") || "")));
+      if (!validHost || !validPath || share.protocol !== "https:" || share.username || share.password || share.port) {
+        input.setCustomValidity("Paste a full HTTPS TeraBox video share link.");
+        input.reportValidity();
+        return;
+      }
+      const destination = new URL("https://iteraplay.in/");
+      destination.searchParams.set("url", share.href);
+      const external = el("a", { class: "tp-btn tp-btn-ghost", text: "Open on iTeraPlay ↗", href: destination.href,
+        target: "_blank", rel: "noopener noreferrer" });
+      const frame = el("iframe", { class: "pl-tera-frame", title: "iTeraPlay video player", src: destination.href,
+        referrerpolicy: "no-referrer", sandbox: "allow-scripts allow-forms allow-same-origin allow-presentation",
+        allow: "autoplay; fullscreen; picture-in-picture", allowfullscreen: true });
+      const close = el("button", { type: "button", class: "tp-btn tp-btn-ghost", text: "Close player",
+        onclick: () => { output.replaceChildren(); input.focus(); } });
+      output.replaceChildren(el("div", { class: "pl-tera-actions" }, external, close), frame);
+    });
+    root.replaceChildren(T.panel("", form), output);
+  });
 
   T.register("cloud-video-player", (root) => createPlayer(root, {
     kind: "video",
