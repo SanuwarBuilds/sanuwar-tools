@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/eduhelp-papers.css?v=3">{% endblock %}
+{% block content %}
+{% set i = 1 if assamese else 0 %}
+{% macro lesson(n=none, lang=assamese) -%}
+{{ url_for('hslc_maths', number=n, lang='as' if lang else none) }}
+{%- endmacro %}
+<article class="wb-page wrap papers student-reader" lang="{{ 'as' if assamese else 'en' }}">
+  <nav class="tp-crumb" aria-label="Breadcrumb"><a href="/eduhelp/papers">Previous-year papers</a>{% if number %} / <a href="{{ lesson() }}">HSLC Maths 2026</a>{% endif %}</nav>
+  <nav class="papers-actions student-language" aria-label="Solution language"><a lang="en" href="{{ lesson(number, false) }}" {% if not assamese %}aria-current="page"{% endif %}>English</a><a lang="as" href="{{ lesson(number, true) }}" {% if assamese %}aria-current="page"{% endif %}>অসমীয়া</a></nav>
+  {% if number %}
+    {% set question = questions[number] %}
+    <h1>Q{{ number }} · {{ question[i] }}</h1>
+    <p class="student-prompt">{{ question[2][0][i] }}</p>
+    <h2>{{ 'সমাধান' if assamese else 'Worked solution' }}</h2>
+    <ol class="student-steps">{% for pair in question[2][1:-1] %}<li>{{ pair[i] }}</li>{% endfor %}</ol>
+    <p class="student-answer"><strong>{{ question[2][-1][i] }}</strong></p>
+    <nav class="papers-actions"><a href="https://wa.me/?text={{ ('HSLC Maths 2026 · Q' ~ number ~ ' ' ~ 'https://sanuwartools.online' ~ lesson(number))|urlencode }}" target="_blank" rel="noopener noreferrer">{{ 'WhatsApp ত পঠিয়াওক' if assamese else 'Share Q' ~ number ~ ' on WhatsApp' }}</a><a href="{{ lesson() }}">{{ 'সকলো সমাধান' if assamese else 'All five solutions' }}</a></nav>
+  {% else %}
+    <h1>{{ 'HSLC গণিত 2026' if assamese else 'HSLC Maths 2026' }}</h1>
+    <p>{{ 'সাধাৰণ গণিতৰ C ছেটৰ পাঁচটা প্ৰশ্নৰ সমাধান। নিজে চেষ্টা কৰি তাৰ পিছত প্ৰতিটো ধাপ মিলাই চাওক।' if assamese else 'Five worked questions from General Mathematics, set C. Try a question on paper, then compare your steps.' }}</p>
+    <ul class="student-index">{% for n, question in questions.items() %}<li><a href="{{ lesson(n) }}"><strong>Q{{ n }}</strong> {{ question[i] }}</a></li>{% endfor %}</ul>
+  {% endif %}
+  <p><a href="{{ paper_url }}#page={{ 10 if not number or number <= 55 else 11 }}" target="_blank" rel="noopener noreferrer">{{ 'মূল প্ৰশ্নকাকত খোলক' if assamese else 'Open original question paper' }}</a> · B26-GM · Set C · JobAssam</p>
+</article>
+{% endblock %}

@@ -633,23 +633,27 @@
 
   T.register("pdf-compress", (root) => {
     root.innerHTML = `<div class="tp-panel"><div class="js-file-slot"></div><div class="tp-cols"><label class="tp-field"><span class="tp-label">Method</span><select class="tp-select js-method"><option value="optimize">Optimize structure (safe)</option><option value="raster">Rasterize pages (stronger)</option></select></label><label class="tp-field"><span class="tp-label">Raster DPI</span><select class="tp-select js-dpi"><option value="96">96 DPI</option><option value="120" selected>120 DPI</option><option value="150">150 DPI</option></select></label><label class="tp-field"><span class="tp-label">JPEG quality</span><select class="tp-select js-quality"><option value="0.55">55%</option><option value="0.7" selected>70%</option><option value="0.85">85%</option></select></label></div><div class="tp-actions"><button type="button" class="tp-btn tp-btn-primary" data-run disabled>Compress PDF</button></div><div class="tp-file-list js-files"></div><p class="tp-hint">Rasterizing turns each page into an image — excellent for scans, but text stops being selectable.</p></div>`;
+    const requestedKB = Number(new URLSearchParams(location.search).get("kb"));
+    const limit = Number.isInteger(requestedKB) && requestedKB >= 1 && requestedKB <= 20000 ? requestedKB * 1000 : 0;
+    if (limit) q(".js-file-slot", root).before(el("p", { class: "tp-hint" }, `Form limit: ${requestedKB} KB. Check the finished size before downloading.`));
     let file = null;
-    const drop = fileDrop({ accept: ".pdf,application/pdf", label: "Drop a PDF to compress", onFiles: ([selected]) => { file = selected; q("[data-run]", root).disabled = false; status(root, `${selected.name} · ${fmtBytes(selected.size)}`, "info"); }});
+    const drop = fileDrop({ accept: ".pdf,application/pdf", label: "Drop a PDF to compress", onFiles: ([selected]) => { file = selected; q(".js-files", root).replaceChildren(); q("[data-run]", root).disabled = false; status(root, `${selected.name} · ${fmtBytes(selected.size)}`, "info"); }});
     q(".js-file-slot", root).append(drop.node);
     q("[data-run]", root).addEventListener("click", async () => {
+      const input = file;
       const method = q(".js-method", root).value;
       q("[data-run]", root).disabled = true;
       try {
         let blob;
         if (method === "optimize") {
           status(root, "Rewriting PDF structure…", "info");
-          const doc = await PDFLib.PDFDocument.load(new Uint8Array(await readFile(file, "buffer")), { ignoreEncryption: true, updateMetadata: false });
+          const doc = await PDFLib.PDFDocument.load(new Uint8Array(await readFile(input, "buffer")), { ignoreEncryption: true, updateMetadata: false });
           const bytes = await doc.save({ useObjectStreams: true });
           blob = new Blob([bytes], { type: "application/pdf" });
         } else {
           const dpi = Number(q(".js-dpi", root).value);
           const quality = Number(q(".js-quality", root).value);
-          const pdf = await readPdf(file);
+          const pdf = await readPdf(input);
           const { jsPDF } = window.jspdf;
           let doc = null;
           for (let index = 1; index <= pdf.numPages; index += 1) {
@@ -666,6 +670,17 @@
             doc.addImage(image, "JPEG", 0, 0, pageWidth, pageHeight, undefined, "FAST");
           }
           blob = doc.output("blob");
+        }
+        if (file !== input) return;
+        if (limit) {
+          const result = blob.size < input.size ? blob : input;
+          const fits = result.size <= limit;
+          const row = el("div", { class: "tp-file-row" }, el("strong", {}, `Final size: ${(result.size / 1000).toFixed(3)} KB · limit ${requestedKB} KB`));
+          if (fits) row.append(el("button", { type: "button", class: "tp-btn tp-btn-primary",
+            onclick: () => download(result === input ? input.name : `compressed-${input.name}`, result, "application/pdf") }, "Download PDF"));
+          q(".js-files", root).replaceChildren(row);
+          status(root, fits ? "Ready for your form." : "Above the limit. Try rasterizing with lower DPI and JPEG quality, or use a smaller source.", fits ? "ok" : "info");
+          return;
         }
         const outputName = `compressed-${(file.name || "document").replace(/\.pdf$/i, "")}.pdf`;
         download(outputName, blob, "application/pdf");

@@ -91,6 +91,9 @@
             <div class="papers-paper-actions">
             <a class="papers-open" href="{{ paper.url }}" target="_blank" rel="noopener noreferrer"
               aria-label="Open {{ paper.subject }}, {{ number }}, on {{ paper.source }}">{% if paper.format == 'web' %}View paper{% else %}Open PDF{% endif %} <span aria-hidden="true">↗</span></a>
+            {% if paper.year == 2026 and paper.subject == 'General Mathematics' and exam == 'hslc' %}
+            <a class="papers-open" href="{{ url_for('hslc_maths') }}">5 worked solutions · English / অসমীয়া</a>
+            {% endif %}
             {% if paper.solution %}
             <a class="papers-open" href="{{ paper.solution }}" target="_blank" rel="noopener noreferrer"
               aria-label="Worked solution for {{ paper.subject }}, {{ number }}">Solution <span aria-hidden="true">↗</span></a>

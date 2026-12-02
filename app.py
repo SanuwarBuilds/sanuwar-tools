@@ -23,6 +23,7 @@ import seo
 from tool_guides import API_STUDIO_HELP, GUIDES, STUDY_TOOL_HELP
 import monetization
 import user_auth
+from student_maths import MATHS_PATH, PAPER_URL, QUESTIONS
 import visitor_analytics
 from cover_images import thumbnail_receipt
 from download_metadata import utc_now, upload_time, album_metadata, download_size
@@ -647,6 +648,30 @@ def eduhelp_scholarships():
                (not level or level in scheme['levels'])]
     return render_template('eduhelp_scholarships.html', schemes=matches, regions=regions,
                            levels=levels, region=region, level=level)
+
+
+@app.get(MATHS_PATH, defaults={'number': None})
+@app.get(MATHS_PATH + '/q<int:number>')
+def hslc_maths(number):
+    if number is not None and number not in QUESTIONS:
+        abort(404)
+    return render_template('hslc_maths.html', number=number, questions=QUESTIONS,
+                           paper_url=PAPER_URL, assamese=request.args.get('lang') == 'as')
+
+
+@app.get('/eduhelp/form-files')
+def student_form_files():
+    pdf_available = any(tool['slug'] == 'pdf-compress' for tool in load_tool_catalog()['tools'])
+    photo_available = photo_tools_available(safe_read(TOOLS_CONFIG_REL))
+    kind = request.args.get('kind')
+    kb = request.args.get('kb', type=int)
+    if kb and 1 <= kb <= 20000:
+        if kind == 'photo' and photo_available:
+            return redirect(url_for('photo_tools', mode='photo', kb=kb))
+        if kind == 'pdf' and pdf_available:
+            return redirect(url_for('tool_page', slug='pdf-compress', kb=kb))
+    return render_template('student_form_files.html', pdf_available=pdf_available,
+                           invalid=bool(request.args))
 
 
 @app.get('/eduhelp/papers')

@@ -16,9 +16,14 @@ from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.dialects.sqlite import insert as sqlite_insert
 from sqlalchemy.pool import NullPool
 
+from student_maths import MATHS_PATH, QUESTIONS
+
 IST = ZoneInfo('Asia/Kolkata')
 PAGES = {'/': 'Home', '/downloads': 'Downloads', '/download.html': 'Downloads',
          '/photo-tools': 'Photo Tools', '/about': 'About', '/contact': 'Contact', '/privacy': 'Privacy'}
+SOLUTION_PAGES = {f'{MATHS_PATH}/q{n}': f'Maths 2026 Q{n}' for n in QUESTIONS}
+PAGES.update({MATHS_PATH: 'HSLC Maths 2026', '/eduhelp/papers': 'Exam papers',
+              '/eduhelp/form-files': 'Form files', **SOLUTION_PAGES})
 SOURCES = {'direct': 'Direct', 'google': 'Google', 'bing': 'Bing', 'social': 'Social', 'referral': 'Other websites'}
 DEVICES = {'mobile': 'Mobile', 'tablet': 'Tablet', 'desktop': 'Desktop'}
 KINDS = ('pageview', 'tool_open', 'download_click')
@@ -128,7 +133,13 @@ class AnalyticsStore:
             for offset in range(13,-1,-1):
                 day = (today-timedelta(days=offset)).isoformat()
                 series.append({'day': day, **daily.get(day, {'views': 0, 'visitors': 0})})
-            return {'days': days, 'timezone': 'Asia/Kolkata', 'started_at': overall['started'],
+            solution_views = since(days) & views & events.c.page.in_(list(SOLUTION_PAGES))
+            repeat_readers = (select(events.c.visitor).where(solution_views).group_by(events.c.visitor)
+                              .having(func.count(func.distinct(events.c.day)) >= 2).subquery())
+            return {'solution_readers': count(solution_views, True),
+                'returning_readers': c.execute(select(func.count()).select_from(repeat_readers)).scalar(),
+                'google_readers': count(solution_views & (events.c.source == 'google'), True),
+                'days': days, 'timezone': 'Asia/Kolkata', 'started_at': overall['started'],
                 'today_visitors': count(since(1) & views, True), 'today_views': count(since(1) & views),
                 'week_visitors': count(since(7) & views, True), 'total_visitors': overall['visitors'],
                 'total_views': overall['views'], 'period_visitors': count(since(days) & views, True),

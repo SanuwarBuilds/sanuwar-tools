@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/eduhelp-papers.css?v=3">{% endblock %}
+{% block content %}
+<section class="wb-page wrap papers student-reader">
+<nav class="tp-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/eduhelp">Eduhelp</a></nav>
+<h1>Prepare a form file</h1><p>Enter the upload limit printed on your application form. Check the finished size before downloading.</p>
+{% if photo_tools_available or pdf_available %}
+<form class="papers-filters" action="/eduhelp/form-files">
+<label class="papers-filter">File type<select name="kind">{% if photo_tools_available %}<option value="photo">Photo or signature</option>{% endif %}{% if pdf_available %}<option value="pdf">PDF document</option>{% endif %}</select></label>
+<label class="papers-filter">Maximum size (KB)<input type="number" min="1" max="20000" step="1" name="kb" required placeholder="e.g. 200"></label>
+<button class="button button-dark">Continue</button></form>
+{% if invalid %}<p role="alert">Choose an available file type and enter a limit from 1 to 20,000 KB.</p>{% endif %}
+{% else %}<p>File preparation is currently unavailable.</p>{% endif %}
+</section>
+{% endblock %}

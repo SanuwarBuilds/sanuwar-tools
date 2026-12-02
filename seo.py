@@ -8,6 +8,7 @@ from flask import Response, abort, g, request
 import security
 from download_metadata import upload_time
 from tool_guides import GUIDES
+from student_maths import MATHS_PATH, QUESTIONS
 
 ORIGIN = 'https://sanuwartools.online'
 SITE_UPDATED = '2026-11-12'
@@ -40,6 +41,9 @@ PAGES = {
                  'Play local videos, HLS and DASH streams, MKV files, MP3 playlists, subtitles and authorized cloud links in your browser. Files stay on your device.'),
 }
 EDUHELP_RESOURCES = {
+    MATHS_PATH: ('HSLC Maths 2026 Set C Worked Solutions', 'Study five worked General Mathematics questions in Assamese and English.'),
+    **{f'{MATHS_PATH}/q{n}': (f'HSLC Maths 2026 Set C Q{n} – {q[0]}', q[2][0][0]) for n, q in QUESTIONS.items()},
+    '/eduhelp/form-files': ('Prepare Photos and PDFs for Forms', 'Set a file size limit and prepare an application photo or PDF.'),
     '/eduhelp/doubts': ('Ask a Doubt and Make Notes', 'Ask study questions in English or Assamese and create downloadable PDF notes.'),
     '/eduhelp/videos': ('Class 9–12 Video Library', 'Find Assam Board and NCERT video lessons by class, subject, chapter and language.'),
     '/eduhelp/study': ('Class-wise Study Hub', 'Find NCERT Class 10 chapter notes, quizzes, guided labs and flashcards.'),

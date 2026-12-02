@@ -29,6 +29,8 @@
     ('form-file-checker', 'Check a form file', 'check')
   ] %}
   <nav class="file-shortcuts file-quick" aria-label="Quick actions">
+    <a href="/eduhelp/papers">{{ icon('education') }}<span>HSLC / HS papers</span></a>
+    <a href="/eduhelp/form-files">{{ icon('folder') }}<span>Form photos &amp; PDFs</span></a>
     {% if photo_tools_available %}<a href="{{ photo_link }}">{{ icon('image') }}<span>Resize to 50 KB</span></a>
     {% elif 'image-compressor' in tool_slugs %}<a href="/tools/image-compressor">{{ icon('image') }}<span>Compress an image</span></a>{% endif %}
     {% for slug, label, symbol in quick_actions if slug in tool_slugs %}

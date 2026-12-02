@@ -79,6 +79,16 @@ class VisitorAnalyticsTests(unittest.TestCase):
         for value in ('0','31','1000','x'):
             self.assertEqual(self.client.get('/api/admin/analytics?days='+value,base_url=ORIGIN).status_code,400)
 
+    def test_solution_readers_deduplicate_across_questions_and_return_days(self):
+        for number in (53, 55):
+            self.assertEqual(self.post(self.event(page=f'/eduhelp/maths-2026/q{number}', source='google')).status_code, 204)
+        self.post(self.event(page='/eduhelp/maths-2026', visitor_id=str(uuid.uuid4())))
+        self.assertEqual(self.store.summary()['returning_readers'], 0)
+        self.clock[0] += 86400
+        self.post(self.event(page='/eduhelp/maths-2026/q61'))
+        data = self.store.summary()
+        self.assertEqual((data['solution_readers'], data['google_readers'], data['returning_readers']), (1, 1, 1))
+
     def test_india_midnight_boundary_and_period_uniques(self):
         self.clock[0]-=20*60;self.post(self.event()) # 25 October 23:50 IST
         self.clock[0]+=20*60;self.post(self.event(source='google'))
