@@ -109,52 +109,52 @@
     },
     {
       "path": "downloads/torrent-websites",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/torrent-search-tools",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/torrent-clients",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/magnet-link-tools",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/peer-to-peer-file-sharing",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/software-downloads",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 33,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/windows-software-downloads",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/macos-software-downloads",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/linux-software-downloads",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 34,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/apk-downloads",
-      "missing": 39,
+      "missing": 38,
       "status": "INCOMPLETE"
     },
     {
@@ -164,93 +164,93 @@
     },
     {
       "path": "downloads/pc-games",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/mobile-games",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "downloads/music-downloads",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "downloads/video-downloads",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "downloads/e-books",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "downloads/file-hosting",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "downloads/file-sharing",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "downloads/download-managers",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "downloads/open-source-downloads",
       "missing": 38,
       "status": "INCOMPLETE"
     },
     {
+      "path": "downloads/music-downloads",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "downloads/video-downloads",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "downloads/e-books",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "downloads/file-hosting",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "downloads/file-sharing",
+      "missing": 35,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "downloads/download-managers",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "downloads/open-source-downloads",
+      "missing": 26,
+      "status": "INCOMPLETE"
+    },
+    {
       "path": "downloads/freeware",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/internet-archives",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/public-domain-resources",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/software-alternatives",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/old-software-archives",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/driver-downloads",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/firmware-downloads",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/piracy-and-copyright-education",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "downloads/digital-preservation",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "ai/ai-chatbots",
@@ -1594,138 +1594,138 @@
     },
     {
       "path": "gaming/browser-games",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/free-pc-games",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/mobile-games",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/cloud-gaming",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/game-stores",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/reviews",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/news",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/gaming-communities",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/legal-game-mods",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/emulators",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/retro-gaming",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/game-development",
       "missing": 39,
       "status": "INCOMPLETE"
     },
     {
-      "path": "gaming/game-assets",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/esports",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "gaming/chess",
+      "path": "gaming/cloud-gaming",
       "missing": 38,
       "status": "INCOMPLETE"
     },
     {
+      "path": "gaming/game-stores",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/reviews",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/news",
+      "missing": 34,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/gaming-communities",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/legal-game-mods",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/emulators",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/retro-gaming",
+      "missing": 36,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/game-development",
+      "missing": 34,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/game-assets",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/esports",
+      "missing": 39,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "gaming/chess",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
       "path": "gaming/puzzles",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/walkthroughs",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/gaming-statistics",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/multiplayer-games",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 34,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/educational-games",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/indie-games",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/open-source-games",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/gaming-hardware",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/game-price-comparison",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/gaming-benchmarks",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/game-servers",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "gaming/gaming-live-streams",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "finance/banking",
@@ -3759,128 +3759,128 @@
     },
     {
       "path": "agriculture/agriculture",
-      "missing": 39,
+      "missing": 33,
       "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/farming-technology",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/crops",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 35,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/agricultural-market-prices",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/weather",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/livestock",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 39,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/fisheries",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/climate-monitoring",
-      "missing": 39,
+      "missing": 35,
       "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/air-quality",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/natural-disasters",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 36,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/renewable-energy",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "agriculture/wildlife",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "agriculture/conservation",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "agriculture/organic-farming",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "agriculture/soil-information",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "agriculture/irrigation",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "agriculture/agricultural-equipment",
-      "missing": 40,
-      "status": "EMPTY"
-    },
-    {
-      "path": "agriculture/agricultural-education",
       "missing": 39,
       "status": "INCOMPLETE"
     },
     {
+      "path": "agriculture/wildlife",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "agriculture/conservation",
+      "missing": 34,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "agriculture/organic-farming",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "agriculture/soil-information",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "agriculture/irrigation",
+      "missing": 38,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "agriculture/agricultural-equipment",
+      "missing": 37,
+      "status": "INCOMPLETE"
+    },
+    {
+      "path": "agriculture/agricultural-education",
+      "missing": 34,
+      "status": "INCOMPLETE"
+    },
+    {
       "path": "agriculture/forest-resources",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 38,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/water-resources",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/earthquake-tracking",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/flood-monitoring",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/satellite-weather",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/sustainability",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 33,
+      "status": "INCOMPLETE"
     },
     {
       "path": "agriculture/recycling",
-      "missing": 40,
-      "status": "EMPTY"
+      "missing": 37,
+      "status": "INCOMPLETE"
     },
     {
       "path": "discovery/people-search",
@@ -7172,6 +7172,555 @@
       "title": "Prompting best practices - Claude Platform Docs",
       "checked": "2026-12-01",
       "reason": "Existing profile on this domain is for another product, or the destination now serves a different resource."
+    },
+    {
+      "name": "Academic Torrents",
+      "source": "https://academictorrents.com/browse.php",
+      "category": "downloads",
+      "topics": [
+        "torrent-websites",
+        "legal-torrent-indexes",
+        "torrent-search-tools"
+      ],
+      "observed_status": 200,
+      "final_url": "https://academictorrents.com/checkb.htm",
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Transmission",
+      "source": "https://transmissionbt.com/",
+      "category": "downloads",
+      "topics": [
+        "torrent-clients",
+        "magnet-link-tools",
+        "peer-to-peer-file-sharing"
+      ],
+      "observed_status": 403,
+      "final_url": "https://transmissionbt.com/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Deluge",
+      "source": "https://deluge-torrent.org/",
+      "category": "downloads",
+      "topics": [
+        "torrent-clients",
+        "peer-to-peer-file-sharing"
+      ],
+      "observed_status": "ReadTimeout",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "SwissTransfer",
+      "source": "https://www.swisstransfer.com/",
+      "category": "downloads",
+      "topics": [
+        "file-sharing",
+        "file-hosting"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.swisstransfer.com/en",
+      "title": "SwissTransfer - Send large files securely and free of charge",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Box",
+      "source": "https://www.box.com/",
+      "category": "downloads",
+      "topics": [
+        "file-hosting",
+        "file-sharing"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.box.com/",
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Google Play",
+      "source": "https://play.google.com/store/games",
+      "category": "downloads",
+      "topics": [
+        "android-app-stores",
+        "mobile-games"
+      ],
+      "observed_status": 200,
+      "final_url": "https://play.google.com/store/games",
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Musopen",
+      "source": "https://musopen.org/music/",
+      "category": "downloads",
+      "topics": [
+        "music-downloads",
+        "public-domain-resources"
+      ],
+      "observed_status": 403,
+      "final_url": "https://musopen.org/music/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Software Heritage",
+      "source": "https://www.softwareheritage.org/",
+      "category": "downloads",
+      "topics": [
+        "digital-preservation",
+        "old-software-archives"
+      ],
+      "observed_status": "SSLError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Intel Download Center",
+      "source": "https://www.intel.com/content/www/us/en/download-center/home.html",
+      "category": "downloads",
+      "topics": [
+        "driver-downloads",
+        "firmware-downloads"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.intel.com/content/www/us/en/download-center/home.html",
+      "title": "Access Denied",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Raspberry Pi Software",
+      "source": "https://www.raspberrypi.com/software/",
+      "category": "downloads",
+      "topics": [
+        "software-downloads",
+        "open-source-downloads"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.raspberrypi.com/software/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Newgrounds",
+      "source": "https://www.newgrounds.com/games",
+      "category": "gaming",
+      "topics": [
+        "browser-games",
+        "indie-games",
+        "gaming-communities"
+      ],
+      "observed_status": "ConnectionError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Epic Games Store",
+      "source": "https://store.epicgames.com/en-US/free-games",
+      "category": "gaming",
+      "topics": [
+        "pc-games",
+        "game-stores",
+        "free-pc-games"
+      ],
+      "observed_status": 403,
+      "final_url": "https://store.epicgames.com/en-US/free-games",
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Google Play",
+      "source": "https://play.google.com/store/games",
+      "category": "gaming",
+      "topics": [
+        "mobile-games",
+        "game-stores"
+      ],
+      "observed_status": 200,
+      "final_url": "https://play.google.com/store/games",
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "NVIDIA GeForce NOW",
+      "source": "https://www.nvidia.com/en-us/geforce-now/",
+      "category": "gaming",
+      "topics": [
+        "cloud-gaming"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.nvidia.com/en-in/geforce-now/",
+      "title": "The Next Generation in Cloud Gaming - GeForce NOW | NVIDIA",
+      "checked": "2026-12-02",
+      "reason": "Review destination identity or subject fit before publication."
+    },
+    {
+      "name": "Nexus Mods",
+      "source": "https://www.nexusmods.com/",
+      "category": "gaming",
+      "topics": [
+        "legal-game-mods",
+        "gaming-communities"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.nexusmods.com/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "OpenMW",
+      "source": "https://openmw.org/",
+      "category": "gaming",
+      "topics": [
+        "legal-game-mods",
+        "open-source-games"
+      ],
+      "observed_status": 200,
+      "final_url": "https://openmw.org/",
+      "title": "OpenMW",
+      "checked": "2026-12-02",
+      "reason": "Review destination identity or subject fit before publication."
+    },
+    {
+      "name": "Dolphin Emulator",
+      "source": "https://dolphin-emu.org/",
+      "category": "gaming",
+      "topics": [
+        "emulators",
+        "retro-gaming"
+      ],
+      "observed_status": 403,
+      "final_url": "https://dolphin-emu.org/",
+      "title": "Establishing a secure connection ...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Phaser",
+      "source": "https://phaser.io/",
+      "category": "gaming",
+      "topics": [
+        "game-development",
+        "browser-games"
+      ],
+      "observed_status": 403,
+      "final_url": "https://phaser.io/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Liquipedia",
+      "source": "https://liquipedia.net/",
+      "category": "gaming",
+      "topics": [
+        "esports",
+        "gaming-statistics"
+      ],
+      "observed_status": 403,
+      "final_url": "https://liquipedia.net/",
+      "title": "Liquipedia",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "FACEIT",
+      "source": "https://www.faceit.com/",
+      "category": "gaming",
+      "topics": [
+        "esports",
+        "multiplayer-games"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.faceit.com/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Minetest successor Luanti",
+      "source": "https://www.luanti.org/",
+      "category": "gaming",
+      "topics": [
+        "open-source-games",
+        "game-development",
+        "game-servers"
+      ],
+      "observed_status": 200,
+      "final_url": "https://www.luanti.org/",
+      "title": "Redirecting…",
+      "checked": "2026-12-02",
+      "reason": "Review destination identity or subject fit before publication."
+    },
+    {
+      "name": "SteamDB",
+      "source": "https://steamdb.info/",
+      "category": "gaming",
+      "topics": [
+        "gaming-statistics",
+        "game-price-comparison"
+      ],
+      "observed_status": 403,
+      "final_url": "https://steamdb.info/",
+      "title": "SteamDB",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "OpenBenchmarking",
+      "source": "https://openbenchmarking.org/",
+      "category": "gaming",
+      "topics": [
+        "gaming-benchmarks",
+        "gaming-hardware"
+      ],
+      "observed_status": 403,
+      "final_url": "https://openbenchmarking.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Speedrun.com",
+      "source": "https://www.speedrun.com/",
+      "category": "gaming",
+      "topics": [
+        "gaming-statistics",
+        "gaming-communities"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.speedrun.com/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "PBS KIDS Games",
+      "source": "https://pbskids.org/games",
+      "category": "gaming",
+      "topics": [
+        "educational-games",
+        "browser-games"
+      ],
+      "observed_status": 200,
+      "final_url": "https://pbskids.org/games",
+      "title": "Games | PBS KIDS",
+      "checked": "2026-12-02",
+      "reason": "Review destination identity or subject fit before publication."
+    },
+    {
+      "name": "GameFAQs",
+      "source": "https://gamefaqs.gamespot.com/",
+      "category": "gaming",
+      "topics": [
+        "walkthroughs",
+        "gaming-communities"
+      ],
+      "observed_status": 403,
+      "final_url": "https://gamefaqs.gamespot.com/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Unreal Engine",
+      "source": "https://www.unrealengine.com/en-US",
+      "category": "gaming",
+      "topics": [
+        "game-development"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.unrealengine.com/en-US",
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Assam Agricultural University",
+      "source": "https://www.aau.ac.in/extension",
+      "category": "agriculture",
+      "topics": [
+        "agricultural-education",
+        "agriculture",
+        "crops"
+      ],
+      "observed_status": "ConnectionError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Assam State Agricultural Marketing Board",
+      "source": "https://asamb.assam.gov.in/portlets/market-price-and-arrival",
+      "category": "agriculture",
+      "topics": [
+        "agricultural-market-prices"
+      ],
+      "observed_status": 404,
+      "final_url": "https://asamb.assam.gov.in/portlets/market-price-and-arrival",
+      "title": "Page not found | Assam State Agricultural Marketing Board | Government of Assam, India",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "National Agriculture Market",
+      "source": "https://www.enam.gov.in/web/",
+      "category": "agriculture",
+      "topics": [
+        "agricultural-market-prices",
+        "agriculture"
+      ],
+      "observed_status": "SSLError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "ICAR",
+      "source": "https://icar.gov.in/",
+      "category": "agriculture",
+      "topics": [
+        "agriculture",
+        "agricultural-education",
+        "farming-technology"
+      ],
+      "observed_status": "SSLError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "Global Carbon Project",
+      "source": "https://globalcarbonproject.org/",
+      "category": "agriculture",
+      "topics": [
+        "climate-monitoring",
+        "sustainability"
+      ],
+      "observed_status": "ConnectionError",
+      "final_url": null,
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "ReliefWeb",
+      "source": "https://reliefweb.int/disasters",
+      "category": "agriculture",
+      "topics": [
+        "natural-disasters"
+      ],
+      "observed_status": 202,
+      "final_url": "https://reliefweb.int/disasters",
+      "title": "",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "International Renewable Energy Agency",
+      "source": "https://www.irena.org/",
+      "category": "agriculture",
+      "topics": [
+        "renewable-energy",
+        "sustainability"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.irena.org/",
+      "title": "Azure WAF",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "International Energy Agency",
+      "source": "https://www.iea.org/topics/renewables",
+      "category": "agriculture",
+      "topics": [
+        "renewable-energy",
+        "sustainability"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.iea.org/topics/renewables",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "GBIF",
+      "source": "https://www.gbif.org/",
+      "category": "agriculture",
+      "topics": [
+        "wildlife",
+        "conservation"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.gbif.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "eBird",
+      "source": "https://ebird.org/",
+      "category": "agriculture",
+      "topics": [
+        "wildlife",
+        "conservation"
+      ],
+      "observed_status": 200,
+      "final_url": "https://ebird.org/home",
+      "title": "Making sure you're not a bot!",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "CIFOR-ICRAF",
+      "source": "https://www.cifor-icraf.org/",
+      "category": "agriculture",
+      "topics": [
+        "forest-resources",
+        "sustainability"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.cifor-icraf.org/",
+      "title": "Service unavailable",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
+    },
+    {
+      "name": "UN-Water",
+      "source": "https://www.unwater.org/",
+      "category": "agriculture",
+      "topics": [
+        "water-resources",
+        "sustainability"
+      ],
+      "observed_status": 403,
+      "final_url": "https://www.unwater.org/",
+      "title": "Just a moment...",
+      "checked": "2026-12-02",
+      "reason": "Confirm access and page identity before publication."
     }
   ],
   "unpublished_catalog_records": [

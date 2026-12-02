@@ -1,20 +1,20 @@
 # Directory progress
 
-## Top 40 research intake, 1 December 2026
+## Top 40 research intake, 2 December 2026
 
 The master specification has 43 categories and 918 topics. The live configuration also preserves older routes and the Additional Categories section. Counts below describe reviewed subcategory assignments, so a resource can count in two relevant subjects while retaining a single profile.
 
 | Measure | Count |
 |---|---:|
-| Catalog records | 660 |
-| Published verified websites | 635 |
+| Catalog records | 775 |
+| Published verified websites | 750 |
 | Eligible subjects | 907 |
 | Required assignments | 36280 |
-| Published assignments | 1265 |
-| Remaining assignments | 35015 |
-| Overall coverage | 3.487% |
+| Published assignments | 1510 |
+| Remaining assignments | 34770 |
+| Overall coverage | 4.162% |
 
-Eleven requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms, Documentaries and PDF Tools. Religion & Culture, Artificial Intelligence, Graphic Design & Creative Resources, Science & Research, Books & Literature, Education & Learning, Entertainment and Documents have full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
+Eleven requested subjects have 40 published domains each: Movie Streaming, Movie Watching, Legal Movie Downloads, Web Series, TV Shows, Live TV, Anime Streaming, Cartoon Websites, OTT Platforms, Documentaries and PDF Tools. Downloads & File Sharing, Gaming, Agriculture & Environment, Religion & Culture, Artificial Intelligence, Graphic Design & Creative Resources, Science & Research, Books & Literature, Education & Learning, Entertainment and Documents have full main-category rankings. Complete lists describe the editorial selection researched to date. Similar viewing topics reuse many of the same services.
 
 Run `python scripts/audit_web_directory.py` after catalog edits. Run the same command with `--check` in CI. The generated [coverage dashboard](DIRECTORY_COMPLETION_REPORT.md) reports every requested topic. The [research queue](WEBSITE_RESEARCH_QUEUE.json) lists each open target, held candidates, and recorded exceptions. The [machine-readable audit](DIRECTORY_COMPLETION_REPORT.json) also identifies missing profile fields and all legacy topics outside the requested denominator.
 
@@ -79,3 +79,7 @@ The 48 public websites cover all 25 requested topics and the existing Other Reli
 ### Artificial Intelligence
 
 54 public websites cover all 33 requested topics. Both main rankings are populated. Individual subjects still need more sources to reach 40 each.
+
+### Downloads & File Sharing, Gaming and Agriculture & Environment
+
+On 2 December the three main selections reached 49, 42 and 43 public websites respectively. Across these categories, all 84 configured subject pages have resources. The intake added 115 new public profiles and 245 eligible subject placements. Individual subjects remain open for research.

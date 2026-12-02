@@ -1,7 +1,7 @@
 # Directory completion dashboard
 
-Verified placements: 1,265 / 36,280 (3.487%).
-Published websites: 635. Last verification: 2026-12-01.
+Verified placements: 1,510 / 36,280 (4.162%).
+Published websites: 750. Last verification: 2026-12-02.
 
 The denominator counts eligible subcategory placements. Main rankings reuse the same websites. A complete ranking has 40 reviewed entries. Empty and incomplete topics remain queued for research. A shortage has not been established merely because fewer than 40 sites have been found.
 
@@ -11,21 +11,21 @@ The denominator counts eligible subcategory placements. Main rankings reuse the 
 | Requested subcategories | 918 |
 | Eligible subcategories | 907 |
 | Required placements | 36,280 |
-| Published eligible placements | 1,265 |
-| Missing placements | 35,015 |
-| Unique catalog websites | 660 |
-| Verified websites | 653 |
-| Published websites | 635 |
+| Published eligible placements | 1,510 |
+| Missing placements | 34,770 |
+| Unique catalog websites | 775 |
+| Verified websites | 768 |
+| Published websites | 750 |
 
-Main rankings: complete 8, incomplete 34, empty 0, blocked 1.
-Subcategories: complete 11, incomplete 274, empty 622, blocked 11.
+Main rankings: complete 11, incomplete 31, empty 0, blocked 1.
+Subcategories: complete 11, incomplete 347, empty 549, blocked 11.
 
 ## Main rankings and subcategories
 
 | Category / topic | Required | Assigned | Unique | Verified | Published | Missing | Duplicate | Broken¹ | Coverage | Status | Exception |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
 | entertainment | 40 | 263 | 263 | 262 | 244 | 0 | 0 | 0 | 100% | COMPLETE |  |
-| downloads | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| downloads | 40 | 49 | 49 | 49 | 49 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | ai | 40 | 54 | 54 | 54 | 54 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | programming | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | hosting | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
@@ -35,7 +35,7 @@ Subcategories: complete 11, incomplete 274, empty 622, blocked 11.
 | music | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | documents | 40 | 48 | 48 | 48 | 48 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | privacy | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
-| gaming | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| gaming | 40 | 42 | 42 | 42 | 42 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | finance | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | careers | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | shopping | 40 | 3 | 3 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
@@ -52,7 +52,7 @@ Subcategories: complete 11, incomplete 274, empty 622, blocked 11.
 | cloud | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | lifestyle | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
 | culture | 40 | 50 | 50 | 48 | 48 | 0 | 0 | 0 | 100% | COMPLETE |  |
-| agriculture | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| agriculture | 40 | 43 | 43 | 43 | 43 | 0 | 0 | 0 | 100% | COMPLETE |  |
 | discovery | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | restricted | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | BLOCKED | Held from publication by category policy. |
 | architecture | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
@@ -97,35 +97,35 @@ Subcategories: complete 11, incomplete 274, empty 622, blocked 11.
 | entertainment/free-streaming-platforms | 40 | 10 | 10 | 10 | 10 | 30 | 0 | 0 | 25% | INCOMPLETE |  |
 | entertainment/entertainment-news | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | entertainment/movie-trailers | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/torrent-websites | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/torrent-search-tools | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/torrent-clients | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/magnet-link-tools | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/peer-to-peer-file-sharing | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/software-downloads | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/windows-software-downloads | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/macos-software-downloads | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/linux-software-downloads | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/apk-downloads | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| downloads/torrent-websites | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| downloads/torrent-search-tools | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| downloads/torrent-clients | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| downloads/magnet-link-tools | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| downloads/peer-to-peer-file-sharing | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| downloads/software-downloads | 40 | 7 | 7 | 7 | 7 | 33 | 0 | 0 | 17.5% | INCOMPLETE |  |
+| downloads/windows-software-downloads | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| downloads/macos-software-downloads | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| downloads/linux-software-downloads | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| downloads/apk-downloads | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
 | downloads/android-app-stores | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| downloads/pc-games | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/mobile-games | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/music-downloads | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/video-downloads | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/e-books | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/file-hosting | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/file-sharing | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/download-managers | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/open-source-downloads | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
-| downloads/freeware | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/internet-archives | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/public-domain-resources | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/software-alternatives | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/old-software-archives | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/driver-downloads | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/firmware-downloads | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/piracy-and-copyright-education | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| downloads/digital-preservation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
+| downloads/pc-games | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| downloads/mobile-games | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| downloads/music-downloads | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| downloads/video-downloads | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| downloads/e-books | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| downloads/file-hosting | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| downloads/file-sharing | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| downloads/download-managers | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| downloads/open-source-downloads | 40 | 14 | 14 | 14 | 14 | 26 | 0 | 0 | 35% | INCOMPLETE |  |
+| downloads/freeware | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| downloads/internet-archives | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| downloads/public-domain-resources | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| downloads/software-alternatives | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| downloads/old-software-archives | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| downloads/driver-downloads | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| downloads/firmware-downloads | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| downloads/piracy-and-copyright-education | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| downloads/digital-preservation | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
 | ai/ai-chatbots | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | ai/ai-search-engines | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | ai/image-generation | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
@@ -395,33 +395,33 @@ Subcategories: complete 11, incomplete 274, empty 622, blocked 11.
 | privacy/cybersecurity-certifications | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | privacy/digital-forensics-education | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | privacy/security-research | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/browser-games | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/free-pc-games | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/mobile-games | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/cloud-gaming | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/game-stores | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/reviews | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/news | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/gaming-communities | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/legal-game-mods | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/emulators | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/retro-gaming | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/game-development | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| gaming/game-assets | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/esports | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/chess | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
-| gaming/puzzles | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/walkthroughs | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/gaming-statistics | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/multiplayer-games | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/educational-games | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/indie-games | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/open-source-games | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/gaming-hardware | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/game-price-comparison | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/gaming-benchmarks | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/game-servers | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| gaming/gaming-live-streams | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
+| gaming/browser-games | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| gaming/free-pc-games | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| gaming/mobile-games | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| gaming/cloud-gaming | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| gaming/game-stores | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| gaming/reviews | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| gaming/news | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| gaming/gaming-communities | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| gaming/legal-game-mods | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| gaming/emulators | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| gaming/retro-gaming | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| gaming/game-development | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| gaming/game-assets | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| gaming/esports | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| gaming/chess | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| gaming/puzzles | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| gaming/walkthroughs | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| gaming/gaming-statistics | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| gaming/multiplayer-games | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| gaming/educational-games | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| gaming/indie-games | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| gaming/open-source-games | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| gaming/gaming-hardware | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| gaming/game-price-comparison | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| gaming/gaming-benchmarks | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| gaming/game-servers | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| gaming/gaming-live-streams | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
 | finance/banking | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | finance/personal-finance | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | finance/stock-markets | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
@@ -828,31 +828,31 @@ Subcategories: complete 11, incomplete 274, empty 622, blocked 11.
 | culture/comparative-religion | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | culture/cultural-events | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
 | culture/historical-monuments | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
-| agriculture/agriculture | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| agriculture/farming-technology | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/crops | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/agricultural-market-prices | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/weather | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/livestock | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/fisheries | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/climate-monitoring | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| agriculture/air-quality | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/natural-disasters | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/renewable-energy | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/wildlife | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/conservation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/organic-farming | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/soil-information | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/irrigation | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/agricultural-equipment | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/agricultural-education | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
-| agriculture/forest-resources | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/water-resources | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/earthquake-tracking | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/flood-monitoring | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/satellite-weather | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/sustainability | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
-| agriculture/recycling | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
+| agriculture/agriculture | 40 | 7 | 7 | 7 | 7 | 33 | 0 | 0 | 17.5% | INCOMPLETE |  |
+| agriculture/farming-technology | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| agriculture/crops | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| agriculture/agricultural-market-prices | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| agriculture/weather | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| agriculture/livestock | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| agriculture/fisheries | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| agriculture/climate-monitoring | 40 | 5 | 5 | 5 | 5 | 35 | 0 | 0 | 12.5% | INCOMPLETE |  |
+| agriculture/air-quality | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| agriculture/natural-disasters | 40 | 4 | 4 | 4 | 4 | 36 | 0 | 0 | 10% | INCOMPLETE |  |
+| agriculture/renewable-energy | 40 | 1 | 1 | 1 | 1 | 39 | 0 | 0 | 2.5% | INCOMPLETE |  |
+| agriculture/wildlife | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| agriculture/conservation | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| agriculture/organic-farming | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| agriculture/soil-information | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| agriculture/irrigation | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| agriculture/agricultural-equipment | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| agriculture/agricultural-education | 40 | 6 | 6 | 6 | 6 | 34 | 0 | 0 | 15% | INCOMPLETE |  |
+| agriculture/forest-resources | 40 | 2 | 2 | 2 | 2 | 38 | 0 | 0 | 5% | INCOMPLETE |  |
+| agriculture/water-resources | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| agriculture/earthquake-tracking | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| agriculture/flood-monitoring | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| agriculture/satellite-weather | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
+| agriculture/sustainability | 40 | 7 | 7 | 7 | 7 | 33 | 0 | 0 | 17.5% | INCOMPLETE |  |
+| agriculture/recycling | 40 | 3 | 3 | 3 | 3 | 37 | 0 | 0 | 7.5% | INCOMPLETE |  |
 | discovery/people-search | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | discovery/reverse-image-search | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |
 | discovery/reverse-phone-lookup | 40 | 0 | 0 | 0 | 0 | 40 | 0 | 0 | 0% | EMPTY |  |

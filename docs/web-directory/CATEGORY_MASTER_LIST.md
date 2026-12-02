@@ -1,6 +1,6 @@
 # Category master list
 
-Batch status on 1 December 2026. Counts include only public, enabled websites. A dash indicates no published assignment. The exact requested labels and their existing route keys are recorded in data/web_directory/master_registry.json. Additional Categories and legacy subcategories remain available outside the requested completion target.
+Batch status on 2 December 2026. Counts include only public, enabled websites. A dash indicates no published assignment. The exact requested labels and their existing route keys are recorded in data/web_directory/master_registry.json. Additional Categories and legacy subcategories remain available outside the requested completion target.
 
 ## Entertainment & Streaming
 
@@ -39,38 +39,38 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Downloads & File Sharing
 
-3 published websites.
+49 published websites.
 
-- Torrent websites — —
-- Legal torrent indexes — Ubuntu Alternative Downloads
-- Torrent search tools — —
-- Torrent clients — —
-- Magnet link tools — —
-- Peer-to-peer file sharing — —
-- Software downloads — —
-- APK downloads — F-Droid
-- PC games — —
-- Mobile games — —
-- Music downloads — —
-- Video downloads — —
-- E-books — —
-- File hosting — —
-- Download managers — —
-- Open-source downloads — F-Droid, HandBrake
-- Internet archives — —
-- Public-domain resources — —
-- Piracy and copyright education — —
-- File sharing — —
-- Windows Software Downloads — —
-- macOS Software Downloads — —
-- Linux Software Downloads — —
+- Torrent websites — Debian, Fedora Torrents
+- Legal torrent indexes — Ubuntu Alternative Downloads, Debian, Fedora Torrents
+- Torrent search tools — qBittorrent
+- Torrent clients — aria2, WebTorrent, qBittorrent
+- Magnet link tools — WebTorrent, qBittorrent
+- Peer-to-peer file sharing — Syncthing, LocalSend, WebTorrent, qBittorrent
+- Software downloads — GIMP, FossHub, SourceForge, Flathub, Mozilla Firefox, Ninite, itch.io
+- APK downloads — F-Droid, Obtainium
+- PC games — SuperTuxKart, Luanti, itch.io, GOG
+- Mobile games — SuperTuxKart, Luanti
+- Music downloads — Free Music Archive, Jamendo
+- Video downloads — Blender Studio Open Movies, Vimeo Download Help
+- E-books — Project Runeberg, Standard Ebooks
+- File hosting — Dropbox, Nextcloud, Proton Drive
+- Download managers — Persepolis, aria2, Free Download Manager
+- Open-source downloads — LibreOffice, GIMP, F-Droid, HandBrake, Syncthing, FossHub, Homebrew, KDE Applications, MacPorts, Obtainium, Persepolis, SourceForge, SuperTuxKart, aria2
+- Internet archives — Internet Archive Wayback Machine, Project Runeberg, The National Archives UK Web Archive
+- Public-domain resources — Creative Commons, Project Runeberg, Standard Ebooks
+- Piracy and copyright education — Creative Commons, U.S. Copyright Office
+- File sharing — Syncthing, Dropbox, LocalSend, Nextcloud, Proton Drive
+- Windows Software Downloads — LibreOffice, Ninite, PortableApps, VLC
+- macOS Software Downloads — LibreOffice, Homebrew, MacPorts, VLC
+- Linux Software Downloads — LibreOffice, Debian, KDE Applications, Fedora Torrents, Flathub, VLC
 - Android App Stores — F-Droid
-- Freeware — —
-- Software Alternatives — —
-- Old Software Archives — —
-- Driver Downloads — —
-- Firmware Downloads — —
-- Digital Preservation — —
+- Freeware — LocalSend, Mozilla Firefox, Ninite, PortableApps, VLC
+- Software Alternatives — Alternative.me, AlternativeTo
+- Old Software Archives — Computer History Museum
+- Driver Downloads — AMD Drivers, NVIDIA Drivers
+- Firmware Downloads — Linux Vendor Firmware Service
+- Digital Preservation — Computer History Museum, Internet Archive Wayback Machine, The National Archives UK Web Archive, Digital Preservation Coalition
 
 ## Artificial Intelligence
 
@@ -394,37 +394,37 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Gaming
 
-3 published websites.
+42 published websites.
 
-- Browser games — —
-- Free games — —
-- PC games — —
-- Mobile games — —
-- Cloud gaming — —
-- Game stores — —
-- Reviews — —
-- News — —
-- Gaming communities — —
-- Legal game mods — —
-- Emulators — —
-- Retro gaming — —
-- Game development — Godot Engine
-- Game assets — —
-- Esports — —
-- Chess — Lichess, Chess.com Computer
-- Puzzles — —
-- Walkthroughs — —
-- Gaming statistics — —
-- Free PC Games — —
-- Multiplayer Games — —
-- Educational Games — —
-- Indie Games — —
-- Open-Source Games — —
-- Gaming Hardware — —
-- Game Price Comparison — —
-- Gaming Benchmarks — —
-- Game Servers — —
-- Gaming Live Streams — —
+- Browser games — Simon Tatham’s Puzzles, Board Game Arena, Coolmath Games, CrazyGames, Poki
+- Free games — Lichess, CrazyGames, Poki
+- PC games — GamingOnLinux, Steam, itch.io, GOG
+- Mobile games — Apple Arcade
+- Cloud gaming — Boosteroid, Xbox Cloud Gaming
+- Game stores — Steam, itch.io, GOG
+- Reviews — Eurogamer, PC Gamer, Rock Paper Shotgun
+- News — Eurogamer, Game Developer, GamingOnLinux, PC Gamer, Rock Paper Shotgun, PlayStation Blog
+- Gaming communities — Mod DB, Twitch
+- Legal game mods — Mod DB
+- Emulators — PCSX2, RetroArch, ScummVM
+- Retro gaming — PCSX2, RetroArch, ScummVM, GOG
+- Game development — Godot Engine, Game Developer, Luanti, GDevelop, Game Accessibility Guidelines, Unity Learn
+- Game assets — GameDev Market, Kenney, OpenGameArt
+- Esports — ESL
+- Chess — Lichess, FIDE, Chess.com Computer
+- Puzzles — Lichess, Simon Tatham’s Puzzles, Coolmath Games
+- Walkthroughs — Eurogamer, Rock Paper Shotgun
+- Gaming statistics — FIDE, Steam Charts
+- Free PC Games — OpenTTD, SuperTuxKart, The Battle for Wesnoth, Steam
+- Multiplayer Games — OpenTTD, SuperTuxKart, The Battle for Wesnoth, Board Game Arena, CrazyGames, Minecraft Servers
+- Educational Games — Coolmath Games
+- Indie Games — itch.io
+- Open-Source Games — OpenTTD, Simon Tatham’s Puzzles, SuperTuxKart, The Battle for Wesnoth, Luanti
+- Gaming Hardware — 3DMark, PC Gamer
+- Game Price Comparison — Deku Deals, IsThereAnyDeal
+- Gaming Benchmarks — 3DMark
+- Game Servers — Luanti, Minecraft Servers
+- Gaming Live Streams — Twitch
 
 ## Finance & Business
 
@@ -923,33 +923,33 @@ Batch status on 1 December 2026. Counts include only public, enabled websites. A
 
 ## Agriculture & Environment
 
-2 published websites.
+43 published websites.
 
-- Agriculture — FAO
-- Farming technology — —
-- Crops — —
-- Agricultural market prices — —
-- Weather — —
-- Livestock — —
-- Fisheries — —
-- Climate monitoring — World Meteorological Organization
-- Air quality — —
-- Natural disasters — —
-- Renewable energy — —
-- Wildlife — —
-- Conservation — —
-- Organic Farming — —
-- Soil Information — —
-- Irrigation — —
-- Agricultural Equipment — —
-- Agricultural Education — FAO
-- Forest Resources — —
-- Water Resources — —
-- Earthquake Tracking — —
-- Flood Monitoring — —
-- Satellite Weather — —
-- Sustainability — —
-- Recycling — —
+- Agriculture — AAU Agricultural Market Intelligence Unit, CGIAR, ICRISAT, International Water Management Institute, WorldFish, AGRIS, FAO
+- Farming technology — CIMMYT, AGCO, International Rice Research Institute, John Deere Agriculture
+- Crops — CGIAR, CIMMYT, ICRISAT, International Potato Center, International Rice Research Institute
+- Agricultural market prices — AAU Agricultural Market Intelligence Unit
+- Weather — Copernicus Climate Change Service, India Meteorological Department, Météo-France
+- Livestock — International Livestock Research Institute
+- Fisheries — ICES, Marine Stewardship Council, WorldFish
+- Climate monitoring — Copernicus Climate Change Service, EUMETSAT, European Environment Agency, NOAA Satellites, World Meteorological Organization
+- Air quality — European Environment Agency, AirNow, OpenAQ
+- Natural disasters — Dartmouth Flood Observatory, European-Mediterranean Seismological Centre, GDACS, USGS Earthquake Hazards Program
+- Renewable energy — National Laboratory of the Rockies
+- Wildlife — IUCN Red List, Wildlife Institute of India
+- Conservation — Forest Survey of India, Global Nature Watch, ICES, IUCN Red List, Marine Stewardship Council, Wildlife Institute of India
+- Organic Farming — IFOAM Organics International, Organic Farming Research Foundation
+- Soil Information — ISRIC World Soil Information, SoilGrids
+- Irrigation — International Water Management Institute, Irrigation Association
+- Agricultural Equipment — AGCO, Irrigation Association, John Deere Agriculture
+- Agricultural Education — AGRIS, FAO, International Livestock Research Institute, International Potato Center, International Rice Research Institute, Organic Farming Research Foundation
+- Forest Resources — Forest Survey of India, Global Nature Watch
+- Water Resources — Copernicus Global Flood Awareness System, International Water Management Institute, GRDC
+- Earthquake Tracking — European-Mediterranean Seismological Centre, GDACS, USGS Earthquake Hazards Program
+- Flood Monitoring — Copernicus Global Flood Awareness System, Dartmouth Flood Observatory, GDACS
+- Satellite Weather — EUMETSAT, India Meteorological Department, NOAA Satellites
+- Sustainability — CGIAR, European Environment Agency, IFOAM Organics International, Marine Stewardship Council, US EPA Recycling Basics, WRAP, WorldFish
+- Recycling — US EPA Recycling Basics, WRAP, Earth911
 
 ## Specialized & Unusual Websites
 

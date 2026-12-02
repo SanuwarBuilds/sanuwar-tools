@@ -827,3 +827,154 @@ Verified official public resource pages. Purchases, account-only features and lo
 | Prompting Guide | Prompt libraries, AI Education | [Prompt Engineering Guide — Prompt Engineering Guide<!-- -->](https://www.promptingguide.ai/) |
 | DeepLearning.AI | AI Education, AI research | [DeepLearning.AI: Start or Advance Your Career in AI](https://www.deeplearning.ai/) |
 | Krea | Image generation, AI image editors | [Krea](https://www.krea.ai/) |
+
+## Downloads & File Sharing, 2 December 2026
+
+Reviewed official public pages. Individual downloads, installations, purchases and live sensor data were outside these checks.
+
+| Website | Subjects | Source |
+|---|---|---|
+| Debian | Torrent websites, Legal torrent indexes, Linux Software Downloads | [Downloading Debian USB/CD/DVD images with BitTorrent](https://www.debian.org/CD/torrent-cd/) |
+| Fedora Torrents | Torrent websites, Legal torrent indexes, Linux Software Downloads | [Fedora Linux — The Fedora Project](https://torrent.fedoraproject.org/) |
+| qBittorrent | Torrent clients, Magnet link tools, Peer-to-peer file sharing | [qBittorrent Official Website](https://www.qbittorrent.org/) |
+| WebTorrent | Torrent clients, Magnet link tools, Peer-to-peer file sharing | [WebTorrent - Streaming browser torrent client](https://webtorrent.io/) |
+| Syncthing | File sharing, Peer-to-peer file sharing, Open-source downloads | [Syncthing](https://syncthing.net/) |
+| LocalSend | File sharing, Peer-to-peer file sharing, Freeware | [LocalSend: Share files to nearby devices](https://localsend.org/) |
+| Dropbox | File hosting, File sharing | [Dropbox: Secure cloud storage, file sharing, and more](https://www.dropbox.com/) |
+| Proton Drive | File hosting, File sharing | [Proton Drive: Free secure cloud storage — Proton](https://proton.me/drive) |
+| Nextcloud | File sharing, File hosting | [Nextcloud Files - Open source file sync and share platform](https://nextcloud.com/files/) |
+| Flathub | Linux Software Downloads, Software downloads | [Flathub - Apps for Linux — Flathub](https://flathub.org/) |
+| Homebrew | macOS Software Downloads, Open-source downloads | [Homebrew: The Package Manager for Everywhere](https://brew.sh/) |
+| MacPorts | macOS Software Downloads, Open-source downloads | [The MacPorts Project -- Home](https://www.macports.org/) |
+| Ninite | Windows Software Downloads, Software downloads, Freeware | [Ninite - Install or Update Multiple Apps at Once](https://ninite.com/) |
+| PortableApps | Windows Software Downloads, Freeware | [PortableApps.com - Portable software for USB, portable, and cloud drives](https://portableapps.com/) |
+| FossHub | Software downloads, Open-source downloads | [Discover Your Next Favorite Software at FossHub — FossHub](https://www.fosshub.com/) |
+| SourceForge | Open-source downloads, Software downloads | [Compare B2B Software, Download, & Develop Open Source & Business Software - SourceForge](https://sourceforge.net/) |
+| F-Droid | Android App Stores, APK downloads, Open-source downloads | [F-Droid - Free and Open Source Android App Repository](https://f-droid.org/) |
+| Obtainium | APK downloads, Open-source downloads | [Obtainium](https://obtainium.imranr.dev/) |
+| itch.io | PC games, Software downloads | [Top Downloadable games - itch.io](https://itch.io/games/downloadable) |
+| GOG | PC games | [Welcome to GOG.com — best PC games DRM-free](https://www.gog.com/) |
+| Jamendo | Music downloads | [Jamendo Music — Free music downloads](https://www.jamendo.com/) |
+| Free Music Archive | Music downloads | [Royalty free music and 'free to download' music - Free Music Archive](https://freemusicarchive.org/) |
+| Blender Studio Open Movies | Video downloads | [Films - Blender Studio](https://studio.blender.org/films/) |
+| Vimeo Download Help | Video downloads | [How to download a video on Vimeo – Vimeo Help Center](https://help.vimeo.com/hc/en-us/articles/12426502581265-How-to-download-a-video) |
+| Standard Ebooks | E-books, Public-domain resources | [Browse Standard Ebooks - Standard Ebooks: Free and liberated ebooks, carefully produced for the true book lover](https://standardebooks.org/ebooks) |
+| Project Runeberg | E-books, Internet archives, Public-domain resources | [Project Runeberg](https://runeberg.org/) |
+| Free Download Manager | Download managers | [Free Download Manager - download everything from the internet](https://www.freedownloadmanager.org/) |
+| aria2 | Download managers, Torrent clients, Open-source downloads | [aria2](https://aria2.github.io/) |
+| Persepolis | Download managers, Open-source downloads | [Persepolis Download Manager](https://persepolisdm.github.io/) |
+| Internet Archive Wayback Machine | Internet archives, Digital Preservation | [Wayback Machine](https://web.archive.org/) |
+| Computer History Museum | Old Software Archives, Digital Preservation | [Home - CHM](https://computerhistory.org/) |
+| The National Archives UK Web Archive | Internet archives, Digital Preservation | [UK Government Web Archive - The National Archives](https://www.nationalarchives.gov.uk/webarchive/) |
+| Creative Commons | Piracy and copyright education, Public-domain resources | [Sharing Openly, Sharing Globally - Creative Commons](https://creativecommons.org/share-your-work/cclicenses/) |
+| U.S. Copyright Office | Piracy and copyright education | [What is Copyright? — U.S. Copyright Office](https://www.copyright.gov/what-is-copyright/) |
+| AlternativeTo | Software Alternatives | [AlternativeTo - Crowdsourced software recommendations — AlternativeTo](https://alternativeto.net/) |
+| Alternative.me | Software Alternatives | [Alternative.me - Find Better Software Alternatives - Alternative.me](https://alternative.me/) |
+| NVIDIA Drivers | Driver Downloads | [Download The Official NVIDIA Drivers — NVIDIA](https://www.nvidia.com/en-us/drivers/) |
+| AMD Drivers | Driver Downloads | [Drivers and Support for Processors and Graphics](https://www.amd.com/en/support/download/drivers.html) |
+| Linux Vendor Firmware Service | Firmware Downloads | [LVFS: Home](https://fwupd.org/) |
+| Digital Preservation Coalition | Digital Preservation | [DPC Homepage - Digital Preservation Coalition](https://www.dpconline.org/) |
+| qBittorrent | Torrent search tools | [qBittorrent Official Website](https://www.qbittorrent.org/) |
+| SuperTuxKart | Mobile games, PC games, Open-source downloads | [Download - SuperTuxKart](https://supertuxkart.net/Download) |
+| Luanti | Mobile games, PC games | [Downloads - Luanti](https://www.luanti.org/en/downloads/) |
+| VLC | Windows Software Downloads, macOS Software Downloads, Linux Software Downloads, Freeware | [Official download of VLC media player, the best Open Source player - VideoLAN](https://www.videolan.org/vlc/) |
+| LibreOffice | Windows Software Downloads, macOS Software Downloads, Linux Software Downloads, Open-source downloads | [Download — LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) |
+| Mozilla Firefox | Software downloads, Freeware | [Download Firefox in English (US) and more than 90 other languages — Firefox.com](https://www.firefox.com/en-US/download/) |
+| KDE Applications | Linux Software Downloads, Open-source downloads | [KDE Applications](https://apps.kde.org/) |
+| GIMP | Software downloads, Open-source downloads | [GIMP - Downloads](https://www.gimp.org/downloads/) |
+
+## Gaming, 2 December 2026
+
+Reviewed official public pages. Individual downloads, installations, purchases and live sensor data were outside these checks.
+
+| Website | Subjects | Source |
+|---|---|---|
+| Poki | Browser games, Free games | [Free Online Games at Poki - Play Now!](https://poki.com/) |
+| CrazyGames | Browser games, Free games, Multiplayer Games | [Free Online Games on CrazyGames — Play Now!](https://www.crazygames.com/) |
+| Board Game Arena | Browser games, Multiplayer Games | [Board Game Arena - Play board games online for free! • Board Game Arena](https://boardgamearena.com/) |
+| Steam | PC games, Game stores, Free PC Games | [Welcome to Steam](https://store.steampowered.com/) |
+| GOG | Game stores, PC games, Retro gaming | [Welcome to GOG.com — best PC games DRM-free](https://www.gog.com/) |
+| itch.io | Indie Games, Game stores, PC games | [Top games - itch.io](https://itch.io/games) |
+| Apple Arcade | Mobile games | [Apple Arcade - Apple](https://www.apple.com/apple-arcade/) |
+| Xbox Cloud Gaming | Cloud gaming | [Xbox Cloud Gaming on Xbox.com](https://www.xbox.com/en-US/play) |
+| Boosteroid | Cloud gaming | [Boosteroid Cloud Gaming — Your Games on Any Device 🚀](https://boosteroid.com/) |
+| Eurogamer | Reviews, News, Walkthroughs | [Eurogamer.net](https://www.eurogamer.net/) |
+| PC Gamer | Reviews, News, Gaming Hardware | [PC Gamer](https://www.pcgamer.com/) |
+| Rock Paper Shotgun | Reviews, News, Walkthroughs | [Rock Paper Shotgun](https://www.rockpapershotgun.com/) |
+| Game Developer | Game development, News | [Game Industry News, Deep Dives, and Interviews — Game Developer](https://www.gamedeveloper.com/) |
+| Mod DB | Legal game mods, Gaming communities | [Games and mods development for Windows, Linux and Mac - ModDB](https://www.moddb.com/) |
+| PCSX2 | Emulators, Retro gaming | [Home — PCSX2](https://pcsx2.net/) |
+| ScummVM | Emulators, Retro gaming | [ScummVM :: Home](https://www.scummvm.org/) |
+| RetroArch | Emulators, Retro gaming | [RetroArch - Frontend for Emulators, Game Engines and Media Players](https://www.retroarch.com/) |
+| Godot Engine | Game development | [Godot Engine - Free and open source 2D and 3D game engine](https://godotengine.org/) |
+| GDevelop | Game development | [GDevelop: Free, Fast, Easy Game Engine - No-code, AI-assisted, Lightweight, Super Powerful — GDevelop](https://gdevelop.io/) |
+| Kenney | Game assets | [Assets · Kenney](https://kenney.nl/assets) |
+| OpenGameArt | Game assets | [OpenGameArt.org —](https://opengameart.org/) |
+| GameDev Market | Game assets | [Game Assets for Indie Developers — GameDev Market](https://www.gamedevmarket.net/) |
+| ESL | Esports | [ESL - The home of esports](https://esl.com/) |
+| FIDE | Chess, Gaming statistics | [International Chess Federation – International Chess Federation official website. Chess Tournaments, Championships, Videos and Results.](https://www.fide.com/) |
+| Lichess | Chess, Puzzles, Free games | [Puzzles • lichess.org](https://lichess.org/training) |
+| Simon Tatham’s Puzzles | Puzzles, Browser games, Open-Source Games | [Simon Tatham's Portable Puzzle Collection](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/) |
+| The Battle for Wesnoth | Open-Source Games, Free PC Games, Multiplayer Games | [The Battle for Wesnoth](https://www.wesnoth.org/) |
+| OpenTTD | Free PC Games, Open-Source Games, Multiplayer Games | [OpenTTD — Home](https://www.openttd.org/) |
+| SuperTuxKart | Free PC Games, Open-Source Games, Multiplayer Games | [SuperTuxKart](https://supertuxkart.net/) |
+| Minecraft Servers | Game Servers, Multiplayer Games | [Minecraft Servers — Multiplayer Worlds & Community Adventures — Minecraft](https://www.minecraft.net/en-us/servers) |
+| IsThereAnyDeal | Game Price Comparison | [IsThereAnyDeal](https://isthereanydeal.com/) |
+| Deku Deals | Game Price Comparison | [Deku Deals - Nintendo Switch price tracking and wishlist notifications](https://www.dekudeals.com/) |
+| 3DMark | Gaming Benchmarks, Gaming Hardware | [3DMark.com - Share and compare scores from UL Solutions' benchmarks](https://www.3dmark.com/) |
+| Twitch | Gaming Live Streams, Gaming communities | [Twitch](https://www.twitch.tv/) |
+| Coolmath Games | Educational Games, Puzzles, Browser games | [Cool Math Games - Free Online Games for Learning and Fun](https://www.coolmathgames.com/) |
+| Luanti | Open-Source Games, Game development, Game Servers | [Luanti — Open source voxel game engine - Luanti](https://www.luanti.org/en/) |
+| Steam Charts | Gaming statistics | [Steam Charts - Tracking What's Played](https://steamcharts.com/) |
+| PlayStation Blog | News | [PlayStation.Blog – Official PlayStation Blog for news and video updates on PlayStation, PS5, PS4, PS VR, PlayStation Plus and more.](https://blog.playstation.com/) |
+| Unity Learn | Game development | [Learn game development w/ Unity — Courses & tutorials in game design, VR, AR, & Real-time 3D — Unity Learn](https://learn.unity.com/) |
+| Game Accessibility Guidelines | Game development | [Game Accessibility Guidelines – A straightforward reference for inclusive game design](https://gameaccessibilityguidelines.com/) |
+| GamingOnLinux | News, PC games | [Linux, SteamOS, Steam Deck gaming — GamingOnLinux](https://www.gamingonlinux.com/) |
+
+## Agriculture & Environment, 2 December 2026
+
+Reviewed official public pages. Individual downloads, installations, purchases and live sensor data were outside these checks.
+
+| Website | Subjects | Source |
+|---|---|---|
+| AAU Agricultural Market Intelligence Unit | Agricultural market prices, Agriculture | [Welcome AMIU](https://amiu.aau.ac.in/) |
+| International Rice Research Institute | Crops, Agricultural Education, Farming technology | [Home — International Rice Research Institute](https://www.irri.org/) |
+| CGIAR | Agriculture, Crops, Sustainability | [CGIAR: Science for Humanity's Greatest Challenges — CGIAR System](https://www.cgiar.org/) |
+| ICRISAT | Crops, Agriculture | [ICRISAT](https://www.icrisat.org/) |
+| CIMMYT | Crops, Farming technology | [CIMMYT](https://www.cimmyt.org/) |
+| International Potato Center | Crops, Agricultural Education | [CIP - International Potato Center](https://cipotato.org/) |
+| India Meteorological Department | Weather, Satellite Weather | [होम — भारत मौसम विज्ञान विभाग](https://mausam.imd.gov.in/) |
+| Météo-France | Weather | [PREVISIONS METEO FRANCE - Site Officiel de Météo-France - Prévisions gratuites à 15 jours sur la France et sur le monde](https://meteofrance.com/) |
+| EUMETSAT | Satellite Weather, Climate monitoring | [EUMETSAT — European Organisation for the Exploitation of Meteorological Satellites](https://www.eumetsat.int/) |
+| NOAA Satellites | Satellite Weather, Climate monitoring | [NESDIS — National Environmental Satellite, Data, and Information Service NESDIS — National Environmental Satellite, Data, and Information Service](https://www.nesdis.noaa.gov/) |
+| Copernicus Climate Change Service | Climate monitoring, Weather | [Copernicus](https://climate.copernicus.eu/) |
+| OpenAQ | Air quality | [OpenAQ — Free Global Air Quality Data & API](https://openaq.org/) |
+| AirNow | Air quality | [AirNow.gov](https://www.airnow.gov/) |
+| European Environment Agency | Air quality, Sustainability, Climate monitoring | [European Environment Agency (EEA)](https://www.eea.europa.eu/) |
+| International Livestock Research Institute | Livestock, Agricultural Education | [Homepage](https://www.ilri.org/) |
+| WorldFish | Fisheries, Agriculture, Sustainability | [WorldFish — Aquatic Foods for Healthy People and Planet](https://worldfishcenter.org/) |
+| ICES | Fisheries, Conservation | [Welcome to ICES](https://www.ices.dk/) |
+| Marine Stewardship Council | Fisheries, Conservation, Sustainability | [Sustainable Fishing — MSC — Marine Stewardship Council](https://www.msc.org/) |
+| GDACS | Natural disasters, Earthquake Tracking, Flood Monitoring | [GDACS - Global Disaster Awareness and Coordination System](https://www.gdacs.org/) |
+| USGS Earthquake Hazards Program | Earthquake Tracking, Natural disasters | [Latest Earthquakes](https://earthquake.usgs.gov/earthquakes/map/) |
+| European-Mediterranean Seismological Centre | Earthquake Tracking, Natural disasters | [EMSC - European-Mediterranean Seismological Centre](https://www.emsc-csem.org/) |
+| Copernicus Global Flood Awareness System | Flood Monitoring, Water Resources | [CEMS-Floods React](https://global-flood.emergency.copernicus.eu/) |
+| Dartmouth Flood Observatory | Flood Monitoring, Natural disasters | [DFO – Flood Observatory](https://floodobservatory.colorado.edu/) |
+| National Laboratory of the Rockies | Renewable energy | [Home — NLR](https://www.nlr.gov/) |
+| IUCN Red List | Wildlife, Conservation | [IUCN Red List of Threatened Species](https://www.iucnredlist.org/) |
+| Wildlife Institute of India | Wildlife, Conservation | [Wildlife Institute of India, an Autonomous Institute of MoEFCC, Govt. of India](https://wii.gov.in/) |
+| IFOAM Organics International | Organic Farming, Sustainability | [IFOAM - Organics International — Home](https://www.ifoam.bio/) |
+| Organic Farming Research Foundation | Organic Farming, Agricultural Education | [Home - Organic Farming Research Foundation](https://ofrf.org/) |
+| ISRIC World Soil Information | Soil Information | [ISRIC](https://www.isric.org/) |
+| SoilGrids | Soil Information | [SoilGrids250m 2.0](https://soilgrids.org/) |
+| International Water Management Institute | Water Resources, Irrigation, Agriculture | [IWMI - International Water Management Institute](https://www.iwmi.org/) |
+| Irrigation Association | Irrigation, Agricultural Equipment | [Irrigation Association Home Page](https://www.irrigation.org/) |
+| AGRIS | Agricultural Education, Agriculture | [FAO AGRIS - Home](https://agris.fao.org/) |
+| John Deere Agriculture | Agricultural Equipment, Farming technology | [Agriculture — John Deere US](https://www.deere.com/en/agriculture/) |
+| AGCO | Agricultural Equipment, Farming technology | [AGCO Corporation - Your Agriculture Company](https://www.agcocorp.com/) |
+| Global Nature Watch | Forest Resources, Conservation | [Forest Monitoring, Land Use & Deforestation Trends — Global Nature Watch](https://www.globalforestwatch.org/) |
+| Forest Survey of India | Forest Resources, Conservation | [भारतीय वन सर्वेक्षण](https://fsi.nic.in/) |
+| GRDC | Water Resources | [Global Runoff Data Centre](https://grdc.bafg.de/) |
+| WRAP | Recycling, Sustainability | [WRAP - The Global Environmental Action NGO](https://www.wrap.ngo/) |
+| Earth911 | Recycling | [Recycling Center Search & Recycling Guides - Earth911](https://earth911.com/recycling-center-search-guides/) |
+| US EPA Recycling Basics | Recycling, Sustainability | [Recycling Basics and Benefits — US EPA](https://www.epa.gov/recycle/recycling-basics-and-benefits) |
