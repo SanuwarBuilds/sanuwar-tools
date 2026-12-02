@@ -10,7 +10,8 @@
 <div class="wb-nav-panel" id="nav-panel-{{ key }}" hidden aria-label="{{ label }}">
 <div class="wb-nav-panel-head"><h2>{{ label }}</h2><a href="{{ href }}">{{ 'About the site' if key == 'more' else 'View all' }} <span aria-hidden="true">→</span></a></div>
 <input class="wb-nav-filter" type="search" aria-label="Filter {{ label | lower }}" placeholder="Find {{ 'pages' if key == 'more' else label | lower }}…" autocomplete="off">
-<div class="wb-nav-links" role="list"><p role="status">Loading…</p></div>
+<div class="wb-nav-loading" role="status"><span class="wb-nav-loading-mark" aria-hidden="true"></span>Loading {{ label | lower }}…</div>
+<div class="wb-nav-links" role="list"></div>
 </div>
 </div>
 {% endif %}

@@ -230,10 +230,12 @@
     const panel = menu.querySelector(".wb-nav-panel");
     const filter = menu.querySelector(".wb-nav-filter");
     const list = menu.querySelector(".wb-nav-links");
+    const loadingStatus = menu.querySelector(".wb-nav-loading");
     let limit = 40;
     const draw = () => {
       list.replaceChildren();
-      if (loading) { list.append(make("p", "wb-nav-status", "Loading…")); return; }
+      loadingStatus.hidden = !loading;
+      if (loading) return;
       if (loadError) {
         const retry = make("button", "wb-nav-retry", "Could not load this menu. Retry");
         retry.type = "button";
