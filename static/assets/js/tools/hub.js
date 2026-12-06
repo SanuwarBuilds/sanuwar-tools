@@ -9,11 +9,11 @@
   const smartLabel = document.getElementById("tp-smart-label");
   const examples = [...document.querySelectorAll("[data-smart-example]")];
   const chips = [...document.querySelectorAll(".tp-chip")];
-  const categorySelect = document.getElementById("tp-category-select");
   if (!search || !grid) return;
   let category = "All";
   let smartTarget = null;
-  const cards = [...grid.querySelectorAll(".tp-card")];
+  const cards = [...grid.querySelectorAll(".dir-tool")];
+  const groups = [...grid.querySelectorAll(".dir-group")];
   const apply = () => {
     const query = search.value.trim().toLowerCase();
     let visible = 0;
@@ -24,6 +24,7 @@
       card.hidden = !show;
       if (show) visible += 1;
     });
+    groups.forEach((group) => { group.hidden = !group.querySelector(".dir-tool:not([hidden])"); });
     count.textContent = visible;
     empty.hidden = visible !== 0 || Boolean(smartTarget);
   };
@@ -40,8 +41,11 @@
   };
   const setCategory = (value, syncUrl = true) => {
     category = value;
-    chips.forEach((item) => item.classList.toggle("is-active", item.dataset.category === category));
-    if (categorySelect) categorySelect.value = category;
+    chips.forEach((item) => {
+      const active = item.dataset.category === category;
+      item.classList.toggle("is-active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
     if (syncUrl) {
       const url = new URL(location.href);
       if (category === "All") url.searchParams.delete("category");
@@ -51,7 +55,6 @@
     apply();
   };
   chips.forEach((chip) => chip.addEventListener("click", () => setCategory(chip.dataset.category)));
-  categorySelect?.addEventListener("change", () => setCategory(categorySelect.value));
   examples.forEach((button) => button.addEventListener("click", () => {
     search.value = button.dataset.smartExample || button.textContent;
     updateSmart();

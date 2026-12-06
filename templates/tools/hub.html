@@ -1,16 +1,19 @@
 {% extends 'base.html' %}
 {% block bodyclass %}wb-tools-hub-page{% endblock %}
-{% block page_styles %}<link rel="stylesheet" href="/assets/css/tools.css?v=4">{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/tools.css?v=4"><link rel="stylesheet" href="/assets/css/tools-directory.css?v=1">{% endblock %}
 {% block content %}
-<section class="tp-hub wrap">
+{% set labels = {'Images & Media': 'Photo & Signature', 'Education': 'Student Tools', 'Networking': 'Website Tools'} %}
+{% set first = ['Images & Media', 'PDF & Documents', 'Education', 'Networking'] %}
+{% set groups = first | select('in', catalog.categories) | list + catalog.categories | reject('in', first) | list %}
+{% if photo_tools_available and 'Images & Media' not in groups %}{% set groups = ['Images & Media'] + groups %}{% endif %}
+{% set total = catalog.tools | length + (1 if photo_tools_available else 0) %}
+<section class="tp-hub wrap tools-directory">
   <header class="tp-hub-head">
     <nav class="tp-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>All tools</span></nav>
-    <span class="tp-badge">The complete shelf</span>
-    <h1>{{ catalog.tools | length }} free browser tools. No uploads.</h1>
-    <p>Text converters, encoders, hashes, image and PDF utilities, network checks, step-by-step calculators, DLS cricket targets, unit converters and everyday helpers. File tools process your files on this device. Currency Converter uses the internet to fetch exchange rates.</p>
+    <h1>All tools</h1>
+    <p>Prepare a photo for a form, edit a PDF, or find a tool for your next task.</p>
     <div class="tp-hub-search">
-      <label class="tp-search" for="tp-search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="tp-search" type="search" placeholder="Search tools, or type: 18% GST on 5000" autocomplete="off"><kbd>/</kbd></label>
-      <span class="tp-hub-count"><b id="tp-visible">{{ catalog.tools | length }}</b> tools ready</span>
+      <label class="tp-search" for="tp-search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="tp-search" type="search" aria-label="Search all tools" placeholder="Search tools, or type: 18% GST on 5000" autocomplete="off"></label>
     </div>
     <div class="tp-smart" id="tp-smart" hidden aria-live="polite">
       <button type="button" class="tp-smart-hit" id="tp-smart-hit">
@@ -26,40 +29,34 @@
     </p>
   </header>
 
-  <div class="wb-filter-mobile">
-    <label for="tp-category-select">Filter by category</label>
-    <select id="tp-category-select">
-      <option value="All">All tools · {{ catalog.tools | length }}</option>
-      {% for category in catalog.categories %}
-      <option value="{{ category }}">{{ category }} · {{ catalog.tools | selectattr('category', 'equalto', category) | list | length }}</option>
-      {% endfor %}
-    </select>
-  </div>
-
-  <div class="tp-chips" id="tp-chips" role="group" aria-label="Filter tools by category">
-    <button type="button" class="tp-chip is-active" data-category="All">All <span>{{ catalog.tools | length }}</span></button>
-    {% for category in catalog.categories %}
-    <button type="button" class="tp-chip" data-category="{{ category }}">{{ category }} <span>{{ catalog.tools | selectattr('category', 'equalto', category) | list | length }}</span></button>
+  <div class="dir-filters" role="group" aria-label="Filter tools by category">
+    <button type="button" class="tp-chip is-active" data-category="All" aria-pressed="true">All tools</button>
+    {% for category in groups %}
+    <button type="button" class="tp-chip" data-category="{{ category }}" aria-pressed="false">{{ labels.get(category, category) }}</button>
     {% endfor %}
   </div>
-
-  <div class="tp-hub-grid" id="tp-grid">
-    {% for tool in catalog.tools %}
-    <a class="tp-card{% if tool.popular %} is-popular{% endif %}" href="/tools/{{ tool.slug }}" data-category="{{ tool.category }}" data-search="{{ (tool.name ~ ' ' ~ tool.description ~ ' ' ~ tool.category) | lower }}">
-      <span class="tp-card-top"><span class="tp-glyph tp-glyph-art" aria-hidden="true"><img src="/assets/icons/{{ tool.icon_file }}.svg?v=soft1" alt="" width="30" height="30"></span>{% if tool.popular %}<span class="tp-popular">Popular</span>{% endif %}</span>
-      <span class="tp-card-cat">{{ tool.category }}</span>
-      <strong>{{ tool.name }}</strong>
-      <span class="tp-card-desc">{{ tool.description }}</span>
-      <span class="tp-card-open">Open tool <span aria-hidden="true">→</span></span>
+  <p class="dir-count" role="status"><span id="tp-visible">{{ total }}</span> tools</p>
+  {% macro row(href, name, description, icon, category) %}
+    <a class="dir-tool" href="{{ href }}" data-category="{{ category }}" data-search="{{ (name ~ ' ' ~ description ~ ' ' ~ category ~ ' ' ~ labels.get(category, category)) | lower }}">
+      <img src="/assets/icons/{{ icon }}.svg?v=soft1" width="34" height="34" alt="" loading="lazy">
+      <span><strong>{{ name }}</strong><small>{{ description }}</small></span><span aria-hidden="true">›</span>
     </a>
+  {% endmacro %}
+  <div id="tp-grid">
+    {% for category in groups %}
+    <section class="dir-group"><h2>{{ labels.get(category, category) }}</h2>
+      <div class="dir-rows">
+      {% if category == 'Images & Media' and photo_tools_available %}
+        {{ row('/photo-tools', 'Photo & Signature Resizer', 'Resize a photo or signature for a 20 KB or 50 KB form upload.', 'photo', category) }}
+      {% endif %}
+      {% for tool in catalog.tools if tool.category == category %}
+        {{ row('/tools/' ~ tool.slug, tool.name, tool.description, tool.icon_file, category) }}
+      {% endfor %}
+      </div>
+    </section>
     {% endfor %}
   </div>
-  <p class="tp-empty" id="tp-empty" hidden>No tools match that search. Try a different word or category.</p>
-
-  <aside class="tp-hub-note">
-    <span class="tp-glyph" aria-hidden="true">▮</span>
-    <div><strong>Private by default.</strong><p>Browser tools work without an account. Photo, PDF and text tools handle your content on this device.</p></div>
-  </aside>
+  <p class="tp-empty" id="tp-empty" hidden>No matching tools. Try a shorter search or choose All tools.</p>
 </section>
 {% endblock %}
-{% block scripts %}<script nonce="{{ csp_nonce }}" src="/assets/js/tools/hub.js?v=5" defer></script>{% endblock %}
+{% block scripts %}<script nonce="{{ csp_nonce }}" src="/assets/js/tools/hub.js?v=6" defer></script>{% endblock %}
