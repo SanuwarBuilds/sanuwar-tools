@@ -1,0 +1,75 @@
+{% set labels = {'Images & Media': 'Photo & Signature', 'Education': 'Student Tools', 'Networking': 'Website Tools'} %}
+{% set first = ['Images & Media', 'PDF & Documents', 'Education', 'Networking'] %}
+{% set groups = first | select('in', catalog.categories) | list + catalog.categories | reject('in', first) | list %}
+{% if photo_tools_available and 'Images & Media' not in groups %}{% set groups = ['Images & Media'] + groups %}{% endif %}
+{% set total = catalog.tools | length + (1 if photo_tools_available else 0) %}
+<section class="tp-hub wrap tools-directory"{% if directory_home %} id="tools"{% endif %}>
+  <header class="tp-hub-head">
+    {% if directory_home %}
+    <h1>Free web tools directory</h1>
+    <p>Resize photos, prepare documents, calculate costs and find tools for school or work.</p>
+    {% else %}
+    <nav class="tp-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>All tools</span></nav>
+    <h1>All tools</h1>
+    <p>Prepare a photo for a form, edit a PDF, or find a tool for your next task.</p>
+    {% endif %}
+    <div class="tp-hub-search">
+      <label class="tp-search" for="tp-search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="tp-search" type="search" aria-label="Search all tools" placeholder="Search tools, or type: 18% GST on 5000" autocomplete="off"></label>
+    </div>
+    <div class="tp-smart" id="tp-smart" hidden aria-live="polite">
+      <button type="button" class="tp-smart-hit" id="tp-smart-hit">
+        <span class="tp-smart-kicker">Smart match · local</span>
+        <strong id="tp-smart-label"></strong>
+        <span class="tp-smart-open">Open <span aria-hidden="true">→</span></span>
+      </button>
+    </div>
+    <p class="tp-search-hint">Try a full question:
+      <button type="button" data-smart-example="18% GST on 5000">18% GST on 5000</button>
+      <button type="button" data-smart-example="income tax on 12 lakh">income tax on 12 lakh</button>
+      <button type="button" data-smart-example="2 bigha to katha">2 bigha to katha</button>
+    </p>
+    {% if directory_home %}
+    <nav class="home-jumps" aria-label="Quick links">
+      {% if photo_tools_available %}<a href="{{ '/photo-tools?mode=photo&kb=50' }}">Resize to 50 KB</a>{% endif %}
+      <a href="/eduhelp/form-files">Prepare form files</a><a href="/eduhelp/papers">HSLC / HS papers</a>
+      <a href="#home-resources">Downloads &amp; resources</a>
+    </nav>
+    {% endif %}
+  </header>
+
+  <div class="directory-layout">
+  <div class="directory-categories">
+  {% if directory_home %}<h2>Categories</h2>{% endif %}
+  <div class="dir-filters" role="group" aria-label="Filter tools by category">
+    <button type="button" class="tp-chip is-active" data-category="All" aria-pressed="true">All tools</button>
+    {% for category in groups %}
+    <button type="button" class="tp-chip" data-category="{{ category }}" aria-pressed="false">{{ labels.get(category, category) }}</button>
+    {% endfor %}
+  </div>
+  </div>
+  <div class="directory-results">
+  <p class="dir-count" role="status"><span id="tp-visible">{{ total }}</span> tools</p>
+  {% macro row(href, name, description, icon, category) %}
+    <a class="dir-tool" href="{{ href }}" data-category="{{ category }}" data-search="{{ (name ~ ' ' ~ description ~ ' ' ~ category ~ ' ' ~ labels.get(category, category)) | lower }}">
+      <img src="/assets/icons/{{ icon }}.svg?v=soft1" width="34" height="34" alt="" loading="lazy">
+      <span><strong>{{ name }}</strong><small>{{ description }}</small></span><span aria-hidden="true">›</span>
+    </a>
+  {% endmacro %}
+  <div id="tp-grid">
+    {% for category in groups %}
+    <section class="dir-group"><h2>{{ labels.get(category, category) }}</h2>
+      <div class="dir-rows">
+      {% if category == 'Images & Media' and photo_tools_available %}
+        {{ row('/photo-tools', 'Photo & Signature Resizer', 'Resize a photo or signature for a 20 KB or 50 KB form upload.', 'photo', category) }}
+      {% endif %}
+      {% for tool in catalog.tools if tool.category == category %}
+        {{ row('/tools/' ~ tool.slug, tool.name, tool.description, tool.icon_file, category) }}
+      {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+  </div>
+  <p class="tp-empty" id="tp-empty" hidden>No matching tools. Try a shorter search or choose All tools.</p>
+  </div>
+  </div>
+</section>
