@@ -52,7 +52,7 @@
     target.dataset.open = group;
   }
   root.querySelector("[data-directory-controls]")?.removeAttribute("hidden");
-  const query = root.querySelector("#wd-query");
+  const query = document.getElementById("wd-query");
   if (query) {
     if (query.value) { state.searches = [query.value,...list("searches").filter(q=>q!==query.value)].slice(0,6); write(); }
     for (const term of list("searches")) {

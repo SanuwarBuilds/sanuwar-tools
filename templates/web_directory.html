@@ -1,11 +1,9 @@
 {% extends 'base.html' %}
+{% from '_workspace_macros.html' import icon %}
 {% from '_ad_unit.html' import ad_unit with context %}
 {% block title %}{{ seo.title if seo.indexable else name ~ ' | SanuwarTools' }}{% endblock %}
 {% block bodyclass %}wd-directory-page{% endblock %}
-{% block page_styles %}<link rel="stylesheet" href="/assets/css/web-directory.css?v=5">{% endblock %}
-{% macro cat_icon(label, tint) -%}
-<span class="wd-cat-ico wd-tint-{{ tint }}" aria-hidden="true">{{ label[:2] if label[:2].isupper() else label[:1] }}</span>
-{%- endmacro %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/web-directory.css?v=6"><link rel="stylesheet" href="/assets/css/home-directory.css?v=2">{% endblock %}
 {% macro site_row(r, rank) -%}
 <article class="wd-card" data-record="{{ r.slug }}" data-name="{{ r.name }}" data-path="{{ r.path }}" data-price="{{ r.pricing }}" data-platform="{{ r.platform }}" data-score="{{ r.score }}">
 <div class="wd-rank {{ 'wd-rank-top' if rank <= 3 else '' }}" aria-label="Rank {{ rank }}">{% if rank == 1 %}<svg class="wd-crown" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 8 4.5 3L12 5l4.5 6L21 8l-1.6 9.5H4.6Z"/></svg>{% endif %}<span>{{ rank }}</span></div>
@@ -25,22 +23,42 @@
 {% set is_home = not category and not site %}
 {% set active_filter = request.args.get('filter', '') %}
 {% set active_pricing = request.args.get('pricing', '') %}
+{% if not site %}
+<header class="wp-hero">
+  <div class="wp-art" aria-hidden="true"><span>{{ icon('search') }}</span><div><i></i><b></b><em></em></div><span>{{ icon('folder') }}</span></div>
+  <h1>{{ 'Search results' if query else name }}</h1>
+  <p>{% if query %}Results for “{{ query }}”{% if category %} in {{ cats[category].name }}{% endif %}.{% elif is_home %}Discover {{ scope_total }} websites across {{ category_stats|length }} categories.{% else %}{{ description }}{% endif %}</p>
+  <form class="wp-search" method="get" action="{{ request.path }}#listings">
+    <input id="wd-query" type="search" name="q" aria-label="Search websites" value="{{ query }}" placeholder="Search websites" list="wd-suggestions" maxlength="160">
+    <datalist id="wd-suggestions">{% for r in groups.get(category, [])[:12] %}<option value="{{ r.name }}">{% endfor %}</datalist>
+    <button type="submit">Search</button>
+  </form>
+</header>
+{% endif %}
+{% if is_home %}
+{% set symbols = {'entertainment':'video', 'downloads':'download', 'ai':'braces', 'programming':'code', 'education':'education', 'design':'pen', 'photography':'image', 'documents':'pdf', 'privacy':'check', 'gaming':'game', 'finance':'calculator', 'science':'lab', 'books':'books', 'utilities':'grid', 'culture':'books', 'cloud':'folder'} %}
+<div class="wp-groups">
+  <details{% if not query and page == 1 %} open{% endif %}>
+    <summary>Browse by category</summary>
+    <div class="wp-tiles">
+    {% for key, label, count in category_stats %}
+      <a href="/websites/{{ key }}/">{{ icon(symbols.get(key, 'folder')) }}<strong>{{ label }}<small>{{ count }} websites</small></strong></a>
+    {% endfor %}
+    </div>
+  </details>
+  <a href="#listings">Browse website listings ↓</a>
+</div>
+{% endif %}
 <div class="wd">
 <div class="wd-shell">
 <div class="wd-layout">
-<aside class="wd-rail" aria-label="Directory categories">
-<a class="wd-rail-brand" href="/websites/"><span class="wd-rail-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="1" y="1" width="10" height="10" rx="5"/><rect x="13" y="1" width="10" height="10" rx="5"/><rect x="1" y="13" width="10" height="10" rx="5"/><rect x="13" y="13" width="10" height="10" rx="5"/></svg></span><span>Web Directory<small>{{ groups.get('', [])|length }} verified websites</small></span></a>
-<a class="wd-rail-link {{ 'is-active' if is_home }}" href="/websites/"><span class="wd-rail-glyph" aria-hidden="true">◎</span>All websites <small>{{ groups.get('', [])|length }}</small></a>
-<p class="wd-rail-label">Categories</p>
-<nav class="wd-rail-nav">
-{% for key, label, count in category_stats %}
-<a href="/websites/{{ key }}/" class="{{ 'is-active' if category == key }}">{{ cat_icon(label, loop.index0 % 8) }}<span>{{ label }}</span><small>{{ count }}</small></a>
-{% endfor %}
-</nav>
-<p class="wd-rail-note">Top 40 websites per topic</p>
-</aside>
 <div class="wd-main">
 <nav class="wd-crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{% for label, href in crumbs %}<span aria-hidden="true">/</span>{% if loop.last %}<span aria-current="page">{{ label }}</span>{% else %}<a href="{{ href }}">{{ label }}</a>{% endif %}{% endfor %}</nav>
+{% if not is_home %}
+<details class="wd-topics"><summary>Browse directory categories</summary><nav class="wd-topic-links" aria-label="Directory categories">
+{% for key, label, count in category_stats %}<a href="/websites/{{ key }}/">{{ label }} <span>{{ count }}</span></a>{% endfor %}
+</nav></details>
+{% endif %}
 {% if site %}
 <article class="wd-profile" data-record="{{ site.slug }}" data-name="{{ name }}" data-path="{{ site.path }}">
 <header class="wd-profile-hero">
@@ -62,29 +80,12 @@
 {% if related %}<section class="wd-panel wd-related"><h2>Explore more in {{ cats[category].name }}</h2><div class="wd-feature-list">{% for r in related %}<a class="wd-feature" href="{{ r.path }}"><span class="wd-feature-logo">{% if r.favicon %}<img loading="lazy" width="30" height="30" src="{{ r.favicon }}" alt="">{% else %}<span aria-hidden="true">{{ r.name[:1] }}</span>{% endif %}</span><span><strong>{{ r.name }}</strong><small>{{ r.pricing }} · {{ r.score }}/100</small></span><span aria-hidden="true">↗</span></a>{% endfor %}</div></section>{% endif %}
 </article>
 {% else %}
-<header class="wd-hero {{ 'wd-hero-home' if is_home }}">
-<div class="wd-hero-copy">
-{% if is_home %}<p class="wd-eyebrow">Global Website Directory</p>{% else %}<p class="wd-eyebrow">{{ cats[category].name if category else 'Website Directory' }}{% if sub %} · {{ name }}{% endif %}</p>{% endif %}
-<h1>{% if query %}Search results{% elif is_home %}Sanuwar Web Directory{% else %}{{ name }}{% endif %}</h1>
-<p class="wd-hero-desc">{% if query %}Results for “{{ query }}”{% if category %} in {{ cats[category].name }}{% endif %}.{% elif is_home %}Top 40 websites for every category — verified, useful, and all in one place.{% else %}{{ description }}{% endif %}</p>
-{% if not query %}<span class="wd-badge">{% if is_home %}{{ category_stats|length }} categories · {{ groups.get('', [])|length }} websites{% elif scope_total >= 40 %}Top 40 websites{% else %}{{ scope_total }} curated websites{% endif %}</span>{% endif %}
-<ul class="wd-meta"><li><span class="wd-dot wd-dot-cyan" aria-hidden="true"></span>{{ scope_total if not query else total }} websites</li><li><span class="wd-dot wd-dot-mint" aria-hidden="true"></span>Verified</li><li>Updated {{ updated_label }}</li>{% if is_home %}<li>Top 40 per topic</li>{% endif %}</ul>
-<form class="wd-search" method="get" action="{{ request.path }}#listings"><label for="wd-query" class="wd-sr">Search websites</label><input id="wd-query" type="search" name="q" value="{{ query }}" placeholder="Search websites, categories or tools" list="wd-suggestions" maxlength="160"><datalist id="wd-suggestions">{% for r in groups.get(category, [])[:12] %}<option value="{{ r.name }}">{% endfor %}</datalist><button class="wd-primary" type="submit"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>Search</span></button></form>
-</div>
-<div class="wd-orbit" aria-hidden="true"><span class="wd-orbit-ring"></span><span class="wd-orbit-ring wd-orbit-ring-2"></span><span class="wd-orbit-core"><strong>{{ [scope_total, 40]|min }}</strong><small>TOP</small></span><span class="wd-orbit-tag">CURATED</span></div>
-</header>
 {{ ad_unit(adsense_slots.get('directory_hero')) }}
-{% if is_home %}
-<section class="wd-section" aria-labelledby="wd-cats-title">
-<div class="wd-section-head"><h2 id="wd-cats-title">Browse by category</h2><span>{{ category_stats|length }} categories</span></div>
-<div class="wd-cat-grid">{% for key, label, count in category_stats[:16] %}<a class="wd-cat-card" href="/websites/{{ key }}/">{{ cat_icon(label, loop.index0 % 8) }}<span><strong>{{ label }}</strong><small>{{ count }} websites</small></span><span class="wd-cat-arrow" aria-hidden="true">↗</span></a>{% endfor %}</div>
-{% if category_stats|length > 16 %}<details class="wd-more-cats"><summary>Show all {{ category_stats|length }} categories</summary><div class="wd-cat-grid">{% for key, label, count in category_stats[16:] %}<a class="wd-cat-card" href="/websites/{{ key }}/">{{ cat_icon(label, loop.index0 % 8) }}<span><strong>{{ label }}</strong><small>{{ count }} websites</small></span><span class="wd-cat-arrow" aria-hidden="true">↗</span></a>{% endfor %}</div></details>{% endif %}
-</section>
-{% elif category and not sub %}
+{% if category and not sub %}
 <details class="wd-topics"><summary>Browse all {{ subs|length }} topics in {{ cats[category].name }}</summary><div class="wd-topic-links">{% for key, label in subs.items() %}<a href="/websites/{{ category }}/{{ key }}/">{{ label }} <span>{{ groups[category + '/' + key]|length }}</span></a>{% endfor %}</div></details>
 {% endif %}
 <section id="listings" class="wd-listings">
-<div class="wd-results-head"><div><h2>{% if query %}Search results{% elif is_home %}All websites{% elif ranked %}Top 40 in {{ cats[category].name }}{% elif all_mode %}All websites in {{ cats[category].name }}{% else %}Top websites in {{ name }}{% endif %}</h2><p>Showing {{ (page - 1) * 12 + 1 }}–{{ [page * 12, total]|min }} of {{ total }} websites{% if query %} for “{{ query }}”{% endif %}</p></div>{% if category and not sub and available_total > 40 %}<div class="wd-scope" aria-label="Listing scope"><a href="{{ wd_url(ranking=None) }}" class="{{ 'is-active' if ranked }}">Top 40</a><a href="{{ wd_url(ranking='all') }}" class="{{ 'is-active' if all_mode }}">All {{ available_total }}</a></div>{% endif %}</div>
+<div class="wd-results-head"><div><h2>{% if query %}Search results{% elif is_home %}All websites{% elif ranked %}Top 40 in {{ cats[category].name }}{% elif all_mode %}All websites in {{ cats[category].name }}{% else %}Top websites in {{ name }}{% endif %}</h2><p>Showing {{ (page - 1) * 12 + 1 if total else 0 }}–{{ [page * 12, total]|min }} of {{ total }} websites{% if query %} for “{{ query }}”{% endif %}</p></div>{% if category and not sub and available_total > 40 %}<div class="wd-scope" aria-label="Listing scope"><a href="{{ wd_url(ranking=None) }}" class="{{ 'is-active' if ranked }}">Top 40</a><a href="{{ wd_url(ranking='all') }}" class="{{ 'is-active' if all_mode }}">All {{ available_total }}</a></div>{% endif %}</div>
 {% if not query %}<nav class="wd-tabs" aria-label="Filter by price"><a href="{{ wd_url(pricing=None) }}" class="{{ 'is-active' if not active_pricing }}"{% if not active_pricing %} aria-current="page"{% endif %}>All websites <span>{{ scope_total }}</span></a><a href="{{ wd_url(pricing='Free') }}" class="{{ 'is-active' if active_pricing == 'Free' }}"{% if active_pricing == 'Free' %} aria-current="page"{% endif %}><span class="wd-dot wd-dot-mint" aria-hidden="true"></span>Free <span>{{ price_counts.get('Free', 0) }}</span></a><a href="{{ wd_url(pricing='Freemium') }}" class="{{ 'is-active' if active_pricing == 'Freemium' }}"{% if active_pricing == 'Freemium' %} aria-current="page"{% endif %}><span class="wd-dot wd-dot-amber" aria-hidden="true"></span>Freemium <span>{{ price_counts.get('Freemium', 0) }}</span></a><a href="{{ wd_url(pricing='Paid') }}" class="{{ 'is-active' if active_pricing == 'Paid' }}"{% if active_pricing == 'Paid' %} aria-current="page"{% endif %}><span class="wd-dot wd-dot-pink" aria-hidden="true"></span>Paid <span>{{ price_counts.get('Paid', 0) }}</span></a></nav>{% endif %}
 <div class="wd-toolbar"><form class="wd-sort" method="get" action="{{ request.path }}#listings">{% for field in ['pricing', 'filter', 'platform', 'language', 'q', 'ranking'] %}{% if request.args.get(field) %}<input type="hidden" name="{{ field }}" value="{{ request.args.get(field) }}">{% endif %}{% endfor %}<label for="wd-sort">Sort by</label><select id="wd-sort" name="sort" data-auto-submit><option value="">Editorial rank</option><option value="name" {{ 'selected' if request.args.get('sort') == 'name' }}>Name A–Z</option><option value="added" {{ 'selected' if request.args.get('sort') == 'added' }}>Newest</option><option value="updated" {{ 'selected' if request.args.get('sort') == 'updated' }}>Last updated</option></select><noscript><button class="wd-primary" type="submit">Apply</button></noscript></form><div class="wd-actions" data-directory-controls hidden><button type="button" data-view aria-label="Switch to grid view"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-view-label>Grid view</span></button><button type="button" data-library="saved">Bookmarks</button><button type="button" data-library="recent">Recent</button><button type="button" data-library="compare">Compare</button></div></div><div data-library-panel></div>
 <div class="wd-results" id="wd-results">{% for r in rows %}{{ site_row(r, ranks[r.slug]) }}{% if loop.index == 6 and not query %}{{ ad_unit(adsense_slots.get('directory_between')) }}{% endif %}{% else %}<div class="wd-empty"><h3>No websites match these filters</h3><p>Try a different price, platform or search term.</p><a class="wd-primary" href="{{ request.path }}">Clear filters</a></div>{% endfor %}</div>
@@ -107,4 +108,4 @@
 </div>
 </div>
 {% endblock %}
-{% block scripts %}<script nonce="{{ csp_nonce }}" src="/assets/js/web-directory.js" defer></script>{% endblock %}
+{% block scripts %}<script nonce="{{ csp_nonce }}" src="/assets/js/web-directory.js?v=2" defer></script>{% endblock %}

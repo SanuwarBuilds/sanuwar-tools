@@ -1,15 +1,15 @@
-body.file-home #main .wp-hero {
+body:is(.file-home, .wd-directory-page) #main .wp-hero {
   text-align:center;
   background:#f8f8f8;
   color:#393939;
   padding:42px 16px 58px;
 }
-body.file-home #main .wp-hero h1 {
+body:is(.file-home, .wd-directory-page) #main .wp-hero h1 {
   font:750 34px/1.2 Arial,sans-serif;
   letter-spacing:-.6px;
   margin:20px 0 6px;
 }
-body.file-home #main .wp-hero p {
+body:is(.file-home, .wd-directory-page) #main .wp-hero p {
   font:18px/1.5 Arial,sans-serif;
   color:#222;
 }
@@ -59,7 +59,7 @@ body.file-home #main .wp-hero p {
   height:34px;
   color:#f49bb2;
 }
-body.file-home #main .wp-search {
+body:is(.file-home, .wd-directory-page) #main .wp-search {
   display:flex;
   width:min(450px,100%);
   height:44px;
@@ -69,7 +69,7 @@ body.file-home #main .wp-search {
   border-radius:5px;
   overflow:hidden;
 }
-body.file-home #main .wp-search input {
+body:is(.file-home, .wd-directory-page) #main .wp-search input {
   flex:1;
   min-width:0;
   border:0;
@@ -78,7 +78,7 @@ body.file-home #main .wp-search input {
   padding:0 20px;
   font-size:16px;
 }
-body.file-home #main .wp-search button {
+body:is(.file-home, .wd-directory-page) #main .wp-search button {
   background:#cf391e;
   color:white;
   border:0;
@@ -86,7 +86,7 @@ body.file-home #main .wp-search button {
   font-weight:bold;
   cursor:pointer;
 }
-body.file-home #main .wp-groups {
+body:is(.file-home, .wd-directory-page) #main .wp-groups {
   width:min(1070px,calc(100% - 40px));
   margin:auto;
   padding:22px 0;
@@ -113,7 +113,7 @@ body.file-home #main .wp-groups {
   gap:20px;
   padding:20px 0 30px;
 }
-body.file-home #main .wp-tiles a {
+body:is(.file-home, .wd-directory-page) #main .wp-tiles a {
   background:#fff;
   color:#444;
   display:grid;
@@ -122,12 +122,12 @@ body.file-home #main .wp-tiles a {
   box-shadow:0 1px 15px #0002;
   grid-template-rows:94px auto;
 }
-body.file-home #main .wp-tiles .desk-icon {
+body:is(.file-home, .wd-directory-page) #main .wp-tiles .desk-icon {
   margin:auto;
   color:#e65012;
   background:transparent;
 }
-body.file-home #main .wp-tiles svg {
+body:is(.file-home, .wd-directory-page) #main .wp-tiles svg {
   width:44px;
   height:44px;
 }
