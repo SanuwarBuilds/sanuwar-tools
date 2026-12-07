@@ -1,24 +1,62 @@
 {% extends 'base.html' %}
 {% from '_ad_unit.html' import ad_unit with context %}
 {% from '_workspace_macros.html' import icon, arrow, shortcut %}
-{% block bodyclass %}wb-home desk-home file-home wb-tools-hub-page directory-home{% endblock %}
-{% block page_styles %}<link rel="stylesheet" href="/assets/css/tools.css?v=4"><link rel="stylesheet" href="/assets/css/tools-directory.css?v=2">{% endblock %}
+{% block bodyclass %}wb-home desk-home file-home{% endblock %}
 {% block content %}
 {% set tool_slugs = catalog.tools | map(attribute='slug') | list %}
 {% set downloads_enabled = public_config.get('downloadPage', {}).get('enabled', True) %}
 {% set photo_link = '/photo-tools?mode=photo&kb=50' %}
-{% set directory_home = true %}
-{% include 'tools/_directory.html' %}
-<div class="desk-page wrap" id="home-resources">
-  <div class="desk-panel-head"><h2>Workspace &amp; resources</h2></div>
-  <div class="home-resource-lead">
-    <nav class="home-resource-links" aria-label="Site resources">
-      <a href="#guides">Practical guides {{ arrow() }}</a>
-      {% if downloads_enabled %}<a href="#downloads">Downloads {{ arrow() }}</a>{% endif %}
-      <a href="/eduhelp">EduHelp {{ arrow() }}</a>
-      <a href="/websites/">Web Directory {{ arrow() }}</a>
-      <button class="button button-light" type="button" data-site-search-open>Search the entire site</button>
-    </nav>
+<section class="file-hero" aria-labelledby="hero-title">
+  <div class="wrap file-hero-inner">
+    <div class="file-hero-copy">
+      <h1 id="hero-title">Get the file right.</h1>
+      <p>Resize photos, prepare PDFs, and check files before you submit.</p>
+    </div>
+    <img class="file-hero-art" src="/assets/home/file-preparation.webp" alt="" width="716" height="233" fetchpriority="high">
+  </div>
+</section>
+
+<div class="desk-page wrap">
+  <div class="desk-search">
+    <label for="tool-search">{{ icon('search') }}<span class="sr-only">Search everything</span></label>
+    <input type="search" id="tool-search" placeholder="Search tools, guides and downloads…" aria-haspopup="dialog" aria-controls="wb-palette" autocomplete="off">
+    <kbd data-wb-kbd aria-hidden="true">⌘ K</kbd>
+    <button type="button" data-site-search-open aria-haspopup="dialog" aria-controls="wb-palette">Search</button>
+  </div>
+  {% set quick_actions = [
+    ('scan-to-pdf', 'Scan to PDF', 'pdf'),
+    ('application-file-pack', 'Application Pack', 'folder'),
+    ('form-file-checker', 'Check a form file', 'check')
+  ] %}
+  <nav class="file-shortcuts file-quick" aria-label="Quick actions">
+    <a href="/eduhelp/papers">{{ icon('education') }}<span>HSLC / HS papers</span></a>
+    <a href="/eduhelp/form-files">{{ icon('folder') }}<span>Form photos &amp; PDFs</span></a>
+    {% if photo_tools_available %}<a href="{{ photo_link }}">{{ icon('image') }}<span>Resize to 50 KB</span></a>
+    {% elif 'image-compressor' in tool_slugs %}<a href="/tools/image-compressor">{{ icon('image') }}<span>Compress an image</span></a>{% endif %}
+    {% for slug, label, symbol in quick_actions if slug in tool_slugs %}
+    <a href="/tools/{{ slug }}">{{ icon(symbol) }}<span>{{ label }}</span></a>
+    {% endfor %}
+    {% if downloads_enabled %}<a href="/downloads">{{ icon('download') }}<span>Downloads</span></a>{% endif %}
+    <a href="/eduhelp">{{ icon('education') }}<span>Eduhelp</span></a>
+  </nav>
+
+  <div class="file-tool-layout">
+    <section id="tools" class="file-popular" aria-labelledby="popular-title">
+      <div class="desk-panel-head"><h2 id="popular-title">Popular tools</h2><a href="/tools">View all tools {{ arrow() }}</a></div>
+      <div class="desk-tool-grid">
+        {% if photo_tools_available %}{{ shortcut(photo_link, 'Photo Resizer', 'Resize a photo to the size you need.', 'image') }}{% endif %}
+        {% for slug, label, description, symbol, tone in [
+          ('image-compressor', 'Image Compressor', 'Reduce image size while keeping good quality.', 'image', 'green'),
+          ('pdf-merge', 'PDF Merge', 'Combine multiple PDFs into a single file.', 'pdf', 'red'),
+          ('qr-code-generator', 'QR Code Generator', 'Create a QR code for a link, text or contact.', 'qr', 'blue'),
+          ('form-file-checker', 'Form File Checker', 'Check your file against form requirements.', 'check', 'green'),
+          ('fill-sign-pdf', 'Fill & Sign PDF', 'Add text, signatures and details to a PDF.', 'pen', 'purple')
+        ] if slug in tool_slugs %}
+        {{ shortcut('/tools/' ~ slug, label, description, symbol, tone) }}
+        {% endfor %}
+      </div>
+    </section>
+
     <aside class="desk-panel desk-workspace file-workspace" data-saved-tools data-photo-available="{{ 'true' if photo_tools_available else 'false' }}" aria-labelledby="workspace-title">
       <div class="desk-panel-head"><h2 id="workspace-title">Your workspace</h2></div>
       <div data-workspace-default>
@@ -63,6 +101,17 @@
     <a href="/eduhelp/labs">{{ icon('lab') }}<span>Interactive science labs</span>{{ arrow() }}</a>
   </nav>
 
+  <nav class="desk-category-strip" id="browse-categories" aria-labelledby="categories-title">
+    <h2 id="categories-title">Browse by category</h2>
+    {% for category, label, symbol in [
+      ('PDF & Documents', 'PDF & Documents', 'pdf'), ('Images & Media', 'Photo & Image', 'image'),
+      ('Calculators', 'Calculators', 'calculator'), ('Developer Tools', 'Developer Tools', 'code'),
+      ('Security & Privacy', 'Privacy & Security', 'check')
+    ] if category in catalog.categories %}
+    <a href="/tools?category={{ category | urlencode }}">{{ icon(symbol) }}<span>{{ label }}</span></a>
+    {% endfor %}
+  </nav>
+
 <div class="desk-library-grid">
 {% if public_config.get('downloadPage', {}).get('enabled', True) %}
 <section class="desk-panel desk-downloads" id="downloads" aria-labelledby="downloads-title">
@@ -92,4 +141,4 @@
 {{ ad_unit(adsense_slots.get('home', '')) }}
 </div>
 {% endblock %}
-{% block scripts %}<script nonce="{{ csp_nonce }}" src="/assets/js/tools/hub.js?v=6" defer></script><script nonce="{{ csp_nonce }}" src="/assets/js/main.js?v=8" defer></script>{% endblock %}
+{% block scripts %}<script nonce="{{ csp_nonce }}" src="/assets/js/main.js?v=8" defer></script>{% endblock %}
