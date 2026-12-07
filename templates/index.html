@@ -2,27 +2,25 @@
 {% from '_ad_unit.html' import ad_unit with context %}
 {% from '_workspace_macros.html' import icon, arrow, shortcut %}
 {% block bodyclass %}wb-home desk-home file-home{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/home-directory.css?v=1">{% endblock %}
 {% block content %}
 {% set tool_slugs = catalog.tools | map(attribute='slug') | list %}
 {% set downloads_enabled = public_config.get('downloadPage', {}).get('enabled', True) %}
 {% set photo_link = '/photo-tools?mode=photo&kb=50' %}
-<section class="file-hero" aria-labelledby="hero-title">
-  <div class="wrap file-hero-inner">
-    <div class="file-hero-copy">
-      <h1 id="hero-title">Get the file right.</h1>
-      <p>Resize photos, prepare PDFs, and check files before you submit.</p>
-    </div>
-    <img class="file-hero-art" src="/assets/home/file-preparation.webp" alt="" width="716" height="233" fetchpriority="high">
-  </div>
+<section class="wp-hero">
+  <div class="wp-art" aria-hidden="true"><span>{{ icon('image') }}</span><div><i></i><b></b><em></em></div><span>{{ icon('code') }}</span></div>
+  <h1>Web Tools Directory</h1><p>Free tools for photos, documents, calculations and everyday tasks</p>
+  <div class="wp-search"><input type="search" id="tool-search" aria-label="Search everything" placeholder="Search" aria-haspopup="dialog" aria-controls="wb-palette"><button type="button" data-site-search-open>Search</button></div>
 </section>
-
+<div class="wp-groups" id="tools">
+{% macro tile(href,label,symbol) %}<a href="{{ href }}">{{ icon(symbol) }}<strong>{{ label }}</strong></a>{% endmacro %}
+<details open><summary>Popular Tools</summary><div class="wp-tiles">
+{% if photo_tools_available %}{{ tile(photo_link,'Photo Resizer','image') }}{% endif %}
+{% for slug,label,symbol in [('pdf-merge','PDF Merge','pdf'),('qr-code-generator','QR Code Generator','qr'),('gst-calculator','GST Calculator','calculator'),('scan-to-pdf','Scan to PDF','folder'),('form-file-checker','Form File Checker','check')] if slug in tool_slugs %}{{ tile('/tools/' ~ slug,label,symbol) }}{% endfor %}
+</div></details>
+{% for category in catalog.categories %}<details open><summary>{{ category }}</summary><div class="wp-tiles">{% for tool in catalog.tools if tool.category == category %}{{ tile('/tools/' ~ tool.slug, tool.name, {'Images & Media':'image','PDF & Documents':'pdf','Calculators':'calculator','Education':'education','Developer Tools':'code','Players':'video'}.get(category,'grid')) }}{% endfor %}</div></details>{% endfor %}
+</div>
 <div class="desk-page wrap">
-  <div class="desk-search">
-    <label for="tool-search">{{ icon('search') }}<span class="sr-only">Search everything</span></label>
-    <input type="search" id="tool-search" placeholder="Search tools, guides and downloads…" aria-haspopup="dialog" aria-controls="wb-palette" autocomplete="off">
-    <kbd data-wb-kbd aria-hidden="true">⌘ K</kbd>
-    <button type="button" data-site-search-open aria-haspopup="dialog" aria-controls="wb-palette">Search</button>
-  </div>
   {% set quick_actions = [
     ('scan-to-pdf', 'Scan to PDF', 'pdf'),
     ('application-file-pack', 'Application Pack', 'folder'),
@@ -41,7 +39,7 @@
   </nav>
 
   <div class="file-tool-layout">
-    <section id="tools" class="file-popular" aria-labelledby="popular-title">
+    <section class="file-popular" aria-labelledby="popular-title">
       <div class="desk-panel-head"><h2 id="popular-title">Popular tools</h2><a href="/tools">View all tools {{ arrow() }}</a></div>
       <div class="desk-tool-grid">
         {% if photo_tools_available %}{{ shortcut(photo_link, 'Photo Resizer', 'Resize a photo to the size you need.', 'image') }}{% endif %}
