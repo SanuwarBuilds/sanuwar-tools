@@ -337,6 +337,46 @@
         T.button("Edit inputs", () => { index = Math.max(0, steps.length - 1); render(); }, "primary"),
         T.button("Start over", reset, "ghost")));
 
+    const percentageLesson = () => {
+      const [mode, ...numbers] = config.fields;
+      const labels = ["Percent of", "What percent?", "Percent change", "Increase by %", "Decrease by %", "Find the whole"];
+      const modes = el("div", { class: "lesson-modes", role: "group", "aria-label": mode.label },
+        mode.options.map(([, key], i) => el("button", {
+          type: "button", "aria-pressed": String(values.mode === key), text: labels[i],
+          onclick: () => {
+            values.mode = key;
+            render();
+            root.querySelector('.lesson-modes [aria-pressed="true"]').focus();
+          },
+        })));
+      const output = el("output", { class: "lesson-answer", "aria-live": "polite" });
+      const bar = el("progress", { class: "lesson-ratio", max: 100, "aria-label": "Percentage of the whole" });
+      const working = el("p", { class: "lesson-working" });
+      const update = () => {
+        bar.hidden = true;
+        working.textContent = "";
+        try {
+          const result = config.compute(values, H);
+          output.textContent = result.primary.label + " = " + result.primary.value;
+          working.textContent = result.steps.join("  ");
+          const ratio = values.mode === "of" ? H.num(values.x) :
+            values.mode === "is" ? H.num(values.x) / H.num(values.y) * 100 : null;
+          if (ratio !== null && ratio >= 0 && ratio <= 100) {
+            bar.value = ratio;
+            bar.hidden = false;
+          }
+        } catch (error) {
+          output.textContent = error.message;
+        }
+      };
+      const fields = el("div", { class: "lesson-fields", oninput: update },
+        numbers.map(field => el("label", { class: "tp-field" },
+          el("span", { class: "tp-label", text: fieldLabel(field, values) }), controls(field, values, render))));
+      update();
+      return el("section", { class: "tp-panel percentage-lesson" }, modes, fields, output, el("div", { class: "lesson-strip" }, bar), working,
+        el("div", { class: "tp-actions" }, T.button("Show steps", calculate, "primary"), T.button("Reset", reset, "ghost")));
+    };
+
     const stepView = () => {
       const step = steps[index];
       const visible = step.fields.filter((field) => isVisible(field, values));
@@ -377,7 +417,7 @@
         else if (resultState) shell.append(resultView());
         else { calculate(); return; }
       } else {
-        shell.append(stepView());
+        shell.append(config.slug === "percentage-calculator" ? percentageLesson() : stepView());
       }
       const source = sourceView();
       if (source) shell.append(source);
@@ -457,8 +497,8 @@
           ["X% of Y", "of"], ["X is what percent of Y?", "is"], ["Percentage change from X to Y", "change"],
           ["Increase X by Y%", "increase"], ["Decrease X by Y%", "decrease"], ["X is Y% of what number?", "reverse"],
         ] },
-        { id: "x", label: (v) => ({ of: "Percentage (X)", is: "Part (X)", change: "Original value (X)", increase: "Original value (X)", decrease: "Original value (X)", reverse: "Part (X)" }[v.mode] || "Value X"), type: "number", placeholder: "25" },
-        { id: "y", label: (v) => ({ of: "Whole value (Y)", is: "Whole value (Y)", change: "New value (Y)", increase: "Percent increase (Y)", decrease: "Percent decrease (Y)", reverse: "Percentage (Y)" }[v.mode] || "Value Y"), type: "number", placeholder: "200" },
+        { id: "x", label: (v) => ({ of: "Percentage (X)", is: "Part (X)", change: "Original value (X)", increase: "Original value (X)", decrease: "Original value (X)", reverse: "Part (X)" }[v.mode] || "Value X"), type: "number", default: "20", placeholder: "20" },
+        { id: "y", label: (v) => ({ of: "Whole value (Y)", is: "Whole value (Y)", change: "New value (Y)", increase: "Percent increase (Y)", decrease: "Percent decrease (Y)", reverse: "Percentage (Y)" }[v.mode] || "Value Y"), type: "number", default: "200", placeholder: "200" },
       ],
       compute(v, H) {
         const x = H.num(v.x);
