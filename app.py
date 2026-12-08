@@ -1013,6 +1013,9 @@ DOWNLOADS_REL    = "data/downloads.json"
 DIRECTORY_REL    = "data/directory.json"
 EDUHELP_REL      = "data/eduhelp.json"
 TOOL_CATALOG_REL = "data/tools.catalog.json"
+
+import media_directory
+media_directory.install(app, login_required, safe_read, safe_write, TOOLS_CONFIG_REL)
 EDUHELP_CATEGORIES = ('Exam', 'Result', 'Admission', 'Scholarship', 'Notice', 'Lab')
 EDUHELP_DATE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 EDUHELP_ID = re.compile(r'^[A-Za-z0-9_-]{1,60}$')

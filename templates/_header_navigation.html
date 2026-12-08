@@ -15,5 +15,8 @@
 </div>
 </div>
 {% endif %}
+{% if key == 'directories' and public_config.get('mediaDirectoryEnabled', true) %}
+<div class="wb-nav-item"><div class="wb-nav-control"><a href="/media-directory/"{% if request.endpoint == 'media_directory' %} class="is-active"{% endif %}>Media Directory</a></div></div>
+{% endif %}
 {% endfor %}
 </nav>

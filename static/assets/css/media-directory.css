@@ -1,0 +1,9 @@
+.media-index { padding-block: clamp(2rem, 5vw, 4rem); }
+.media-index h1 { margin-block: .75rem; }
+.media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .75rem; list-style: none; padding: 0; margin-block: 1.5rem; }
+.media-grid a, .media-toggle { display: flex; justify-content: space-between; align-items: center; gap: .8rem; padding: .9rem 1rem; border: 1px solid var(--wb-line, #949f99); border-radius: .65rem; overflow-wrap: anywhere; }
+.media-grid a { height: 100%; color: inherit; background: var(--wb-card); font-weight: 650; }
+.media-grid small { white-space: nowrap; font-weight: 400; }
+.media-index summary { cursor: pointer; font-weight: 650; padding-block: 1rem; }
+.media-index details { border-bottom: 1px solid var(--wb-line, #949f99); }
+.media-toggle { margin-block: .35rem; }

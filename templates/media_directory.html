@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}{{ selected.name ~ ' · ' if selected }}Media Directory | SanuwarTools{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/media-directory.css">{% endblock %}
+{% block content %}
+<article class="wrap media-index">
+  <nav class="tp-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/media-directory/">Media Directory</a></nav>
+  <h1>{{ selected.name if selected else 'Media Directory' }}</h1>
+  {% if selected %}
+  <p>{{ selected.sites|length }} listings · <a href="https://yarrlist.net/{{ selected.id }}/" rel="noopener noreferrer" target="_blank">Source on YarrList</a></p>
+  <ul class="media-grid">{% for site in selected.sites %}<li><a href="{{ site.url }}" target="_blank" rel="noopener noreferrer">{{ site.name }} <span aria-hidden="true">↗</span></a></li>{% endfor %}</ul>
+  {% else %}
+  <p>Browse {{ groups|length }} categories from <a href="https://yarrlist.net/" rel="noopener noreferrer" target="_blank">YarrList</a>.</p>
+  <ul class="media-grid">{% for group in groups %}<li><a href="{{ url_for('media_directory', category=group.id) }}">{{ group.name }} <small>{{ group.sites|length }} sites</small></a></li>{% else %}<li>No categories are currently published.</li>{% endfor %}</ul>
+  {% endif %}
+</article>
+{% endblock %}

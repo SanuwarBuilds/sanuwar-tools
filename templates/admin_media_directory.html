@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block title %}Media Directory settings | SanuwarTools{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/media-directory.css">{% endblock %}
+{% macro toggle(target, name, enabled, group='') %}
+<form method="post" class="media-toggle" id="{{ group ~ '-' if group }}{{ target }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <input type="hidden" name="target" value="{{ target }}">
+  <input type="hidden" name="group" value="{{ group }}">
+  <input type="hidden" name="enabled" value="{{ 0 if enabled else 1 }}">
+  <span>{{ name }} · <strong>{{ 'Enabled' if enabled else 'Disabled' }}</strong></span>
+  <button class="button button-light" type="submit" aria-label="{{ 'Disable' if enabled else 'Enable' }} {{ name }}">{{ 'Disable' if enabled else 'Enable' }}</button>
+</form>
+{% endmacro %}
+{% block content %}
+<article class="wrap media-index">
+  <a href="/admin">← Admin workspace</a>
+  <h1>Media Directory settings</h1>
+  <p>Disabling a category hides its listings. Individual settings are kept when you enable it again.</p>
+  {{ toggle('directory', 'Entire directory', public_config.get('mediaDirectoryEnabled', true)) }}
+  {% for group in groups %}
+  <details {% if expanded == group.id %}open{% endif %}>
+    <summary>{{ group.name }} · {{ group.sites|length }} listings{% if group.id in hidden_targets %} · Disabled{% endif %}</summary>
+    {{ toggle(group.id, group.name, group.id not in hidden_targets, group.id) }}
+    {% for site in group.sites %}{{ toggle(site.id, site.name, site.id not in hidden_targets, group.id) }}{% endfor %}
+  </details>
+  {% endfor %}
+</article>
+{% endblock %}
