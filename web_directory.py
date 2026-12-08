@@ -87,11 +87,13 @@ def validate(categories, rows):
 def catalog():
     cats, rows = [json.loads((DATA / file).read_text()) for file in ('categories.json', 'sites.json')]
     validate(cats, rows)
+    detail_counts = Counter(row['detail'] for row in rows)
     sites, groups, index = {}, defaultdict(list), defaultdict(set)
     for row in rows:
         cat = cats[row['category']]
         if not (row['enabled'] and row['published'] and cat['enabled'] and cat['published']):
             continue
+        row['shared_detail'] = detail_counts[row['detail']] > 1
         row['domain'] = urlsplit(row['url']).hostname
         row['score'] = round(sum(a*b for a,b in zip(row['scores'], WEIGHTS))/10, 1)
         row['path'] = '/websites/site/' + row['slug'] + '/'

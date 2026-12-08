@@ -2629,9 +2629,9 @@ true
 ],
 [
 "sbi-careers",
-200,
-"https://sbi.bank.in/web/careers/Current-openings",
-true
+404,
+"https://sbi.bank.in/web/careers/current-Openings",
+false
 ],
 [
 "annenberg-learner",

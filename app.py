@@ -856,7 +856,12 @@ def download_detail(identity, slug):
     detail = public_download_item(item)
     if not detail.get('is_album') and detail['link'] and security.valid_url(detail['link']):
         from urllib.parse import urlsplit
-        extension = os.path.splitext(urlsplit(detail['link']).path)[1][1:].upper()
+        parsed = urlsplit(detail['link'])
+        release = re.fullmatch(r'/([\w.-]+)/([\w.-]+)/releases/download/([\w.-]+)/[^/]+', parsed.path)
+        if parsed.netloc == 'github.com' and release:
+            owner, repo, tag = release.groups()
+            detail['release_source'] = f'https://github.com/{owner}/{repo}/releases/tag/{tag}'
+        extension = os.path.splitext(parsed.path)[1][1:].upper()
         if re.fullmatch(r'[A-Z0-9]{2,8}', extension):
             detail['file_type'] = {'APK': 'Android APK', 'AAB': 'Android App Bundle'}.get(extension, extension)
     g.download_page = detail

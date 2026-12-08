@@ -67,14 +67,15 @@
 <p class="wd-eyebrow">{{ cats[category].name }} · {{ site.pricing }}</p>
 <h1>{{ name }}</h1>
 <p class="wd-profile-domain">{{ site.domain }}</p>
-<p class="wd-profile-lede">{{ site.description }}</p>
+{% if not site.shared_detail %}<p class="wd-profile-lede">{{ site.description }}</p>{% endif %}
 <ul class="wd-meta"><li><span class="wd-dot wd-dot-mint" aria-hidden="true"></span>Verified</li><li>Editorial score {{ site.score }}/100</li><li>Checked {{ site.last_verified }}</li><li>{{ site.region }}</li></ul>
 <div class="wd-actions"><a class="wd-primary" href="{{ site.url }}" target="_blank" rel="noopener noreferrer" data-visit>Visit website <span aria-hidden="true">↗</span></a><button type="button" data-save>Save website</button><button type="button" data-copy="{{ site.url }}">Copy URL</button><button type="button" data-share>Share</button></div>
 </div>
 </header>
 <div class="wd-profile-grid">
-<section class="wd-panel wd-prose"><h2><span class="headline-shimmer">When to use it</span></h2><p>{{ site.detail }}</p>{% for label, items in [('Features', site.features), ('Best uses', site.use_cases), ('Advantages', site.advantages)] if items %}<h3>{{ label }}</h3><ul>{% for item in items %}<li>{{ item }}</li>{% endfor %}</ul>{% endfor %}<h3>Keep in mind</h3>{% for text in site.limitations %}<p>{{ text }}</p>{% endfor %}</section>
-<section class="wd-panel"><h2><span class="headline-shimmer">Access and availability</span></h2><dl class="wd-facts">{% for label, value in [('Pricing', site.pricing), ('Account', site.registration), ('Platform', site.platform), ('Region', site.region), ('Last verified', site.last_verified), ('Editorial score', site.score|string ~ '/100')] %}<div><dt>{{ label }}</dt><dd>{{ value }}</dd></div>{% endfor %}</dl></section>
+<section class="wd-panel wd-prose"><h2><span class="headline-shimmer">When to use it</span></h2><p>{{ site.description if site.shared_detail else site.detail }}</p>{% for label, items in [('Features', site.features), ('Best uses', site.use_cases), ('Advantages', site.advantages)] if items %}<h3>{{ label }}</h3><ul>{% for item in items %}<li>{{ item }}</li>{% endfor %}</ul>{% endfor %}<h3>Keep in mind</h3>{% for text in site.limitations %}<p>{{ text }}</p>{% endfor %}</section>
+<section class="wd-panel"><h2><span class="headline-shimmer">Access and availability</span></h2><dl class="wd-facts">{% for label, value in [('Pricing', site.pricing), ('Account', site.registration), ('Platform', site.platform), ('Region', site.region), ('Last verified', site.last_verified), ('Editorial score', site.score|string ~ '/100')] %}<div><dt>{{ label }}</dt><dd>{{ value }}</dd></div>{% endfor %}</dl>
+<h3>Sources</h3><ul>{% for source in site.research_sources if source | public_url %}<li><a href="{{ source | public_url }}" target="_blank" rel="noopener noreferrer">{{ source }}</a></li>{% endfor %}</ul></section>
 </div>
 {{ ad_unit(adsense_slots.get('directory_detail')) }}
 {% if related %}<section class="wd-panel wd-related"><h2>Explore more in {{ cats[category].name }}</h2><div class="wd-feature-list">{% for r in related %}<a class="wd-feature" href="{{ r.path }}"><span class="wd-feature-logo">{% if r.favicon %}<img loading="lazy" width="30" height="30" src="{{ r.favicon }}" alt="">{% else %}<span aria-hidden="true">{{ r.name[:1] }}</span>{% endif %}</span><span><strong>{{ r.name }}</strong><small>{{ r.pricing }} · {{ r.score }}/100</small></span><span aria-hidden="true">↗</span></a>{% endfor %}</div></section>{% endif %}

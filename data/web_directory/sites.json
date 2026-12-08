@@ -304,7 +304,10 @@
     "advantages": [
       "Choose an edition suitable for an e-reader or browser."
     ],
-    "availability": "unconfirmed"
+    "availability": "unconfirmed",
+    "research_sources": [
+      "https://www.gutenberg.org/"
+    ]
   },
   {
     "id": "government-of-assam",
@@ -740,7 +743,10 @@
     "advantages": [
       "A single scene file can hold geometry, lighting and cameras."
     ],
-    "availability": "unconfirmed"
+    "availability": "unconfirmed",
+    "research_sources": [
+      "https://www.blender.org/"
+    ]
   },
   {
     "id": "khan-academy",
@@ -1251,7 +1257,10 @@
     "advantages": [
       "Film credits and context accompany the catalog record."
     ],
-    "availability": "unconfirmed"
+    "availability": "unconfirmed",
+    "research_sources": [
+      "https://www.loc.gov/collections/national-screening-room/"
+    ]
   },
   {
     "id": "chess-com-computer",
@@ -1682,7 +1691,10 @@
     "advantages": [
       "A service record identifies the responsible public authority."
     ],
-    "availability": "unconfirmed"
+    "availability": "unconfirmed",
+    "research_sources": [
+      "https://services.india.gov.in/"
+    ]
   },
   {
     "id": "india-post",
@@ -1736,7 +1748,10 @@
     "advantages": [
       "Use the operator's own portal for postal inquiries."
     ],
-    "last_verified": "2026-12-01"
+    "last_verified": "2026-12-01",
+    "research_sources": [
+      "https://www.indiapost.gov.in/"
+    ]
   },
   {
     "id": "national-film-board-of-canada",
@@ -2096,6 +2111,9 @@
     ],
     "advantages": [
       "Shop-specific delivery and customization details can be compared."
+    ],
+    "research_sources": [
+      "https://www.etsy.com/"
     ]
   },
   {
@@ -2645,6 +2663,9 @@
     ],
     "advantages": [
       "Records identify the contributing institution."
+    ],
+    "research_sources": [
+      "https://www.europeana.eu/en"
     ]
   },
   {
@@ -2758,6 +2779,9 @@
     ],
     "advantages": [
       "Object numbers distinguish similarly named pieces."
+    ],
+    "research_sources": [
+      "https://www.metmuseum.org/art/collection"
     ]
   },
   {
@@ -20171,7 +20195,7 @@
       "Animation production catalog"
     ],
     "description": "Browse the animation studio's productions and distinguish showreels from full films.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "For a presentation about animation, choose a production and record the studio credit. A studio reel can contain shots from several projects, so check the individual production before crediting a scene.",
     "features": [
       "Animation production catalog"
     ],
@@ -20238,7 +20262,7 @@
       "Animation production catalog"
     ],
     "description": "Find official Shaun the Sheep stories, characters and viewing information.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "If a child remembers a character but not the episode name, start with the character and story pages. Use the viewing information for your country to find the episode.",
     "features": [
       "Animation production catalog"
     ],
@@ -20305,7 +20329,7 @@
       "Animation production catalog"
     ],
     "description": "Explore the studio's filmography and identify a film before checking where to watch.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Use the filmography to distinguish a short film from a feature with the same characters. Copy the exact title before looking for a screening.",
     "features": [
       "Animation production catalog"
     ],
@@ -20372,7 +20396,7 @@
       "Animation production catalog"
     ],
     "description": "Browse the studio's short films, look up production details and identify the original release.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "When citing a short shown before a feature, look up the short itself. Use its title and production information in your credits.",
     "features": [
       "Animation production catalog"
     ],
@@ -20438,7 +20462,7 @@
       "Animation production catalog"
     ],
     "description": "Browse Disney Animation's feature catalog and read about the individual production.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Check the studio's feature list when preparing a release timeline. Match the film to its production studio before grouping it with other Disney releases.",
     "features": [
       "Animation production catalog"
     ],
@@ -20505,7 +20529,7 @@
       "Animation production catalog"
     ],
     "description": "Find the studio's animated features and follow the official title pages.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "For a franchise with several sequels, pick the individual film on the studio site before recording the synopsis. A franchise page can cover several stories.",
     "features": [
       "Animation production catalog"
     ],
@@ -20571,7 +20595,7 @@
       "Animation production catalog"
     ],
     "description": "Browse characters and animated series on the broadcaster's official show pages.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Start with the series or character a viewer recognizes. Follow the show page to distinguish clips from episodes before planning a viewing session.",
     "features": [
       "Animation production catalog"
     ],
@@ -20704,7 +20728,7 @@
       "Animation production catalog"
     ],
     "description": "Find official information about animated brands and their producer or distributor.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "For a brand credit, look up the production and note the role attributed to WildBrain. Distribution and animation credits describe different work.",
     "features": [
       "Animation production catalog"
     ],
@@ -20838,7 +20862,7 @@
       "Animation production catalog"
     ],
     "description": "Look up Japanese animation titles, original release information and official production credits.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "When two translations of a film title differ, compare the Japanese title and release year. Keep both identifiers in a bibliography.",
     "features": [
       "Animation production catalog"
     ],
@@ -20905,7 +20929,7 @@
       "Animation production catalog"
     ],
     "description": "Find animation series in the producer's catalog and identify the official rights holder.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "For a long-running series, identify the specific production before using its credits. Related adaptations can share characters and still have separate production records.",
     "features": [
       "Animation production catalog"
     ],
@@ -20971,7 +20995,7 @@
       "Animation production catalog"
     ],
     "description": "Find animation release information and official viewing or purchase options by film.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Look up the film before searching for a ticket or disc. The title page helps distinguish a theatrical release from a home-viewing option.",
     "features": [
       "Animation production catalog"
     ],
@@ -21038,7 +21062,7 @@
       "Animation production catalog"
     ],
     "description": "Explore the Irish studio's feature films, shorts and television projects.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Compare a feature and a short when studying the studio's work. Note the format alongside the title so a class can choose something that fits its viewing time.",
     "features": [
       "Animation production catalog"
     ],
@@ -21105,7 +21129,7 @@
       "Animation production catalog"
     ],
     "description": "Browse curated short animation programs and their screening information.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Identify the edition of a shorts program before citing one of its films. A program title refers to a selection and can include several directors.",
     "features": [
       "Animation production catalog"
     ],
@@ -21171,7 +21195,7 @@
       "Animation production catalog"
     ],
     "description": "Explore the producer's animation projects and credits.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Use the project credit to identify what the producer contributed. Check that the film title matches before attributing an individual artist's work.",
     "features": [
       "Animation production catalog"
     ],
@@ -21237,7 +21261,7 @@
       "Animation production catalog"
     ],
     "description": "Browse animated projects by the studio and look up original production details.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Look up an animated title under the animation studio when preparing a film credit. A distributor logo alone cannot identify who animated the project.",
     "features": [
       "Animation production catalog"
     ],
@@ -21304,7 +21328,7 @@
       "Animation production catalog"
     ],
     "description": "Browse animated series in the producer's catalog and identify the original distributor.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "If a show has several local names, begin with its catalog title and synopsis. Record the distributor separately from the broadcaster that aired it.",
     "features": [
       "Animation production catalog"
     ],
@@ -21370,7 +21394,7 @@
       "Animation production catalog"
     ],
     "description": "Browse an animation distributor's series and follow individual title descriptions.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Match a series description to the audience and format you need before contacting a distributor. A listing by itself gives no permission to screen the series.",
     "features": [
       "Animation production catalog"
     ],
@@ -21436,7 +21460,7 @@
       "Animation production catalog"
     ],
     "description": "Explore the animation studio's films and television specials with production credits.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Identify the individual television special before citing the studio. For an adaptation, keep the film production credit separate from the original book credit.",
     "features": [
       "Animation production catalog"
     ],
@@ -21502,7 +21526,7 @@
       "Animation production catalog"
     ],
     "description": "Find French animation projects and identify the production companies involved.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "For a French co-production, begin with the original title and note each production company named. Use that record to distinguish collaborators with similar credits.",
     "features": [
       "Animation production catalog"
     ],
@@ -21568,7 +21592,7 @@
       "Animation production catalog"
     ],
     "description": "Discover animated adaptations and check each special's official program information.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "When planning a book-to-screen lesson, match the book with the adaptation listed here. Check the individual special before choosing the extract for class.",
     "features": [
       "Animation production catalog"
     ],
@@ -21635,7 +21659,7 @@
       "Animation production catalog"
     ],
     "description": "Explore children's animation productions and see which studio contributed to a series.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Trace a children's series to the animation studio credited on that production. The name on a streaming service can instead belong to the distributor.",
     "features": [
       "Animation production catalog"
     ],
@@ -21701,7 +21725,7 @@
       "Animation production catalog"
     ],
     "description": "Explore the French studio's animated series and films by production.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Look up the specific series or film before comparing the studio's work. Keep the production format with the title when building a watchlist.",
     "features": [
       "Animation production catalog"
     ],
@@ -21768,7 +21792,7 @@
       "Animation production catalog"
     ],
     "description": "Discover family animation titles and their official distribution information.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Identify a family title in the distribution catalog before asking about regional access. A distributor's entry establishes which production to ask about.",
     "features": [
       "Animation production catalog"
     ],
@@ -21834,7 +21858,7 @@
       "Animation production catalog"
     ],
     "description": "Find children's animation brands and series associated with the Canadian studio.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Research a children's series by starting with its brand name and tracing it to the credited production. Verify the season separately if the credits matter.",
     "features": [
       "Animation production catalog"
     ],
@@ -21901,7 +21925,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Browse official Korean television series and check subtitle and broadcast information.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Check the broadcast listing for the program and language you want. Convert the time shown to your own time zone before setting a reminder.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -21968,7 +21992,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Look up Korean drama productions and find the original network or distribution details.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Use the Korean production title when two dramas share an English translation. Record the network and production company in separate fields.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -22235,7 +22259,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Look up Japanese drama series in TBS's international program catalog.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Use the international program record to identify a Japanese drama for acquisition research. A sales synopsis can identify the series even when it offers no viewing link.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -22302,7 +22326,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Explore the Japanese broadcaster's drama titles, synopses and availability information.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Match a translated title with the broadcaster's synopsis before looking for episodes. Similar English titles can refer to unrelated programs.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -22368,7 +22392,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Explore the broadcaster's international program catalog and identify Japanese drama productions.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "If researching an adaptation, check whether the catalog entry describes a finished series or a format. The distinction matters when crediting the original.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -22435,7 +22459,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Find Japanese drama in the broadcaster's rights catalog and inspect individual title records.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Use the rights catalog to identify the program by title and genre. A rights inquiry and a personal viewing subscription are separate routes.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -22501,7 +22525,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Explore drama and format listings from the Japanese broadcaster.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Check the listing type before adding a program to a watchlist. A format listing describes a concept that can be adapted by other broadcasters.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -22568,7 +22592,7 @@
       "Animation production catalog"
     ],
     "description": "Find production information and official videos for the stop-motion cooking character.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Use the official character site to locate a clip for a stop-motion example. Check the runtime before planning a full-episode activity.",
     "features": [
       "Animation production catalog"
     ],
@@ -22634,7 +22658,7 @@
       "Animation production catalog"
     ],
     "description": "Browse Studio Soi's animation projects and check its role in a production's credits.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "For a credit slide, identify both the project and the studio's role. Different studios can contribute to different parts of a single animated production.",
     "features": [
       "Animation production catalog"
     ],
@@ -22701,7 +22725,7 @@
       "Animation production catalog"
     ],
     "description": "Explore the French studio's animated films and shorts by production.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Match a French short to its original production entry when researching festival selections. Keep the original title alongside the festival translation.",
     "features": [
       "Animation production catalog"
     ],
@@ -23230,7 +23254,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Explore official production information and credits for Taiwanese films.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Identify a Taiwanese film using its original title, director and release information. These details help distinguish films that share an international title.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23297,7 +23321,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Filter Japanese television programs by genre and identify the broadcaster or distributor.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Start with a genre, then identify the broadcaster attached to a program. Use that name to continue your research at the originating network.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23363,7 +23387,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Browse the Turkish public broadcaster's series and open the program page for episode listings.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Choose the series before opening the episode list. Read the episode number carefully when a short preview and the full installment have similar titles.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23430,7 +23454,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Find Turkish-language drama series by their original title and check which episodes the broadcaster makes available.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Find the Turkish title first, then use the series page to identify the installment. Localized streaming titles can make a title-only search ambiguous.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23496,7 +23520,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Compare current shows with the broadcaster's series archive and select a title to find its season information.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Check both current shows and the archive for an older season. Confirm the episode number on the series page before sharing it.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23563,7 +23587,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Identify a Turkish series by its original broadcaster, cast and airing schedule.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Use cast names to distinguish two similarly named series, then check the schedule for the one you identified. A schedule entry applies to its stated broadcast date.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23630,7 +23654,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Browse broadcaster program pages and check each title's synopsis and schedule.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Match the synopsis to the program before using the broadcaster's schedule. A repeat broadcast can appear on a different day from the original episode.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23697,7 +23721,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Look up international distribution titles and production details for Turkish drama.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Compare the international sales title with the production description before citing a drama. Use the domestic broadcaster separately for an episode schedule.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23763,7 +23787,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Explore Turkish drama titles in a distributor's catalog and match international titles to local productions.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "When a translated drama is hard to identify, compare the distributor's synopsis with the local title. A distribution listing does not establish availability in your country.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23829,7 +23853,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Look up Turkish dramas by title and use distributor information to identify the original production.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Identify the production in the sales catalog before contacting a rights representative. Note the exact title to distinguish a series from a format offered for adaptation.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23896,7 +23920,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Explore Turkish television productions and verify series credits with the originating producer.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Use the producer's project record to check who made a Turkish series. Follow the broadcaster separately for current airing times.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -23964,7 +23988,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Find official production information and distinguish similarly named Turkish television series.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Match the production title and credits before assigning a series to this producer. This is particularly useful when translated titles resemble each other.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -24030,7 +24054,7 @@
       "Broadcaster and production catalog"
     ],
     "description": "Discover Turkish dramas offered for Spanish-speaking viewers and check the local schedule.",
-    "detail": "Confirm original titles and production credits directly with the organization. A title record or trailer does not necessarily include full-length playback.",
+    "detail": "Find a Spanish-language listing for the drama, then check the local schedule. The Spanish episode listing can differ from the Turkish broadcast sequence.",
     "features": [
       "Broadcaster and production catalog"
     ],
@@ -29149,7 +29173,7 @@
     "id": "sbi-careers",
     "slug": "sbi-careers",
     "name": "SBI Careers",
-    "url": "https://sbi.bank.in/web/careers/Current-openings",
+    "url": "https://sbi.bank.in/web/careers/current-Openings",
     "category": "education",
     "subcategories": [
       "banking-exam-preparation",
@@ -29190,24 +29214,23 @@
     "featured": false,
     "editors_choice": false,
     "hidden_gem": false,
-    "verified": "verified",
+    "verified": "pending",
     "last_verified": "2026-12-01",
-    "published": true,
+    "published": false,
     "enabled": true,
-    "availability": "online",
+    "availability": "unconfirmed",
     "safety": "general",
     "ad_eligible": false,
     "research_sources": [
-      "https://sbi.bank.in/web/careers/Current-openings"
+      "https://sbi.bank.in/web/careers/current-Openings"
     ],
     "verification_evidence": {
-      "http_status": 200,
-      "final_url": "https://sbi.bank.in/web/careers/Current-openings",
-      "page_title": "Current Openings - Careers",
-      "scope": "Verified public learning resource or official information page. Enrollment and candidate services not tested."
+      "http_status": 404,
+      "final_url": "https://sbi.bank.in/web/careers/current-Openings",
+      "scope": "Official careers listing returned HTTP 404 on recheck."
     },
     "added": "2026-12-01",
-    "updated": "2026-12-01",
+    "updated": "2026-12-08",
     "seo": {
       "title": "SBI Careers | Sanuwar Web Directory",
       "description": "Open recruitment notices to check examination patterns, eligibility and candidate instructions."

@@ -20,6 +20,7 @@
     {% if item.version %}<dt>Version</dt><dd>{{ item.version }}</dd>{% endif %}
     {% if file_type %}<dt>File type</dt><dd>{{ file_type }}</dd>{% endif %}
     {% if size %}<dt>File size</dt><dd>{{ size }}</dd>{% endif %}
+    {% if item.release_source %}<dt>Source of this file</dt><dd><a href="{{ item.release_source }}" rel="noopener noreferrer">GitHub release and file details</a></dd>{% endif %}
     {% if host %}<dt>Download host</dt><dd>{{ host }}</dd>{% endif %}
     {% if stamp is string and stamp %}<dt>{{ 'Uploaded' if item.uploaded_at else 'Added' }}</dt><dd><time datetime="{{ stamp }}">{{ stamp[:10] }}</time></dd>{% endif %}
     <dt>Access</dt><dd>{{ '₹' ~ item.pricing.payable if item.locked else 'Free' }}</dd>
