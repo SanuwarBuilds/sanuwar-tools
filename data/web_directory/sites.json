@@ -29214,20 +29214,21 @@
     "featured": false,
     "editors_choice": false,
     "hidden_gem": false,
-    "verified": "pending",
-    "last_verified": "2026-12-01",
-    "published": false,
+    "verified": "verified",
+    "last_verified": "2026-12-08",
+    "published": true,
     "enabled": true,
-    "availability": "unconfirmed",
+    "availability": "online",
     "safety": "general",
     "ad_eligible": false,
     "research_sources": [
       "https://sbi.bank.in/web/careers/current-Openings"
     ],
     "verification_evidence": {
-      "http_status": 404,
+      "http_status": 200,
       "final_url": "https://sbi.bank.in/web/careers/current-Openings",
-      "scope": "Official careers listing returned HTTP 404 on recheck."
+      "scope": "Confirmed the recruitment page title using a browser user agent.",
+      "page_title": "Current Openings - Careers"
     },
     "added": "2026-12-01",
     "updated": "2026-12-08",
