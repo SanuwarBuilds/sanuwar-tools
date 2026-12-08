@@ -1,16 +1,25 @@
 {% extends 'base.html' %}
 {% block title %}{{ selected.name ~ ' · ' if selected }}Media Directory | SanuwarTools{% endblock %}
-{% block page_styles %}<link rel="stylesheet" href="/assets/css/media-directory.css">{% endblock %}
+{% block bodyclass %}media-public{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/media-directory.css?v=2">{% endblock %}
 {% block content %}
-<article class="wrap media-index">
-  <nav class="tp-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/media-directory/">Media Directory</a></nav>
-  <h1>{{ selected.name if selected else 'Media Directory' }}</h1>
+{% set artwork = {'movies-and-tv-shows':'film','anime-list':'anime','manga-list':'manga','sports-live-streaming':'sports','live-tv-list':'tv','torrent-sites-list':'torrent','games-download-sites':'game','music-download-sites-list':'music','ebooks-list':'ebook','comics-list':'comics','asian-drama-list':'drama','porn-list':'heart','list-with-best-vpn-service-2025':'vpn','adblockers-list':'shield'} %}
+<div class="md-catalog-shell">
+  <header class="media-mast">
+    {% if selected %}<a class="media-back" href="{{ url_for('media_directory') }}">← All categories</a>
+    <img class="media-cover-icon" src="/assets/icons/{{ artwork.get(selected.id, 'archive') }}.svg" alt="" width="76" height="76">{% endif %}
+    <h1>{{ selected.name if selected else 'Media Directory' }}</h1>
+    <p>{{ selected.sites|length ~ ' listings' if selected else groups|length ~ ' categories' }} <span aria-hidden="true">·</span>
+      <a href="https://yarrlist.net/{{ selected.id ~ '/' if selected }}" rel="noopener noreferrer" target="_blank">Source on YarrList</a></p>
+  </header>
   {% if selected %}
-  <p>{{ selected.sites|length }} listings · <a href="https://yarrlist.net/{{ selected.id }}/" rel="noopener noreferrer" target="_blank">Source on YarrList</a></p>
-  <ul class="media-grid">{% for site in selected.sites %}<li><a href="{{ site.url }}" target="_blank" rel="noopener noreferrer">{{ site.name }} <span aria-hidden="true">↗</span></a></li>{% endfor %}</ul>
+  <nav class="media-tabs" aria-label="Media categories">{% for group in groups %}<a href="{{ url_for('media_directory', category=group.id) }}"{% if group.id == selected.id %} aria-current="page"{% endif %}>{{ group.name }}</a>{% endfor %}</nav>
+  <ul class="media-sites">{% for site in selected.sites %}<li><a href="{{ site.url }}" target="_blank" rel="noopener noreferrer">{{ site.name }} <span aria-hidden="true">↗</span></a></li>{% endfor %}</ul>
   {% else %}
-  <p>Browse {{ groups|length }} categories from <a href="https://yarrlist.net/" rel="noopener noreferrer" target="_blank">YarrList</a>.</p>
-  <ul class="media-grid">{% for group in groups %}<li><a href="{{ url_for('media_directory', category=group.id) }}">{{ group.name }} <small>{{ group.sites|length }} sites</small></a></li>{% else %}<li>No categories are currently published.</li>{% endfor %}</ul>
+  <ul class="media-tiles">{% for group in groups %}<li><a href="{{ url_for('media_directory', category=group.id) }}">
+    <img src="/assets/icons/{{ artwork.get(group.id, 'archive') }}.svg" alt="" width="76" height="76">
+    <span><strong>{{ group.name }}</strong><small>{{ group.sites|length }} sites</small></span>
+  </a></li>{% else %}<li>No categories are currently published.</li>{% endfor %}</ul>
   {% endif %}
-</article>
+</div>
 {% endblock %}
