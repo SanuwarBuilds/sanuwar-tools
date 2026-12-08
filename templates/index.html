@@ -2,7 +2,7 @@
 {% from '_ad_unit.html' import ad_unit with context %}
 {% from '_workspace_macros.html' import icon, arrow, shortcut %}
 {% block bodyclass %}wb-home desk-home file-home{% endblock %}
-{% block page_styles %}<link rel="stylesheet" href="/assets/css/home-directory.css?v=5">{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/home-directory.css?v=6">{% endblock %}
 {% block content %}
 {% set tool_slugs = catalog.tools | map(attribute='slug') | list %}
 {% set downloads_enabled = public_config.get('downloadPage', {}).get('enabled', True) %}

@@ -176,3 +176,12 @@ body:is(.file-home, .wd-directory-page) #main .wp-tiles svg {
 }
 .wp-task-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.25rem; margin-top: .85rem; }
 .wp-task-links a { color: inherit; text-decoration: underline; text-underline-offset: .2em; padding-block: .4rem; }
+
+@media (max-width: 768px) {
+  .file-home #main .file-guides .desk-panel-head a {
+    max-width: 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
