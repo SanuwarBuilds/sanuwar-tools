@@ -35,3 +35,17 @@ QUESTIONS = {
         ('Sum the rows: n[40 + 10(n − 1)]/2 = 900. Simplify to n² + 3n − 180 = (n − 12)(n + 15) = 0.', 'শাৰীবোৰৰ যোগফল n[40 + 10(n − 1)]/2 = 900। সৰল কৰিলে n² + 3n − 180 = (n − 12)(n + 15) = 0 পাওঁ।'),
         ('Only the positive row count works: 12 rows. Check: the average of the first and last rows is (20 + 130)/2 = 75, and 75 × 12 = 900.', 'শাৰীৰ সংখ্যা ধনাত্মক, সেয়ে 12 শাৰী। পৰীক্ষা কৰোঁ: প্ৰথম আৰু শেষ শাৰীৰ গড় (20 + 130)/2 = 75 আৰু 75 × 12 = 900।')]),
 }
+
+# Marks printed beside the selected questions on pages 10 and 11 of set C.
+PRACTICE = {
+    53: (3, 'List the forbidden values first. A negative root can still be valid. Substitute −44 into both sides: each gives −4.',
+         'প্ৰথমে হৰ শূন্য কৰা মান দুটা লিখা। ঋণাত্মক মূলও গ্ৰহণযোগ্য হ’ব পাৰে। −44 বহুৱালে দুয়ো পক্ষতে −4 পোৱা যায়।'),
+    55: (3, 'PB is measured from B. If you travel only 2/5 of the way from A, you land closer to A, although P should be closer to B.',
+         'PB অংশটো B ৰ ফালৰ পৰা জোখা হৈছে। A ৰ পৰা মাত্ৰ 2/5 অংশ গ’লে বিন্দুটো A ৰ ওচৰত পৰিব। কিন্তু P বিন্দুটো B ৰ ওচৰত থাকিব লাগে।'),
+    57: (3, 'Trace the boundary with your finger. The arc gives 22 cm, but the return path also follows two radii. Only the area uses square centimetres.',
+         'আঙুলিৰে সীমাৰেখাডাল অনুসৰণ কৰা। চাপৰ দৈৰ্ঘ্য 22 cm, কিন্তু পৰিসীমাত দুডাল ব্যাসাৰ্ধও আছে। কেৱল কালিৰ একক বৰ্গ চেণ্টিমিটাৰ।'),
+    58: (3, 'Label the two heights before multiplying. Using 252 cm as the cylinder height counts the top 42 cm twice.',
+         'পূৰণ কৰাৰ আগতে দুয়োটা অংশৰ উচ্চতা লিখা। বেলনৰ উচ্চতা 252 cm ধৰিলে ওপৰৰ 42 cm অংশটো দুবাৰ গণনা কৰা হ’ব।'),
+    61: (4, 'In row ten there have been nine increases. For the final part, 900 counts all the trees together, so use the sum of the rows.',
+         'দশম শাৰী পাওঁতে বৃদ্ধি হৈছে ন বাৰ। শেষৰ অংশত 900 হ’ল সকলো শাৰীৰ মুঠ পুলিৰ সংখ্যা। সেয়ে শাৰীবোৰৰ যোগফল ব্যৱহাৰ কৰা।'),
+}

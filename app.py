@@ -23,7 +23,7 @@ import seo
 from tool_guides import API_STUDIO_HELP, GUIDES, STUDY_TOOL_HELP
 import monetization
 import user_auth
-from student_maths import MATHS_PATH, PAPER_URL, QUESTIONS
+from student_maths import MATHS_PATH, PAPER_URL, PRACTICE, QUESTIONS
 import visitor_analytics
 from cover_images import thumbnail_receipt
 from download_metadata import utc_now, upload_time, album_metadata, download_size
@@ -656,6 +656,7 @@ def hslc_maths(number):
     if number is not None and number not in QUESTIONS:
         abort(404)
     return render_template('hslc_maths.html', number=number, questions=QUESTIONS,
+                           practice=PRACTICE, total_marks=sum(value[0] for value in PRACTICE.values()),
                            paper_url=PAPER_URL, assamese=request.args.get('lang') == 'as')
 
 

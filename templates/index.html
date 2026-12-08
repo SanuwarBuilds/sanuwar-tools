@@ -2,7 +2,7 @@
 {% from '_ad_unit.html' import ad_unit with context %}
 {% from '_workspace_macros.html' import icon, arrow, shortcut %}
 {% block bodyclass %}wb-home desk-home file-home{% endblock %}
-{% block page_styles %}<link rel="stylesheet" href="/assets/css/home-directory.css?v=4">{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/home-directory.css?v=5">{% endblock %}
 {% block content %}
 {% set tool_slugs = catalog.tools | map(attribute='slug') | list %}
 {% set downloads_enabled = public_config.get('downloadPage', {}).get('enabled', True) %}
@@ -11,6 +11,11 @@
   <div class="wp-art" aria-hidden="true"><span>{{ icon('image') }}</span><div><i></i><b></b><em></em></div><span>{{ icon('code') }}</span></div>
   <h1>Web Tools Directory</h1><p>Free tools for photos, documents, calculations and everyday tasks</p>
   <div class="wp-search"><input type="search" id="tool-search" aria-label="Search everything" placeholder="Search" aria-haspopup="dialog" aria-controls="wb-palette"><button type="button" data-site-search-open>Search</button></div>
+  <nav class="wp-task-links" aria-label="Popular tasks">
+    <a href="{{ url_for('hslc_maths') }}">Practise HSLC Maths</a>
+    <a href="/eduhelp/form-files">Prepare a form photo</a>
+    {% if 'scan-to-pdf' in tool_slugs %}<a href="/tools/scan-to-pdf">Scan notes to PDF</a>{% endif %}
+  </nav>
 </section>
 <div class="wp-groups" id="tools">
 {% macro tile(href,label,symbol) %}<a href="{{ href }}">{{ icon(symbol) }}<strong>{{ label }}</strong></a>{% endmacro %}

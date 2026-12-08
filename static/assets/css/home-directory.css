@@ -174,3 +174,5 @@ body:is(.file-home, .wd-directory-page) #main .wp-tiles svg {
     .headline-shimmer { animation: none; background: none; color: inherit; }
   }
 }
+.wp-task-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.25rem; margin-top: .85rem; }
+.wp-task-links a { color: inherit; text-decoration: underline; text-underline-offset: .2em; padding-block: .4rem; }

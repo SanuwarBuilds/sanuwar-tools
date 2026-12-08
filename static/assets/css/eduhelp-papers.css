@@ -118,3 +118,8 @@
 body.reference-ui #main .student-reader h1 { margin-block: .75rem 1rem; }
 body.reference-ui #main .student-reader h2 { margin-block: 1.75rem .6rem; }
 .student-reader .student-answer + nav { margin-block: 1rem; }
+.practice-reveal { border-block: 1px solid var(--papers-line); margin-block: 1rem; }
+.practice-reveal summary { cursor: pointer; font-weight: 700; padding-block: .85rem; }
+.practice-score label { display: block; font-weight: 600; }
+.practice-score input[type=number] { width: 7rem; margin: .5rem .5rem .5rem 0; }
+.practice-score button { cursor: pointer; padding: .65rem 1rem; }
