@@ -2,7 +2,7 @@
 {% from '_ad_unit.html' import ad_unit with context %}
 {% from '_workspace_macros.html' import icon, arrow, shortcut %}
 {% block bodyclass %}wb-home desk-home file-home{% endblock %}
-{% block page_styles %}<link rel="stylesheet" href="/assets/css/home-directory.css?v=3">{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/home-directory.css?v=4">{% endblock %}
 {% block content %}
 {% set tool_slugs = catalog.tools | map(attribute='slug') | list %}
 {% set downloads_enabled = public_config.get('downloadPage', {}).get('enabled', True) %}
@@ -18,7 +18,7 @@
 {% if photo_tools_available %}{{ tile(photo_link,'Photo Resizer','image') }}{% endif %}
 {% for slug,label,symbol in [('pdf-merge','PDF Merge','pdf'),('qr-code-generator','QR Code Generator','qr'),('gst-calculator','GST Calculator','calculator'),('scan-to-pdf','Scan to PDF','folder'),('form-file-checker','Form File Checker','check')] if slug in tool_slugs %}{{ tile('/tools/' ~ slug,label,symbol) }}{% endfor %}
 </div></details>
-{% for category in catalog.categories %}<details open><summary>{{ category }}</summary><div class="wp-tiles">{% for tool in catalog.tools if tool.category == category %}{{ tile('/tools/' ~ tool.slug, tool.name, {'Images & Media':'image','PDF & Documents':'pdf','Calculators':'calculator','Education':'education','Developer Tools':'code','Players':'video'}.get(category,'grid')) }}{% endfor %}</div></details>{% endfor %}
+{% for category in catalog.categories %}<details open><summary><span class="headline-shimmer">{{ category }}</span></summary><div class="wp-tiles">{% for tool in catalog.tools if tool.category == category %}{{ tile('/tools/' ~ tool.slug, tool.name, {'Images & Media':'image','PDF & Documents':'pdf','Calculators':'calculator','Education':'education','Developer Tools':'code','Players':'video'}.get(category,'grid')) }}{% endfor %}</div></details>{% endfor %}
 </div>
 <div class="desk-page wrap">
   {% set quick_actions = [
@@ -56,7 +56,7 @@
     </section>
 
     <aside class="desk-panel desk-workspace file-workspace" data-saved-tools data-photo-available="{{ 'true' if photo_tools_available else 'false' }}" aria-labelledby="workspace-title">
-      <div class="desk-panel-head"><h2 id="workspace-title">Your workspace</h2></div>
+      <div class="desk-panel-head"><h2 id="workspace-title"><span class="headline-shimmer">Your workspace</span></h2></div>
       <div data-workspace-default>
         <h3>Quick access</h3>
         <div class="file-default-tools">
@@ -113,7 +113,7 @@
 <div class="desk-library-grid">
 {% if public_config.get('downloadPage', {}).get('enabled', True) %}
 <section class="desk-panel desk-downloads" id="downloads" aria-labelledby="downloads-title">
-  <div class="desk-panel-head"><h2 id="downloads-title">{{ icon('download') }}Downloads</h2><a href="/downloads">View all downloads {{ arrow() }}</a></div>
+  <div class="desk-panel-head"><h2 id="downloads-title">{{ icon('download') }}<span class="headline-shimmer">Downloads</span></h2><a href="/downloads">View all downloads {{ arrow() }}</a></div>
   <div class="desk-download-list">
   {% for item in home_downloads %}
     {% set is_pdf = item.category == 'Documents' %}
@@ -128,7 +128,7 @@
 </section>
 {% endif %}
 <section class="desk-panel desk-edu" aria-labelledby="eduhelp-title">
-  <div class="desk-panel-head"><h2 id="eduhelp-title">{{ icon('education') }}Eduhelp</h2><a href="/eduhelp">Explore Eduhelp {{ arrow() }}</a></div>
+  <div class="desk-panel-head"><h2 id="eduhelp-title">{{ icon('education') }}<span class="headline-shimmer">Eduhelp</span></h2><a href="/eduhelp">Explore Eduhelp {{ arrow() }}</a></div>
   {{ shortcut('/eduhelp', 'Study resources', 'Exam updates, study notes and education resources.', 'books', 'green') }}
   {{ shortcut('/eduhelp/labs', 'Interactive science labs', 'Explore science through hands-on virtual labs.', 'lab') }}
 </section>

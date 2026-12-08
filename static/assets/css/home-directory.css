@@ -156,20 +156,20 @@ body:is(.file-home, .wd-directory-page) #main .wp-tiles svg {
 
 @supports (background-clip: text) or (-webkit-background-clip: text) {
   .headline-shimmer {
-    --heading-colors: #006c70, #883b91, #875309, #006c70;
+    --heading-colors: #00585d 0% 10%, #660fa5 30%, #992062 48%, #854400 66%, #00585d 90% 100%;
     background-image: linear-gradient(90deg, var(--heading-colors));
-    background-size: 200% 100%;
+    background-size: 150% 100%;
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
   }
   html[data-theme="dark"] .headline-shimmer {
-    --heading-colors: #83e4dd, #efaff0, #ffcf75, #83e4dd;
+    --heading-colors: #35dfcd 0% 10%, #bb87ff 30%, #ff78b9 48%, #ffba40 66%, #35dfcd 90% 100%;
   }
   @media (prefers-reduced-motion: no-preference) {
     .headline-shimmer { animation: heading-colour-sweep 4s linear infinite; }
   }
-  @keyframes heading-colour-sweep { to { background-position: 200% center; } }
+  @keyframes heading-colour-sweep { to { background-position: 300% center; } }
   @media (forced-colors: active), print {
     .headline-shimmer { animation: none; background: none; color: inherit; }
   }
