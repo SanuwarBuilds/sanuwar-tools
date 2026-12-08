@@ -2,7 +2,7 @@
 {% from '_ad_unit.html' import ad_unit with context %}
 {% from '_workspace_macros.html' import icon, arrow, shortcut %}
 {% block bodyclass %}wb-home desk-home file-home{% endblock %}
-{% block page_styles %}<link rel="stylesheet" href="/assets/css/home-directory.css?v=1">{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="/assets/css/home-directory.css?v=3">{% endblock %}
 {% block content %}
 {% set tool_slugs = catalog.tools | map(attribute='slug') | list %}
 {% set downloads_enabled = public_config.get('downloadPage', {}).get('enabled', True) %}
@@ -14,7 +14,7 @@
 </section>
 <div class="wp-groups" id="tools">
 {% macro tile(href,label,symbol) %}<a href="{{ href }}">{{ icon(symbol) }}<strong>{{ label }}</strong></a>{% endmacro %}
-<details open><summary>Popular Tools</summary><div class="wp-tiles">
+<details open><summary><span class="headline-shimmer">Popular Tools</span></summary><div class="wp-tiles">
 {% if photo_tools_available %}{{ tile(photo_link,'Photo Resizer','image') }}{% endif %}
 {% for slug,label,symbol in [('pdf-merge','PDF Merge','pdf'),('qr-code-generator','QR Code Generator','qr'),('gst-calculator','GST Calculator','calculator'),('scan-to-pdf','Scan to PDF','folder'),('form-file-checker','Form File Checker','check')] if slug in tool_slugs %}{{ tile('/tools/' ~ slug,label,symbol) }}{% endfor %}
 </div></details>
@@ -77,7 +77,7 @@
   } %}
   <section class="desk-guides file-guides" id="guides" aria-labelledby="guides-title">
     <div class="desk-panel-head">
-      <h2 id="guides-title">Practical guides</h2>
+      <h2 id="guides-title"><span class="headline-shimmer">Practical guides</span></h2>
       {% for slug, guide in guides.items() if slug not in illustrated_guides %}
       <a href="{{ url_for('tool_guide', slug=slug) }}">{{ guide.title }} {{ arrow() }}</a>
       {% endfor %}
