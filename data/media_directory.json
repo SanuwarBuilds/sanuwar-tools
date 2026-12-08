@@ -277,6 +277,21 @@
         "name": "world4ufree",
         "url": "https://m.mouthshut.com/product-reviews/world4ufree-reviews-925920315",
         "link_label": "MouthShut review"
+      },
+      {
+        "id": "6ff5e2ec04dec776",
+        "name": "Prelinger Archives",
+        "url": "https://archive.org/details/prelinger"
+      },
+      {
+        "id": "43e672d85d00f7b4",
+        "name": "Big Buck Bunny (Blender film)",
+        "url": "https://peach.blender.org/download/"
+      },
+      {
+        "id": "2fc6b8a8f44ac801",
+        "name": "Sintel (Blender film)",
+        "url": "https://durian.blender.org/download/"
       }
     ]
   },
@@ -887,6 +902,21 @@
         "id": "ad847cea4d960224",
         "name": "AsianCrush",
         "url": "https://www.asiancrush.com/"
+      },
+      {
+        "id": "e6df0c1cd456b460",
+        "name": "Rakuten Viki",
+        "url": "https://www.viki.com/"
+      },
+      {
+        "id": "8763355ccea2f3d6",
+        "name": "iQIYI Drama",
+        "url": "https://www.iq.com/drama"
+      },
+      {
+        "id": "d47a8375d5bbfe49",
+        "name": "WeTV",
+        "url": "https://wetv.vip/en"
       }
     ]
   },
