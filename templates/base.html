@@ -108,9 +108,12 @@
 {% if public_ui %}
 <div class="wb-bottom-nav" aria-label="Quick navigation">
 <a href="/" {% if request.path == '/' %}class="is-active" aria-current="page"{% endif %}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 10 8-7 8 7v10a1 1 0 0 1-1 1h-5v-7h-4v7H5a1 1 0 0 1-1-1Z"/></svg>Home</a>
-<a href="/tools" {% if request.path.startswith('/tools') %}class="is-active" aria-current="page"{% endif %}><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Tools</a>
-{% set photo_destination = '/photo-tools' if photo_tools_available else '/#browse-categories' %}
-<a href="{{ photo_destination }}" {% if request.path == '/photo-tools' %}class="is-active" aria-current="page"{% endif %}><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m3 17 5-4 4 3 4-5 5 5"/></svg>{{ 'Photo' if photo_tools_available else 'Categories' }}</a>
+{% if public_config.get('mediaDirectoryEnabled', true) %}
+<a href="/media-directory/" {% if request.endpoint == 'media_directory' %}class="is-active" aria-current="page"{% endif %}><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg>Media Directory</a>
+{% endif %}
+{% if public_config.get('downloadPage', {}).get('enabled', true) %}
+<a href="/downloads" {% if request.endpoint in ('downloads', 'download_detail') %}class="is-active" aria-current="page"{% endif %}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Downloads</a>
+{% endif %}
 <button type="button" id="wb-more-open" aria-haspopup="dialog" aria-controls="wb-more"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>More</button>
 </div>
 <div class="wb-sheet" id="wb-more" hidden role="dialog" aria-modal="true" aria-label="More navigation">
