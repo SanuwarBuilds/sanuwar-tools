@@ -1167,6 +1167,8 @@ def tool_page(slug):
                if item['category'] == tool['category'] and item['slug'] != slug][:4]
     template = 'tools/land.html' if slug == 'land-measurement-calculator' else 'tools/tool.html'
     return render_template(template, tool=tool, related=related, catalog=catalog,
+                           linked_guides={key: guide for key, guide in GUIDES.items()
+                                          if any(path == request.path for _, path in guide['tools'])},
                            api_studio_help=API_STUDIO_HELP, study_tool_help=STUDY_TOOL_HELP,
                            weather_mode=weather_provider() if slug == 'weather-air-quality' else '')
 

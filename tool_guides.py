@@ -17,6 +17,41 @@ STUDY_TOOL_HELP = {
 }
 
 GUIDES = {
+    'calculate-exam-marks-and-improvement': {
+        'title': 'Calculate exam percentages when subjects have different maximum marks',
+        'intro': 'Suppose you scored 72 out of 80 in a written paper and 15 out of 20 in a practical. Here is how to combine the marks and compare two results.',
+        'updated': '2026-12-08',
+        'sections': [
+            ('Combine the marks before dividing', [
+                'If your school adds the raw marks, add both scores (72 + 15 = 87) and both maximums (80 + 20 = 100). In Percentage Calculator choose “X is what percent of Y?”, enter 87 and 100, and calculate. Your combined result is 87%.',
+                'Averaging 90% and 75% gives 82.5%. That calculation gives both papers equal weight. Use it only if the marking scheme gives the two components equal weight. For a different explicit weighting, multiply each component percentage by its assigned share before adding.',
+            ]),
+            ('Work backwards from a target', [
+                'For a target of 85% across 400 possible marks, choose “X% of Y” and enter 85 and 400. The target is 340 marks. If you already earned 252 out of the first 300, you need 88 out of the remaining 100.',
+            ]),
+            ('Describe improvement accurately', [
+                'Moving from 72% to 81% is a gain of 9 percentage points. To express the gain relative to the earlier result, choose “Percentage change from X to Y” and enter 72 and 81. The result is 12.5% because the gain of 9 is divided by the starting value of 72.',
+            ]),
+        ],
+        'tools': [('Percentage Calculator', '/tools/percentage-calculator')],
+    },
+    'scan-handwritten-pages-to-pdf': {
+        'title': 'Scan handwritten pages into a readable PDF',
+        'intro': 'Try this with two notebook pages, one in dark ink and one with a faint pencil diagram. Check both before exporting the rest of the notebook.',
+        'updated': '2026-12-08',
+        'sections': [
+            ('Keep the margins and straighten the page', [
+                'Place the sheet on a contrasting surface. Hold the camera parallel to the paper and include all four corners. In Scan to PDF, import the photos and compare Original with Enhanced. If the margin or a question number disappears, choose Adjust corners and move each handle to the corresponding paper corner.',
+            ]),
+            ('Choose a filter using the faintest mark', [
+                'On the dark-ink page, try Black & white and inspect a comma, decimal point or exponent. On the diagram page, compare Grayscale and Original colors at the same spot. If a pencil line disappears, keep the version that preserves it. Use Original colors when a map key relies on colour.',
+            ]),
+            ('Check the exported pages on a phone', [
+                'Open the downloaded PDF. Check the first question number, the bottom line of each page and the smallest diagram label. A clipped margin calls for a crop adjustment. If handwriting is blurry in the original photo too, retake that page in even light before exporting again.',
+            ]),
+        ],
+        'tools': [('Scan to PDF', '/tools/scan-to-pdf')],
+    },
     'use-eduhelp-reference-tools': {
         'title': 'Look up a word, formula or reading reference',
         'intro': 'Use the Eduhelp reference tools alongside the Study Planner and Science Labs.',

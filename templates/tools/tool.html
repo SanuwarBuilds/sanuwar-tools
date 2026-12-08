@@ -104,6 +104,14 @@
       {% elif tool.slug == 'currency-converter' %}
       <section class="tp-aside-card"><h2>Market rates and crypto</h2><p><a href="/tools/live-forex-crypto-converter">Open Live Forex &amp; Crypto Converter</a></p></section>
       {% endif %}
+      {% if linked_guides %}
+      <section class="tp-card">
+        <h2>Practical guides</h2>
+        <ul class="tp-related">
+          {% for key, guide in linked_guides.items() %}<li><a href="{{ url_for('tool_guide', slug=key) }}">{{ guide.title }}</a></li>{% endfor %}
+        </ul>
+      </section>
+      {% endif %}
       {% if related %}
       <section class="tp-aside-card">
         <h2>More {{ tool.category | lower }}</h2>
