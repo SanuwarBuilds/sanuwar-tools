@@ -217,11 +217,66 @@
         "id": "d6bb28c4f81c3492",
         "name": "m4uhd.page",
         "url": "https://ww1.m4uhd.page/"
+      }
+    ]
+  },
+  {
+    "id": "movie-download",
+    "name": "Movie Download",
+    "source_name": "MouthShut",
+    "source_url": "https://www.mouthshut.com/websites/top-10-free-movie-download-websites-tpg-727",
+    "sites": [
+      {
+        "id": "747c598f80d2f50b",
+        "name": "HDHub4u",
+        "url": "https://hdhub.ind.in/"
       },
       {
-        "id": "c4c66c37bfea02d0",
-        "name": "MouthShut – Movie Download Website Reviews",
-        "url": "https://www.mouthshut.com/websites/top-10-free-movie-download-websites-tpg-727"
+        "id": "846d7df6f3ed4538",
+        "name": "MoviesFoundOnline",
+        "url": "https://moviesfoundonline.com/"
+      },
+      {
+        "id": "595d8154ffb0b1e8",
+        "name": "WorldFree4U",
+        "url": "https://worldfree4u.apartments/"
+      },
+      {
+        "id": "4a85e72db144e42c",
+        "name": "Mp4Moviez",
+        "url": "https://mp4moviezz.com/"
+      },
+      {
+        "id": "3fadc9a5f67a135d",
+        "name": "Moviespurfo",
+        "url": "https://www.mouthshut.com/product-reviews/moviespurfo-reviews-926012605",
+        "link_label": "MouthShut review"
+      },
+      {
+        "id": "db8bb479006dbf6e",
+        "name": "Khatrimaza",
+        "url": "https://kmmovies.casa/"
+      },
+      {
+        "id": "a0c6141b39f6f62e",
+        "name": "Skymovies HD",
+        "url": "https://skymovieshd1.com/"
+      },
+      {
+        "id": "4041520f177abacf",
+        "name": "UHDMovies",
+        "url": "https://uhdmovies.se/"
+      },
+      {
+        "id": "6af16d10de20ec09",
+        "name": "HollyMovieHD",
+        "url": "https://hollymoviehd.cc/"
+      },
+      {
+        "id": "04a6dd14992d5282",
+        "name": "world4ufree",
+        "url": "https://m.mouthshut.com/product-reviews/world4ufree-reviews-925920315",
+        "link_label": "MouthShut review"
       }
     ]
   },

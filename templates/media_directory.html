@@ -3,18 +3,18 @@
 {% block bodyclass %}media-public{% endblock %}
 {% block page_styles %}<link rel="stylesheet" href="/assets/css/media-directory.css?v=3">{% endblock %}
 {% block content %}
-{% set artwork = {'movies-and-tv-shows':'film','anime-list':'anime','manga-list':'manga','sports-live-streaming':'sports','live-tv-list':'tv','torrent-sites-list':'torrent','games-download-sites':'game','music-download-sites-list':'music','ebooks-list':'ebook','comics-list':'comics','asian-drama-list':'drama','porn-list':'heart','list-with-best-vpn-service-2025':'vpn','adblockers-list':'shield'} %}
+{% set artwork = {'movie-download':'download','movies-and-tv-shows':'film','anime-list':'anime','manga-list':'manga','sports-live-streaming':'sports','live-tv-list':'tv','torrent-sites-list':'torrent','games-download-sites':'game','music-download-sites-list':'music','ebooks-list':'ebook','comics-list':'comics','asian-drama-list':'drama','porn-list':'heart','list-with-best-vpn-service-2025':'vpn','adblockers-list':'shield'} %}
 <div class="md-catalog-shell">
   <header class="media-mast">
     {% if selected %}<a class="media-back" href="{{ url_for('media_directory') }}">← All categories</a>
     <img class="media-cover-icon" src="/assets/icons/{{ artwork.get(selected.id, 'archive') }}.svg" alt="" width="76" height="76">{% endif %}
     <h1>{{ selected.name if selected else 'Media Directory' }}</h1>
     <p>{{ selected.sites|length ~ ' listings' if selected else groups|length ~ ' categories' }} <span aria-hidden="true">·</span>
-      <a href="https://yarrlist.net/{{ selected.id ~ '/' if selected }}" rel="noopener noreferrer" target="_blank">Source on YarrList</a></p>
+      <a href="{{ selected.source_url if selected and selected.source_url else 'https://yarrlist.net/' ~ (selected.id ~ '/' if selected else '') }}" rel="noopener noreferrer" target="_blank">{{ ('Source on ' ~ (selected.source_name or 'YarrList')) if selected else 'YarrList' }}</a></p>
   </header>
   {% if selected %}
   <nav class="media-tabs" aria-label="Media categories">{% for group in groups %}<a href="{{ url_for('media_directory', category=group.id) }}"{% if group.id == selected.id %} aria-current="page"{% endif %}>{{ group.name }}</a>{% endfor %}</nav>
-  <ul class="media-sites">{% for site in selected.sites %}<li><a href="{{ site.url }}" target="_blank" rel="noopener noreferrer">{{ site.name }} <span aria-hidden="true">↗</span></a></li>{% endfor %}</ul>
+  <ul class="media-sites">{% for site in selected.sites %}<li><a href="{{ site.url }}" target="_blank" rel="noopener noreferrer">{{ site.name }}{% if site.link_label %} · {{ site.link_label }}{% endif %} <span aria-hidden="true">↗</span></a></li>{% endfor %}</ul>
   {% else %}
   <ul class="media-tiles">{% for group in groups %}<li><a href="{{ url_for('media_directory', category=group.id) }}">
     <img src="/assets/icons/{{ artwork.get(group.id, 'archive') }}.svg" alt="" width="76" height="76">
