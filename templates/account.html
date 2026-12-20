@@ -8,7 +8,7 @@
     <h1>Welcome, {{ visitor.name }}.</h1>
     <p class="wb-auth-email">{{ visitor.email }}</p>
     <div class="wb-auth-actions">
-      {% if jalsa_configured %}<a class="button button-light" href="/jalsa-management">Jalsa Management</a>{% endif %}
+      {% if jalsa_configured %}<a class="button button-light" href="/jalsa-management/committee">Jalsa Management</a>{% endif %}
       <a class="button button-dark" href="/">Explore tools ↗</a>
       {% if public_config.get('downloadPage', {}).get('enabled', True) %}<a class="button button-light" href="/downloads">Browse downloads ↓</a>{% endif %}
     </div>

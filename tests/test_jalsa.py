@@ -86,7 +86,7 @@ class JalsaTest(unittest.TestCase):
                 .filter_by(event=self.e, email=email)
                 .values(uid=email)
             )
-        self.assertEqual(client.get(ROOT).status_code, 200)
+        self.assertEqual(client.get(ROOT + "/committee").status_code, 200)
         return client
 
     def invite(self, role, sync=True):
@@ -398,9 +398,34 @@ class JalsaTest(unittest.TestCase):
         self.publish(self.a)
         self.assertEqual(self.totals()["members"], 2)
 
+    def test_public_report_requires_separate_sync_permission(self):
+        client = app.test_client()
+        self.assertIn("Kawadanga Jalsa", client.get(ROOT).text)
+        with client.session_transaction() as sess:
+            headers = {"X-CSRF-Token": sess["csrf_token"]}
+        entry = {"id": store.ident(), "kind": "Donation", "amount": 1001,
+                 "label": "Community fund", "date": DATE}
+        batch = {"entries": [entry]}
+        sync = ROOT + "/report-sync"
+        auth = ROOT + "/report-authorize"
+        code = str(secrets.randbelow(100000)).zfill(5)
+        with patch.dict(os.environ, {"KAWADANGA_SYNC_CODE": code}):
+            self.assertEqual(client.post(auth, json={"code": code}).status_code, 403)
+            self.assertEqual(client.post(auth, json={"code": "123456"}, headers=headers).status_code, 403)
+            self.assertEqual(client.post(sync, json=batch, headers=headers).status_code, 403)
+            result = client.post(auth, json={"code": code}, headers=headers)
+            headers["X-Jalsa-Sync"] = result.json["token"]
+            self.assertEqual(client.get(self.url + "state").status_code, 401)
+            for _ in range(2):
+                self.assertEqual(client.post(sync, json=batch, headers=headers).status_code, 200)
+            rows = app.test_client().get(ROOT + "/report-feed").json["entries"]
+            self.assertEqual(rows.count(entry), 1)
+            self.assertEqual(client.post(auth, json={}, headers=headers).status_code, 200)
+            self.assertEqual(client.post(sync, json=batch, headers=headers).status_code, 403)
+
     def test_independent_login(self):
         client = app.test_client()
-        self.assertIn("First time?", client.get(ROOT).text)
+        self.assertIn("First time?", client.get(ROOT + "/committee").text)
         with client.session_transaction() as sess:
             sess.update(visitor={"id": self.email}, csrf_token="csrf")
         self.assertEqual(client.get(self.url + "state").status_code, 401)

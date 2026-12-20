@@ -194,12 +194,15 @@ body:is(.file-home, .wd-directory-page) #main .wp-tiles svg {
   min-height: 44px;
   padding: .55rem 1.15rem;
   border-radius: 999px;
-  background: #155b42;
+  gap: .7rem;
+  background: linear-gradient(110deg,#952454,#c03328);
+  box-shadow: 0 4px 14px #a927392b, 0 0 0 3px #ffe2ae;
   color: #fff;
-  font-weight: 650;
+  font-size: 1.05rem;
+  font-weight: 800;
   text-decoration: none;
 }
-.wp-task-links a.wp-jalsa:hover { background: #104731; }
+.wp-task-links a.wp-jalsa:hover { background: #881840; }
 .wp-task-links a.wp-jalsa:focus-visible { outline: 3px solid currentColor; outline-offset: -5px; }
 @media (max-width: 560px) {
   .wp-task-links a.wp-jalsa { flex-basis: 100%; }

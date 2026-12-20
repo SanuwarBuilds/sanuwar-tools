@@ -27,7 +27,7 @@ from werkzeug.exceptions import BadRequest
 
 import security
 
-from . import accounts
+from . import accounts, kawadanga
 from . import store as db
 from .ledger import (
     ADMIN,
@@ -100,7 +100,8 @@ def authenticate():
         g.b = request.get_json()
         require(isinstance(g.b, dict))
 
-    if request.endpoint in ("jalsa.signin", "jalsa.logout"):
+    if request.endpoint in ("jalsa.signin", "jalsa.logout", "jalsa.dashboard",
+                            "jalsa.report_feed", "jalsa.authorize_report", "jalsa.sync_report"):
         return
     g.u = session.get("jalsa_user")
     if not g.u or not 0 <= time.time() - session.get("jalsa_signed_at", 0) < 7200:
@@ -157,6 +158,11 @@ def access(c, e):
 
 
 @bp.get("")
+def dashboard():
+    return render_template("jalsa/dashboard.html")
+
+
+@bp.get("/committee")
 def home():
     with db.transaction(database()) as c:
         choices = [
@@ -694,3 +700,36 @@ def report(e, fmt):
             out = workbook(data, summary, selected)
         db.log(c, e, g.u, "Report export", {"format": fmt, "records": len(records)})
         return send_file(out, as_attachment=True, download_name="jalsa." + fmt)
+
+
+@bp.get("/report-feed")
+def report_feed():
+    with db.transaction(database()) as c:
+        return jsonify(kawadanga.feed(c))
+
+
+@bp.post("/report-authorize")
+def authorize_report():
+    session.pop("kawadanga_access", None)
+    code = g.b.get("code")
+    if code is None:
+        return {"ok": True}
+    expected = os.environ.get("KAWADANGA_SYNC_CODE", "")
+    require(re.fullmatch(r"[0-9]{5}", expected), "Sync code is not configured.", 503)
+    with db.transaction(database(), True) as c:
+        accepted = kawadanga.authorize(c, request.remote_addr, code, expected)
+    require(accepted, "Incorrect code. Drafts are still on this device.", 403)
+    token = secrets.token_urlsafe(32)
+    session["kawadanga_access"] = [token, int(time.time()) + 900]
+    return {"token": token}
+
+
+@bp.post("/report-sync")
+def sync_report():
+    token, expiry = session.get("kawadanga_access", ["", 0])
+    require(token and expiry > time.time() and
+            hmac.compare_digest(token, request.headers.get("X-Jalsa-Sync", "")),
+            "Turn on Data sync again to publish.", 403)
+    with db.transaction(database(), True) as c:
+        kawadanga.save_entries(c, g.b.get("entries"))
+        return jsonify(kawadanga.feed(c))
