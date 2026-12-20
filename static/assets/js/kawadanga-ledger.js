@@ -1,0 +1,148 @@
+"use strict";
+const initialFee = 100000;
+const dateOrder = (a, b) =>
+  a.date.localeCompare(b.date) ||
+  (a.createdAt || 0) - (b.createdAt || 0) ||
+  (a.version || 0) - (b.version || 0) ||
+  a.id.localeCompare(b.id);
+const currency = new Intl.NumberFormat("en-IN", {
+  style: "currency",
+  currency: "INR",
+  minimumFractionDigits: 0,
+  maximumFractionDigits: 2,
+});
+const money = (value) =>
+  currency.format(value / 100).replace(/\.\d$/, (part) => part + "0");
+const tempName = (id) => "Member " + id.slice(0, 10).toUpperCase();
+
+function calculateLedger(rows) {
+  const members = new Map(),
+    donors = new Set(),
+    categories = new Map();
+  const donations = [],
+    payments = [],
+    expenses = [],
+    ledger = [],
+    legacy = [];
+  let fees = 0,
+    direct = 0,
+    extra = 0,
+    spent = 0,
+    cash = 0,
+    online = 0,
+    balance = 0;
+  for (const row of rows.filter((r) => r.kind === "Member")) {
+    members.set(row.id, {
+      ...row,
+      label: row.label || tempName(row.id),
+      paid: 0,
+      history: [],
+    });
+  }
+  for (const row of rows.filter(
+    (r) => r.kind === "Membership" && !r.member && r.newMember,
+  )) {
+    members.set(row.newMember, {
+      id: row.newMember,
+      kind: "Member",
+      label: row.label || tempName(row.newMember),
+      phone: row.phone,
+      paid: 0,
+      history: [],
+      local: true,
+      origin: row,
+    });
+  }
+  for (const row of rows.filter((r) => r.kind !== "Member").sort(dateOrder)) {
+    const item = { ...row };
+    if (item.kind === "Income") {
+      legacy.push(item);
+      continue;
+    }
+    const n = item.amount;
+    if (item.kind === "Membership") {
+      const id = item.member || item.newMember || item.id;
+      if (!members.has(id))
+        members.set(id, {
+          id,
+          label: item.label || tempName(id),
+          kind: "Member",
+          paid: 0,
+          history: [],
+          implicit: true,
+          phone: item.phone,
+        });
+      const member = members.get(id);
+      item.label = member.label;
+      item.phone = member.phone;
+      item.fee = Math.min(n, Math.max(0, initialFee - member.paid));
+      item.excess = n - item.fee;
+      member.paid += n;
+      member.history.push(item);
+      fees += item.fee;
+      payments.push(item);
+      if (item.excess) {
+        extra += item.excess;
+        donations.push({
+          ...item,
+          amount: item.excess,
+          source: "Excess Membership Payment",
+          parent: item.id,
+        });
+        donors.add("member:" + id);
+      }
+    } else if (item.kind === "Donation") {
+      item.label = item.anonymous || !item.label ? "Anonymous" : item.label;
+      direct += n;
+      donors.add(
+        item.label === "Anonymous" ? item.id : item.label.trim().toLowerCase(),
+      );
+      donations.push({ ...item, source: "Direct Donation" });
+    } else if (item.kind === "Expense") {
+      item.category ||= "Uncategorised";
+      spent += n;
+      expenses.push(item);
+      categories.set(item.category, (categories.get(item.category) || 0) + n);
+    }
+    if (item.kind !== "Expense") {
+      if (item.method === "Cash") cash += n;
+      if (["UPI", "Bank transfer"].includes(item.method)) online += n;
+    }
+    balance += item.kind === "Expense" ? -n : n;
+    ledger.push({ ...item, balance });
+  }
+  const people = [...members.values()];
+  for (const m of people) {
+    m.fee = Math.min(initialFee, m.paid);
+    m.pending = initialFee - m.fee;
+    m.excess = m.paid - m.fee;
+    m.status = !m.paid ? "Unpaid" : m.pending ? "Partially Paid" : "Fully Paid";
+  }
+  const full = people.filter((m) => !m.pending).length,
+    unpaid = people.filter((m) => !m.paid).length;
+  const expected = people.length * initialFee;
+  return {
+    people,
+    full,
+    unpaid,
+    partial: people.length - full - unpaid,
+    expected,
+    fees,
+    pending: expected - fees,
+    percent: expected ? Math.round((fees * 10000) / expected) / 100 : 0,
+    donors: donors.size,
+    direct,
+    extra,
+    received: fees + direct + extra,
+    balance,
+    spent,
+    cash,
+    online,
+    donations,
+    payments,
+    expenses,
+    categories,
+    ledger,
+    legacy,
+  };
+}

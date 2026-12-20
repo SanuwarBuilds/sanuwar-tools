@@ -399,29 +399,127 @@ class JalsaTest(unittest.TestCase):
         self.assertEqual(self.totals()["members"], 2)
 
     def test_public_report_requires_separate_sync_permission(self):
+        from werkzeug.security import generate_password_hash
+
         client = app.test_client()
         self.assertIn("Kawadanga Jalsa", client.get(ROOT).text)
         with client.session_transaction() as sess:
             headers = {"X-CSRF-Token": sess["csrf_token"]}
-        entry = {"id": store.ident(), "kind": "Donation", "amount": 1001,
-                 "label": "Community fund", "date": DATE}
-        batch = {"entries": [entry]}
-        sync = ROOT + "/report-sync"
         auth = ROOT + "/report-authorize"
-        code = str(secrets.randbelow(100000)).zfill(5)
-        with patch.dict(os.environ, {"KAWADANGA_SYNC_CODE": code}):
-            self.assertEqual(client.post(auth, json={"code": code}).status_code, 403)
-            self.assertEqual(client.post(auth, json={"code": "123456"}, headers=headers).status_code, 403)
-            self.assertEqual(client.post(sync, json=batch, headers=headers).status_code, 403)
-            result = client.post(auth, json={"code": code}, headers=headers)
-            headers["X-Jalsa-Sync"] = result.json["token"]
+        sync = ROOT + "/report-sync"
+        code = str(secrets.randbelow(1000000)).zfill(6)
+
+        def submit(client, body, expected=200):
+            response = client.post(auth, json=body, headers={"X-CSRF-Token": "csrf"})
+            self.assertEqual(response.status_code, expected, response.json)
+            return response.json.get("token")
+
+        def write(change, token, expected=200):
+            res = self.a.post(
+                sync,
+                json={"change": change},
+                headers={"X-CSRF-Token": "csrf", "X-Jalsa-Sync": token},
+            )
+            self.assertEqual(res.status_code, expected, res.json)
+            return res.json
+
+        def change(item, version=0, op="save"):
+            return {
+                "requestId": store.ident(),
+                "item": item,
+                "version": version,
+                "op": op,
+            }
+
+        def row(kind, amount):
+            return {
+                "id": store.ident(),
+                "date": DATE,
+                "label": "Public",
+                "kind": kind,
+                "amount": amount,
+                "method": "Cash",
+            }
+
+        with patch.dict(
+            os.environ,
+            {
+                "KAWADANGA_SYNC_HASH": generate_password_hash(code),
+                "KAWADANGA_EVENT_ID": self.e,
+            },
+        ):
+            self.assertEqual(
+                client.post(auth, json={"code": code}, headers=headers).status_code, 401
+            )
+            self.assertEqual(self.a.post(auth, json={"code": code}).status_code, 403)
+            submit(self.a, {"code": "bad"}, 403)
             self.assertEqual(client.get(self.url + "state").status_code, 401)
-            for _ in range(2):
-                self.assertEqual(client.post(sync, json=batch, headers=headers).status_code, 200)
-            rows = app.test_client().get(ROOT + "/report-feed").json["entries"]
-            self.assertEqual(rows.count(entry), 1)
-            self.assertEqual(client.post(auth, json={}, headers=headers).status_code, 200)
-            self.assertEqual(client.post(sync, json=batch, headers=headers).status_code, 403)
+            token = submit(self.a, {"code": code})
+            write(change(row("Income", 500)), token, 400)
+            write(change(row("Expense", 300)), token, 400)
+            item = row("Membership", 60000)
+            item["phone"] = "private"
+            first = change(item)
+            report = write(first, token)
+            self.assertEqual(write(first, token)["entries"], report["entries"])
+            mid = next(r["member"] for r in report["entries"] if r["id"] == item["id"])
+            self.assertNotIn("private", client.get(ROOT + "/report-feed").text)
+            second = dict(row("Membership", 70000), member=mid)
+            result = write(change(second), token)
+            self.assertEqual(
+                len([r for r in result["entries"] if r.get("member") == mid]), 2
+            )
+
+            def version(result, item):
+                return next(
+                    r["version"] for r in result["entries"] if r["id"] == item["id"]
+                )
+
+            for entry in [
+                second,
+                row("Donation", 30000),
+                dict(
+                    row("Expense", 30000), reason="Lighting hire", category="Lighting"
+                ),
+            ]:
+                if entry != second:
+                    result = write(change(entry), token)
+                rev = version(result, entry)
+                edited = dict(entry, amount=20000)
+                result = write(change(edited, rev), token)
+                write(change(entry, rev), token, 409)
+                result = write(change(edited, version(result, entry), "delete"), token)
+                self.assertFalse(any(r["id"] == entry["id"] for r in result["entries"]))
+                with self.db.begin() as c:
+                    self.assertEqual(
+                        store.one(c, store.records, id="kj-" + entry["id"])["status"],
+                        "Reversed",
+                    )
+            refund = change(dict(item, member=mid, amount=25000), version(result, item))
+            refund["reason"] = "Refund"
+            write(refund, token)
+            history = self.a.get(ROOT + "/cashbook-history/" + item["id"])
+            self.assertEqual(history.status_code, 200)
+            self.assertTrue(
+                any(row["action"] == "Refund" for row in history.json["items"])
+            )
+            self.assertEqual(
+                client.get(ROOT + "/cashbook-history/" + item["id"]).status_code, 401
+            )
+            with self.a.session_transaction() as sess:
+                access = sess["kawadanga_access"]
+                access[1] = int(time.time()) - 1
+                sess["kawadanga_access"] = access
+            write(change(row("Donation", 100)), token, 403)
+            submit(self.a, {})
+            write(change(row("Donation", 100)), token, 403)
+            one = change(row("Donation", 50000))
+            token = submit(self.a, {"code": code, "publishId": one["requestId"]})
+            write(one, token)
+            write(change(row("Donation", 50000)), token, 403)
+            for _ in range(5):
+                submit(self.a, {"code": "bad"}, 403)
+            submit(self.a, {"code": code}, 429)
 
     def test_independent_login(self):
         client = app.test_client()

@@ -13,7 +13,7 @@
     });
     const data = await response.json();
     if (!data.ok) throw Error(data.error || "Please try again.");
-    location.replace(endpoint + "/committee");
+    location.replace(location.search === "?report" ? endpoint : endpoint + "/committee");
   }
   document.querySelector("#logout")?.addEventListener("click", () =>
     post("/logout", {}).catch(() => location.reload()),

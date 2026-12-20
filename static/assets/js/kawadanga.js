@@ -1,230 +1,1058 @@
 "use strict";
-const byId = id => document.getElementById(id);
+/** @typedef {{method:HTMLSelectElement,category:HTMLSelectElement,options:HTMLTemplateElement,
+ * authorize:HTMLFormElement,entry:HTMLFormElement,progress:HTMLProgressElement,
+ * access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,details:HTMLDialogElement}} Controls */
+/** @template {string} K
+ * @param {K} id
+ * @returns {K extends keyof Controls ? Controls[K] : HTMLInputElement} */
+const $id = (id) => /** @type {any} */ (document.getElementById(id));
+const apiRoot = "/jalsa-management/";
 const prefix = "kawadanga.draft.";
-const rupees = new Intl.NumberFormat("en-IN", {
-  style: "currency", currency: "INR", minimumFractionDigits: 0, maximumFractionDigits: 2,
-});
-const money = paise => rupees.format(paise / 100).replace(/\.\d$/, fraction => fraction + "0");
-const kinds = ["Donation", "Membership", "Income"];
-let entries = null;
-let local = false;
-let token = "";
-let timer;
-let busy = false;
-let revision = 0;
-
+const uid = () => crypto.randomUUID().replaceAll("-", "");
+const node = (tag, text = "") => {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  return el;
+};
+const button = (text, onclick) => {
+  const el = node("button", text);
+  el.type = "button";
+  el.onclick = onclick;
+  return el;
+};
+const message = (text) => {
+  $id("message").textContent = text;
+};
+const methods = [...$id("method").options].slice(1).map((o) => o.value);
+const categories = [
+  ...$id("options").content.querySelector("select").options,
+].map((o) => o.value);
+const today = () =>
+  new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Kolkata" }).format(
+    new Date(),
+  );
+let snapshot = null,
+  local = false,
+  preview = false,
+  token = "",
+  timer,
+  busy = false,
+  expires = 0;
+let memberFilter = "All",
+  official,
+  projected,
+  pending = [];
+const active = () => !!token && Date.now() < expires;
+const statusOf = (row) =>
+  row.failed
+    ? "Synchronization Failed"
+    : row.local
+      ? "Local Only"
+      : "Synchronized";
 function drafts() {
-  return Object.keys(localStorage).filter(key => key.startsWith(prefix))
-    .map(key => JSON.parse(localStorage.getItem(key)));
+  return Object.keys(localStorage)
+    .filter((key) => key.startsWith(prefix))
+    .map((key) => {
+      const value = JSON.parse(localStorage.getItem(key));
+      if (value.item) return value;
+      return {
+        op: "save",
+        item: { ...value, method: value.method || "Cash" },
+        version: 0,
+        requestId: value.id,
+      };
+    });
 }
-
-async function request(path, body) {
-  const headers = { "X-CSRF-Token": document.querySelector("meta[name=csrf]").content };
-  if (body) headers["Content-Type"] = "application/json";
-  if (path === "report-sync") headers["X-Jalsa-Sync"] = token;
-  const response = await fetch("/jalsa-management/" + path, {
-    method: body ? "POST" : "GET", headers, body: JSON.stringify(body), cache: "no-store",
-  });
-  if (response.status === 403 && path === "report-sync") turnOff();
-  const data = await response.json();
-  if (!response.ok) throw Error(data.error || "Unable to reach the report.");
-  return data;
-}
-
-function element(tag, text) {
-  const node = document.createElement(tag);
-  node.textContent = text;
-  return node;
-}
-
-function render() {
-  const sums = { Donation: 0, Membership: 0, Income: 0, Expense: 0 };
-  for (const item of entries || []) sums[item.kind] += item.amount;
-  const income = kinds.reduce((sum, kind) => sum + sums[kind], 0);
-  const display = amount => entries ? money(amount) : "—";
-  byId("received").textContent = display(income);
-  byId("spent").textContent = display(sums.Expense);
-  byId("balance").textContent = display(income - sums.Expense);
-  byId("split").replaceChildren();
-  for (const kind of kinds) {
-    const row = element("div", kind);
-    row.className = "row";
-    row.append(element("b", display(sums[kind])));
-    const bar = document.createElement("progress");
-    bar.setAttribute("aria-label", kind + " share");
-    bar.max = income || 1;
-    bar.value = sums[kind];
-    byId("split").append(row, bar);
-  }
-  let pending;
+function readPending() {
   try {
     pending = drafts();
   } catch {
-    byId("message").textContent = "Device storage unavailable. Enable browser storage to save drafts.";
-    pending = [];
-  }
-  byId("published").setAttribute("aria-pressed", String(!local));
-  byId("drafts").setAttribute("aria-pressed", String(local));
-  byId("drafts").textContent = "On this device (" + pending.length + ")";
-  byId("retry").hidden = !local || !token || !pending.length;
-  const rows = local ? pending : entries;
-  byId("hint").textContent = local
-    ? "Only visible here. Enable Data sync to publish these entries."
-    : rows?.length ? "" : entries ? "No published entries yet." : "Report unavailable. Refresh to retry.";
-  const list = byId("list");
-  list.replaceChildren();
-  for (const item of rows || []) {
-    const row = document.createElement("div");
-    row.className = "row";
-    const name = element("span", item.label);
-    name.append(element("small", item.kind + " · " + item.date));
-    const expense = item.kind === "Expense";
-    const amount = element("b", (expense ? "−" : "+") + money(item.amount));
-    if (expense) amount.className = "expense";
-    row.append(name, amount);
-    if (local) {
-      const remove = element("button", "Remove");
-      remove.disabled = busy;
-      remove.onclick = () => {
-        if (confirm("Remove this local draft?")) {
-          localStorage.removeItem(prefix + item.id);
-          render();
-        }
-      };
-      row.append(remove);
-    }
-    list.append(row);
+    message("Cannot read saved drafts. Check browser storage.");
   }
 }
-
+function merge(rows, changes) {
+  const map = new Map(rows.map((r) => [r.id, r]));
+  for (const c of changes) {
+    if (c.op === "delete") map.delete(c.item.id);
+    else map.set(c.item.id, asLocal(c));
+  }
+  return [...map.values()];
+}
+function asLocal(c) {
+  return {
+    ...c.item,
+    version: c.version,
+    local: true,
+    failed: c.failed,
+    deleted: c.op === "delete",
+    createdAt: c.at,
+    createdBy: "This device",
+    modifiedBy: "This device",
+  };
+}
+async function request(path, body) {
+  const headers = {
+    "X-CSRF-Token": document
+      .querySelector("meta[name=csrf]")
+      .getAttribute("content"),
+  };
+  if (body) headers["Content-Type"] = "application/json";
+  if (path === "report-sync") headers["X-Jalsa-Sync"] = token;
+  const res = await fetch(apiRoot + path, {
+    headers,
+    method: body ? "POST" : "GET",
+    body: JSON.stringify(body),
+    cache: "no-store",
+  });
+  const data = await res.json();
+  if (!res.ok) {
+    if ([401, 403].includes(res.status) && path === "report-sync") off();
+    throw Error(data.error || "Request failed. Please retry.");
+  }
+  return data;
+}
+function accept(data) {
+  if (!snapshot || data.revision >= snapshot.revision) snapshot = data;
+  if (!data.role && token) off();
+  render();
+}
 async function refresh() {
-  const current = ++revision;
   try {
     const data = await request("report-feed");
-    if (revision !== current) return;
-    entries = data.entries;
-    if (byId("message").dataset.failed) {
-      byId("message").textContent = "";
-      delete byId("message").dataset.failed;
-    }
+    if (data.revision !== snapshot?.revision || data.role !== snapshot?.role)
+      accept(data);
   } catch {
-    byId("message").dataset.failed = "1";
-    byId("message").textContent = "Report not updated. You can still save entries on this device.";
-  }
-  render();
-}
-
-function turnOff() {
-  clearTimeout(timer);
-  token = "";
-  byId("sync").setAttribute("aria-checked", "false");
-  byId("message").textContent = "Data sync is off. New entries stay on this device.";
-  render();
-}
-
-async function publish(batch) {
-  if (busy || !token || !batch.length) return;
-  busy = true;
-  byId("retry").disabled = true;
-  byId("sync").disabled = true;
-  byId("add").disabled = true;
-  render();
-  try {
-    while (batch.length && token) {
-      const chunk = batch.splice(0, 200);
-      const data = await request("report-sync", { entries: chunk });
-      revision++;
-      entries = data.entries;
-      for (const item of chunk) localStorage.removeItem(prefix + item.id);
-    }
-    local = drafts().length > 0;
-    byId("message").textContent = local ? "Some drafts are still pending." : "Entries published to the public report.";
-  } catch (error) {
-    byId("message").textContent = "Sync incomplete. Pending entries are saved here. " + error.message;
-    local = true;
-  } finally {
-    busy = false;
-    byId("retry").disabled = false;
-    byId("sync").disabled = false;
-    byId("add").disabled = false;
+    message(
+      "Could not refresh the official report. Your drafts stay on this device.",
+    );
     render();
   }
 }
-
-byId("sync").onclick = async () => {
-  if (token) {
-    turnOff();
-    byId("sync").disabled = true;
-    try { await request("report-authorize", {}); }
-    catch { byId("message").textContent = "Sync off here. Server authorisation expires within 15 minutes."; }
-    finally { byId("sync").disabled = false; }
-    return;
-  }
-  try {
-    const batch = drafts();
-    byId("consent").textContent = "Publish " + batch.length + " pending entries and new entries for 15 minutes. Everyone can see descriptions, amounts and dates.";
-    byId("error").textContent = "";
-    byId("access").showModal();
-    byId("authorize").elements.code.focus();
-    byId("authorize").onsubmit = async event => {
-      event.preventDefault();
-      const form = event.target;
-      const button = form.querySelector(".primary");
-      button.disabled = true;
-      try {
-        const data = await request("report-authorize", { code: form.elements.code.value });
-        if (!byId("access").open) return;
-        token = data.token;
-        timer = setTimeout(turnOff, 900000);
-        byId("sync").setAttribute("aria-checked", "true");
-        byId("access").close();
-        byId("message").textContent = "Data sync on for 15 minutes. New entries will be public.";
-        await publish(batch);
-      } catch (error) {
-        byId("error").textContent = error.message;
-      } finally {
-        form.reset();
-        button.disabled = false;
-      }
-    };
-  } catch { byId("message").textContent = "Enable browser storage to sync entries."; }
-};
-byId("access").onclose = () => byId("authorize").reset();
-byId("add").onclick = () => {
-  const form = byId("entry");
-  form.reset();
-  form.elements.date.value = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Kolkata" }).format(new Date());
-  byId("notice").textContent = token ? "Everyone will see this entry. Leave out private details." : "Sync is off. This entry stays in this browser.";
-  byId("save").textContent = token ? "Publish entry" : "Save on this device";
-  byId("editor").showModal();
-};
-byId("entry").onsubmit = async event => {
-  event.preventDefault();
-  const data = Object.fromEntries(new FormData(event.target));
-  data.label = data.label.trim();
-  if (!data.label) {
-    byId("notice").textContent = "Enter a description.";
-    return;
-  }
-  data.amount = Math.round(Number(data.amount) * 100);
-  data.id = crypto.randomUUID().replaceAll("-", "");
-  try { localStorage.setItem(prefix + data.id, JSON.stringify(data)); }
-  catch {
-    byId("notice").textContent = "Could not save. Check browser storage and try again.";
-    return;
-  }
-  byId("editor").close();
-  local = true;
-  render();
-  if (token) await publish([data]);
-};
-for (const button of document.querySelectorAll("[data-close]")) {
-  button.onclick = () => button.closest("dialog").close();
+function off() {
+  clearTimeout(timer);
+  expires = 0;
+  token = "";
+  $id("sync").setAttribute("aria-checked", "false");
+  message("Data Sync is off. Changes stay on this device.");
 }
-byId("published").onclick = () => { local = false; render(); };
-byId("drafts").onclick = () => { local = true; render(); };
-byId("retry").onclick = () => publish(drafts());
-byId("refresh").onclick = refresh;
+function setBusy(value) {
+  busy = value;
+  for (const el of document.querySelectorAll(
+    "#sync,[data-add],#save,#authorize .primary",
+  ))
+    if (el instanceof HTMLButtonElement) el.disabled = value;
+}
+function forget(change) {
+  const key = prefix + change.item.id;
+  const current = JSON.parse(localStorage.getItem(key) || "null");
+  if (current && (current.requestId || current.id) === change.requestId)
+    localStorage.removeItem(key);
+}
+function authorize(change = null) {
+  if (!snapshot?.role) {
+    window.scrollTo({ top: 0 });
+    message(
+      "Sign in as a committee administrator or treasurer with sync permission.",
+    );
+    return;
+  }
+  if (
+    change &&
+    !confirm(
+      "Publish only this " +
+        (change.op === "delete" ? "deletion" : change.item.kind + " entry") +
+        " to the official report?",
+    )
+  )
+    return;
+  const form = $id("authorize");
+  $id("auth-title").textContent = change ? "Publish Entry" : "Enable Data Sync";
+  $id("consent").textContent = change
+    ? "This changes the official report once. Sync will remain off."
+    : "Only new actions will sync for up to 15 minutes. Saved drafts stay on this device.";
+  $id("error").textContent = "";
+  form.reset();
+  $id("access").showModal();
+  form.code.focus();
+  form.onsubmit = async (event) => {
+    event.preventDefault();
+    if (busy) return;
+    setBusy(true);
+    off();
+    try {
+      const data = await request("report-authorize", {
+        code: form.code.value,
+        publishId: change?.requestId,
+      });
+      if (change) {
+        if (!$id("access").open) return;
+        token = data.token;
+        const result = await request("report-sync", { change });
+        token = "";
+        forget(change);
+        accept(result);
+        message("Entry published. Data Sync is off.");
+      } else if ($id("access").open) {
+        token = data.token;
+        expires = Date.now() + data.seconds * 1000;
+        timer = setTimeout(off, data.seconds * 1000);
+        $id("sync").setAttribute("aria-checked", "true");
+        message("Data Sync on. Older drafts remain local.");
+      }
+      $id("access").close();
+    } catch (error) {
+      token = "";
+      $id("error").textContent = error.message;
+    } finally {
+      form.reset();
+      setBusy(false);
+    }
+  };
+}
+$id("sync").onclick = async () => {
+  if (!active()) {
+    authorize();
+    return;
+  }
+  off();
+  setBusy(true);
+  try {
+    await request("report-authorize", {});
+  } catch {
+    message(
+      "Sync disabled locally. Server permission will expire automatically.",
+    );
+  } finally {
+    setBusy(false);
+  }
+};
+async function save(item, previous, op = "save", reason = "") {
+  if (busy) return;
+  const change = {
+    item,
+    op,
+    reason,
+    version: previous?.version || 0,
+    requestId: uid(),
+    at: Math.floor(Date.now() / 1000),
+  };
+  const key = prefix + item.id;
+  const send = active() && !previous?.local;
+  if (
+    previous?.local &&
+    op === "delete" &&
+    !change.version &&
+    !snapshot?.entries.some((row) => row.id === item.id)
+  ) {
+    const linked = pending.find((c) => c.item.id === item.id)?.item.newMember;
+    if (linked && pending.some((c) => c.item.member === linked))
+      throw Error("Remove linked installments first.");
+    localStorage.removeItem(key);
+    render();
+    return;
+  }
+  if (!previous?.local && localStorage.getItem(key))
+    throw Error("Review the existing local change first.");
+  localStorage.setItem(key, JSON.stringify(change));
+  if (!send) {
+    local = true;
+    message("Saved on this device only.");
+    render();
+    return;
+  }
+  setBusy(true);
+  try {
+    const data = await request("report-sync", { change });
+    forget(change);
+    local = false;
+    preview = false;
+    accept(data);
+    message("Official report updated.");
+  } catch (error) {
+    change.failed = true;
+    local = true;
+    localStorage.setItem(key, JSON.stringify(change));
+    message("Synchronization Failed. " + error.message);
+    render();
+  } finally {
+    setBusy(false);
+  }
+}
+function summaryLine(target, title, value) {
+  const row = node("div", title);
+  row.className = "row";
+  row.append(node("b", value));
+  target.append(row);
+}
+function render() {
+  readPending();
+  const rows = snapshot?.entries || [];
+  official = calculateLedger(rows);
+  projected = calculateLedger(merge(rows, pending));
+  const s = preview ? projected : official;
+  $id("scope").textContent = preview
+    ? "Unofficial local preview"
+    : "Official report";
+  $id("preview").textContent = preview ? "Show official" : "Local preview";
+  for (const key of ["received", "spent", "balance"])
+    $id(key).textContent = snapshot ? money(s[key]) : "—";
+  $id("progress").value = s.percent;
+  $id("percent").textContent = s.percent + "% collected";
+  $id("metrics").replaceChildren();
+  for (const [label, value, filter, style] of [
+    ["Registered members", s.people.length, "All"],
+    ["Have paid", s.people.length - s.unpaid, "Paid"],
+    ["Fully paid", s.full, "Fully Paid", "full"],
+    ["Partially paid", s.partial, "Partially Paid", "partial"],
+    ["Unpaid", s.unpaid, "Unpaid", "unpaid"],
+    ["Expected", money(s.expected), "All"],
+    ["Fees received", money(s.fees), "Paid"],
+    ["Pending fees", money(s.pending), "Pending"],
+    ["Excess donations", money(s.extra), "Excess"],
+    ["Collection", s.percent + "%", "All"],
+  ]) {
+    const el = button(label, () => showMembers(filter));
+    el.className = style || "";
+    el.append(node("strong", String(value)));
+    $id("metrics").append(el);
+  }
+  $id("summary").replaceChildren();
+  for (const [label, value] of [
+    ["Membership", money(s.fees)],
+    ["Donations", money(s.direct + s.extra)],
+    ["Cash received", money(s.cash)],
+    ["Online received", money(s.online)],
+    ["Donors", s.donors],
+    ["Expense entries", s.expenses.length],
+    ["Financial entries", s.ledger.length],
+  ]) {
+    summaryLine($id("summary"), label, value);
+  }
+  $id("categories").replaceChildren();
+  for (const [name, n] of s.categories)
+    summaryLine($id("categories"), name, money(n));
+  $id("private-pdf").hidden = snapshot?.role !== "Super Admin";
+  $id("drafts").textContent = "On this device (" + pending.length + ")";
+  $id("drafts").setAttribute("aria-pressed", String(local));
+  $id("published").setAttribute("aria-pressed", String(!local));
+  const selected = $id("category").value;
+  $id("category").replaceChildren(
+    new Option("All categories", ""),
+    ...[
+      ...new Set([...s.categories.keys(), ...projected.categories.keys()]),
+    ].map((c) => new Option(c, c)),
+  );
+  $id("category").value = selected;
+  renderHistory();
+  if ($id("members").open) renderPeople();
+}
+function badge(row) {
+  const b = node("span", statusOf(row));
+  b.className = "badge " + (row.failed ? "failed" : row.local ? "local" : "");
+  return b;
+}
+function actions(row) {
+  const menu = node("details");
+  menu.append(node("summary", "Actions ▾"));
+  menu.append(button("View Details", () => details(row)));
+  const writable = row.local || snapshot?.role;
+  if (
+    writable &&
+    !row.deleted &&
+    ["Donation", "Membership"].includes(row.kind)
+  ) {
+    menu.append(
+      button("Record refund", async () => {
+        const text = prompt("Refund amount in rupees");
+        if (!text) return;
+        const amount = Math.round(Number(text) * 100);
+        if (
+          !/^\d+(\.\d{1,2})?$/.test(text) ||
+          amount <= 0 ||
+          amount > row.amount
+        ) {
+          alert("Enter a valid refund up to the payment amount.");
+          return;
+        }
+        const source = row.local
+          ? pending.find((c) => c.item.id === row.id)?.item
+          : snapshot.entries.find((r) => r.id === row.id);
+        if (
+          !source ||
+          !confirm(
+            "Refund " +
+              money(amount) +
+              (active() && !row.local
+                ? " in the official report?"
+                : " on this device only?"),
+          )
+        )
+          return;
+        const item = { ...source, amount: row.amount - amount };
+        for (const key of [
+          "version",
+          "createdAt",
+          "modifiedAt",
+          "createdBy",
+          "modifiedBy",
+        ])
+          delete item[key];
+        try {
+          await save(item, row, item.amount ? "save" : "delete", "Refund");
+        } catch (error) {
+          alert(error.message);
+        }
+      }),
+    );
+  }
+  const legacy = row.kind === "Income";
+  const editAction = button(legacy ? "Classify entry" : "Edit Entry", () =>
+    edit(row.kind, row),
+  );
+  editAction.disabled =
+    !writable || (legacy && snapshot?.role !== "Super Admin");
+  if (!row.deleted) menu.append(editAction);
+  if (!legacy && !row.deleted) {
+    const remove = button("Delete Entry", async () => {
+      if (
+        !confirm(
+          "Delete this entry " +
+            (active() && !row.local
+              ? "from the official report?"
+              : "on this device only?"),
+        )
+      )
+        return;
+      try {
+        if (
+          row.kind === "Member" &&
+          projected.people.find((m) => m.id === row.id)?.history.length
+        )
+          throw Error("Reverse the member’s payments first.");
+        await save(
+          {
+            id: row.id,
+            kind: row.kind,
+            label: row.label,
+            date: row.date,
+            amount: row.amount,
+          },
+          row,
+          "delete",
+        );
+      } catch (error) {
+        alert(error.message);
+      }
+    });
+    remove.disabled = !writable;
+    menu.append(remove);
+  }
+  if (row.local) {
+    const change = pending.find((c) => c.item.id === row.id);
+    if (change) {
+      menu.append(button("Publish Entry", () => authorize(change)));
+      if (change.version || change.failed)
+        menu.append(
+          button("Discard change", () => {
+            if (confirm("Discard this local change?")) {
+              forget(change);
+              render();
+            }
+          }),
+        );
+    }
+  }
+  return menu;
+}
+function details(row) {
+  const info = $id("info");
+  info.replaceChildren();
+  for (const [key, value] of Object.entries(row)) {
+    if (
+      ["receipt", "bill", "history", "local", "failed", "deleted"].includes(
+        key,
+      ) ||
+      !value
+    )
+      continue;
+    const text = [
+      "amount",
+      "paid",
+      "fee",
+      "pending",
+      "excess",
+      "balance",
+    ].includes(key)
+      ? money(value)
+      : ["createdAt", "modifiedAt"].includes(key)
+        ? new Date(value * 1000).toLocaleString("en-IN")
+        : String(value);
+    info.append(node("p", key + " · " + text));
+  }
+  if (row.bill) {
+    const a = node("a", "Open receipt");
+    a.href = apiRoot + "receipt/" + row.bill;
+    a.target = "_blank";
+    info.append(a);
+  }
+  if (row.receipt) {
+    const a = node("a", "Download local receipt");
+    a.download = "receipt";
+    a.href = "data:application/octet-stream;base64," + row.receipt;
+    info.append(a);
+  }
+  for (const payment of row.history || [])
+    info.append(
+      button(payment.date + " · " + money(payment.amount), () =>
+        details(payment),
+      ),
+    );
+  if (snapshot?.role && !row.local) {
+    info.append(
+      button("Correction history", async () => {
+        try {
+          const log = await request("cashbook-history/" + row.id);
+          info.replaceChildren();
+          for (const event of log.items)
+            info.append(
+              node(
+                "p",
+                [
+                  new Date(event.at * 1000).toLocaleString("en-IN"),
+                  event.actor,
+                  event.action,
+                  event.before != null ? money(event.before) : "",
+                  event.after != null ? "→ " + money(event.after) : "",
+                ].join(" · "),
+              ),
+            );
+          if (!log.items.length)
+            info.append(node("p", "No corrections recorded."));
+        } catch (error) {
+          alert(error.message);
+        }
+      }),
+    );
+  }
+  if (!$id("details").open) $id("details").showModal();
+}
+function showMembers(filter) {
+  memberFilter = filter;
+  $id("find").value = "";
+  renderPeople();
+  $id("members").showModal();
+}
+function renderPeople() {
+  const people = (preview ? projected : official).people;
+  $id("member-title").textContent = memberFilter + " members";
+  const list = $id("people");
+  list.replaceChildren();
+  let count = 0;
+  for (const m of people) {
+    if (!(
+      memberFilter === "All" ||
+      memberFilter === m.status ||
+      (memberFilter === "Paid" && m.paid) ||
+      (memberFilter === "Pending" && m.pending) ||
+      (memberFilter === "Excess" && m.excess)
+    ))
+      continue;
+    if (
+      ![m.id, m.label, m.phone]
+        .join(" ")
+        .toLowerCase()
+        .includes($id("find").value.toLowerCase())
+    )
+      continue;
+    const article = node("article");
+    const title = node("strong", ++count + ". " + m.label + " · " + m.status);
+    title.className = !m.paid ? "unpaid" : m.pending ? "partial" : "full";
+    article.append(
+      title,
+      node(
+        "p",
+        [
+          m.phone,
+          "Required " + money(initialFee),
+          "Paid " + money(m.paid),
+          "Fee " + money(m.fee),
+          "Pending " + money(m.pending),
+          "Donation " + money(m.excess),
+        ]
+          .filter(Boolean)
+          .join(" · "),
+      ),
+      badge(m),
+    );
+    if (!m.implicit) article.append(actions(m.origin || m));
+    article.append(
+      button("Add installment", () => edit("Membership", null, m.id)),
+    );
+    for (const payment of m.history)
+      article.append(
+        button(payment.date + " · " + money(payment.amount), () =>
+          details(payment),
+        ),
+      );
+    list.append(article);
+  }
+  if (!count) list.append(node("p", "No matching members."));
+}
+function renderHistory() {
+  const val = (id) => $id(id).value;
+  const s = official;
+  let rows = local ? pending.map(asLocal) : [...s.ledger, ...s.legacy];
+  if (!local && val("kind") === "Donation") rows = s.donations;
+  const list = $id("list");
+  list.replaceChildren();
+  rows = rows.filter((r) => {
+    if (val("kind") && r.kind !== val("kind") && !r.parent) return false;
+    if (val("status") && statusOf(r) !== val("status")) return false;
+    if (
+      (val("method") && r.method !== val("method")) ||
+      (val("category") && r.category !== val("category"))
+    )
+      return false;
+    if (
+      (val("from") && r.date < val("from")) ||
+      (val("to") && r.date > val("to"))
+    )
+      return false;
+    return [r.label, r.phone, r.id, r.reason, r.category, r.remarks, r.member]
+      .join(" ")
+      .toLowerCase()
+      .includes(val("query").toLowerCase());
+  });
+  rows.sort((a, b) =>
+    val("sort") === "Amount"
+      ? (b.amount || 0) - (a.amount || 0)
+      : val("sort") === "Category"
+        ? (a.category || "").localeCompare(b.category || "")
+        : (val("sort") === "Oldest" ? 1 : -1) *
+          dateOrder({ ...a, date: a.date || "" }, { ...b, date: b.date || "" }),
+  );
+  $id("hint").textContent =
+    rows.length +
+    " entries" +
+    (local ? " · Excluded from official totals" : "");
+  rows.forEach((row, index) => {
+    const article = node("article"),
+      head = node("div");
+    head.className = "bar";
+    const label =
+      row.label ||
+      projected.people.find((m) => m.id === row.member)?.label ||
+      row.kind;
+    head.append(
+      node("span", index + 1 + ". " + label),
+      node(
+        "b",
+        row.amount
+          ? (row.kind === "Expense" ? "−" : "") + money(row.amount)
+          : "",
+      ),
+    );
+    article.append(
+      head,
+      node(
+        "p",
+        [
+          row.deleted ? "Deletion" : row.source || row.kind,
+          row.category,
+          row.date,
+          row.method,
+        ]
+          .filter(Boolean)
+          .join(" · "),
+      ),
+    );
+    if (row.reason) article.append(node("strong", row.reason));
+    if (row.kind === "Income")
+      article.append(
+        node(
+          "p",
+          "Historical amount awaiting admin classification. Excluded from totals.",
+        ),
+      );
+    if (row.excess && !row.parent)
+      article.append(node("p", money(row.excess) + " allocated to donations"));
+    article.append(
+      node(
+        "small",
+        [
+          row.id,
+          row.createdAt
+            ? new Date(row.createdAt * 1000).toLocaleTimeString("en-IN")
+            : "",
+          row.createdBy ? "Created by " + row.createdBy : "",
+          row.modifiedBy ? "Modified by " + row.modifiedBy : "",
+        ]
+          .filter(Boolean)
+          .join(" · "),
+      ),
+      node("br"),
+      badge(row),
+      actions(row.parent ? s.ledger.find((r) => r.id === row.parent) : row),
+    );
+    list.append(article);
+  });
+}
+function edit(kind, row = null, memberId = "") {
+  const form = $id("entry"),
+    fields = $id("fields");
+  const originalKind = kind;
+  const isLocal = !!row?.local;
+  const willSync = active() && !isLocal;
+  const formToken = token;
+  const initial = row || {};
+  const original = pending.find((c) => c.item.id === row?.id)?.item;
+  const id = row?.id || uid();
+  /** @param {string | Array<string | string[]>} type */
+  function field(
+    key,
+    label,
+    type = "text",
+    required = false,
+    value = initial[key] || "",
+  ) {
+    const wrap = node("label", label + (required ? " *" : ""));
+    const input =
+      /** @type {HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement} */ (
+        document.createElement(
+          Array.isArray(type)
+            ? "select"
+            : type === "textarea"
+              ? "textarea"
+              : "input",
+        )
+      );
+    input.name = key;
+    input.required = required;
+    if (input instanceof HTMLSelectElement && Array.isArray(type)) {
+      for (const choice of type)
+        input.add(
+          Array.isArray(choice)
+            ? new Option(choice[1], choice[0])
+            : new Option(choice, choice),
+        );
+    } else if (input instanceof HTMLInputElement && typeof type === "string")
+      input.type = type;
+    if (input instanceof HTMLInputElement && type === "checkbox")
+      input.checked = !!value;
+    else if (type !== "file" && value !== "") input.value = value;
+    if (
+      !(input instanceof HTMLSelectElement) &&
+      typeof type === "string" &&
+      ["text", "tel", "textarea"].includes(type)
+    )
+      input.maxLength = ["remarks", "reason"].includes(key) ? 500 : 100;
+    fields.append(wrap);
+    wrap.append(input);
+    return input;
+  }
+  function build() {
+    fields.replaceChildren();
+    if (originalKind === "Income") {
+      if (kind === "Income") kind = "Donation";
+      const select = field(
+        "classification",
+        "Classify as",
+        ["Donation", "Membership"],
+        true,
+        kind,
+      );
+      select.onchange = () => {
+        kind = select.value;
+        build();
+      };
+    }
+    if (kind === "Membership") {
+      const choices = (willSync ? official : projected).people.filter(
+        (m) => !m.implicit,
+      );
+      const member = /** @type {HTMLSelectElement} */ (
+        field(
+          "member",
+          "Member",
+          [
+            ["", "New member"],
+            ...choices.map((m) => [m.id, m.label + " · " + m.id.slice(0, 6)]),
+          ],
+          false,
+          memberId || initial.member || "",
+        )
+      );
+      if ((initial.member || memberId) && !member.value)
+        member.add(
+          new Option(
+            "Member unavailable",
+            initial.member || memberId,
+            true,
+            true,
+          ),
+        );
+      const name = field(
+        "label",
+        "New member name (optional)",
+        "text",
+        false,
+        initial.member ? "" : initial.label || "",
+      );
+      const phone = field(
+        "phone",
+        "Phone number",
+        "tel",
+        false,
+        initial.member ? "" : initial.phone || "",
+      );
+      member.onchange = () => {
+        for (const input of [name, phone]) {
+          input.disabled = !!member.value;
+          input.parentElement.hidden = input.disabled;
+        }
+      };
+      member.dispatchEvent(new Event("change"));
+    } else if (kind === "Member") {
+      field("label", "Member name (optional)");
+      field("phone", "Phone number", "tel");
+    } else if (kind === "Donation") {
+      const anon = /** @type {HTMLInputElement} */ (
+        field("anonymous", "Anonymous donation", "checkbox")
+      );
+      const personal = [
+        field("label", "Donor name"),
+        field("phone", "Phone number", "tel"),
+        field("village", "Address or village"),
+      ];
+      anon.onchange = () =>
+        personal.forEach((el) => {
+          el.disabled = anon.checked;
+          el.parentElement.hidden = anon.checked;
+        });
+      anon.dispatchEvent(new Event("change"));
+      field("collector", "Collected by");
+    } else {
+      field("label", "Expense title", "text", true);
+      const custom = initial.category && !categories.includes(initial.category);
+      const category = field(
+        "category",
+        "Expense category",
+        [["", "Choose a category"], ...categories],
+        true,
+        custom ? "Custom Category" : initial.category || "",
+      );
+      const other = field(
+        "custom",
+        "Custom category",
+        "text",
+        false,
+        custom ? initial.category : "",
+      );
+      category.onchange = () => {
+        other.required = category.value === "Custom Category";
+        other.parentElement.hidden = !other.required;
+      };
+      category.dispatchEvent(new Event("change"));
+      field("reason", "Detailed expense reason", "textarea", true);
+      field("paidTo", "Paid to");
+      field("paidBy", "Paid by");
+      const file = /** @type {HTMLInputElement} */ (
+        field("file", "Receipt image (up to 350 KB)", "file")
+      );
+      file.accept = "image/jpeg,image/png,image/webp";
+    }
+    if (kind !== "Member") {
+      const amount = /** @type {HTMLInputElement} */ (
+        field(
+          "amount",
+          kind === "Membership" ? "Amount received (₹)" : kind + " amount (₹)",
+          "number",
+          true,
+          initial.amount ? initial.amount / 100 : "",
+        )
+      );
+      amount.min = "0.01";
+      amount.step = "0.01";
+      amount.max = "100000000";
+      amount.inputMode = "decimal";
+      amount.readOnly = originalKind === "Income";
+      field(
+        "date",
+        kind === "Membership" ? "Payment date" : kind + " date",
+        "date",
+        true,
+        initial.date || today(),
+      );
+      field(
+        "method",
+        "Payment method",
+        methods,
+        true,
+        initial.method || "Cash",
+      );
+      field("reference", "Transaction reference");
+      field("remarks", "Remarks", "textarea");
+    }
+  }
+  build();
+  $id("title").textContent = (row ? "Edit " : "Add ") + originalKind;
+  $id("notice").textContent = willSync
+    ? "This will update the official report."
+    : "Local Only · Saved in this browser.";
+  $id("save").textContent = willSync ? "Save and sync" : "Save locally";
+  form.onsubmit = async (event) => {
+    event.preventDefault();
+    if (busy) return;
+    const item = { id, kind };
+    for (const [k, v] of new FormData(form)) {
+      if (typeof v !== "string" || ["classification", "custom"].includes(k))
+        continue;
+      if (v.trim()) item[k] = v.trim();
+    }
+    if (kind === "Membership" && !item.member)
+      item.newMember = original?.newMember || uid();
+    if (item.amount) item.amount = Math.round(Number(item.amount) * 100);
+    if (item.anonymous) item.anonymous = true;
+    if (kind === "Donation" && !item.label) item.label = "Anonymous";
+    if (item.category === "Custom Category")
+      item.category = form.custom.value.trim();
+    if (kind === "Expense" && (!item.category || !item.label || !item.reason)) {
+      $id("notice").textContent =
+        "Enter a title, category and detailed reason.";
+      return;
+    }
+    try {
+      const file = form.file?.files[0];
+      if (file) {
+        if (file.size > 350000)
+          throw Error("Choose an image smaller than 350 KB.");
+        item.receipt = await new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(String(reader.result).split(",")[1]);
+          reader.onerror = reject;
+          reader.readAsDataURL(file);
+        });
+      } else if (original?.receipt) item.receipt = original.receipt;
+      if (willSync && (!active() || formToken !== token))
+        throw Error("Sync expired. Reopen this form to save locally.");
+      await save(item, row);
+      $id("editor").close();
+    } catch (error) {
+      $id("notice").textContent = error.message;
+    }
+  };
+  $id("editor").showModal();
+}
+for (const el of document.querySelectorAll("[data-add]"))
+  if (el instanceof HTMLButtonElement) el.onclick = () => edit(el.dataset.add);
+for (const el of document.querySelectorAll("[data-close]"))
+  if (el instanceof HTMLButtonElement)
+    el.onclick = () => el.closest("dialog").close();
+for (const key of [
+  "query",
+  "from",
+  "to",
+  "category",
+  "method",
+  "kind",
+  "sort",
+  "status",
+]) {
+  $id(key).oninput = () => {
+    if (key === "status" && $id(key).value) {
+      local = $id(key).value !== "Synchronized";
+      render();
+    } else renderHistory();
+  };
+}
+$id("find").oninput = renderPeople;
+$id("preview").onclick = () => {
+  preview = !preview;
+  render();
+};
+$id("published").onclick = () => {
+  local = false;
+  $id("status").value = "";
+  render();
+};
+$id("drafts").onclick = () => {
+  local = true;
+  $id("status").value = "";
+  render();
+};
+$id("refresh").onclick = refresh;
+for (const key of ["pdf", "local-pdf", "private-pdf"]) {
+  $id(key).onclick = async () => {
+    const trigger = $id(key);
+    trigger.disabled = true;
+    try {
+      const data = await request("report-feed");
+      if (key === "private-pdf" && data.role !== "Super Admin")
+        throw Error("Administrator access required.");
+      const rows =
+        key === "local-pdf" ? merge(data.entries, drafts()) : data.entries;
+      await exportLedger(calculateLedger(rows), data, key);
+    } catch (error) {
+      message("PDF export failed. " + error.message);
+    } finally {
+      trigger.disabled = false;
+    }
+  };
+}
 window.addEventListener("storage", render);
-window.addEventListener("pageshow", refresh);
-setInterval(() => { if (!document.hidden && !busy) refresh(); }, 30000);
+window.addEventListener("pageshow", () => {
+  off();
+  message("");
+  refresh();
+});
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) {
+    if (token && !active()) off();
+    refresh();
+  }
+});
+// Realtime carries only a change notification. Read the actual snapshot through Flask.
+let connected = false;
+function subscribe() {
+  const socket = new WebSocket(
+    "wss://ettbnqpwleowtqfpsgwo.supabase.co/realtime/v1/websocket?apikey=sb_publishable_QHhM2bgIkUWyKf3dq3qUKg_UVt_eReJ&vsn=1.0.0",
+  );
+  let heartbeat,
+    ref = 0;
+  const send = (topic, event, payload) =>
+    socket.send(JSON.stringify({ topic, event, payload, ref: String(++ref) }));
+  socket.onopen = () => {
+    send("realtime:kawadanga-report", "phx_join", {
+      config: {
+        broadcast: { self: false, ack: false },
+        presence: { enabled: false },
+        postgres_changes: [],
+        private: false,
+      },
+    });
+    heartbeat = setInterval(() => send("phoenix", "heartbeat", {}), 25000);
+  };
+  socket.onmessage = (event) => {
+    const data = JSON.parse(event.data);
+    if (data.event === "phx_reply" && data.ref === "1")
+      connected = data.payload.status === "ok";
+    if (
+      data.event === "broadcast" &&
+      data.payload.event === "changed" &&
+      !document.hidden
+    )
+      refresh();
+  };
+  socket.onclose = () => {
+    connected = false;
+    clearInterval(heartbeat);
+    setTimeout(subscribe, 8000);
+  };
+}
+subscribe();
+setInterval(() => {
+  if (!connected && !document.hidden && !busy) refresh();
+}, 5000);
+setInterval(() => {
+  if (connected && !document.hidden && !busy) refresh();
+}, 60000);

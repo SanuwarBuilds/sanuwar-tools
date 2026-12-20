@@ -100,8 +100,14 @@ def authenticate():
         g.b = request.get_json()
         require(isinstance(g.b, dict))
 
-    if request.endpoint in ("jalsa.signin", "jalsa.logout", "jalsa.dashboard",
-                            "jalsa.report_feed", "jalsa.authorize_report", "jalsa.sync_report"):
+    if request.endpoint in (
+        "jalsa.signin",
+        "jalsa.logout",
+        "jalsa.dashboard",
+        "jalsa.report_feed",
+        "jalsa.authorize_report",
+        "jalsa.sync_report",
+    ):
         return
     g.u = session.get("jalsa_user")
     if not g.u or not 0 <= time.time() - session.get("jalsa_signed_at", 0) < 7200:
@@ -134,6 +140,7 @@ def signin():
         "Check your login or setup code. After five failed attempts, wait 15 minutes.",
         403,
     )
+    session.pop("kawadanga_access", None)
     session.update(
         jalsa_user=user,
         jalsa_signed_at=int(time.time()),
@@ -144,6 +151,7 @@ def signin():
 
 @bp.post("/logout")
 def logout():
+    session.pop("kawadanga_access", None)
     session.pop("jalsa_user", None)
     session.pop("jalsa_signed_at", None)
     session["csrf_token"] = secrets.token_urlsafe(32)
@@ -159,7 +167,13 @@ def access(c, e):
 
 @bp.get("")
 def dashboard():
-    return render_template("jalsa/dashboard.html")
+    return render_template(
+        "jalsa/dashboard.html",
+        categories=kawadanga.CATEGORIES,
+        methods=kawadanga.METHODS,
+        postal=os.getenv("KAWADANGA_POSTAL", ""),
+        signed_in=bool(report_user()),
+    )
 
 
 @bp.get("/committee")
@@ -702,10 +716,27 @@ def report(e, fmt):
         return send_file(out, as_attachment=True, download_name="jalsa." + fmt)
 
 
+def report_user():
+    if 0 <= time.time() - session.get("jalsa_signed_at", 0) < 7200:
+        return session.get("jalsa_user")
+
+
 @bp.get("/report-feed")
 def report_feed():
+    user = report_user()
     with db.transaction(database()) as c:
-        return jsonify(kawadanga.feed(c))
+        return jsonify(kawadanga.feed(c, kawadanga.permission(c, user), user))
+
+
+@bp.get("/receipt/<key>")
+def report_receipt(key):
+    with db.transaction(database()) as c:
+        require(kawadanga.permission(c, g.u), "Access denied", 403)
+        row = db.one(c, db.files, id=key, event=kawadanga.EVENT)
+        require(row, "Receipt unavailable", 404)
+        return send_file(
+            io.BytesIO(row["body"]), mimetype="image/jpeg", download_name="receipt.jpg"
+        )
 
 
 @bp.post("/report-authorize")
@@ -714,22 +745,75 @@ def authorize_report():
     code = g.b.get("code")
     if code is None:
         return {"ok": True}
-    expected = os.environ.get("KAWADANGA_SYNC_CODE", "")
-    require(re.fullmatch(r"[0-9]{5}", expected), "Sync code is not configured.", 503)
+    user = report_user()
+    require(user, "Sign in with a committee account first.", 401)
+    expected = os.environ.get("KAWADANGA_SYNC_HASH", "")
+    require(expected.startswith("scrypt:"), "Sync is not configured.", 503)
     with db.transaction(database(), True) as c:
-        accepted = kawadanga.authorize(c, request.remote_addr, code, expected)
+        role = kawadanga.permission(c, user)
+        require(
+            role, "An administrator or treasurer with sync access is required.", 403
+        )
+        accepted = kawadanga.authorize(c, user["id"], code, expected)
     require(accepted, "Incorrect code. Drafts are still on this device.", 403)
     token = secrets.token_urlsafe(32)
-    session["kawadanga_access"] = [token, int(time.time()) + 900]
-    return {"token": token}
+    expiry = min(int(time.time()) + 900, int(session["jalsa_signed_at"]) + 7200)
+    publish_id = g.b.get("publishId")
+    require(publish_id is None or valid_id(publish_id))
+    session["kawadanga_access"] = [token, expiry, user["id"], publish_id]
+    return {"token": token, "seconds": expiry - int(time.time())}
 
 
 @bp.post("/report-sync")
 def sync_report():
-    token, expiry = session.get("kawadanga_access", ["", 0])
-    require(token and expiry > time.time() and
-            hmac.compare_digest(token, request.headers.get("X-Jalsa-Sync", "")),
-            "Turn on Data sync again to publish.", 403)
+    access = session.get("kawadanga_access") or []
+    user = report_user()
+    require(
+        user
+        and len(access) == 4
+        and access[1] > time.time()
+        and access[2] == user["id"]
+        and hmac.compare_digest(access[0], request.headers.get("X-Jalsa-Sync", "")),
+        "Turn on Data sync again to publish.",
+        403,
+    )
     with db.transaction(database(), True) as c:
-        kawadanga.save_entries(c, g.b.get("entries"))
-        return jsonify(kawadanga.feed(c))
+        role = kawadanga.permission(c, user)
+        require(role, "Access denied", 403)
+        if access[3]:
+            require(
+                isinstance(g.b.get("change"), dict)
+                and g.b["change"].get("requestId") == access[3],
+                "Different draft",
+                403,
+            )
+            session.pop("kawadanga_access", None)
+        kawadanga.save(c, g.b.get("change"), user, role)
+        return jsonify(kawadanga.feed(c, role, user))
+
+
+@bp.get("/cashbook-history/<key>")
+def cashbook_history(key):
+    require(valid_id(key))
+    with db.transaction(database()) as c:
+        require(kawadanga.permission(c, g.u), "Access denied", 403)
+        query = (
+            sa.select(db.audit)
+            .filter_by(event=kawadanga.EVENT)
+            .where(db.audit.c.details["after"]["id"].as_string() == key)
+            .order_by(db.audit.c.at.desc())
+        )
+        return {
+            "items": [
+                {
+                    "at": row.at,
+                    "action": row.result,
+                    "actor": row.name,
+                    "before": row.details["before"].get("amount"),
+                    "after": None
+                    if row.details.get("reversed")
+                    else row.details["after"].get("amount"),
+                }
+                for row in c.execute(query)
+            ]
+        }

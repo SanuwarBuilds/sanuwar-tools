@@ -1,27 +1,109 @@
-"""Public cashbook, isolated from committee events and private attachments."""
-import hmac
+"""Kawadanga cashbook. The caller holds the existing database write lock."""
+
+import base64
+import hashlib
+import io
+import json
+import os
 import re
 import time
 from datetime import date
 
 import sqlalchemy as sa
+from PIL import Image
+from werkzeug.security import check_password_hash
 
 from . import store as db
-from .ledger import require, valid_id
+from .ledger import ADMIN, METHODS, TREASURER, require, valid_id
 
 EVENT = "kawadanga-public"
+PRIVATE = {
+    "phone",
+    "reference",
+    "remarks",
+    "village",
+    "collector",
+    "paidBy",
+    "paidTo",
+    "bill",
+    "createdBy",
+    "modifiedBy",
+}
+TEXT = PRIVATE | {
+    "category",
+    "reason",
+    "label",
+    "method",
+    "member",
+    "date",
+    "kind",
+    "id",
+    "newMember",
+}
+CATEGORIES = [
+    "Islamic Speakers",
+    "Speaker Honorarium",
+    "Transportation",
+    "Stage",
+    "Pandal",
+    "Sound System",
+    "Microphone",
+    "Lighting",
+    "Electricity",
+    "Generator and Fuel",
+    "Food",
+    "Tea and Refreshments",
+    "Drinking Water",
+    "Posters and Banners",
+    "Printing and Stationery",
+    "Donation Receipt Books",
+    "Administrative Permissions",
+    "Labour Charges",
+    "Cleaning",
+    "Miscellaneous",
+    "Custom Category",
+]
 
 
-def authorize(c, address, code, expected):
+def permission(c, user):
+    if not user:
+        return ""
+    grants = db.rows(c, db.users, uid=user["id"])
+    configured = os.getenv("KAWADANGA_EVENT_ID")
+
+    def allowed(event_id):
+        data = db.one(c, db.events, id=event_id)["data"]
+        if data.get("archived"):
+            return False
+        if configured:
+            return event_id == configured
+        return data.get("name") == "Uttar Kawadanga First Annual Islamic Jalsa"
+
+    roles = {
+        g["role"]
+        for g in grants
+        if g["sync"] and g["email"] == user["email"] and allowed(g["event"])
+    }
+    return next((role for role in (ADMIN, TREASURER) if role in roles), "")
+
+
+def authorize(c, identity, code, expected):
     now = int(time.time())
-    key = "kawadanga:" + str(address)
+    key = "kawadanga:" + identity
     state = db.one(c, db.limits, id=key)
-    if state and state["until"] > now:
-        require(False, "Too many attempts. Try again in 15 minutes.", 429)
+    require(
+        not state or state["until"] <= now,
+        "Too many attempts. Try again in 15 minutes.",
+        429,
+    )
     if not state or now - state["start"] >= 900:
         state = {"id": key, "start": now, "attempts": 0, "until": 0}
     c.execute(db.limits.delete().where(db.limits.c.id == key))
-    if isinstance(code, str) and re.fullmatch("[0-9]{5}", code) and hmac.compare_digest(code, expected):
+    if (
+        isinstance(code, str)
+        and re.fullmatch("[0-9]{6}", code)
+        and check_password_hash(expected, code)
+    ):
         return True
     state["attempts"] += 1
     if state["attempts"] >= 5:
@@ -30,34 +112,285 @@ def authorize(c, address, code, expected):
     return False
 
 
-def feed(c):
-    rows = c.execute(sa.select(db.records.c.data).where(db.records.c.event == EVENT)
-                     .order_by(db.records.c.version.desc(), db.records.c.id)).scalars()
-    return {"entries": list(rows)}
+def records(c):
+    query = sa.select(db.records.c.data, db.records.c.version).filter_by(
+        event=EVENT, status="Published"
+    )
+    result: dict[str, dict] = {}
+    for data, version in c.execute(query.order_by(db.records.c.version)):
+        item = dict(data, version=version)
+        # Older payments have no member ID. Do not merge people by display name.
+        if item["kind"] == "Membership" and not item.get("member"):
+            mid = item["member"] = hashlib.sha256(
+                ("legacy:" + item["id"]).encode()
+            ).hexdigest()[:32]
+            result.setdefault(
+                mid, {"id": mid, "kind": "Member", "label": item["label"], "version": 0}
+            )
+        result[item["id"]] = item
+    return result
 
 
-def save_entries(c, entries):
-    require(isinstance(entries, list) and 1 <= len(entries) <= 200, "Send 1–200 entries.")
+def feed(c, role="", user=None):
+    rows = list(records(c).values())
+    if not role:
+        rows = [{k: v for k, v in item.items() if k not in PRIVATE} for item in rows]
+    event = db.one(c, db.events, id=EVENT)
+    return {
+        "entries": rows,
+        "revision": event["revision"] if event else 0,
+        "role": role,
+        "actor": user["name"] if role else "",
+        "asOf": int(time.time()),
+    }
+
+
+def validate(item):
+    require(
+        isinstance(item, dict)
+        and set(item)
+        <= (TEXT - {"createdBy", "modifiedBy", "bill"})
+        | {"amount", "anonymous", "receipt"}
+    )
+    for key in TEXT.intersection(item):
+        require(
+            isinstance(item[key], str)
+            and len(item[key]) <= (500 if key in ("reason", "remarks") else 100)
+        )
+        item[key] = item[key].strip()
+    require(valid_id(item.get("id")))
+    kind = item.get("kind")
+    require(
+        kind in ("Membership", "Donation", "Expense", "Member"),
+        "Choose a supported entry type.",
+    )
+    if kind == "Member":
+        require(set(item) <= {"id", "kind", "label", "phone"})
+        return
+    require(
+        type(item.get("amount")) is int and 0 < item["amount"] <= 10_000_000_000,
+        "Invalid amount",
+    )
+    require(item.get("method") in METHODS, "Choose a payment method.")
+    try:
+        require(date.fromisoformat(item.get("date")).isoformat() == item["date"])
+    except (ValueError, TypeError):
+        require(False, "Invalid date")
+    if kind == "Expense":
+        require(
+            all(item.get(k) for k in ("category", "reason", "label")),
+            "Enter title, category and reason.",
+        )
+    else:
+        require("receipt" not in item)
+    if kind == "Donation":
+        require(type(item.get("anonymous", False)) is bool)
+        if item.get("anonymous"):
+            item["label"] = "Anonymous"
+            for field in ("phone", "village"):
+                item.pop(field, None)
+
+
+def receipt(c, encoded, uid):
+    require(
+        isinstance(encoded, str) and len(encoded) <= 490000,
+        "Choose a receipt under 350 KB.",
+    )
+    try:
+        raw = base64.b64decode(encoded, validate=True)
+        image = Image.open(io.BytesIO(raw), formats=["JPEG", "PNG", "WEBP"])
+        require(
+            image.width * image.height <= 12_000_000, "Receipt dimensions too large."
+        )
+        image.thumbnail((1600, 1600))
+        output = io.BytesIO()
+        image.convert("RGB").save(output, "JPEG", quality=85)
+    except (OSError, ValueError, Image.DecompressionBombError):
+        require(False, "Choose a valid receipt image.")
+    key = db.ident()
+    c.execute(
+        db.files.insert().values(
+            id=key, event=EVENT, owner=uid, mime="image/jpeg", body=output.getvalue()
+        )
+    )
+    return key
+
+
+def save(c, change, user, role):
+    require(isinstance(change, dict) and valid_id(change.get("requestId")))
+    op = change.get("op")
+    require(op in ("save", "delete"))
+    item = change.get("item")
+    require(isinstance(item, dict) and valid_id(item.get("id")))
+    tag = hashlib.sha256(json.dumps(change, sort_keys=True).encode()).hexdigest()
+    request_id = "kj:" + change["requestId"]
+    prior = db.one(c, db.applied, id=request_id)
+    if prior:
+        require(
+            prior["uid"] == user["id"] and prior["tag"] == tag, "Retry conflict", 409
+        )
+        return
     event = db.one(c, db.events, id=EVENT)
     if not event:
-        c.execute(db.events.insert().values(id=EVENT, data={"name": "Kawadanga Jalsa"},
-                                             revision=0, last={}))
+        c.execute(
+            db.events.insert().values(
+                id=EVENT, data={"name": "Kawadanga Jalsa"}, revision=0, last={}
+            )
+        )
     revision = event["revision"] if event else 0
-    for entry in entries:
-        require(isinstance(entry, dict) and set(entry) == {"id", "kind", "label", "amount", "date"})
-        require(valid_id(entry["id"]) and entry["kind"] in ("Donation", "Membership", "Income", "Expense"))
-        require(isinstance(entry["label"], str) and 1 <= len(entry["label"].strip()) <= 80)
-        require(type(entry["amount"]) is int and 0 < entry["amount"] <= 10000000000)
-        try:
-            require(date.fromisoformat(entry["date"]).isoformat() == entry["date"])
-        except (ValueError, TypeError):
-            require(False, "Invalid entry date.")
-        key = "kj-" + entry["id"]
-        existing = db.one(c, db.records, id=key)
-        if existing:
-            require(existing["data"] == entry, "Entry conflict. Check your drafts.", 409)
-            continue
-        revision += 1
-        c.execute(db.records.insert().values(id=key, event=EVENT, module="public_entry",
-                                             version=revision, data=entry, status="Published"))
-    c.execute(db.events.update().where(db.events.c.id == EVENT).values(revision=revision))
+    # Materialise pre-upgrade member identities only during an authorised write.
+    for legacy in records(c).values():
+        if (
+            legacy["kind"] == "Member"
+            and not legacy["version"]
+            and not db.one(c, db.records, id="kj-" + legacy["id"])
+        ):
+            legacy.pop("version")
+            c.execute(
+                db.records.insert().values(
+                    id="kj-" + legacy["id"],
+                    event=EVENT,
+                    module="public_entry",
+                    version=0,
+                    status="Published",
+                    data=legacy,
+                )
+            )
+    key = "kj-" + item["id"]
+    existing = db.one(c, db.records, id=key)
+    require(
+        type(change.get("version")) is int
+        and change["version"] == (existing["version"] if existing else 0)
+        and (not existing or existing["status"] == "Published"),
+        "Entry changed on another device. Refresh and review.",
+        409,
+    )
+    old = existing["data"] if existing else {}
+    if change.get("reason") == "Refund":
+        require(
+            old.get("kind") in ("Membership", "Donation")
+            and type(item.get("amount")) is int
+            and 0 <= item["amount"] < old["amount"]
+            and (op == "delete") == (item["amount"] == 0),
+            "Invalid refund",
+        )
+
+    now = int(time.time())
+    actor = user["name"]
+    if old.get("kind") == "Income":
+        require(
+            role == ADMIN
+            and op == "save"
+            and item.get("kind") in ("Donation", "Membership")
+            and item.get("amount") == old["amount"],
+            "Admin classification required.",
+            403,
+        )
+    elif old:
+        require(old["kind"] == item.get("kind"), "Entry type cannot change.")
+    if op == "delete":
+        require(existing, "Entry unavailable.", 404)
+        if old["kind"] == "Member":
+            require(
+                not any(row.get("member") == old["id"] for row in records(c).values()),
+                "Reverse the member’s payments before deleting their record.",
+                409,
+            )
+        item = dict(old)
+    else:
+        validate(item)
+        if item["kind"] == "Expense":
+            if item.get("receipt"):
+                item["bill"] = receipt(c, item.pop("receipt"), user["id"])
+            elif old.get("bill"):
+                item["bill"] = old["bill"]
+        if item["kind"] == "Membership":
+            mid = item.get("member")
+            if not mid:
+                mid = item["member"] = item.pop("newMember", None) or db.ident()
+                require(
+                    valid_id(mid)
+                    and mid != item["id"]
+                    and not db.one(c, db.records, id="kj-" + mid),
+                    "Member already exists.",
+                    409,
+                )
+                revision += 1
+                member = {
+                    "id": mid,
+                    "kind": "Member",
+                    "label": item.get("label", ""),
+                    "phone": item.get("phone", ""),
+                    "createdBy": actor,
+                    "modifiedBy": actor,
+                    "createdAt": now,
+                    "modifiedAt": now,
+                }
+                c.execute(
+                    db.records.insert().values(
+                        id="kj-" + mid,
+                        event=EVENT,
+                        module="public_entry",
+                        version=revision,
+                        status="Published",
+                        data=member,
+                    )
+                )
+            else:
+                require(valid_id(mid))
+                member = db.one(c, db.records, id="kj-" + mid)
+                require(
+                    member
+                    and member["status"] == "Published"
+                    and member["data"]["kind"] == "Member",
+                    "Publish the member record first.",
+                    409,
+                )
+            item.pop("phone", None)
+            item.pop("label", None)
+    revision += 1
+    item.update(
+        createdBy=old.get("createdBy", "Legacy" if old else actor),
+        modifiedBy=actor,
+        createdAt=old.get("createdAt", 0 if old else now),
+        modifiedAt=now,
+    )
+    fields = {
+        "version": revision,
+        "data": item,
+        "status": "Reversed" if op == "delete" else "Published",
+    }
+    if existing:
+        c.execute(db.records.update().filter_by(id=key).values(**fields))
+    else:
+        c.execute(
+            db.records.insert().values(
+                id=key, event=EVENT, module="public_entry", **fields
+            )
+        )
+    c.execute(db.events.update().filter_by(id=EVENT).values(revision=revision))
+    audit = db.log(
+        c,
+        EVENT,
+        user,
+        "Refund" if change.get("reason") == "Refund" else op,
+        {"before": old, "after": item, "version": revision, "reversed": op == "delete"},
+        modules=[item["kind"]],
+        count=1,
+    )
+    c.execute(
+        db.applied.insert().values(
+            id=request_id, event=EVENT, batch=audit["id"], uid=user["id"], tag=tag
+        )
+    )
+    if c.dialect.name == "postgresql" and c.scalar(
+        sa.text(
+            "select to_regprocedure('realtime.send(jsonb,text,text,boolean)') is not null"
+        )
+    ):
+        c.execute(
+            sa.text(
+                "select realtime.send(jsonb_build_object('revision', cast(:rev as bigint)), 'changed', 'kawadanga-report', false)"
+            ),
+            {"rev": revision},
+        )

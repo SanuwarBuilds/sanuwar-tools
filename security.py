@@ -224,6 +224,9 @@ def install(app):
                 "font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' https: data: blob:; "
                 "connect-src 'self' https:; media-src 'self' https: data: blob:; worker-src 'self' blob:; "
                 "object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
+        if request.endpoint == "jalsa.dashboard":
+            response.headers["Content-Security-Policy"] = response.headers["Content-Security-Policy"].replace(
+                "connect-src 'self'", "connect-src 'self' wss://ettbnqpwleowtqfpsgwo.supabase.co")
         if request.is_secure:
             response.headers['Strict-Transport-Security'] = 'max-age=31536000'
         cacheable_feed = request.path == '/api/browser-tools.json'

@@ -1,64 +1,71 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="csrf" content="{{ csrf_token }}">
-  <title>Kawadanga Jalsa · Financial report</title>
-  <link rel="stylesheet" href="/assets/css/kawadanga.css">
-  <script defer src="/assets/js/kawadanga.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf" content="{{ csrf_token }}">
+<meta name="postal" content="{{ postal }}">
+<title>Kawadanga Jalsa · Financial report</title>
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=2">
+<script defer src="/assets/vendor/pdf-lib.js"></script>
+{% for script in ['kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
+<script defer src="/assets/js/{{ script }}.js?v=2"></script>
+{% endfor %}
 </head>
 <body>
 <header><div class="wrap bar">
-  <a href="/" class="back">← SanuwarTools</a>
-  <button id="sync" role="switch" aria-checked="false">Data sync <i></i></button>
+<a href="/" class="back">← SanuwarTools</a>
+<button id="sync" role="switch" aria-checked="false">Data Sync <i></i></button>
 </div></header>
 <main class="wrap">
-  <div class="heading">
-    <div><h1>Kawadanga Jalsa</h1><p>Financial report · Darrang, Assam</p></div>
-    <button id="add" class="primary">＋ Add entry</button>
-  </div>
-  <p id="message" role="status"></p>
-  <section class="balance">
-    <svg aria-hidden="true" viewBox="0 0 320 160" fill="currentColor">
-      <path d="M0 160V132H40V99Q53 78 66 99V132H98V81H95V75H98V42L104 25L110 42V75H113V81H110V132H130V96H126V90H131C119 61 158 55 174 33C190 55 229 61 217 90H222V96H218V132H240V70H237V64H240V31L246 14L252 31V64H255V70H252V132H270V108Q287 76 304 108V132H320V160Z"/>
-      <path fill="#f4d492" d="M146 8a14 14 0 1 0 17 20 16 16 0 1 1-17-20"/>
-    </svg>
-    <p>Published balance</p><strong id="balance">—</strong>
-    <div class="numbers"><div>↙ Total received<b id="received">—</b></div><div>↗ Expenses<b id="spent">—</b></div></div>
-  </section>
-  <div class="columns">
-    <section class="breakdown">
-      <h2>Collections</h2>
-      <div id="split"></div>
-    </section>
-    <section class="records">
-      <div class="bar"><h2>Entries</h2><button id="refresh">Refresh ↻</button></div>
-      <div class="filters"><button id="published" aria-pressed="true">Published</button><button id="drafts" aria-pressed="false">On this device</button></div>
-      <p id="hint"></p>
-      <button id="retry" class="primary" hidden>Sync pending entries</button>
-      <div id="list"></div>
-    </section>
-  </div>
+<div class="heading"><div><h1>Kawadanga Jalsa</h1><p>Uttar Kawadanga · Darrang, Assam</p></div>
+<a href="/jalsa-management/committee?report">{{ 'Committee workspace' if signed_in else 'Committee sign in' }} ↗</a></div>
+<div class="bar"><strong id="scope">Official report</strong><button id="preview">Local preview</button></div>
+<p id="message" role="status"></p>
+<div class="totals">
+{% for key, name in [('received','Total received'),('spent','Total expenses'),('balance','Available balance')] %}
+<section><span>{{ name }}</span><strong id="{{ key }}">—</strong></section>
+{% endfor %}
+</div>
+<div class="quick">
+{% for kind in ['Membership','Donation','Expense'] %}<button data-add="{{ kind }}">＋ Add {{ kind }}</button>{% endfor %}
+<button class="primary" id="pdf">Export Complete PDF Report ↓</button>
+</div>
+<div class="columns">
+<section class="breakdown"><h2>Membership overview</h2>
+<div class="bar"><span id="percent"></span><button data-add="Member">＋ Register member</button></div>
+<progress id="progress" max="100" value="0" aria-label="Membership collection"></progress>
+<div id="metrics"></div></section>
+<section class="breakdown"><h2>Financial summary</h2><div id="summary"></div>
+<details><summary>Expenses by category</summary><div id="categories"></div></details></section>
+</div>
+<section class="records">
+<div class="bar"><h2>Transaction history</h2><button id="refresh">Refresh ↻</button></div>
+<div class="filters"><button id="published">Synchronized</button><button id="drafts">On this device</button></div>
+<input id="query" type="search" placeholder="Search names, phones, IDs or reasons" aria-label="Search transactions">
+<details><summary>Filter and sort</summary><div class="fields">
+<label>Type<select id="kind"><option value="">All entries</option><option>Membership</option><option>Donation</option><option>Expense</option></select></label>
+<label>Status<select id="status"><option value="">All statuses</option><option>Local Only</option><option>Synchronized</option><option>Synchronization Failed</option></select></label>
+<label>From<input type="date" id="from"></label><label>To<input type="date" id="to"></label>
+<label>Payment method<select id="method"><option value="">All methods</option>{% for method in methods %}<option>{{ method }}</option>{% endfor %}</select></label>
+<label>Expense category<select id="category"><option value="">All categories</option></select></label>
+<label>Sort by<select id="sort"><option>Newest</option><option>Oldest</option><option>Amount</option><option>Category</option></select></label></div></details>
+<p id="hint"></p><div id="list"></div>
+</section>
+<div class="quick"><button id="local-pdf">Unofficial preview PDF ↓</button><button id="private-pdf" hidden>Private detailed PDF ↓</button></div>
 </main>
-<dialog id="editor">
-  <form id="entry">
-    <div class="bar"><h2>Add entry</h2><button type="button" data-close aria-label="Close">×</button></div>
-    <label>Type<select name="kind"><option>Donation</option><option>Membership</option><option>Income</option><option>Expense</option></select></label>
-    <label>Public description<input name="label" required maxlength="80" placeholder="e.g. Tent rental"></label>
-    <label>Amount (₹)<input name="amount" type="number" required min="0.01" max="100000000" step="0.01" inputmode="decimal"></label>
-    <label>Date<input name="date" type="date" required></label>
-    <p id="notice"></p>
-    <button class="primary" id="save">Save on this device</button>
-  </form>
-</dialog>
-<dialog id="access">
-  <form id="authorize">
-    <div class="bar"><h2>Enable data sync</h2><button type="button" data-close aria-label="Close">×</button></div>
-    <p id="consent"></p>
-    <label>5-digit authorisation code<input name="code" type="password" inputmode="numeric" autocomplete="off" pattern="[0-9]{5}" maxlength="5" required></label>
-    <p role="alert" id="error"></p>
-    <button class="primary">Authorise &amp; sync</button>
-  </form>
-</dialog>
+<dialog id="editor"><form id="entry">
+<div class="bar"><h2 id="title"></h2><button type="button" data-close aria-label="Close">×</button></div>
+<div id="fields" class="fields"></div>
+<p id="notice"></p><button class="primary" id="save">Save</button>
+</form></dialog>
+<dialog id="access"><form id="authorize">
+<div class="bar"><h2 id="auth-title">Enable Data Sync</h2><button type="button" data-close aria-label="Close">×</button></div>
+<p id="consent"></p><label>6-digit authorisation code<input name="code" type="password" inputmode="numeric" autocomplete="off" pattern="[0-9]{6}" maxlength="6" required></label>
+<p role="alert" id="error"></p><button class="primary">Confirm authorisation</button>
+</form></dialog>
+<dialog id="details"><div class="bar"><h2>View Details</h2><button data-close aria-label="Close">×</button></div><div id="info"></div></dialog>
+<dialog id="members"><div class="bar"><h2 id="member-title">Members</h2><button data-close aria-label="Close">×</button></div>
+<input type="search" id="find" placeholder="Search member name, ID or phone" aria-label="Search members"><div id="people"></div></dialog>
+<template id="options"><select>{% for category in categories %}<option>{{ category }}</option>{% endfor %}</select></template>
 </body></html>
