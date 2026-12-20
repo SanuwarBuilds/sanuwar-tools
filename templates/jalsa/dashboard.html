@@ -6,10 +6,10 @@
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
 <title>Kawadanga Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=3">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=4">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
-{% for script in ['kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=6"></script>
+{% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
+<script defer src="/assets/js/{{ script }}.js?v=7"></script>
 {% endfor %}
 </head>
 <body>
@@ -18,7 +18,12 @@
 <button id="sync" role="switch" aria-checked="false">Data Sync <i></i></button>
 </div></header>
 <main class="wrap">
-<div class="heading"><div><h1>Kawadanga Jalsa</h1><p>Uttar Kawadanga · Darrang, Assam</p></div>
+<div class="heading">
+<select id="language" aria-label="Language / ভাষা">
+<option value="en" lang="en">English</option>
+<option value="as" lang="as">অসমীয়া</option>
+</select>
+<div><h1>Kawadanga Jalsa</h1><p>Uttar Kawadanga · Darrang, Assam</p></div>
 </div>
 <div class="bar"><strong id="scope">Official report</strong><button id="preview">Local preview</button></div>
 <p id="message" role="status"></p>

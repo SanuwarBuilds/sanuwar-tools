@@ -67,9 +67,18 @@ test("cashbook balances exclude unclassified income and count each paise once", 
   assert.equal(calculate(rows).balance, 170005);
 });
 test("custom pledges track each donor separately and only received cash is counted", () => {
-  const pledge = { ...payment(0, "first"), kind: "Donation", label: "A", pledge: 45675 };
+  const pledge = {
+    ...payment(0, "first"),
+    kind: "Donation",
+    label: "A",
+    pledge: 45675,
+  };
   const other = { ...pledge, id: "other", amount: 50000, pledge: 150000 };
-  const part = { ...payment(56.75, "part"), kind: "Donation", pledgeId: pledge.id };
+  const part = {
+    ...payment(56.75, "part"),
+    kind: "Donation",
+    pledgeId: pledge.id,
+  };
   const rows = [member, payment(300), pledge, other, part];
   const s = calculate(rows);
   assert.equal(s.donationPending, 140000);
@@ -83,4 +92,54 @@ test("custom pledges track each donor separately and only received cash is count
   assert.equal(calculate(rows).promises[0].pending, 0);
   rows.pop();
   assert.equal(calculate(rows).promises[0].pending, 40000);
+});
+
+test("Assamese labels preserve submitted values, names and language preference", () => {
+  const picker = { value: "en" };
+  const storage = new Map([["kawadanga.language", "as"]]);
+  class Option {
+    textContent = "Donation";
+    childNodes = [{ nodeType: 3, textContent: this.textContent }];
+    closest() {
+      return null;
+    }
+    hasAttribute() {
+      return false;
+    }
+    getAttribute() {
+      return null;
+    }
+  }
+  const option = new Option();
+  const document = {
+    title: "Kawadanga Jalsa",
+    documentElement: {},
+    getElementById: () => picker,
+    body: { querySelectorAll: () => [option] },
+  };
+  const { tr, applyLanguage } = vm.runInNewContext(
+    fs.readFileSync(
+      path.join(__dirname, "../static/assets/js/kawadanga-i18n.js"),
+      "utf8",
+    ) + "\n({ tr, applyLanguage })",
+    {
+      document,
+      HTMLOptionElement: Option,
+      Node: { TEXT_NODE: 3 },
+      localStorage: {
+        getItem: (k) => storage.get(k),
+        setItem: (k, v) => storage.set(k, v),
+      },
+    },
+  );
+  assert.equal(document.documentElement.lang, "as");
+  assert.equal(option.childNodes[0].textContent, "অনুদান");
+  assert.equal(option.value, "Donation");
+  assert.equal(tr("Pending"), "বাকী");
+  assert.equal(tr("Test donor"), "Test donor");
+  picker.value = "en";
+  applyLanguage();
+  assert.equal(option.childNodes[0].textContent, "Donation");
+  assert.equal(storage.get("kawadanga.language"), "en");
+  assert.equal(tr("Pending"), "Pending");
 });

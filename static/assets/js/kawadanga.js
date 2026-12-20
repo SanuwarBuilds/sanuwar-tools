@@ -15,13 +15,13 @@ const node = (tag, text = "") => {
   return el;
 };
 const button = (text, onclick) => {
-  const el = node("button", text);
+  const el = node("button", tr(text));
   el.type = "button";
   el.onclick = onclick;
   return el;
 };
 const message = (text) => {
-  $id("message").textContent = text;
+  $id("message").textContent = tr(text);
 };
 const methods = [...$id("method").options].slice(1).map((o) => o.value);
 const categories = [
@@ -162,7 +162,7 @@ function forget(change) {
 }
 function deletionLabel(item) {
   return [
-    item.kind, item.label, item.date,
+    tr(item.kind), item.label, item.date,
     item.amount ? money(item.amount) : "", "ID " + item.id.slice(-8),
   ].filter(Boolean).join(" · ");
 }
@@ -171,22 +171,22 @@ function authorize(change = null) {
   if (
     change && !deleting &&
     !confirm(
-      "Publish only this " +
+      isAssamese() ? "কেৱল এই তথ্য মূল প্ৰতিবেদনত প্ৰকাশ কৰিবনে?" : "Publish only this " +
         change.item.kind + " entry" +
         " to the official report?",
     )
   )
     return;
   const form = $id("authorize");
-  $id("auth-title").textContent = deleting ? "Delete Entry" : change ? "Publish Entry" : "Enable Data Sync";
+  $id("auth-title").textContent = tr(deleting ? "Delete Entry" : change ? "Publish Entry" : "Enable Data Sync");
   $id("authorize").querySelector("button.primary").textContent =
-    deleting ? "Confirm deletion" : "Confirm authorisation";
+    tr(deleting ? "Confirm deletion" : "Confirm authorisation");
   $id("consent").textContent = deleting
-    ? "Delete " + deletionLabel(change.item) +
+    ? isAssamese() ? deletionLabel(change.item) + " মূল প্ৰতিবেদনৰ পৰা মচিবনে? কেৱল এইবাৰ মচিবলৈ PIN দিয়ক। ছিংক বন্ধ থাকিব।" : "Delete " + deletionLabel(change.item) +
       " from the official report? Enter the PIN for this deletion only. Data Sync will stay off."
     : change
-    ? "This changes the official report once. Sync will remain off."
-    : "Only new actions will sync for up to 15 minutes. Saved drafts stay on this device.";
+    ? tr("This changes the official report once. Sync will remain off.")
+    : tr("Only new actions will sync for up to 15 minutes. Saved drafts stay on this device.");
   $id("error").textContent = "";
   form.reset();
   $id("access").showModal();
@@ -220,7 +220,7 @@ function authorize(change = null) {
       $id("access").close();
     } catch (error) {
       token = "";
-      $id("error").textContent = error.message;
+      $id("error").textContent = tr(error.message);
     } finally {
       form.reset();
       setBusy(false);
@@ -296,14 +296,14 @@ async function save(item, previous, op = "save", reason = "") {
     change.failed = true;
     local = true;
     localStorage.setItem(key, JSON.stringify(change));
-    message("Synchronization Failed. " + error.message);
+    message((isAssamese() ? "ছিংক হোৱা নাই। " : "Synchronization Failed. ") + tr(error.message));
     render();
   } finally {
     setBusy(false);
   }
 }
 function summaryLine(target, title, value) {
-  const row = node("div", title);
+  const row = node("div", tr(title));
   row.className = "row";
   row.append(node("b", value));
   target.append(row);
@@ -318,14 +318,15 @@ function renderDues(s) {
     const target = $id(id);
     target.replaceChildren();
     summaryLine(target, title, money(sum));
-    if (!sum) target.append(node("small", "All clear"));
+    if (!sum) target.append(node("small", tr("All clear")));
     for (const entry of entries.filter((e) => e.pending > 0)) {
       const row = node("div");
       row.className = "row due-person";
       const name = node("span", entry.label);
       const expected = entry.pledge || initialFee;
-      name.append(node("small", money(entry.paid) + " of " + money(expected) +
-        " paid · " + entry.id.slice(-6)));
+      name.append(node("small", (isAssamese()
+        ? money(expected) + "ৰ ভিতৰত " + money(entry.paid) + " জমা"
+        : money(entry.paid) + " of " + money(expected) + " paid") + " · " + entry.id.slice(-6)));
       row.append(name, node("b", money(entry.pending)));
       if (!preview && !entry.implicit) {
         row.append(button("Record payment", () => edit(kind, null,
@@ -345,13 +346,13 @@ function render() {
   const s = preview ? projected : official;
   renderDues(s);
   $id("scope").textContent = preview
-    ? "Unofficial local preview"
-    : "Official report";
-  $id("preview").textContent = preview ? "Show official" : "Local preview";
+    ? tr("Unofficial local preview")
+    : tr("Official report");
+  $id("preview").textContent = preview ? tr("Show official") : tr("Local preview");
   for (const key of ["received", "spent", "balance"])
     $id(key).textContent = snapshot ? money(s[key]) : "—";
   $id("progress").value = s.percent;
-  $id("percent").textContent = s.percent + "% collected";
+  $id("percent").textContent = s.percent + (isAssamese() ? "% সংগৃহীত" : "% collected");
   $id("metrics").replaceChildren();
   for (const [label, value, filter, style] of [
     ["Registered members", s.people.length, "All"],
@@ -387,28 +388,28 @@ function render() {
   for (const [name, n] of s.categories)
     summaryLine($id("categories"), name, money(n));
   $id("private-pdf").hidden = snapshot?.role !== "Super Admin";
-  $id("drafts").textContent = "On this device (" + pending.length + ")";
+  $id("drafts").textContent = tr("On this device") + " (" + pending.length + ")";
   $id("drafts").setAttribute("aria-pressed", String(local));
   $id("published").setAttribute("aria-pressed", String(!local));
   const selected = $id("category").value;
   $id("category").replaceChildren(
-    new Option("All categories", ""),
+    new Option(tr("All categories"), ""),
     ...[
       ...new Set([...s.categories.keys(), ...projected.categories.keys()]),
-    ].map((c) => new Option(c, c)),
+    ].map((c) => new Option(tr(c), c)),
   );
   $id("category").value = selected;
   renderHistory();
   if ($id("members").open) renderPeople();
 }
 function badge(row) {
-  const b = node("span", statusOf(row));
+  const b = node("span", tr(statusOf(row)));
   b.className = "badge " + (row.failed ? "failed" : row.local ? "local" : "");
   return b;
 }
 function actions(row) {
   const menu = node("details");
-  menu.append(node("summary", "Actions ▾"));
+  menu.append(node("summary", tr("Actions ▾")));
   menu.append(button("View Details", () => details(row)));
   const writable = row.local || snapshot?.role;
   if (
@@ -418,7 +419,7 @@ function actions(row) {
   ) {
     menu.append(
       button("Record refund", async () => {
-        const text = prompt("Refund amount in rupees");
+        const text = prompt(tr("Refund amount in rupees"));
         if (!text) return;
         const amount = Math.round(Number(text) * 100);
         if (
@@ -426,7 +427,7 @@ function actions(row) {
           amount <= 0 ||
           amount > row.amount
         ) {
-          alert("Enter a valid refund up to the payment amount.");
+          alert(tr("Enter a valid refund up to the payment amount."));
           return;
         }
         const source = row.local
@@ -435,7 +436,7 @@ function actions(row) {
         if (
           !source ||
           !confirm(
-            "Refund " +
+            isAssamese() ? money(amount) + (row.local ? " কেৱল এই ডিভাইচত ঘূৰাই দিয়া দেখুৱাবনে?" : " মূল প্ৰতিবেদনত ঘূৰাই দিয়া দেখুৱাবনে?") : "Refund " +
               money(amount) +
               (active() && !row.local
                 ? " in the official report?"
@@ -455,7 +456,7 @@ function actions(row) {
         try {
           await save(item, row, item.amount || item.pledge ? "save" : "delete", "Refund");
         } catch (error) {
-          alert(error.message);
+          alert(tr(error.message));
         }
       }),
     );
@@ -472,7 +473,7 @@ function actions(row) {
       if (
         (row.local || active()) &&
         !confirm(
-          "Delete " + deletionLabel(row) + " " +
+          isAssamese() ? deletionLabel(row) + (row.local ? " কেৱল এই ডিভাইচৰ পৰা মচিবনে?" : " মূল প্ৰতিবেদনৰ পৰা মচিবনে?") : "Delete " + deletionLabel(row) + " " +
             (active() && !row.local
               ? "from the official report?"
               : "on this device only?"),
@@ -499,10 +500,10 @@ function actions(row) {
           "delete",
         );
       } catch (error) {
-        alert(error.message);
+        alert(tr(error.message));
       }
     });
-    if (!writable) remove.textContent = "Delete Entry (PIN)";
+    if (!writable) remove.textContent = tr("Delete Entry (PIN)");
     menu.append(remove);
   }
   if (row.local) {
@@ -512,7 +513,7 @@ function actions(row) {
       if (change.version || change.failed)
         menu.append(
           button("Discard change", () => {
-            if (confirm("Discard this local change?")) {
+            if (confirm(tr("Discard this local change?"))) {
               forget(change);
               render();
             }
@@ -546,7 +547,7 @@ function details(row) {
       : ["createdAt", "modifiedAt"].includes(key)
         ? new Date(value * 1000).toLocaleString("en-IN")
         : String(value);
-    info.append(node("p", key + " · " + text));
+    info.append(node("p", tr(key) + " · " + (["kind", "method", "status", "source", "category"].includes(key) ? tr(text) : text)));
   }
   if (row.bill) {
     info.append(
@@ -556,7 +557,7 @@ function details(row) {
           cache: "no-store",
         });
         if (!response.ok)
-          return alert("Enable Data Sync again to view this receipt.");
+          return alert(tr("Enable Data Sync again to view this receipt."));
         const link = document.createElement("a");
         link.href = URL.createObjectURL(await response.blob());
         link.download = "receipt.jpg";
@@ -566,7 +567,7 @@ function details(row) {
     );
   }
   if (row.receipt) {
-    const a = node("a", "Download local receipt");
+    const a = node("a", tr("Download local receipt"));
     a.download = "receipt";
     a.href = "data:application/octet-stream;base64," + row.receipt;
     info.append(a);
@@ -590,16 +591,16 @@ function details(row) {
                 [
                   new Date(event.at * 1000).toLocaleString("en-IN"),
                   event.actor,
-                  event.action,
+                  tr(event.action),
                   event.before != null ? money(event.before) : "",
                   event.after != null ? "→ " + money(event.after) : "",
                 ].join(" · "),
               ),
             );
           if (!log.items.length)
-            info.append(node("p", "No corrections recorded."));
+            info.append(node("p", tr("No corrections recorded.")));
         } catch (error) {
-          alert(error.message);
+          alert(tr(error.message));
         }
       }),
     );
@@ -614,7 +615,7 @@ function showMembers(filter) {
 }
 function renderPeople() {
   const people = (preview ? projected : official).people;
-  $id("member-title").textContent = memberFilter + " members";
+  $id("member-title").textContent = tr(memberFilter) + (isAssamese() ? " সদস্য" : " members");
   const list = $id("people");
   list.replaceChildren();
   let count = 0;
@@ -635,7 +636,7 @@ function renderPeople() {
     )
       continue;
     const article = node("article");
-    const title = node("strong", ++count + ". " + m.label + " · " + m.status);
+    const title = node("strong", ++count + ". " + m.label + " · " + tr(m.status));
     title.className = !m.paid ? "unpaid" : m.pending ? "partial" : "full";
     article.append(
       title,
@@ -643,11 +644,11 @@ function renderPeople() {
         "p",
         [
           m.phone,
-          "Required " + money(initialFee),
-          "Paid " + money(m.paid),
-          "Fee " + money(m.fee),
-          "Pending " + money(m.pending),
-          "Donation " + money(m.excess),
+          tr("Required") + " " + money(initialFee),
+          tr("Paid") + " " + money(m.paid),
+          tr("Fee") + " " + money(m.fee),
+          tr("Pending") + " " + money(m.pending),
+          tr("Donation") + " " + money(m.excess),
         ]
           .filter(Boolean)
           .join(" · "),
@@ -666,7 +667,7 @@ function renderPeople() {
       );
     list.append(article);
   }
-  if (!count) list.append(node("p", "No matching members."));
+  if (!count) list.append(node("p", tr("No matching members.")));
 }
 function renderHistory() {
   const val = (id) => $id(id).value;
@@ -703,16 +704,16 @@ function renderHistory() {
   );
   $id("hint").textContent =
     rows.length +
-    " entries" +
-    (local ? " · Excluded from official totals" : "");
+    (isAssamese() ? "টা তথ্য" : " entries") +
+    (local ? (isAssamese() ? " · মূল হিচাপত ধৰা হোৱা নাই" : " · Excluded from official totals") : "");
   rows.forEach((row, index) => {
     const article = node("article"),
       head = node("div");
     head.className = "bar";
     const label =
-      row.label ||
+      (row.anonymous || row.label === "Anonymous" ? tr("Anonymous") : row.label) ||
       projected.people.find((m) => m.id === row.member)?.label ||
-      row.kind;
+      tr(row.kind);
     head.append(
       node("span", index + 1 + ". " + label),
       node(
@@ -727,10 +728,10 @@ function renderHistory() {
       node(
         "p",
         [
-          row.deleted ? "Deletion" : row.source || row.kind,
-          row.category,
+          tr(row.deleted ? "Deletion" : row.source || row.kind),
+          tr(row.category),
           row.date,
-          row.method,
+          tr(row.method),
         ]
           .filter(Boolean)
           .join(" · "),
@@ -738,20 +739,20 @@ function renderHistory() {
     );
     if (row.pledge) {
       const pledge = (local ? projected : official).promises.find((p) => p.id === row.id);
-      if (pledge) article.append(node("strong", "Promised " + money(pledge.pledge) +
-        " · Received " + money(pledge.paid) + " · Pending " + money(pledge.pending)));
+      if (pledge) article.append(node("strong", tr("Promised") + " " + money(pledge.pledge) +
+        " · " + tr("Received") + " " + money(pledge.paid) + " · " + tr("Pending") + " " + money(pledge.pending)));
     }
-    if (row.pledgeId) article.append(node("small", "Payment for pledge " + row.pledgeId.slice(-6)));
+    if (row.pledgeId) article.append(node("small", (isAssamese() ? "প্ৰতিশ্ৰুতিৰ কিস্তি " : "Payment for pledge ") + row.pledgeId.slice(-6)));
     if (row.reason) article.append(node("strong", row.reason));
     if (row.kind === "Income")
       article.append(
         node(
           "p",
-          "Historical income excluded from totals. Use Actions to delete with a PIN. Only an admin can classify it.",
+          tr("Historical income excluded from totals. Use Actions to delete with a PIN. Only an admin can classify it."),
         ),
       );
     if (row.excess && !row.parent)
-      article.append(node("p", money(row.excess) + " allocated to donations"));
+      article.append(node("p", money(row.excess) + (isAssamese() ? " অনুদানত যোগ হৈছে" : " allocated to donations")));
     article.append(
       node(
         "small",
@@ -760,8 +761,8 @@ function renderHistory() {
           row.createdAt
             ? new Date(row.createdAt * 1000).toLocaleTimeString("en-IN")
             : "",
-          row.createdBy ? "Created by " + row.createdBy : "",
-          row.modifiedBy ? "Modified by " + row.modifiedBy : "",
+          row.createdBy ? (isAssamese() ? "লিখিছে " : "Created by ") + row.createdBy : "",
+          row.modifiedBy ? (isAssamese() ? "সংশোধন কৰিছে " : "Modified by ") + row.modifiedBy : "",
         ]
           .filter(Boolean)
           .join(" · "),
@@ -786,7 +787,7 @@ function edit(kind, row = null, memberId = "", due = null) {
   const parent = account.promises.find((p) => p.id === pledgeId);
   const linked = account.promises.find((p) => p.id === initial.id);
   const alreadyPaid = linked ? linked.paid - linked.amount : 0;
-  if (pledgeId && !parent) return alert("Publish the donation pledge first.");
+  if (pledgeId && !parent) return alert(tr("Publish the donation pledge first."));
   const original = pending.find((c) => c.item.id === row?.id)?.item;
   const id = row?.id || uid();
   /** @param {string | Array<string | string[]>} type */
@@ -797,7 +798,7 @@ function edit(kind, row = null, memberId = "", due = null) {
     required = false,
     value = initial[key] || "",
   ) {
-    const wrap = node("label", label + (required ? " *" : ""));
+    const wrap = node("label", tr(label) + (required ? " *" : ""));
     const input =
       /** @type {HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement} */ (
         document.createElement(
@@ -814,8 +815,8 @@ function edit(kind, row = null, memberId = "", due = null) {
       for (const choice of type)
         input.add(
           Array.isArray(choice)
-            ? new Option(choice[1], choice[0])
-            : new Option(choice, choice),
+            ? new Option(choice[0] ? choice[1] : tr(choice[1]), choice[0])
+            : new Option(tr(choice), choice),
         );
     } else if (input instanceof HTMLInputElement && typeof type === "string")
       input.type = type;
@@ -867,7 +868,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       if ((initial.member || memberId) && !member.value)
         member.add(
           new Option(
-            "Member unavailable",
+            tr("Member unavailable"),
             initial.member || memberId,
             true,
             true,
@@ -898,7 +899,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       field("label", "Member name (optional)");
       field("phone", "Phone number", "tel");
     } else if (kind === "Donation" && parent) {
-      fields.append(node("strong", parent.label + " · " + money(parent.pending) + " pending"));
+      fields.append(node("strong", parent.label + " · " + money(parent.pending) + (isAssamese() ? " বাকী" : " pending")));
       field("collector", "Collected by");
     } else if (kind === "Donation") {
       const anon = /** @type {HTMLInputElement} */ (
@@ -967,7 +968,7 @@ function edit(kind, row = null, memberId = "", due = null) {
           "pledge", "Total promised (₹)", "number", !!alreadyPaid,
           initial.pledge ? initial.pledge / 100 : "",
         ));
-        pledge.placeholder = "Optional for paid donations";
+        pledge.placeholder = tr("Optional for paid donations");
         pledge.inputMode = "decimal";
         pledge.step = "0.01";
         pledge.min = "0.01";
@@ -986,13 +987,13 @@ function edit(kind, row = null, memberId = "", due = null) {
           pledge.disabled = anon.checked;
           name.required = !!promised;
           name.setCustomValidity(promised && (!name.value.trim() || name.value.trim().toLowerCase() === "anonymous")
-            ? "Enter the donor’s name for a pledge." : "");
-          pledge.setCustomValidity(promised && left < 0 ? "The promised total must cover all payments." : "");
+            ? tr("Enter the donor’s name for a pledge.") : "");
+          pledge.setCustomValidity(promised && left < 0 ? tr("The promised total must cover all payments.") : "");
           hint.hidden = anon.checked;
           hint.textContent = promised
-            ? (alreadyPaid ? money(alreadyPaid) + " in later payments · " : "") +
-              (left < 0 ? "Payments exceed the promised total." : "Pending " + money(left) + (left ? " · The donor name and balance will be public after sync." : ""))
-            : "For a pending donation, enter the donor’s name and total promised. Enter 0 received if unpaid.";
+            ? (alreadyPaid ? money(alreadyPaid) + (isAssamese() ? " পৰৱৰ্তী কিস্তিত · " : " in later payments · ") : "") +
+              (left < 0 ? tr("Payments exceed the promised total.") : tr("Pending") + " " + money(left) + (left ? (isAssamese() ? " · ছিংকৰ পিছত দাতাৰ নাম আৰু বাকী ধন সকলোৱে দেখিব।" : " · The donor name and balance will be public after sync.") : ""))
+            : tr("For a pending donation, enter the donor’s name and total promised. Enter 0 received if unpaid.");
         };
         for (const input of [amount, pledge, anon, name]) input.addEventListener("input", update);
         update();
@@ -1016,11 +1017,11 @@ function edit(kind, row = null, memberId = "", due = null) {
     }
   }
   build();
-  $id("title").textContent = due ? "Record payment · " + due.label : (row ? "Edit " : "Add ") + originalKind;
+  $id("title").textContent = due ? tr("Record payment") + " · " + due.label : tr((row ? "Edit " : "Add ") + originalKind);
   $id("notice").textContent = willSync
-    ? "This will update the official report."
-    : "Local Only · Saved in this browser.";
-  $id("save").textContent = willSync ? "Save and sync" : "Save locally";
+    ? tr("This will update the official report.")
+    : tr("Local Only · Saved in this browser.");
+  $id("save").textContent = willSync ? tr("Save and sync") : tr("Save locally");
   form.onsubmit = async (event) => {
     event.preventDefault();
     if (busy) return;
@@ -1044,7 +1045,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       item.category = form.custom.value.trim();
     if (kind === "Expense" && (!item.category || !item.label || !item.reason)) {
       $id("notice").textContent =
-        "Enter a title, category and detailed reason.";
+        tr("Enter a title, category and detailed reason.");
       return;
     }
     try {
@@ -1064,7 +1065,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       await save(item, row);
       $id("editor").close();
     } catch (error) {
-      $id("notice").textContent = error.message;
+      $id("notice").textContent = tr(error.message);
     }
   };
   $id("editor").showModal();
@@ -1119,12 +1120,17 @@ for (const key of ["pdf", "local-pdf", "private-pdf"]) {
         key === "local-pdf" ? merge(data.entries, drafts()) : data.entries;
       await exportLedger(calculateLedger(rows), data, key);
     } catch (error) {
-      message("PDF export failed. " + error.message);
+      message((isAssamese() ? "PDF তৈয়াৰ হোৱা নাই। " : "PDF export failed. ") + tr(error.message));
     } finally {
       trigger.disabled = false;
     }
   };
 }
+languagePicker.onchange = () => {
+  applyLanguage();
+  message("");
+  render();
+};
 window.addEventListener("storage", render);
 window.addEventListener("pageshow", () => {
   off();
