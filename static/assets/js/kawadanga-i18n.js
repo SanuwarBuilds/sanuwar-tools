@@ -193,7 +193,12 @@ const assameseLabels = {
   "Discard this local change?": "এই ডিভাইচৰ পৰিৱৰ্তন বাতিল কৰিবনে?",
   "Enter a valid refund up to the payment amount.":
     "জমা ধনৰ সীমাৰ ভিতৰত সঠিক পৰিমাণ লিখক।",
-  "Reverse the member’s payments first.": "প্ৰথমে সদস্যৰ জমা ধন বাতিল কৰক।",
+  Delete: "মচক",
+  "Delete member": "সদস্য মচক",
+  "This member has payments. Review them in Transaction history before removing the member.":
+    "এই সদস্যৰ নামত ধন জমা আছে। সদস্য মচাৰ আগতে লেনদেনৰ বিৱৰণত জমা ধন পৰীক্ষা কৰক।",
+  "Reverse the member’s payments before deleting their record.":
+    "সদস্য মচাৰ আগতে তেওঁৰ নামত থকা জমা ধন বাতিল কৰক।",
   "Reverse the linked payments before deleting this pledge.":
     "প্ৰতিশ্ৰুতি মচাৰ আগতে ইয়াৰ কিস্তিসমূহ বাতিল কৰক।",
   "Publish the donation pledge first.": "প্ৰথমে অনুদানৰ প্ৰতিশ্ৰুতি প্ৰকাশ কৰক।",

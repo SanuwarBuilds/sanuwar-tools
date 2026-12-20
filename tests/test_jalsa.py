@@ -546,6 +546,14 @@ class JalsaTest(unittest.TestCase):
                     r["version"] for r in result["entries"] if r["id"] == item["id"]
                 )
 
+            linked = {"id": mid, "kind": "Member"}
+            write(change(linked, version(result, linked), "delete"), token, 409)
+            standalone = {"id": store.ident(), "kind": "Member", "label": "Test"}
+            registered = write(change(standalone), token)
+            deletion = change(standalone, version(registered, standalone), "delete")
+            removed = write(deletion, token)
+            self.assertEqual(removed["entries"], result["entries"])
+
             pledge = dict(row("Donation", 0), pledge=45675)
             write(change(dict(pledge, anonymous=True)), token, 400)
             write(change(dict(pledge, label=" ")), token, 400)

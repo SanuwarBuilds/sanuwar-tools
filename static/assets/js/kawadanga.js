@@ -178,7 +178,7 @@ function authorize(change = null) {
   )
     return;
   const form = $id("authorize");
-  $id("auth-title").textContent = tr(deleting ? "Delete Entry" : change ? "Publish Entry" : "Enable Data Sync");
+  $id("auth-title").textContent = tr(deleting ? (change.item.kind === "Member" ? "Delete member" : "Delete Entry") : change ? "Publish Entry" : "Enable Data Sync");
   $id("authorize").querySelector("button.primary").textContent =
     tr(deleting ? "Confirm deletion" : "Confirm authorisation");
   $id("consent").textContent = deleting
@@ -362,6 +362,12 @@ function renderRoster() {
       if (entry.pending) status.className = "outstanding";
       amounts.append(status);
       row.append(identity, amounts);
+      if (key === "member" && !entry.implicit && !entry.origin && (!preview || entry.local)) {
+        const remove = button("Delete", () => deleteEntry(entry));
+        remove.className = "delete-member";
+        remove.setAttribute("aria-label", tr("Delete member") + " · " + name + " · " + entry.id.slice(-6));
+        row.append(remove);
+      }
       fragment.append(row);
     }
     if (!count) fragment.append(node("li", tr(query ? "No matches" : empty)));
@@ -442,6 +448,34 @@ function badge(row) {
   b.className = "badge " + (row.failed ? "failed" : row.local ? "local" : "");
   return b;
 }
+async function deleteEntry(row) {
+  if (busy) return;
+  if (row.kind === "Member" && [official, projected].some((report) =>
+    report.people.some((person) => person.id === row.id && person.history.length)
+  )) {
+    alert(tr("This member has payments. Review them in Transaction history before removing the member."));
+    return;
+  }
+  if (row.pledge && projected.donations.some((d) => d.pledgeId === row.id)) {
+    alert(tr("Reverse the linked payments before deleting this pledge."));
+    return;
+  }
+  // With sync off, save opens the single-entry PIN confirmation instead.
+  if (row.local || active()) {
+    const label = deletionLabel(row);
+    const prompt = isAssamese()
+      ? label + (row.local ? " কেৱল এই ডিভাইচৰ পৰা মচিবনে?" : " মূল প্ৰতিবেদনৰ পৰা মচিবনে?")
+      : "Delete " + label + (row.local ? " on this device only?" : " from the official report?");
+    if (!confirm(prompt)) return;
+  }
+  try {
+    const { id, kind, label, date, amount } = row;
+    await save({ id, kind, label, date, amount }, row, "delete");
+  } catch (error) {
+    alert(tr(error.message));
+  }
+}
+
 function actions(row) {
   const menu = node("details");
   menu.append(node("summary", tr("Actions ▾")));
@@ -504,40 +538,7 @@ function actions(row) {
     !writable || (legacy && snapshot?.role !== "Super Admin");
   if (!row.deleted) menu.append(editAction);
   if (!row.deleted) {
-    const remove = button("Delete Entry", async () => {
-      if (
-        (row.local || active()) &&
-        !confirm(
-          isAssamese() ? deletionLabel(row) + (row.local ? " কেৱল এই ডিভাইচৰ পৰা মচিবনে?" : " মূল প্ৰতিবেদনৰ পৰা মচিবনে?") : "Delete " + deletionLabel(row) + " " +
-            (active() && !row.local
-              ? "from the official report?"
-              : "on this device only?"),
-        )
-      )
-        return;
-      try {
-        if (
-          row.kind === "Member" &&
-          projected.people.find((m) => m.id === row.id)?.history.length
-        )
-          throw Error("Reverse the member’s payments first.");
-        if (row.pledge && projected.donations.some((d) => d.pledgeId === row.id))
-          throw Error("Reverse the linked payments before deleting this pledge.");
-        await save(
-          {
-            id: row.id,
-            kind: row.kind,
-            label: row.label,
-            date: row.date,
-            amount: row.amount,
-          },
-          row,
-          "delete",
-        );
-      } catch (error) {
-        alert(tr(error.message));
-      }
-    });
+    const remove = button("Delete Entry", () => deleteEntry(row));
     if (!writable) remove.textContent = tr("Delete Entry (PIN)");
     menu.append(remove);
   }
