@@ -338,6 +338,40 @@ function renderDues(s) {
   group("member-dues", "Members", s.people, s.pending, "Membership");
   group("donor-dues", "Donors", s.promises, s.donationPending, "Donation");
 }
+function renderRoster() {
+  const report = preview ? projected : official;
+  $id("roster").hidden = !snapshot;
+  if (!report) return;
+  const query = $id("roster-search").value.trim().toLowerCase();
+  function group(key, rows, empty) {
+    const list = $id(key + "-list");
+    const fragment = document.createDocumentFragment();
+    let count = 0;
+    for (const entry of rows) {
+      const name = entry.anonymous ? tr("Anonymous") : entry.label;
+      if (query && !name.toLowerCase().includes(query) && !entry.id.includes(query)) continue;
+      count++;
+      const row = node("li");
+      const identity = node("strong", name);
+      const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
+      identity.append(node("small", source + "ID " + entry.id.slice(-6)));
+      const amounts = node("b", tr("Paid") + " " + money(entry.fee ?? entry.paid));
+      const status = node("small", entry.pending
+        ? tr("Pending") + " " + money(entry.pending)
+        : tr("Fully paid"));
+      if (entry.pending) status.className = "outstanding";
+      amounts.append(status);
+      row.append(identity, amounts);
+      fragment.append(row);
+    }
+    if (!count) fragment.append(node("li", tr(query ? "No matches" : empty)));
+    $id(key + "-count").textContent = query ? count + " / " + rows.length : String(count);
+    list.replaceChildren(fragment);
+  }
+  group("member", report.people, "No registered members yet");
+  group("donor", report.donorRows, "No donations yet");
+}
+$id("roster-search").oninput = renderRoster;
 function render() {
   readPending();
   const rows = snapshot?.entries || [];
@@ -345,6 +379,7 @@ function render() {
   projected = calculateLedger(merge(rows, pending));
   const s = preview ? projected : official;
   renderDues(s);
+  renderRoster();
   $id("scope").textContent = preview
     ? tr("Unofficial local preview")
     : tr("Official report");
@@ -378,7 +413,7 @@ function render() {
     ["Pending donations", money(s.donationPending)],
     ["Cash received", money(s.cash)],
     ["Online received", money(s.online)],
-    ["Donors", s.donors],
+    ["Donor records with payments", s.donors],
     ["Expense entries", s.expenses.length],
     ["Financial entries", s.ledger.length],
   ]) {

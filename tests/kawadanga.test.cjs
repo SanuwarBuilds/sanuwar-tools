@@ -143,3 +143,26 @@ test("Assamese labels preserve submitted values, names and language preference",
   assert.equal(storage.get("kawadanga.language"), "en");
   assert.equal(tr("Pending"), "Pending");
 });
+
+test("roster includes unpaid members and named pledges without duplicating installments", () => {
+  const gift = {
+    kind: "Donation", label: "Same name", method: "Cash",
+    date: "2026-12-20", amount: 0, pledge: 50000, id: "gift",
+  };
+  const rows = [
+    member, { ...member, id: "b" }, payment(1100), payment(50, "q"),
+    gift, { ...gift, id: "other" },
+    { ...gift, id: "part", pledgeId: "gift", pledge: undefined, amount: 20000 },
+    { ...gift, id: "anon", pledge: undefined, anonymous: true, amount: 2500 },
+  ];
+  const s = calculate(rows);
+  assert.equal(s.people.length, 2);
+  assert.equal(s.people[1].pending, 100000);
+  assert.equal(s.donorRows.length, 4);
+  assert.equal(s.donorRows.find(r => r.id === "gift").pending, 30000);
+  assert.equal(s.donorRows.find(r => r.id === "other").paid, 0);
+  assert.equal(s.donorRows.find(r => r.id === "anon").label, "Anonymous");
+  assert.equal(s.donorRows.find(r => r.id === "a").paid, 15000);
+  assert.equal(s.donorRows.reduce((sum, r) => sum + r.paid, 0), s.direct + s.extra);
+  assert.equal(calculate([]).donorRows.length, 0);
+});

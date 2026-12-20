@@ -22,7 +22,6 @@ function calculateLedger(rows) {
       pledges.set(row.id, { ...row, paid: row.amount });
   }
   const members = new Map(),
-    donors = new Set(),
     categories = new Map();
   const donations = [],
     payments = [],
@@ -94,7 +93,6 @@ function calculateLedger(rows) {
           source: "Excess Membership Payment",
           parent: item.id,
         });
-        donors.add("member:" + id);
       }
     } else if (item.kind === "Donation") {
       const parent = pledges.get(item.pledgeId);
@@ -104,9 +102,6 @@ function calculateLedger(rows) {
       }
       item.label = item.anonymous || !item.label ? "Anonymous" : item.label;
       direct += n;
-      if (n) donors.add(
-        item.label === "Anonymous" ? item.id : item.label.trim().toLowerCase(),
-      );
       donations.push({ ...item, source: "Direct Donation" });
     } else if (item.kind === "Expense") {
       item.category ||= "Uncategorised";
@@ -131,6 +126,29 @@ function calculateLedger(rows) {
     m.excess = m.paid - m.fee;
     m.status = !m.paid ? "Unpaid" : m.pending ? "Partially Paid" : "Fully Paid";
   }
+  // Only explicit links establish identity. Separate gifts can have identical names.
+  const donorRows = [];
+  for (const gift of donations) {
+    if (gift.parent || pledges.has(gift.pledgeId)) continue;
+    const pledge = pledges.get(gift.id);
+    donorRows.push({
+      id: gift.id,
+      label: gift.label,
+      anonymous: gift.anonymous || gift.label === "Anonymous",
+      paid: pledge ? pledge.paid : gift.amount,
+      pending: pledge ? pledge.pending : 0,
+      source: gift.source,
+    });
+  }
+  for (const person of people) {
+    if (person.excess) donorRows.push({
+      id: person.id,
+      label: person.label,
+      paid: person.excess,
+      pending: 0,
+      source: "Excess Membership Payment",
+    });
+  }
   const full = people.filter((m) => !m.pending).length,
     unpaid = people.filter((m) => !m.paid).length;
   const expected = people.length * initialFee;
@@ -145,7 +163,8 @@ function calculateLedger(rows) {
     fees,
     pending: expected - fees,
     percent: expected ? Math.round((fees * 10000) / expected) / 100 : 0,
-    donors: donors.size,
+    donorRows,
+    donors: donorRows.filter((r) => r.paid > 0).length,
     direct,
     extra,
     received: fees + direct + extra,

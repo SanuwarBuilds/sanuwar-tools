@@ -560,3 +560,44 @@ html[lang="as"] body { line-height: 1.65; }
     background: #e5f3ec;
   }
 }
+
+.roster .columns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 14px 0 0;
+  gap: 20px;
+}
+.roster .bar {
+  border-radius: 8px;
+  background: #edf5f0;
+  color: var(--green);
+  padding: 5px 10px;
+}
+.roster h2 { font-size: 16px; }
+.roster ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 19rem;
+  overflow-y: auto;
+}
+.roster ul:focus-visible { outline: 2px solid var(--green); }
+.roster li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 4px;
+  font-size: 14px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.roster li + li { border-top: 1px solid var(--line); }
+.roster li b { color: var(--green); text-align: right; max-width: 50%; }
+.roster small { display: block; font-size: 12px; font-weight: 450; }
+.roster .outstanding { color: #914808; font-weight: 600; }
+@media (max-width: 740px) {
+  .roster { padding: 10px 12px; border-radius: 14px; }
+  .roster .columns { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 10px; }
+  .roster ul { max-height: 14rem; }
+  .roster input { padding: 7px; min-height: 40px; }
+  .roster h2 { font-size: 15px; }
+}

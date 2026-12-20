@@ -6,10 +6,10 @@
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
 <title>Kawadanga Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=5">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=6">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=8"></script>
+<script defer src="/assets/js/{{ script }}.js?v=9"></script>
 {% endfor %}
 </head>
 <body>
@@ -41,6 +41,17 @@
 <p id="due-empty" hidden>No pending membership fees or donations.</p>
 <div class="columns" id="due-list">
 <div id="member-dues"></div><div id="donor-dues"></div>
+</div>
+</section>
+<section class="breakdown roster" id="roster" hidden>
+<input id="roster-search" type="search" placeholder="Search by name or ID" aria-label="Search members and donors by name or ID">
+<div class="columns">
+{% for key, title in [('member', 'Registered members'), ('donor', 'Donors')] %}
+<div>
+<div class="bar"><h2 id="{{ key }}-heading">{{ title }}</h2><b id="{{ key }}-count"></b></div>
+<ul id="{{ key }}-list" tabindex="0" aria-labelledby="{{ key }}-heading"></ul>
+</div>
+{% endfor %}
 </div>
 </section>
 <div class="columns">
