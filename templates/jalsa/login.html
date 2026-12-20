@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf" content="{{ csrf_token }}">
+<title>Jalsa Management · SanuwarTools</title>
+<link rel="stylesheet" href="/assets/css/jalsa.css">
+<script defer src="/assets/js/jalsa-login.js"></script></head>
+<body><main class="sheet" style="max-width:510px">
+<a class="brand" href="/"><b>J</b> SanuwarTools</a>
+<section><small>PRIVATE COMMITTEE WORKSPACE</small>
+<h1>Jalsa Management</h1>
+<form id="jalsa-access">
+<label>Email<input type="email" name="email" autocomplete="username" required></label>
+<label id="setup-field" style="display:none" hidden>One-time setup code<input name="token" autocomplete="off" disabled></label>
+<label><span id="password-label">Password</span><input type="password" name="password" required minlength="12" maxlength="128" autocomplete="current-password"></label>
+<p role="alert" class="red"></p>
+<button class="primary">Sign in</button>
+<button type="button" id="mode">First time? Set password</button>
+</form></section>
+<p>Access is by invitation. Your six-digit sync code is only for approving changes.</p>
+</main></body></html>

@@ -78,8 +78,6 @@ def install(app):
         except (ValueError, TypeError, KeyError, GoogleAuthError):
             return jsonify(error='Google sign-in could not be verified. Refresh and retry.'), 401
         session['visitor'] = visitor
-        session['jalsa_login_at'] = int(time.time())
-        session['jalsa_authoritative'] = bool(email.lower().endswith('@gmail.com') or claims.get('hd'))
         session['csrf_token'] = secrets.token_urlsafe(32)
         session.permanent = True
         return jsonify(success=True, redirect='/account')

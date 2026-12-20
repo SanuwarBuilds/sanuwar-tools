@@ -147,7 +147,7 @@ function fail(err) {
     stream?.close();
     content.textContent = "Access expired. Sign in again.";
     dlg.close();
-    location.assign("/account");
+    location.assign("/jalsa-management");
   }
 }
 async function api(path, body) {
@@ -712,9 +712,9 @@ function settings() {
 function users() {
   return (
     "<section>" +
-    button("Invite by Google email", "invite") +
+    button("Invite by email", "invite") +
     table(
-      ["Google account", "Role", "Can sync", "Access"],
+      ["Jalsa account", "Role", "Can sync", "Access"],
       state.users.map((u, i) => [
         esc(u.email),
         esc(u.role),
@@ -1154,7 +1154,7 @@ async function action(op, k) {
     );
   if (op === "invite")
     return modal(
-      "Google account access",
+      "Jalsa account access",
       input("email", u?.email, "email", u ? "readonly" : "required") +
         pick("role", [...state.roles].reverse(), u?.role) +
         pick(
@@ -1164,10 +1164,11 @@ async function action(op, k) {
           "Linked member (Committee Member only)",
         ) +
         check("sync", u?.sync, "Can authorize sync") +
-        "<p>Share the management URL privately. Use Gmail or Google Workspace. The invitation expires in seven days.</p>",
+        "<p>Share the management URL privately. New users need the one-time setup code. The invitation expires in seven days.</p>",
       "Save access",
       async (v) => {
-        await api(op, { ...v, sync: !!v.sync });
+        const saved=await api(op, { ...v, sync: !!v.sync });
+        if(saved.activation) window.prompt("Share privately with "+v.email+" only. One-time setup code (7 days)",saved.activation);
         await refresh();
       },
     );

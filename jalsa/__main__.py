@@ -15,4 +15,9 @@ else:
     pin = getpass("Initial six-digit synchronization PIN: ")
     if pin != getpass("Repeat PIN: "):
         raise SystemExit("Mismatch")
-    print("Created event", initialize(db, email, pin))
+    from .accounts import provision
+
+    event = initialize(db, email, pin)
+    with db.begin() as c:
+        token = provision(c, event, email.lower())
+    print("Save privately. Single-use Jalsa setup code:", token)

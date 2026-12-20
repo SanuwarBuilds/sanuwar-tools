@@ -61,6 +61,12 @@ class JalsaTest(unittest.TestCase):
         mock = patch.dict(app.config, {"JALSA_DATABASE_URL": url, "TESTING": True})
         mock.start()
         self.addCleanup(mock.stop)
+        with self.db.begin() as c:
+            c.execute(
+                store.users.update()
+                .filter_by(event=self.e, email=self.email)
+                .values(uid=self.email)
+            )
         self.a = self.login(self.email)
         self.url = ROOT + "/" + self.e + "/"
         self.b = self.invite(TREASURER)
@@ -69,10 +75,16 @@ class JalsaTest(unittest.TestCase):
         client = app.test_client()
         with client.session_transaction() as s:
             s.update(
-                visitor={"id": email, "email": email, "name": email[0]},
+                jalsa_user={"id": email, "email": email, "name": email[0]},
                 jalsa_authoritative=True,
-                jalsa_login_at=int(time.time()),
+                jalsa_signed_at=int(time.time()),
                 csrf_token="csrf",
+            )
+        with self.db.begin() as c:
+            c.execute(
+                store.users.update()
+                .filter_by(event=self.e, email=email)
+                .values(uid=email)
             )
         self.assertEqual(client.get(ROOT).status_code, 200)
         return client
@@ -385,3 +397,31 @@ class JalsaTest(unittest.TestCase):
         self.assertEqual(self.totals()["members"], 0)
         self.publish(self.a)
         self.assertEqual(self.totals()["members"], 2)
+
+    def test_independent_login(self):
+        client = app.test_client()
+        self.assertIn("First time?", client.get(ROOT).text)
+        with client.session_transaction() as sess:
+            sess.update(visitor={"id": self.email}, csrf_token="csrf")
+        self.assertEqual(client.get(self.url + "state").status_code, 401)
+        email = store.ident() + "@example.org"
+        saved = self.post(
+            self.a, "invite", {"email": email, "role": TREASURER, "sync": True}
+        ).json
+
+        def send(path, body):
+            with client.session_transaction() as sess:
+                csrf = sess["csrf_token"]
+            return client.post(
+                ROOT + "/" + path, json=body, headers={"X-CSRF-Token": csrf}
+            )
+
+        creds = {"email": email, "password": secrets.token_urlsafe(20)}
+        self.assertEqual(send("login", creds).status_code, 403)
+        activation = dict(**creds, token=saved["activation"])
+        self.assertEqual(send("login", activation).status_code, 200)
+        self.assertEqual(self.state(client)["user"]["role"], TREASURER)
+        self.assertEqual(send("logout", {}).status_code, 200)
+        self.assertEqual(client.get(self.url + "state").status_code, 401)
+        self.assertEqual(send("login", activation).status_code, 403)
+        self.assertEqual(send("login", creds).status_code, 200)

@@ -6,6 +6,7 @@ import hmac
 import io
 import os
 import re
+import secrets
 import time
 
 import sqlalchemy as sa
@@ -16,7 +17,6 @@ from flask import (
     current_app,
     g,
     jsonify,
-    redirect,
     render_template,
     request,
     send_file,
@@ -25,6 +25,9 @@ from flask import (
 from PIL import Image
 from werkzeug.exceptions import BadRequest
 
+import security
+
+from . import accounts
 from . import store as db
 from .ledger import (
     ADMIN,
@@ -86,11 +89,6 @@ def unavailable(error):
 def authenticate():
     if request.endpoint in ("jalsa.public", "jalsa.verify"):
         return
-    g.u = session.get("visitor")
-    if not g.u or not 0 <= time.time() - session.get("jalsa_login_at", 0) < 7200:
-        if request.endpoint == "jalsa.home":
-            return redirect("/account" if g.u else "/signin")
-        raise Problem("Sign in again", 401)
     if os.getenv("VERCEL") and not request.is_secure:
         raise Problem("HTTPS required", 403)
     if request.method == "POST":
@@ -102,6 +100,54 @@ def authenticate():
         g.b = request.get_json()
         require(isinstance(g.b, dict))
 
+    if request.endpoint in ("jalsa.signin", "jalsa.logout"):
+        return
+    g.u = session.get("jalsa_user")
+    if not g.u or not 0 <= time.time() - session.get("jalsa_signed_at", 0) < 7200:
+        if request.endpoint == "jalsa.home":
+            return render_template("jalsa/login.html")
+        raise Problem("Sign in again", 401)
+
+
+@bp.post("/login")
+def signin():
+    require(
+        not security.limited(
+            ("jalsa-login", request.remote_addr), maximum=30, window=60
+        ),
+        "Try later",
+        429,
+    )
+    email, password, token = (g.b.get(k, "") for k in ("email", "password", "token"))
+    require(
+        all(isinstance(v, str) for v in (email, password, token))
+        and 3 <= len(email) <= 320
+        and 12 <= len(password) <= 128
+        and len(token) <= 64,
+        "Use an email and a 12–128 character password.",
+    )
+    with db.transaction(database(), True) as c:
+        user = accounts.login(c, email.strip().lower(), password, token.strip())
+    require(
+        user,
+        "Check your login or setup code. After five failed attempts, wait 15 minutes.",
+        403,
+    )
+    session.update(
+        jalsa_user=user,
+        jalsa_signed_at=int(time.time()),
+        csrf_token=secrets.token_urlsafe(32),
+    )
+    return {"ok": True}
+
+
+@bp.post("/logout")
+def logout():
+    session.pop("jalsa_user", None)
+    session.pop("jalsa_signed_at", None)
+    session["csrf_token"] = secrets.token_urlsafe(32)
+    return {"ok": True}
+
 
 def access(c, e):
     require(valid_id(e), "Event unavailable", 404)
@@ -112,19 +158,7 @@ def access(c, e):
 
 @bp.get("")
 def home():
-    with db.transaction(database(), True) as c:
-        for row in db.rows(c, db.users, email=g.u["email"].lower()):
-            if (
-                not row["uid"]
-                and row["expires"] >= time.time()
-                and session.get("jalsa_authoritative")
-            ):
-                c.execute(
-                    db.users.update()
-                    .filter_by(event=row["event"], email=row["email"])
-                    .values(uid=g.u["id"])
-                )
-                db.log(c, row["event"], g.u, "Invitation accepted")
+    with db.transaction(database()) as c:
         choices = [
             {
                 "id": r["event"],
@@ -356,6 +390,7 @@ def manage(c, event, user, b, op):
     email = email.lower()
     old = db.one(c, db.users, event=e, email=email)
     require(email != user["email"], "Cannot change your own access")
+    token = None
     if old:
         c.execute(db.users.delete().filter_by(event=e, email=email))
     if op == "invite":
@@ -375,6 +410,8 @@ def manage(c, event, user, b, op):
             c.execute(
                 db.users.update().filter_by(event=e, email=email).values(uid=old["uid"])
             )
+        else:
+            token = accounts.provision(c, e, email)
     db.log(
         c,
         e,
@@ -382,7 +419,7 @@ def manage(c, event, user, b, op):
         op,
         {"previous": old, "updated": db.one(c, db.users, event=e, email=email)},
     )
-    return {"ok": True}
+    return {"ok": True, "activation": token}
 
 
 @bp.post("/<e>/<op>")

@@ -224,3 +224,13 @@ def initialize(db, email, code):
 files = table(
     "files", key(), event(), C("owner", S), C("mime", S), C("body", sa.LargeBinary)
 )
+
+accounts = table(
+    "accounts",
+    key(),
+    C("uid", S, unique=True, nullable=False),
+    C("password_hash", S),
+    C("activation", S, unique=True),
+    C("expires", I),
+    C("issuer", S, sa.ForeignKey("jalsa_events.id")),
+)
