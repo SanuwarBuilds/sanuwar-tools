@@ -310,6 +310,7 @@ def calculate(records):
         post(a, delta)
         day = d["date"]
         daily[day] = daily.get(day, 0) + delta
+        expense = rmap[item["source"]]["data"] if kind == "payment" else {}
         ledger.append(
             {
                 "id": r["id"],
@@ -318,6 +319,17 @@ def calculate(records):
                 "method": method,
                 "account": a,
                 "change": delta,
+                "kind": kind,
+                "category": expense.get("category", ""),
+                "vendor": expense.get("vendor", ""),
+                "donor": item.get("name", "") if kind == "donation" else "",
+                "village": item.get("village", "") if kind == "donation" else "",
+                "collector": source["owner"],
+                "member": item.get("member", ""),
+                "destination": account(item["destination"])
+                if kind == "transfer"
+                else "",
+                "amount": n,
                 "receipt": r["receipt"],
             }
         )

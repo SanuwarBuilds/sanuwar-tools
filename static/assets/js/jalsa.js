@@ -257,6 +257,9 @@ async function refresh(s = "") {
   const seq = ++loading,
     updated = await api("state");
   if (seq !== loading) return;
+  if (page === "history" && updated.user.role === "Super Admin")
+    historyRows = await api("history");
+  if (seq !== loading) return;
   state = updated;
   offline = await readLocal();
   render();
@@ -959,12 +962,56 @@ window.onafterprint = () => {
   document.body.classList.remove("printing");
   $("#print").replaceChildren();
 };
+function words(n) {
+  const units =
+    "Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen Nineteen".split(
+      " ",
+    );
+  if (n < 20) return units[n];
+  if (n < 100)
+    return (
+      [
+        "",
+        "",
+        "Twenty",
+        "Thirty",
+        "Forty",
+        "Fifty",
+        "Sixty",
+        "Seventy",
+        "Eighty",
+        "Ninety",
+      ][Math.trunc(n / 10)] + (n % 10 ? " " + words(n % 10) : "")
+    );
+  for (const [factor, unit] of [
+    [10000000, "Crore"],
+    [100000, "Lakh"],
+    [1000, "Thousand"],
+    [100, "Hundred"],
+  ]) {
+    if (n >= factor)
+      return (
+        words(Math.trunc(n / factor)) +
+        " " +
+        unit +
+        (n % factor ? " " + words(n % factor) : "")
+      );
+  }
+}
 function receipt(r) {
   const url = location.origin + root + "verify/" + r.token,
     qr = qrcode(0, "M");
   qr.addData(url);
   qr.make();
   const labels = { as: "ৰচিদ", hi: "रसीद", en: "Receipt" };
+  const original = r.module === "refund" ? record(r.data.source) : r;
+  const amountText =
+    words(Math.trunc(r.data.amount / 100)) +
+    " Rupees" +
+    (r.data.amount % 100
+      ? " and " + words(r.data.amount % 100) + " Paise"
+      : "") +
+    " Only";
   const html =
     "<section><small>" +
     esc(state.event.data.committee) +
@@ -977,13 +1024,15 @@ function receipt(r) {
     "</h3><h1>" +
     money(r.data.amount) +
     "</h1><p>" +
-    esc(describe(r)) +
+    amountText +
+    "</p><p>" +
+    esc(describe(original || r)) +
     " · " +
     esc(tr(r.module)) +
     "</p><p>" +
     esc(dt(r.data.date)) +
     " · " +
-    esc(r.data.method || "Cash") +
+    esc(original?.data.method || (r.module === "handover" ? "Cash" : "—")) +
     " · " +
     esc(r.data.reference) +
     "</p><p>Recorded by " +
@@ -1138,7 +1187,11 @@ async function action(op, k) {
         "verify/" +
         r.token,
     );
-  if (op === "print-receipt") return printSheet($("#body section").outerHTML);
+  if (op === "print-receipt") {
+    const sheet = $("#body section").outerHTML;
+    dlg.close();
+    return printSheet(sheet);
+  }
   if (op === "print") {
     if ($("#results"))
       return printSheet(

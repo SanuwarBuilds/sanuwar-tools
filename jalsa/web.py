@@ -1,6 +1,7 @@
 """Jalsa routes. Every private operation checks the current event grant."""
 
 import base64
+import hashlib
 import hmac
 import io
 import os
@@ -90,6 +91,8 @@ def authenticate():
         if request.endpoint == "jalsa.home":
             return redirect("/account" if g.u else "/signin")
         raise Problem("Sign in again", 401)
+    if os.getenv("VERCEL") and not request.is_secure:
+        raise Problem("HTTPS required", 403)
     if request.method == "POST":
         require(
             request.is_json and (request.content_length or 0) <= 3500000,
@@ -132,15 +135,37 @@ def home():
     return render_template("jalsa/home.html", choices=choices), 200 if choices else 403
 
 
+def channel(e, uid):
+    return hashlib.sha256((e + ":" + uid).encode()).hexdigest()
+
+
 def revision(c, e, user):
-    return (
-        str(c.scalar(sa.select(db.events.c.revision).filter_by(id=e)))
-        + "-"
-        + user["role"]
-        + str(user["sync"])
-        + "-"
-        + str(c.scalar(sa.select(db.security.c.revision)))
+    # Only the draft owner can observe a draft changing, even via the stream.
+    tags = sorted(
+        c.scalars(sa.select(db.drafts.c.tag).filter_by(event=e, owner=user["uid"]))
     )
+    data = [
+        c.scalar(sa.select(db.events.c.revision).filter_by(id=e)),
+        user["role"],
+        user["sync"],
+        user["member"],
+        tags,
+    ]
+    if user["role"] == ADMIN:
+        data.append(
+            sorted(
+                (
+                    row["email"],
+                    row["role"],
+                    row["sync"],
+                    row["member"],
+                    row["uid"],
+                    row["expires"],
+                )
+                for row in db.rows(c, db.users, event=e)
+            )
+        )
+    return hashlib.sha256(repr(data).encode()).hexdigest()
 
 
 @bp.get("/<e>/updates")
@@ -167,7 +192,7 @@ def updates(e):
                         wait = False
                 if wait:
                     for n in conn.connection.driver_connection.notifies(timeout=18):
-                        if n.payload == e:
+                        if n.payload in (e, channel(e, user["uid"])):
                             break
                     else:
                         return
@@ -181,7 +206,6 @@ def updates(e):
 
 
 def notify(c, e):
-    c.execute(db.security.update().values(revision=db.security.c.revision + 1))
     if c.dialect.name == "postgresql":
         c.execute(sa.text("SELECT pg_notify('jalsa_updates',:event)"), {"event": e})
 
@@ -369,7 +393,7 @@ def write(e, op):
         uid = g.u["id"]
         if op == "draft":
             result = save(c, event, user, uid, b)
-            notify(c, e)
+            notify(c, channel(e, uid))
             return result
         if op == "discard":
             require(valid_id(b.get("id")) and valid_id(b.get("tag")))
@@ -382,7 +406,7 @@ def write(e, op):
                 "Draft changed",
                 409,
             )
-            notify(c, e)
+            notify(c, channel(e, uid))
             return {"ok": True}
         if op == "upload":
             return upload(c, e, user, b)
@@ -594,7 +618,7 @@ def import_members(e):
             )
             count += 1
         require(count, "Empty CSV")
-        notify(c, e)
+        notify(c, channel(e, g.u["id"]))
         return {"count": count}
 
 

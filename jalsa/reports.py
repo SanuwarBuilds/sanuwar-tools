@@ -1,4 +1,6 @@
 import io
+from collections import defaultdict
+from datetime import date
 from decimal import Decimal
 
 
@@ -88,6 +90,44 @@ def workbook(rows, s, selected):
             ],
         )
         if "ledger" in s:
+            groups: dict[tuple[str, str, str], int] = defaultdict(int)
+            for entry in s["ledger"]:
+                if entry["id"] not in selected:
+                    continue
+                day = date.fromisoformat(entry["date"])
+                iso = day.isocalendar()
+                for label, value in [
+                    ("Daily", day.isoformat()),
+                    ("Week", f"{iso.year}-W{iso.week:02}"),
+                    ("Month", day.strftime("%Y-%m")),
+                ]:
+                    groups[(label, value, entry["kind"])] += entry["change"]
+                for key in (
+                    "category",
+                    "vendor",
+                    "donor",
+                    "village",
+                    "member",
+                    "collector",
+                ):
+                    if entry[key]:
+                        groups[(key.title(), entry[key], entry["kind"])] += entry[
+                            "change"
+                        ]
+                if entry["kind"] == "transfer":
+                    groups[("Account", entry["account"], "transfer")] -= entry["amount"]
+                    groups[("Account", entry["destination"], "transfer")] += entry[
+                        "amount"
+                    ]
+                else:
+                    groups[("Account", entry["account"], entry["kind"])] += entry[
+                        "change"
+                    ]
+            sheet(
+                "Grouped movements",
+                [["Group", "Value", "Source", "Net INR"]]
+                + [[*k, amount(v)] for k, v in sorted(groups.items())],
+            )
             sheet(
                 "Selected cashbook",
                 [["Date", "Receipt", "Account", "Change INR"]]

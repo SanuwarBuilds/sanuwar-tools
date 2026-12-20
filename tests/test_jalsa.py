@@ -350,6 +350,7 @@ class JalsaTest(unittest.TestCase):
         before = self.state(self.b)["version"]
         self.draft(self.a, "member", name="A", amount=500)
         batch = self.batch(self.a)
+        self.assertEqual(self.state(self.b)["version"], before)
         self.draft(self.a, "member", name="B", amount=500)
         self.post(self.a, "sync", batch, 409)
         self.assertEqual(self.totals()["members"], 0)
