@@ -78,6 +78,8 @@ def install(app):
         except (ValueError, TypeError, KeyError, GoogleAuthError):
             return jsonify(error='Google sign-in could not be verified. Refresh and retry.'), 401
         session['visitor'] = visitor
+        session['jalsa_login_at'] = int(time.time())
+        session['jalsa_authoritative'] = bool(email.lower().endswith('@gmail.com') or claims.get('hd'))
         session['csrf_token'] = secrets.token_urlsafe(32)
         session.permanent = True
         return jsonify(success=True, redirect='/account')
@@ -86,7 +88,7 @@ def install(app):
     def visitor_account():
         if not session.get('visitor'):
             return redirect('/signin')
-        return render_template('account.html')
+        return render_template('account.html', jalsa_configured=bool(os.getenv('JALSA_DATABASE_URL')))
 
     @app.post('/api/auth/logout')
     def visitor_logout():

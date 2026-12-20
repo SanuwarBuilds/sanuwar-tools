@@ -1,0 +1,635 @@
+"""Jalsa routes. Every private operation checks the current event grant."""
+
+import base64
+import hmac
+import io
+import os
+import re
+import time
+
+import sqlalchemy as sa
+from flask import (
+    Blueprint,
+    Response,
+    abort,
+    current_app,
+    g,
+    jsonify,
+    redirect,
+    render_template,
+    request,
+    send_file,
+    session,
+)
+from PIL import Image
+from werkzeug.exceptions import BadRequest
+
+from . import store as db
+from .ledger import (
+    ADMIN,
+    COLLECTOR,
+    FIELDS,
+    MEMBER,
+    OPTIONS,
+    ROLES,
+    SECTIONS,
+    Problem,
+    actions,
+    calculate,
+    require,
+    valid_id,
+    validate,
+)
+from .sync import guard, publish, save
+
+bp = Blueprint("jalsa", __name__, url_prefix="/jalsa-management")
+
+
+def database():
+    url = current_app.config.get("JALSA_DATABASE_URL") or os.getenv(
+        "JALSA_DATABASE_URL"
+    )
+    require(url, "Jalsa database is not configured yet.", 503)
+    try:
+        return db.engine(url)
+    except ValueError:
+        raise Problem("Invalid database configuration", 503) from None
+
+
+@bp.after_request
+def protect(response):
+    response.headers.update(
+        {
+            "Cache-Control": "private, no-store",
+            "X-Robots-Tag": "noindex, nofollow",
+            "Referrer-Policy": "no-referrer",
+        }
+    )
+    return response
+
+
+@bp.errorhandler(Problem)
+def issue(error):
+    return jsonify(error=str(error)), error.status
+
+
+@bp.errorhandler(sa.exc.SQLAlchemyError)
+def unavailable(error):
+    current_app.logger.error("Jalsa database failure: %s", type(error).__name__)
+    return jsonify(
+        error="Database unavailable. Refresh and check drafts before retrying."
+    ), 503
+
+
+@bp.before_request
+def authenticate():
+    if request.endpoint in ("jalsa.public", "jalsa.verify"):
+        return
+    g.u = session.get("visitor")
+    if not g.u or not 0 <= time.time() - session.get("jalsa_login_at", 0) < 7200:
+        if request.endpoint == "jalsa.home":
+            return redirect("/account" if g.u else "/signin")
+        raise Problem("Sign in again", 401)
+    if request.method == "POST":
+        require(
+            request.is_json and (request.content_length or 0) <= 3500000,
+            "Use JSON up to 3.5 MB",
+            415,
+        )
+        g.b = request.get_json()
+        require(isinstance(g.b, dict))
+
+
+def access(c, e):
+    require(valid_id(e), "Event unavailable", 404)
+    user = db.one(c, db.users, event=e, uid=g.u["id"])
+    require(user, "Event access denied", 403)
+    return db.one(c, db.events, id=e), user
+
+
+@bp.get("")
+def home():
+    with db.transaction(database(), True) as c:
+        for row in db.rows(c, db.users, email=g.u["email"].lower()):
+            if (
+                not row["uid"]
+                and row["expires"] >= time.time()
+                and session.get("jalsa_authoritative")
+            ):
+                c.execute(
+                    db.users.update()
+                    .filter_by(event=row["event"], email=row["email"])
+                    .values(uid=g.u["id"])
+                )
+                db.log(c, row["event"], g.u, "Invitation accepted")
+        choices = [
+            {
+                "id": r["event"],
+                "name": db.one(c, db.events, id=r["event"])["data"]["name"],
+            }
+            for r in db.rows(c, db.users, uid=g.u["id"])
+        ]
+    return render_template("jalsa/home.html", choices=choices), 200 if choices else 403
+
+
+def revision(c, e, user):
+    return (
+        str(c.scalar(sa.select(db.events.c.revision).filter_by(id=e)))
+        + "-"
+        + user["role"]
+        + str(user["sync"])
+        + "-"
+        + str(c.scalar(sa.select(db.security.c.revision)))
+    )
+
+
+@bp.get("/<e>/updates")
+def updates(e):
+    # Only send invalidations. No names, amounts, tokens or records on the stream.
+    engine = database()
+    prior = request.args.get("version")
+    with db.transaction(engine) as c:
+        _, user = access(c, e)
+        same = revision(c, e, user) == prior
+
+    def stream():
+        yield "retry: 2000\n\n"
+        if same and engine.dialect.name == "postgresql":
+            with engine.connect().execution_options(
+                isolation_level="AUTOCOMMIT"
+            ) as conn:
+                conn.exec_driver_sql("LISTEN jalsa_updates")
+                with db.transaction(engine) as c:
+                    current = db.one(c, db.users, event=e, uid=user["uid"])
+                    if current and revision(c, e, current) == prior:
+                        wait = True
+                    else:
+                        wait = False
+                if wait:
+                    for n in conn.connection.driver_connection.notifies(timeout=18):
+                        if n.payload == e:
+                            break
+                    else:
+                        return
+        elif same:
+            return
+        yield "data: refresh\n\n"
+
+    return Response(
+        stream(), mimetype="text/event-stream", headers={"X-Accel-Buffering": "no"}
+    )
+
+
+def notify(c, e):
+    c.execute(db.security.update().values(revision=db.security.c.revision + 1))
+    if c.dialect.name == "postgresql":
+        c.execute(sa.text("SELECT pg_notify('jalsa_updates',:event)"), {"event": e})
+
+
+def visible(c, e, user):
+    records = db.rows(c, db.records, event=e)
+    summary = calculate(records)
+    if user["role"] == COLLECTOR:
+        records = [
+            r
+            for r in records
+            if r["owner"] == user["uid"] and r["module"] in ROLES[COLLECTOR]
+        ]
+        # Include refunds of this collector's donations without disclosing the refund notes.
+        ids = {r["id"] for r in records}
+        refunds = [
+            r
+            for r in db.rows(c, db.records, event=e, module="refund")
+            if r["data"].get("source") in ids
+        ]
+        summary = calculate(records + refunds)
+    if user["role"] == MEMBER:
+        member = user["member"]
+        records = [
+            r
+            for r in records
+            if member
+            and (
+                r["id"] == member
+                or r["data"].get("member") == member
+                or (r["module"] == "task" and r["data"].get("assignee") == member)
+            )
+        ]
+        summary = {
+            "totals": summary["totals"],
+            "members": {k: v for k, v in summary["members"].items() if k == member},
+        }
+    return records, summary
+
+
+@bp.get("/<e>/state")
+def state(e):
+    with db.transaction(database()) as c:
+        event, user = access(c, e)
+        role = user["role"]
+        records, summary = visible(c, e, user)
+        for r in records:
+            r["actions"] = actions(r, user, g.u["id"], event["data"])
+        admin = role == ADMIN
+        key = hmac.digest(
+            current_app.secret_key.encode(),
+            ("jalsa-offline:" + e + ":" + g.u["id"]).encode(),
+            "sha256",
+        )
+        if not admin:
+            event["data"] = {
+                k: v
+                for k, v in event["data"].items()
+                if k
+                in (
+                    "name",
+                    "assamese",
+                    "committee",
+                    "fee",
+                    "location",
+                    "date",
+                    "venue",
+                    "payee",
+                    "upi",
+                    "archived",
+                )
+            }
+        return jsonify(
+            event=event,
+            version=revision(c, e, user),
+            user=user,
+            roles=list(ROLES),
+            summary=summary,
+            records=records,
+            drafts=db.rows(c, db.drafts, event=e, owner=g.u["id"]),
+            fields={k: FIELDS[k] for k in ROLES[role]},
+            options=OPTIONS,
+            sections=SECTIONS,
+            offline=base64.b64encode(key).decode(),
+            users=db.rows(c, db.users, event=e) if admin else [],
+        )
+
+
+@bp.get("/<e>/history")
+def history(e):
+    with db.transaction(database()) as c:
+        _, user = access(c, e)
+        require(user["role"] == ADMIN, "Access denied", 403)
+        return jsonify(
+            [
+                dict(x)
+                for x in c.execute(
+                    sa.select(db.audit)
+                    .filter_by(event=e)
+                    .order_by(db.audit.c.at.desc())
+                ).mappings()
+            ]
+        )
+
+
+def manage(c, event, user, b, op):
+    require(user["role"] == ADMIN, "Access denied", 403)
+    e = event["id"]
+    if op == "new-event":
+        data = b.get("data")
+        validate("settings", data)
+        require(
+            set(data) <= {"name", "fee", "sections"} and not data.get("sections"),
+            "Publish sections through sync",
+        )
+        new = db.create_event(c, data, g.u)
+        if b.get("copy"):
+            for r in db.rows(c, db.records, event=e, module="member"):
+                d = {
+                    k: v
+                    for k, v in r["data"].items()
+                    if k in ("name", "assamese", "designation", "responsibility")
+                }
+                d["amount"] = data["fee"]
+                save(
+                    c,
+                    db.one(c, db.events, id=new),
+                    user,
+                    g.u["id"],
+                    {
+                        "id": db.ident(),
+                        "payload": {
+                            "module": "member",
+                            "action": "create",
+                            "version": 0,
+                            "data": d,
+                        },
+                    },
+                )
+        return {"event": new}
+    email = b.get("email")
+    require(
+        isinstance(email, str)
+        and re.fullmatch(r"[^@\s]+@[^@\s]+", email)
+        and len(email) <= 320,
+        "Check email",
+    )
+    email = email.lower()
+    old = db.one(c, db.users, event=e, email=email)
+    require(email != user["email"], "Cannot change your own access")
+    if old:
+        c.execute(db.users.delete().filter_by(event=e, email=email))
+    if op == "invite":
+        role = b.get("role")
+        member = b.get("member") or None
+        require(isinstance(role, str) and role in ROLES and type(b.get("sync")) is bool)
+        if role == MEMBER:
+            require(
+                valid_id(member)
+                and db.one(c, db.records, id=member, module="member", event=e),
+                "Select member",
+            )
+        else:
+            member = None
+        db.invite(c, e, email, role, b["sync"] and role != MEMBER, member)
+        if old and old["uid"]:
+            c.execute(
+                db.users.update().filter_by(event=e, email=email).values(uid=old["uid"])
+            )
+    db.log(
+        c,
+        e,
+        g.u,
+        op,
+        {"previous": old, "updated": db.one(c, db.users, event=e, email=email)},
+    )
+    return {"ok": True}
+
+
+@bp.post("/<e>/<op>")
+def write(e, op):
+    b = g.b
+    with db.transaction(database(), True) as c:
+        event, user = access(c, e)
+        uid = g.u["id"]
+        if op == "draft":
+            result = save(c, event, user, uid, b)
+            notify(c, e)
+            return result
+        if op == "discard":
+            require(valid_id(b.get("id")) and valid_id(b.get("tag")))
+            require(
+                c.execute(
+                    db.drafts.delete().filter_by(
+                        event=e, owner=uid, id=b["id"], tag=b["tag"]
+                    )
+                ).rowcount,
+                "Draft changed",
+                409,
+            )
+            notify(c, e)
+            return {"ok": True}
+        if op == "upload":
+            return upload(c, e, user, b)
+        if op in ("invite", "revoke", "new-event"):
+            result = manage(c, event, user, b, op)
+            notify(c, e)
+            return result
+        require(op in ("rotate", "sync"), "Unknown operation", 404)
+        pending = db.rows(c, db.drafts, event=e, owner=uid)
+        try:
+            require(
+                user["sync"] and (op == "sync" or user["role"] == ADMIN),
+                "Authorization denied",
+                403,
+            )
+            if op == "rotate":
+                require(isinstance(b.get("new"), str))
+            guard(c, uid, b.get("code"), b.get("new") if op == "rotate" else None)
+            if op == "rotate":
+                db.log(c, e, g.u, "Code rotated")
+                return {"ok": True}
+            with c.begin_nested():
+                result = publish(c, event, user, g.u, b)
+                if not result.get("replayed"):
+                    notify(c, e)
+                return result
+        except (Problem, sa.exc.IntegrityError) as ex:
+            err = ex if isinstance(ex, Problem) else Problem("Record conflict", 409)
+            db.log(
+                c,
+                e,
+                g.u,
+                "Conflict Detected" if err.status == 409 else "Synchronization Failed",
+                error=op + ": " + str(err),
+                modules=[d["payload"]["module"] for d in pending],
+            )
+            return jsonify(error=str(err)), err.status
+
+
+def upload(c, e, user, b):
+    require(any("file" in FIELDS[m] for m in ROLES[user["role"]]), "Access denied", 403)
+    try:
+        body = base64.b64decode(b["content"], validate=True)
+        require(0 < len(body) <= 2500000, "File too large")
+        if body.startswith(b"%PDF-") and b"%%EOF" in body[-1024:]:
+            mime = "application/pdf"
+        else:
+            with Image.open(io.BytesIO(body), formats=("PNG", "JPEG")) as img:
+                require(img.width * img.height <= 16000000, "Image too large")
+                clean = io.BytesIO()
+                img.convert("RGB").save(clean, "JPEG", quality=85)
+                body = clean.getvalue()
+                mime = "image/jpeg"
+    except (
+        ValueError,
+        TypeError,
+        OSError,
+        KeyError,
+        Image.DecompressionBombError,
+        BadRequest,
+    ):
+        raise Problem("Use a PDF, JPEG or PNG")
+    key = db.ident()
+    c.execute(
+        db.files.insert().values(id=key, event=e, owner=g.u["id"], mime=mime, body=body)
+    )
+    return {"id": key}
+
+
+@bp.get("/<e>/file/<key>")
+def file(e, key):
+    with db.transaction(database()) as c:
+        _, user = access(c, e)
+        f = db.one(c, db.files, event=e, id=key)
+        require(
+            f
+            and (
+                f["owner"] == g.u["id"]
+                or any(r["data"].get("file") == key for r in visible(c, e, user)[0])
+            ),
+            "File unavailable",
+            404,
+        )
+        return send_file(
+            io.BytesIO(f["body"]),
+            as_attachment=True,
+            mimetype="application/octet-stream",
+            download_name=key + (".pdf" if f["mime"] == "application/pdf" else ".jpg"),
+        )
+
+
+@bp.get("/public")
+def public():
+    e = request.args.get("event", "")
+    with db.transaction(database()) as c:
+        event = db.one(c, db.events, id=e)
+        if not event or not event["data"].get("sections"):
+            abort(404)
+        data = event["data"]
+        records = db.rows(c, db.records, event=e)
+        s = calculate(records)
+        t = s["totals"]
+        fields = {
+            k: t[k]
+            for k in ("membership", "donations", "income", "expenses", "balance")
+        }
+        fields.update(
+            categories=s["categories"],
+            progress=[t["expected"] - t["due"], t["expected"]],
+            announcement=data.get("announcement", ""),
+            donors=[
+                r["data"]["name"]
+                for r in records
+                if r["module"] == "donation"
+                and r["status"] == "Verified"
+                and r["data"].get("consent")
+                and not r["data"].get("anonymous")
+            ],
+        )
+        return render_template(
+            "jalsa/public.html",
+            name=data["name"],
+            last=event["last"],
+            fields={k: fields[k] for k in data["sections"]},
+        )
+
+
+@bp.get("/verify/<token>")
+def verify(token):
+    with db.transaction(database()) as c:
+        r = db.one(c, db.records, token=token, status="Verified")
+        if not r:
+            abort(404)
+        s = calculate(db.rows(c, db.records, event=r["event"]))
+        return render_template(
+            "jalsa/public.html",
+            name=r["receipt"],
+            last={},
+            fields={
+                "verified": r["data"]["amount"],
+                "refunded": s["refunded"].get(r["id"], 0),
+            },
+        )
+
+
+@bp.app_template_filter("ist")
+def timestamp(value):
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+
+    return datetime.fromtimestamp(value, ZoneInfo("Asia/Kolkata")).strftime(
+        "%d/%m/%Y %H:%M IST"
+    )
+
+
+@bp.post("/<e>/import")
+def import_members(e):
+    import csv
+
+    with db.transaction(database(), True) as c:
+        event, user = access(c, e)
+        text = g.b.get("text")
+        require(isinstance(text, str) and len(text) < 100000)
+        reader = csv.DictReader(io.StringIO(text.lstrip("\ufeff")))
+        require(
+            reader.fieldnames
+            and "name" in reader.fieldnames
+            and set(reader.fieldnames)
+            <= set(FIELDS["member"]) - {"amount", "archived", "file"},
+            "Check CSV headers",
+        )
+        count = 0
+        existing = {
+            r["data"]["name"].casefold()
+            for r in db.rows(c, db.records, event=e, module="member")
+        }
+        existing.update(
+            r["payload"]["data"]["name"].casefold()
+            for r in db.rows(c, db.drafts, event=e, owner=g.u["id"])
+            if r["payload"]["module"] == "member"
+        )
+        for row in reader:
+            require(
+                count < 100 and all(isinstance(v, str) for v in row.values()),
+                "Use at most 100 complete rows",
+            )
+            d = {k: v.strip() for k, v in row.items()}
+            require(
+                d["name"].casefold() not in existing,
+                "Duplicate member name. Check manually.",
+                409,
+            )
+            existing.add(d["name"].casefold())
+            d["amount"] = event["data"]["fee"]
+            save(
+                c,
+                event,
+                user,
+                g.u["id"],
+                {
+                    "id": db.ident(),
+                    "payload": {
+                        "module": "member",
+                        "action": "create",
+                        "version": 0,
+                        "data": d,
+                    },
+                },
+            )
+            count += 1
+        require(count, "Empty CSV")
+        notify(c, e)
+        return {"count": count}
+
+
+@bp.post("/<e>/report/<fmt>")
+def report(e, fmt):
+    import csv
+
+    from .reports import report_rows, workbook
+
+    require(fmt in ("xlsx", "csv"))
+    with db.transaction(database(), True) as c:
+        _event, user = access(c, e)
+        records, summary = visible(c, e, user)
+        ids = g.b.get("ids")
+        require(isinstance(ids, list) and all(valid_id(i) for i in ids))
+        selected = set(ids)
+        records = [r for r in records if r["id"] in selected]
+        require(len(records) == len(selected), "Check report selection", 403)
+        data = report_rows(records, summary)
+        if fmt == "csv":
+            buf = io.StringIO()
+            csv.writer(buf).writerows(
+                [
+                    [
+                        "'" + v
+                        if isinstance(v, str)
+                        and v.lstrip().startswith(("=", "+", "-", "@"))
+                        else v
+                        for v in row
+                    ]
+                    for row in data
+                ]
+            )
+            out = io.BytesIO(buf.getvalue().encode("utf-8-sig"))
+        else:
+            out = workbook(data, summary, selected)
+        db.log(c, e, g.u, "Report export", {"format": fmt, "records": len(records)})
+        return send_file(out, as_attachment=True, download_name="jalsa." + fmt)

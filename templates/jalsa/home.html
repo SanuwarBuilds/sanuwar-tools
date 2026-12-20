@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf" content="{{ csrf_token }}"><title>Jalsa Management · SanuwarTools</title>
+<link rel="stylesheet" href="/assets/css/jalsa.css">
+{% if choices %}
+<script defer src="/assets/vendor/qrcodegen.js"></script>
+<script defer src="/assets/js/jalsa.js"></script>
+{% endif %}</head>
+<body>
+{% if not choices %}
+<main class="sheet"><small>SANUWARTOOLS</small><h1>Invitation required</h1>
+<p>Ask the event administrator to invite your Gmail or Google Workspace address. Invitations expire in seven days.</p><a href="/account">Return to account</a></main>
+{% else %}
+<div class="layout"><aside><a href="/account" class="brand"><b>J</b> Jalsa <span>↗</span></a>
+<label>Event<select id="event">{% for event in choices %}<option value="{{ event.id }}">{{ event.name }}</option>{% endfor %}</select></label>
+<nav></nav><div id="identity"></div><select id="lang" aria-label="Language"><option value="en">English</option><option value="as">অসমীয়া</option><option value="hi">हिन्दी</option></select></aside>
+<main><header><div><small id="network"></small> <strong id="status" aria-live="polite">Loading…</strong><div id="last"></div></div>
+<div class="row"><button id="pending">Drafts</button><button class="primary" id="sync" disabled>Sync Data</button></div></header>
+<p id="message" role="alert" hidden></p><div id="content" aria-live="polite"></div></main></div>
+<dialog><form id="editor"><div id="body"></div><p id="error" role="alert"></p><footer><button type="button" id="cancel">Cancel</button><button class="primary" id="submit">Save draft</button></footer></form></dialog>
+<div id="print"></div>
+{% endif %}</body></html>

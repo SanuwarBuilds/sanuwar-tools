@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/assets/css/jalsa.css"><title>{{ name }} | Jalsa</title>
+{% macro money(n) %}₹{{ '-' if n<0 else '' }}{{ n|abs // 100 }}.{{ '%02d'|format(n|abs % 100) }}{% endmacro %}
+<main class="sheet"><small>SANUWARTOOLS / JALSA</small><h1>{{ name }}</h1>
+{% for key,v in fields.items() %}<section><h3>{{ key|title }}</h3>
+{% if key=='categories' %}{% for category,n in v.items() %}<p>{{ category }} · {{ money(n) }}</p>{% endfor %}
+{% elif key=='donors' %}{{ v|join(', ') }}
+{% elif key=='progress' %}{{ money(v[0]) }} / {{ money(v[1]) }}
+{% elif key=='announcement' %}{{ v }}
+{% else %}<b>{{ money(v) }}</b>{% endif %}</section>{% endfor %}
+{% if last %}<footer>Published {{ last.at|ist }}</footer>{% endif %}</main></html>

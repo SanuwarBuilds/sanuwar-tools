@@ -1,0 +1,386 @@
+import io
+import os
+import secrets
+import tempfile
+import time
+import unittest
+import zipfile
+from concurrent.futures import ThreadPoolExecutor
+from unittest.mock import patch
+
+from sqlalchemy.exc import DBAPIError
+
+from app import app
+from jalsa import store
+from jalsa.ledger import COLLECTOR, TREASURER
+
+ROOT = "/jalsa-management"
+DATE = "2026-12-20"
+
+
+class JalsaTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        url = os.getenv("JALSA_TEST_URL") or "sqlite:///" + tmp.name + "/db.sqlite"
+        self.db = store.engine(url)
+        if os.getenv("JALSA_TEST_URL") and not (
+            os.environ.get("GITHUB_ACTIONS") == "true"
+            and self.db.url.database == "jalsa_ci"
+            and self.db.url.host == "127.0.0.1"
+        ):
+            raise RuntimeError("Use only disposable CI databases")
+        self.addCleanup(self.db.dispose)
+        store.migrate(self.db)
+        self.code = str(secrets.randbelow(1000000)).zfill(6)
+        with self.db.begin() as c:
+            if store.one(c, store.security, id="global"):
+                from werkzeug.security import generate_password_hash
+
+                assert (
+                    os.environ.get("GITHUB_ACTIONS") == "true"
+                    and self.db.url.database == "jalsa_ci"
+                )
+                c.execute(
+                    store.security.update().values(
+                        digest=generate_password_hash(self.code)
+                    )
+                )
+        with self.db.begin() as c:
+            exists = store.one(c, store.security, id="global")
+        self.email = store.ident() + "@gmail.com"
+        if exists:
+            with self.db.begin() as c:
+                self.e = store.create_event(
+                    c,
+                    {"name": "Test", "fee": 100000},
+                    {"id": self.email, "email": self.email, "name": "A"},
+                )
+        else:
+            self.e = store.initialize(self.db, self.email, self.code)
+        mock = patch.dict(app.config, {"JALSA_DATABASE_URL": url, "TESTING": True})
+        mock.start()
+        self.addCleanup(mock.stop)
+        self.a = self.login(self.email)
+        self.url = ROOT + "/" + self.e + "/"
+        self.b = self.invite(TREASURER)
+
+    def login(self, email):
+        client = app.test_client()
+        with client.session_transaction() as s:
+            s.update(
+                visitor={"id": email, "email": email, "name": email[0]},
+                jalsa_authoritative=True,
+                jalsa_login_at=int(time.time()),
+                csrf_token="csrf",
+            )
+        self.assertEqual(client.get(ROOT).status_code, 200)
+        return client
+
+    def invite(self, role, sync=True):
+        email = store.ident() + "@gmail.com"
+        self.post(self.a, "invite", {"email": email, "role": role, "sync": sync})
+        return self.login(email)
+
+    def post(self, client, op, body, expected=200):
+        response = client.post(
+            self.url + op, json=body, headers={"X-CSRF-Token": "csrf"}
+        )
+        self.assertEqual(response.status_code, expected, response.get_json())
+        return response
+
+    def state(self, client):
+        return client.get(self.url + "state").get_json()
+
+    def batch(self, client):
+        return {
+            "code": self.code,
+            "batch": {r["id"]: r["tag"] for r in self.state(client)["drafts"]},
+        }
+
+    def publish(self, client, expected=200):
+        return self.post(client, "sync", self.batch(client), expected)
+
+    def draft(self, client, module, expected=200, **data):
+        rid = store.ident()
+        if module not in ("member", "budget"):
+            data.setdefault("date", DATE)
+        self.post(
+            client,
+            "draft",
+            {
+                "id": rid,
+                "payload": {
+                    "module": module,
+                    "action": "create",
+                    "version": 0,
+                    "data": data,
+                },
+            },
+            expected,
+        )
+        return rid
+
+    def review(self, rid, action="verify", client=None, expected=200):
+        client = client or self.b
+        row = next(r for r in self.state(client)["records"] if r["id"] == rid)
+        self.post(
+            client,
+            "draft",
+            {
+                "id": store.ident(),
+                "payload": {
+                    "action": action,
+                    "module": row["module"],
+                    "target": rid,
+                    "version": row["version"],
+                },
+            },
+            expected,
+        )
+        if expected == 200:
+            self.publish(client)
+
+    def totals(self):
+        return self.state(self.a)["summary"]["totals"]
+
+    def test_auth_lockout_and_private(self):
+        self.draft(self.a, "member", name="A", amount=1000)
+        self.assertFalse(self.state(self.b)["drafts"])
+        self.assertEqual(app.test_client().get(self.url + "state").status_code, 401)
+        self.assertEqual(
+            self.a.get(ROOT + "/" + store.ident() + "/state").status_code, 403
+        )
+        self.assertEqual(self.a.post(self.url + "sync", json={}).status_code, 403)
+        b = self.batch(self.a)
+        wrong = self.code[::-1] if self.code[::-1] != self.code else "invalid"
+        for _ in range(5):
+            self.post(self.a, "sync", {**b, "code": wrong}, 403)
+        self.post(self.a, "sync", b, 429)
+        self.assertEqual(self.totals()["members"], 0)
+        self.assertEqual(len(self.state(self.a)["drafts"]), 1)
+        self.assertNotIn('"code"', self.a.get(self.url + "history").text)
+        self.assertEqual(self.b.get(self.url + "history").status_code, 403)
+
+    def test_permissions_rotation(self):
+        user = self.invite(COLLECTOR, False)
+        self.draft(user, "expense", 403, name="X", amount=1)
+        self.draft(user, "donation", name="A", amount=500, method="Cash")
+        self.publish(user, 403)
+        new = str((int(self.code) + 1) % 1000000).zfill(6)
+        self.post(self.b, "rotate", {"code": self.code, "new": new}, 403)
+        self.post(self.a, "rotate", {"code": self.code, "new": new})
+        self.draft(self.a, "member", name="A", amount=100)
+        self.publish(self.a, 403)
+        self.code = new
+        self.publish(self.a)
+        self.assertEqual(self.totals()["members"], 1)
+
+    def test_ledger(self):
+        member = self.draft(self.a, "member", name="Member", amount=10000)
+        self.publish(self.a)
+        for n, due in [(3500, 6500), (6500, 0)]:
+            fee = self.draft(self.a, "fee", member=member, amount=n, method="Cash")
+            self.publish(self.a)
+            self.review(fee, client=self.a, expected=403)
+            self.review(fee)
+            self.assertEqual(self.totals()["due"], due)
+        donation = self.draft(
+            self.a, "donation", name="Test", amount=4000, method="Cash"
+        )
+        self.publish(self.a)
+        self.assertEqual(self.totals()["donations"], 0)
+        self.review(donation)
+        handover = self.draft(self.a, "handover", amount=2000)
+        self.publish(self.a)
+        self.review(handover)
+        self.assertEqual(self.totals()["income"], 14000)
+        expense = self.draft(
+            self.a, "expense", name="Bill", category="Food", amount=7000
+        )
+        self.publish(self.a)
+        president = self.invite("President")
+        self.review(expense, "approve", president)
+        self.assertEqual(self.totals()["expenses"], 0)
+        payment = self.draft(
+            self.a, "payment", source=expense, amount=3000, method="Cash"
+        )
+        self.publish(self.a)
+        self.review(payment)
+        self.assertEqual(self.totals()["vendor_due"], 4000)
+        refund = self.draft(
+            self.a, "refund", source=fee, amount=1000, notes="Correction"
+        )
+        self.publish(self.a)
+        self.review(refund, "approve", president)
+        self.review(refund)
+        self.assertEqual(self.totals()["balance"], 10000)
+        self.assertEqual(self.totals()["due"], 1000)
+
+    def test_conflict_and_atomic_rollback(self):
+        rid = self.draft(self.a, "budget", amount=500, category="Stage")
+        self.publish(self.a)
+        for user, amount in [(self.a, 100), (self.b, 200)]:
+            self.post(
+                user,
+                "draft",
+                {
+                    "id": store.ident(),
+                    "payload": {
+                        "action": "edit",
+                        "module": "budget",
+                        "version": 1,
+                        "target": rid,
+                        "data": {"category": "Stage", "amount": amount},
+                        "reason": "Changed",
+                    },
+                },
+            )
+        self.draft(self.b, "donation", name="Donor", amount=700, method="Cash")
+        self.publish(self.a)
+        self.publish(self.b, 409)
+        self.assertEqual(len(self.state(self.b)["drafts"]), 2)
+        self.assertEqual(len(self.state(self.b)["records"]), 1)
+        self.assertEqual(self.totals()["budget"], 100)
+
+    def test_concurrent_retry_duplicates_public_and_exports(self):
+        rid = self.draft(
+            self.a,
+            "donation",
+            name="Private",
+            mobile="secret",
+            amount=150,
+            method="UPI",
+            reference="TX-1",
+        )
+        self.publish(self.a)
+        self.post(
+            self.b,
+            "draft",
+            {
+                "id": store.ident(),
+                "payload": {
+                    "module": "donation",
+                    "action": "verify",
+                    "version": 1,
+                    "target": rid,
+                },
+            },
+        )
+        second = self.login(self.state(self.b)["user"]["email"])
+        batch = self.batch(self.b)
+        with ThreadPoolExecutor(2) as pool:
+            results = list(
+                pool.map(
+                    lambda user: self.post(user, "sync", batch).json["id"],
+                    [self.b, second],
+                )
+            )
+        self.assertEqual(results[0], results[1])
+        r = self.state(self.a)["records"][0]
+        self.assertEqual(self.totals()["balance"], 150)
+        self.assertNotIn("Private", self.a.get(ROOT + "/verify/" + r["token"]).text)
+        url = ROOT + "/public?event=" + self.e
+        self.assertEqual(self.a.get(url).status_code, 404)
+        event = self.state(self.a)["event"]
+        self.post(
+            self.a,
+            "draft",
+            {
+                "id": store.ident(),
+                "payload": {
+                    "module": "settings",
+                    "action": "edit",
+                    "version": event["revision"],
+                    "target": self.e,
+                    "reason": "Publish",
+                    "data": {**event["data"], "sections": ["donations", "donors"]},
+                },
+            },
+        )
+        self.publish(self.a)
+        public = app.test_client().get(url)
+        self.assertIn("1.50", public.text)
+        self.assertNotIn("Private", public.text)
+        self.assertNotIn("secret", public.text)
+        self.draft(
+            self.a,
+            "donation",
+            name="Another",
+            amount=150,
+            method="UPI",
+            reference="tx-1",
+        )
+        self.publish(self.a, 409)
+        out = self.post(self.a, "report/xlsx", {"ids": [rid]})
+        self.assertTrue(zipfile.is_zipfile(io.BytesIO(out.data)))
+        self.assertIn("1.50", self.post(self.a, "report/csv", {"ids": [rid]}).text)
+        with self.assertRaises(DBAPIError), self.db.begin() as c:
+            c.execute(store.audit.delete().filter_by(event=self.e))
+
+    def test_backup_recovery(self):
+        if self.db.dialect.name != "sqlite":
+            self.skipTest("Postgres dump tested separately in CI")
+        from pathlib import Path
+
+        from cryptography.fernet import Fernet
+
+        from jalsa.backup import backup, restore
+
+        key = Fernet.generate_key()
+        self.draft(self.a, "member", name="Recovery Test", amount=12000)
+        self.publish(self.a)
+        with tempfile.TemporaryDirectory() as folder:
+            path = backup(str(self.db.url), Path(folder), key)
+            self.assertNotIn(b"Recovery Test", path.read_bytes())
+            target = "sqlite:///" + folder + "/restored.sqlite"
+            restore(path, target, key)
+            restored = store.engine(target)
+            with restored.connect() as c:
+                self.assertEqual(
+                    store.rows(c, store.records, event=self.e)[0]["data"]["amount"],
+                    12000,
+                )
+                self.assertTrue(store.rows(c, store.audit, event=self.e))
+            restored.dispose()
+            with self.assertRaises(FileExistsError):
+                restore(path, target, key)
+
+    def test_stale_batch_and_event_stream(self):
+        before = self.state(self.b)["version"]
+        self.draft(self.a, "member", name="A", amount=500)
+        batch = self.batch(self.a)
+        self.draft(self.a, "member", name="B", amount=500)
+        self.post(self.a, "sync", batch, 409)
+        self.assertEqual(self.totals()["members"], 0)
+        self.publish(self.a)
+        self.assertIn(
+            "data: refresh",
+            self.b.get(self.url + "updates", query_string={"version": before}).text,
+        )
+        self.assertEqual(self.state(self.b)["summary"]["totals"]["members"], 2)
+
+    def test_sync_only_paths_and_input_bounds(self):
+        self.post(self.a, "records", {"module": "fee"}, 404)
+        self.draft(self.a, "donation", 400, name="Invalid", amount=5.5, method="Cash")
+        self.draft(
+            self.a,
+            "donation",
+            400,
+            name="Invalid",
+            amount=1,
+            method="Cash",
+            status="Verified",
+        )
+        self.post(
+            self.a,
+            "new-event",
+            {"data": {"name": "Bad", "fee": 50, "sections": ["income"]}},
+            400,
+        )
+        self.post(
+            self.a, "import", {"text": "name,designation\nA,Secretary\nB,Advisor"}
+        )
+        self.assertEqual(self.totals()["members"], 0)
+        self.publish(self.a)
+        self.assertEqual(self.totals()["members"], 2)

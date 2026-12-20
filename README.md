@@ -119,3 +119,7 @@ The current interface uses a warm-grey "Vector Machine" hardware design with emb
 mono plaque labels, orange LED accents and self-hosted Manrope typography, consistent public/admin
 styling, responsive mobile management cards and a reduced-motion fallback.
 The plain S browser icon matches the updated blue site mark.
+
+## Jalsa Management
+
+The private [Jalsa workspace](/jalsa-management) uses existing Google sign-in and separate invitation-based event access. All accounting writes pass through an authenticated manual sync with independent financial reviews. See [setup, administration and recovery](docs/jalsa.md) before enabling the account link. No financial data is stored in the website catalogue.

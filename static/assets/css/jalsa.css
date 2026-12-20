@@ -1,0 +1,408 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fff;
+  --bg: #f6f7f3;
+  --ink: #15251e;
+  --muted: #53645b;
+  --line: #d8e0d9;
+  --green: #155b42;
+  --wash: #e2efe4;
+  --red: #b33726;
+  --amber: #935205;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #17221e;
+    --bg: #101815;
+    --ink: #f4f7f3;
+    --muted: #afbeb4;
+    --line: #37473e;
+    --green: #91dcb7;
+    --wash: #213a2f;
+    --red: #ffab98;
+    --amber: #ffd184;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+.layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  min-height: 100vh;
+}
+aside {
+  background: var(--paper);
+  padding: 24px 18px;
+  border-right: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: auto;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  margin-bottom: 24px;
+  text-decoration: none;
+}
+.brand b {
+  background: #155b42;
+  color: white;
+  border-radius: 12px;
+  padding: 3px 13px;
+}
+.brand span {
+  margin-left: auto;
+  font-size: 16px;
+}
+a,
+.green {
+  color: var(--green);
+}
+nav {
+  display: grid;
+  margin: 20px 0;
+  gap: 3px;
+}
+nav button {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  padding: 8px 12px;
+}
+main {
+  width: 100%;
+  max-width: 1460px;
+  padding: 0 clamp(16px, 4vw, 62px) 60px;
+  margin: auto;
+  margin-top: 0;
+  overflow-wrap: anywhere;
+}
+header,
+footer,
+.row,
+.heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+header,
+.heading {
+  justify-content: space-between;
+  margin: 24px 0;
+}
+header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 8px 0 14px;
+}
+h1 {
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.18;
+  letter-spacing: -0.8px;
+}
+h2 {
+  font-size: 21px;
+}
+h3 {
+  font-size: 16px;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: var(--paper);
+  padding: 10px 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  max-width: 100%;
+}
+button {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+button:hover,
+button.active,
+.pill {
+  background: var(--wash);
+  color: var(--green);
+}
+button.primary {
+  background: #155b42;
+  color: #fff;
+  border-color: #155b42;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+label,
+small,
+#identity,
+#last,
+dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+small {
+  font-weight: 650;
+  letter-spacing: 0.08em;
+}
+label {
+  display: block;
+  font-weight: 550;
+  margin-bottom: 10px;
+}
+label input:not([type="checkbox"]),
+label select,
+textarea,
+#lang {
+  display: block;
+  width: 100%;
+  font-size: 16px;
+  margin-top: 4px;
+  color: var(--ink);
+}
+input[type="checkbox"] {
+  accent-color: #155b42;
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+}
+.grid,
+.cards,
+.split {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(202px, 100%), 1fr));
+  margin-bottom: 16px;
+}
+.split,
+.grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+section,
+.panel,
+dialog {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  padding: 20px;
+  min-width: 0;
+}
+section {
+  margin-bottom: 12px;
+}
+.cards b {
+  display: block;
+  font-size: clamp(20px, 2vw, 28px);
+  letter-spacing: -0.6px;
+  font-variant-numeric: tabular-nums;
+}
+.hero {
+  background: #155b42;
+  color: white;
+}
+.hero small {
+  color: #d6efe1;
+}
+.red,
+#error,
+#message {
+  color: var(--red);
+}
+.warn {
+  color: var(--amber);
+}
+progress {
+  width: 100%;
+  accent-color: #258562;
+  height: 11px;
+}
+.pill {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.scroll {
+  overflow: auto;
+  margin: 16px 0;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+}
+td,
+th {
+  padding: 13px 10px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+th {
+  color: var(--muted);
+  font-size: 12px;
+}
+td:first-child {
+  min-width: 132px;
+  white-space: normal;
+}
+td button {
+  padding: 6px 10px;
+  margin-right: 5px;
+}
+dialog {
+  color: inherit;
+  width: min(650px, 94vw);
+  max-height: 91dvh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+dialog::backdrop {
+  background: #0b211d85;
+}
+footer {
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.sheet {
+  max-width: 730px;
+  margin: 5vh auto;
+}
+#print {
+  display: none;
+}
+#identity {
+  overflow-wrap: anywhere;
+  margin: 12px 0;
+}
+@media (max-width: 780px) {
+  .layout {
+    display: block;
+  }
+  aside {
+    height: auto;
+    padding: 12px 16px;
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr 110px;
+    gap: 10px;
+  }
+  aside label {
+    grid-row: 2;
+    grid-column: 1/-1;
+    margin: 0;
+  }
+  #lang {
+    grid-row: 1;
+    grid-column: 2;
+    margin: 0;
+  }
+  nav {
+    grid-column: 1/-1;
+    display: flex;
+    overflow: auto;
+    white-space: nowrap;
+    margin: 0;
+  }
+  .brand {
+    margin: 0;
+  }
+  #identity {
+    display: none;
+  }
+  .split {
+    display: block;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .panel,
+  section {
+    padding: 14px;
+  }
+  header {
+    margin-top: 14px;
+  }
+  td,
+  th {
+    padding: 10px 6px;
+  }
+  .row > * {
+    min-width: 0;
+  }
+}
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+  aside,
+  header,
+  button,
+  dialog,
+  .filters,
+  .row input,
+  .row select,
+  #message {
+    display: none !important;
+  }
+  .layout,
+  .scroll {
+    display: block;
+    overflow: visible;
+  }
+  body.printing .layout {
+    display: none;
+  }
+  body.printing #print {
+    display: block;
+    padding: 18px;
+  }
+  section {
+    break-inside: avoid;
+  }
+  td,
+  th {
+    white-space: normal;
+    word-break: break-word;
+    font-size: 10px;
+    padding: 3px;
+  }
+  main {
+    padding: 0;
+  }
+}

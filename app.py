@@ -23,6 +23,7 @@ import seo
 from tool_guides import API_STUDIO_HELP, GUIDES, STUDY_TOOL_HELP
 import monetization
 import user_auth
+from jalsa.web import bp as jalsa_blueprint
 from student_maths import MATHS_PATH, PAPER_URL, PRACTICE, QUESTIONS
 import visitor_analytics
 from cover_images import thumbnail_receipt
@@ -1701,6 +1702,7 @@ seo.install(app, lambda: safe_read(TOOLS_CONFIG_REL), lambda: {'categories': pub
             load_tool_catalog, load_downloads=public_downloads)
 monetization.install(app)
 user_auth.install(app)
+app.register_blueprint(jalsa_blueprint)
 visitor_analytics.install(app, login_required, lambda: safe_read(TOOLS_CONFIG_REL), lambda: safe_read(DOWNLOADS_REL) or [])
 
 if __name__ == "__main__":

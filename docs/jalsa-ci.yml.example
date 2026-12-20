@@ -1,0 +1,37 @@
+name: Jalsa integration
+on:
+  push:
+    branches: [feature/jalsa-authorized-sync]
+  pull_request:
+    paths: ['jalsa/**', 'tests/test_jalsa.py', 'static/assets/js/jalsa.js']
+permissions:
+  contents: read
+jobs:
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: jalsa_ci
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 5432:5432
+        options: --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      JALSA_TEST_URL: postgresql://postgres@127.0.0.1:5432/jalsa_ci
+      PYTHON_DOTENV_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -p test_jalsa.py -v
+      - run: node --check static/assets/js/jalsa.js
+      - name: Check PostgreSQL backup and recovery
+        run: |
+          docker exec "${{ job.services.postgres.id }}" createdb -U postgres restored
+          docker exec "${{ job.services.postgres.id }}" pg_dump -U postgres -Fc jalsa_ci > "$RUNNER_TEMP/test.dump"
+          docker exec -i "${{ job.services.postgres.id }}" pg_restore --exit-on-error -U postgres -d restored < "$RUNNER_TEMP/test.dump"
+          docker exec "${{ job.services.postgres.id }}" psql -U postgres -d restored -c 'SELECT count(*) FROM jalsa_audit'
