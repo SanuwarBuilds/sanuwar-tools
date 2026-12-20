@@ -601,22 +601,3 @@ html[lang="as"] body { line-height: 1.65; }
   .roster input { padding: 7px; min-height: 40px; }
   .roster h2 { font-size: 15px; }
 }
-
-#member-list li:has(.delete-member) {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) fit-content(40%) auto;
-  align-items: center;
-  gap: 6px;
-  padding-block: 5px;
-}
-#member-list li b { max-width: none; }
-.delete-member {
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0 8px;
-  border-radius: 8px;
-  background: #fff1ed;
-  color: #a12b1d;
-  font-size: 13px;
-}
-.delete-member:hover { background: #ffdfd7; }

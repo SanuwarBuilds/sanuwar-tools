@@ -362,12 +362,6 @@ function renderRoster() {
       if (entry.pending) status.className = "outstanding";
       amounts.append(status);
       row.append(identity, amounts);
-      if (key === "member" && !entry.implicit && !entry.origin && (!preview || entry.local)) {
-        const remove = button("Delete", () => deleteEntry(entry));
-        remove.className = "delete-member";
-        remove.setAttribute("aria-label", tr("Delete member") + " · " + name + " · " + entry.id.slice(-6));
-        row.append(remove);
-      }
       fragment.append(row);
     }
     if (!count) fragment.append(node("li", tr(query ? "No matches" : empty)));

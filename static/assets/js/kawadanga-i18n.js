@@ -193,7 +193,6 @@ const assameseLabels = {
   "Discard this local change?": "এই ডিভাইচৰ পৰিৱৰ্তন বাতিল কৰিবনে?",
   "Enter a valid refund up to the payment amount.":
     "জমা ধনৰ সীমাৰ ভিতৰত সঠিক পৰিমাণ লিখক।",
-  Delete: "মচক",
   "Delete member": "সদস্য মচক",
   "This member has payments. Review them in Transaction history before removing the member.":
     "এই সদস্যৰ নামত ধন জমা আছে। সদস্য মচাৰ আগতে লেনদেনৰ বিৱৰণত জমা ধন পৰীক্ষা কৰক।",
