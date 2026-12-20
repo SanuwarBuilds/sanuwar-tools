@@ -4,6 +4,7 @@ import base64
 import hashlib
 import io
 import json
+import logging
 import os
 import re
 import time
@@ -222,7 +223,9 @@ def save(c, change, user, role):
     require(op in ("save", "delete"))
     item = change.get("item")
     require(isinstance(item, dict) and valid_id(item.get("id")))
-    tag = hashlib.sha256(json.dumps(change, sort_keys=True).encode()).hexdigest()
+    # A failed response adds a device-only flag, even if the commit succeeded.
+    payload = {k: v for k, v in change.items() if k != "failed"}
+    tag = hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
     request_id = "kj:" + change["requestId"]
     prior = db.one(c, db.applied, id=request_id)
     if prior:
@@ -383,14 +386,36 @@ def save(c, change, user, role):
             id=request_id, event=EVENT, batch=audit["id"], uid=user["id"], tag=tag
         )
     )
-    if c.dialect.name == "postgresql" and c.scalar(
-        sa.text(
-            "select to_regprocedure('realtime.send(jsonb,text,text,boolean)') is not null"
-        )
-    ):
-        c.execute(
-            sa.text(
-                "select realtime.send(jsonb_build_object('revision', cast(:rev as bigint)), 'changed', 'kawadanga-report', false)"
-            ),
-            {"rev": revision},
+    if c.dialect.name == "postgresql":
+        notify_report(c, revision)
+
+
+def notify_report(c, revision):
+    # The dashboard also polls. A failed broadcast must not roll back the ledger.
+    try:
+        with c.begin_nested():
+            if not c.scalar(
+                sa.text(
+                    "select exists (select 1 from pg_namespace where nspname = 'realtime' "
+                    "and has_schema_privilege(oid, 'USAGE'))"
+                )
+            ):
+                return
+            if c.scalar(
+                sa.text(
+                    "select to_regprocedure('realtime.send(jsonb,text,text,boolean)') is not null"
+                )
+            ):
+                c.execute(
+                    sa.text(
+                        "select realtime.send(jsonb_build_object('revision', cast(:rev as bigint)), 'changed', 'kawadanga-report', false)"
+                    ),
+                    {"rev": revision},
+                )
+    except sa.exc.DBAPIError as error:
+        if error.connection_invalidated:
+            raise
+        logging.getLogger(__name__).warning(
+            "Jalsa broadcast failed, using polling (SQLSTATE %s)",
+            getattr(error.orig, "sqlstate", None),
         )

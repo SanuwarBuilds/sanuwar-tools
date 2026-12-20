@@ -6,16 +6,34 @@ import time
 import unittest
 import zipfile
 from concurrent.futures import ThreadPoolExecutor
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 from sqlalchemy.exc import DBAPIError
 
 from app import app
-from jalsa import store
+from jalsa import kawadanga, store
 from jalsa.ledger import COLLECTOR, TREASURER
 
 ROOT = "/jalsa-management"
 DATE = "2026-12-20"
+
+
+class BroadcastTest(unittest.TestCase):
+    def test_restricted_role_skips_realtime_lookup(self):
+        connection = MagicMock()
+        connection.scalar.return_value = False
+        kawadanga.notify_report(connection, 1)
+        connection.scalar.assert_called_once()
+        connection.execute.assert_not_called()
+
+    def test_broadcast_error_rolls_back_only_savepoint(self):
+        connection = MagicMock()
+        connection.execute.side_effect = DBAPIError(None, None, Exception())
+        with self.assertLogs("jalsa.kawadanga", level="WARNING"):
+            kawadanga.notify_report(connection, 1)
+        savepoint = connection.begin_nested.return_value
+        self.assertIs(savepoint.__exit__.call_args.args[0], DBAPIError)
+        connection.rollback.assert_not_called()
 
 
 class JalsaTest(unittest.TestCase):
@@ -475,6 +493,9 @@ class JalsaTest(unittest.TestCase):
             first = change(item)
             report = write(first, token)
             self.assertEqual(write(first, token)["entries"], report["entries"])
+            self.assertEqual(
+                write(dict(first, failed=True), token)["entries"], report["entries"]
+            )
             mid = next(r["member"] for r in report["entries"] if r["id"] == item["id"])
             self.assertNotIn("private", client.get(ROOT + "/report-feed").text)
             second = dict(row("Membership", 70000), member=mid)
