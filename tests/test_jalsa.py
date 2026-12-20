@@ -552,8 +552,15 @@ class JalsaTest(unittest.TestCase):
             write(change(row("Donation", 100)), token, 403)
             one = change(row("Donation", 50000))
             token = submit(self.a, {"code": code, "publishId": one["requestId"]})
-            write(one, token)
+            published = write(one, token)
             write(change(row("Donation", 50000)), token, 403)
+            entry = one["item"]
+            deletion = change(entry, version(published, entry), "delete")
+            token = submit(self.a, {"code": code, "publishId": deletion["requestId"]})
+            deleted = write(deletion, token)
+            self.assertFalse(deleted["role"])
+            self.assertNotIn(entry["id"], [r["id"] for r in deleted["entries"]])
+            write(deletion, token, 403)
             for _ in range(5):
                 submit(self.a, {"code": "bad"}, 403)
             submit(self.a, {"code": code}, 429)

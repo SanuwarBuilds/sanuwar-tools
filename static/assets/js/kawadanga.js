@@ -160,19 +160,31 @@ function forget(change) {
   if (current && (current.requestId || current.id) === change.requestId)
     localStorage.removeItem(key);
 }
+function deletionLabel(item) {
+  return [
+    item.kind, item.label, item.date,
+    item.amount ? money(item.amount) : "", "ID " + item.id.slice(-8),
+  ].filter(Boolean).join(" · ");
+}
 function authorize(change = null) {
+  const deleting = change?.op === "delete";
   if (
-    change &&
+    change && !deleting &&
     !confirm(
       "Publish only this " +
-        (change.op === "delete" ? "deletion" : change.item.kind + " entry") +
+        change.item.kind + " entry" +
         " to the official report?",
     )
   )
     return;
   const form = $id("authorize");
-  $id("auth-title").textContent = change ? "Publish Entry" : "Enable Data Sync";
-  $id("consent").textContent = change
+  $id("auth-title").textContent = deleting ? "Delete Entry" : change ? "Publish Entry" : "Enable Data Sync";
+  $id("authorize").querySelector("button.primary").textContent =
+    deleting ? "Confirm deletion" : "Confirm authorisation";
+  $id("consent").textContent = deleting
+    ? "Delete " + deletionLabel(change.item) +
+      " from the official report? Enter the PIN for this deletion only. Data Sync will stay off."
+    : change
     ? "This changes the official report once. Sync will remain off."
     : "Only new actions will sync for up to 15 minutes. Saved drafts stay on this device.";
   $id("error").textContent = "";
@@ -196,7 +208,7 @@ function authorize(change = null) {
         token = "";
         forget(change);
         accept(result);
-        message("Entry published. Data Sync is off.");
+        message(deleting ? "Entry deleted. Data Sync is off." : "Entry published. Data Sync is off.");
       } else if ($id("access").open) {
         token = data.token;
         expires = Date.now() + data.seconds * 1000;
@@ -259,6 +271,10 @@ async function save(item, previous, op = "save", reason = "") {
   }
   if (!previous?.local && localStorage.getItem(key))
     throw Error("Review the existing local change first.");
+  if (op === "delete" && !previous?.local && !send) {
+    authorize(change);
+    return;
+  }
   localStorage.setItem(key, JSON.stringify(change));
   if (!send) {
     local = true;
@@ -273,7 +289,7 @@ async function save(item, previous, op = "save", reason = "") {
     local = false;
     preview = false;
     accept(data);
-    message("Official report updated.");
+    message(op === "delete" ? "Entry deleted from the official report." : "Official report updated.");
   } catch (error) {
     change.failed = true;
     local = true;
@@ -421,8 +437,9 @@ function actions(row) {
   if (!legacy && !row.deleted) {
     const remove = button("Delete Entry", async () => {
       if (
+        (row.local || active()) &&
         !confirm(
-          "Delete this entry " +
+          "Delete " + deletionLabel(row) + " " +
             (active() && !row.local
               ? "from the official report?"
               : "on this device only?"),
@@ -450,13 +467,13 @@ function actions(row) {
         alert(error.message);
       }
     });
-    remove.disabled = !writable;
+    if (!writable) remove.textContent = "Delete Entry (PIN)";
     menu.append(remove);
   }
   if (row.local) {
     const change = pending.find((c) => c.item.id === row.id);
     if (change) {
-      menu.append(button("Publish Entry", () => authorize(change)));
+      menu.append(button(change.op === "delete" ? "Confirm deletion" : "Publish Entry", () => authorize(change)));
       if (change.version || change.failed)
         menu.append(
           button("Discard change", () => {
