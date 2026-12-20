@@ -37,6 +37,7 @@ from .ledger import (
     OPTIONS,
     ROLES,
     SECTIONS,
+    TREASURER,
     Problem,
     actions,
     calculate,
@@ -107,6 +108,8 @@ def authenticate():
         "jalsa.report_feed",
         "jalsa.authorize_report",
         "jalsa.sync_report",
+        "jalsa.cashbook_history",
+        "jalsa.report_receipt",
     ):
         return
     g.u = session.get("jalsa_user")
@@ -172,7 +175,6 @@ def dashboard():
         categories=kawadanga.CATEGORIES,
         methods=kawadanga.METHODS,
         postal=os.getenv("KAWADANGA_POSTAL", ""),
-        signed_in=bool(report_user()),
     )
 
 
@@ -721,17 +723,43 @@ def report_user():
         return session.get("jalsa_user")
 
 
+def report_access(c, *, writing=False):
+    """A dashboard PIN never grants access to the separate committee workspace."""
+    access = session.get("kawadanga_access") or []
+    if (
+        len(access) == 4
+        and access[1] > time.time()
+        and access[2].startswith("pin:")
+        and hmac.compare_digest(access[0], request.headers.get("X-Jalsa-Sync", ""))
+    ):
+        if access[3]:
+            require(
+                writing
+                and isinstance(g.b.get("change"), dict)
+                and g.b["change"].get("requestId") == access[3],
+                "Different draft",
+                403,
+            )
+            session.pop("kawadanga_access", None)
+        user = report_user()
+        if user and kawadanga.permission(c, user) == ADMIN:
+            return ADMIN, user
+        return TREASURER, {"id": access[2], "name": "Sync " + access[2][4:12]}
+    require(not writing, "Turn on Data Sync again to publish.", 403)
+    return "", None
+
+
 @bp.get("/report-feed")
 def report_feed():
-    user = report_user()
     with db.transaction(database()) as c:
-        return jsonify(kawadanga.feed(c, kawadanga.permission(c, user), user))
+        role, user = report_access(c)
+        return jsonify(kawadanga.feed(c, role, user))
 
 
 @bp.get("/receipt/<key>")
 def report_receipt(key):
     with db.transaction(database()) as c:
-        require(kawadanga.permission(c, g.u), "Access denied", 403)
+        require(report_access(c)[0], "Access denied", 403)
         row = db.one(c, db.files, id=key, event=kawadanga.EVENT)
         require(row, "Receipt unavailable", 404)
         return send_file(
@@ -745,50 +773,28 @@ def authorize_report():
     code = g.b.get("code")
     if code is None:
         return {"ok": True}
-    user = report_user()
-    require(user, "Sign in with a committee account first.", 401)
-    expected = os.environ.get("KAWADANGA_SYNC_HASH", "")
+    expected = os.environ.get("KAWADANGA_PIN_HASH", "")
     require(expected.startswith("scrypt:"), "Sync is not configured.", 503)
+    address = hashlib.sha256((request.remote_addr or "unknown").encode()).hexdigest()
     with db.transaction(database(), True) as c:
-        role = kawadanga.permission(c, user)
-        require(
-            role, "An administrator or treasurer with sync access is required.", 403
-        )
-        accepted = kawadanga.authorize(c, user["id"], code, expected)
+        accepted = kawadanga.authorize(c, "ip:" + address, code, expected)
     require(accepted, "Incorrect code. Drafts are still on this device.", 403)
     token = secrets.token_urlsafe(32)
-    expiry = min(int(time.time()) + 900, int(session["jalsa_signed_at"]) + 7200)
+    expiry = int(time.time()) + 900
     publish_id = g.b.get("publishId")
     require(publish_id is None or valid_id(publish_id))
-    session["kawadanga_access"] = [token, expiry, user["id"], publish_id]
+    actor = session.setdefault("cashbook_device", "pin:" + db.ident())
+    session["kawadanga_access"] = [token, expiry, actor, publish_id]
     return {"token": token, "seconds": expiry - int(time.time())}
 
 
 @bp.post("/report-sync")
 def sync_report():
-    access = session.get("kawadanga_access") or []
-    user = report_user()
-    require(
-        user
-        and len(access) == 4
-        and access[1] > time.time()
-        and access[2] == user["id"]
-        and hmac.compare_digest(access[0], request.headers.get("X-Jalsa-Sync", "")),
-        "Turn on Data sync again to publish.",
-        403,
-    )
     with db.transaction(database(), True) as c:
-        role = kawadanga.permission(c, user)
-        require(role, "Access denied", 403)
-        if access[3]:
-            require(
-                isinstance(g.b.get("change"), dict)
-                and g.b["change"].get("requestId") == access[3],
-                "Different draft",
-                403,
-            )
-            session.pop("kawadanga_access", None)
+        role, user = report_access(c, writing=True)
         kawadanga.save(c, g.b.get("change"), user, role)
+        if "kawadanga_access" not in session:
+            return jsonify(kawadanga.feed(c))
         return jsonify(kawadanga.feed(c, role, user))
 
 
@@ -796,7 +802,7 @@ def sync_report():
 def cashbook_history(key):
     require(valid_id(key))
     with db.transaction(database()) as c:
-        require(kawadanga.permission(c, g.u), "Access denied", 403)
+        require(report_access(c)[0], "Access denied", 403)
         query = (
             sa.select(db.audit)
             .filter_by(event=kawadanga.EVENT)

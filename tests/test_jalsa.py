@@ -398,7 +398,7 @@ class JalsaTest(unittest.TestCase):
         self.publish(self.a)
         self.assertEqual(self.totals()["members"], 2)
 
-    def test_public_report_requires_separate_sync_permission(self):
+    def test_public_report_pin_without_committee_login(self):
         from werkzeug.security import generate_password_hash
 
         client = app.test_client()
@@ -444,12 +444,25 @@ class JalsaTest(unittest.TestCase):
         with patch.dict(
             os.environ,
             {
-                "KAWADANGA_SYNC_HASH": generate_password_hash(code),
+                "KAWADANGA_PIN_HASH": generate_password_hash(code),
                 "KAWADANGA_EVENT_ID": self.e,
             },
         ):
+            result = client.post(auth, json={"code": code}, headers=headers)
+            self.assertEqual(result.status_code, 200)
+            pin_headers = {**headers, "X-Jalsa-Sync": result.json["token"]}
             self.assertEqual(
-                client.post(auth, json={"code": code}, headers=headers).status_code, 401
+                client.get(ROOT + "/report-feed", headers=pin_headers).json["role"],
+                TREASURER,
+            )
+            self.assertEqual(
+                client.get(self.url + "state", headers=pin_headers).status_code, 401
+            )
+            self.assertEqual(
+                client.post(auth, json={}, headers=headers).status_code, 200
+            )
+            self.assertEqual(
+                client.post(sync, json={}, headers=pin_headers).status_code, 403
             )
             self.assertEqual(self.a.post(auth, json={"code": code}).status_code, 403)
             submit(self.a, {"code": "bad"}, 403)
@@ -498,13 +511,16 @@ class JalsaTest(unittest.TestCase):
             refund = change(dict(item, member=mid, amount=25000), version(result, item))
             refund["reason"] = "Refund"
             write(refund, token)
-            history = self.a.get(ROOT + "/cashbook-history/" + item["id"])
+            history = self.a.get(
+                ROOT + "/cashbook-history/" + item["id"],
+                headers={"X-Jalsa-Sync": token},
+            )
             self.assertEqual(history.status_code, 200)
             self.assertTrue(
                 any(row["action"] == "Refund" for row in history.json["items"])
             )
             self.assertEqual(
-                client.get(ROOT + "/cashbook-history/" + item["id"]).status_code, 401
+                client.get(ROOT + "/cashbook-history/" + item["id"]).status_code, 403
             )
             with self.a.session_transaction() as sess:
                 access = sess["kawadanga_access"]

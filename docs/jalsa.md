@@ -2,7 +2,7 @@
 
 ## Kawadanga public report
 
-The homepage opens the public cashbook at /jalsa-management. The private workspace is at /jalsa-management/committee. Sync requires an active committee account with a Super Admin or Treasurer grant and sync permission for the original Uttar Kawadanga event. Set KAWADANGA_EVENT_ID if its name changes. Configure KAWADANGA_SYNC_HASH as a Werkzeug scrypt digest of a six-digit code and KAWADANGA_POSTAL separately for the report address. Rotate the code independently of the committee PIN.
+The homepage opens the public cashbook at /jalsa-management. The private workspace is at /jalsa-management/committee. Cashbook sync requires only the six-digit code. A separate Super Admin session is needed for private PDF exports and historical income classification. Set KAWADANGA_EVENT_ID if its name changes. Configure KAWADANGA_PIN_HASH as a Werkzeug scrypt digest of a six-digit code and KAWADANGA_POSTAL separately for the report address. Rotate the code independently of the committee PIN.
 
 Sync starts off. Authorisation covers new actions for up to 15 minutes. Existing drafts stay on this browser until explicitly published one at a time with fresh authorisation. The local preview overlays pending changes. Losing browser storage removes unsynced entries. Corrections and reversals use the existing records, applied-operation and immutable audit tables. Public reports omit contact information, receipts and private notes. Notifications on the Supabase Realtime channel contain only the revision. Browsers reload the report through Flask.
 

@@ -97,7 +97,7 @@ async function request(path, body) {
       .getAttribute("content"),
   };
   if (body) headers["Content-Type"] = "application/json";
-  if (path === "report-sync") headers["X-Jalsa-Sync"] = token;
+  if (token && path !== "report-authorize") headers["X-Jalsa-Sync"] = token;
   const res = await fetch(apiRoot + path, {
     headers,
     method: body ? "POST" : "GET",
@@ -112,13 +112,16 @@ async function request(path, body) {
   return data;
 }
 function accept(data) {
+  if (data.role && !active()) return;
   if (!snapshot || data.revision >= snapshot.revision) snapshot = data;
   if (!data.role && token) off();
   render();
 }
 async function refresh() {
   try {
+    const currentToken = token;
     const data = await request("report-feed");
+    if (currentToken !== token) return;
     if (data.revision !== snapshot?.revision || data.role !== snapshot?.role)
       accept(data);
   } catch {
@@ -132,6 +135,15 @@ function off() {
   clearTimeout(timer);
   expires = 0;
   token = "";
+  if (snapshot?.role) {
+    snapshot = null;
+    for (const dialog of [$id("details"), $id("members"), $id("editor")]) dialog.close();
+    $id("info").replaceChildren();
+    $id("people").replaceChildren();
+    $id("fields").replaceChildren();
+    render();
+    refresh();
+  }
   $id("sync").setAttribute("aria-checked", "false");
   message("Data Sync is off. Changes stay on this device.");
 }
@@ -149,13 +161,6 @@ function forget(change) {
     localStorage.removeItem(key);
 }
 function authorize(change = null) {
-  if (!snapshot?.role) {
-    window.scrollTo({ top: 0 });
-    message(
-      "Sign in as a committee administrator or treasurer with sync permission.",
-    );
-    return;
-  }
   if (
     change &&
     !confirm(
@@ -197,7 +202,8 @@ function authorize(change = null) {
         expires = Date.now() + data.seconds * 1000;
         timer = setTimeout(off, data.seconds * 1000);
         $id("sync").setAttribute("aria-checked", "true");
-        message("Data Sync on. Older drafts remain local.");
+        await refresh();
+        if (active()) message("Data Sync on. Older drafts remain local.");
       }
       $id("access").close();
     } catch (error) {
@@ -490,10 +496,21 @@ function details(row) {
     info.append(node("p", key + " · " + text));
   }
   if (row.bill) {
-    const a = node("a", "Open receipt");
-    a.href = apiRoot + "receipt/" + row.bill;
-    a.target = "_blank";
-    info.append(a);
+    info.append(
+      button("Download receipt", async () => {
+        const response = await fetch(apiRoot + "receipt/" + row.bill, {
+          headers: { "X-Jalsa-Sync": token },
+          cache: "no-store",
+        });
+        if (!response.ok)
+          return alert("Enable Data Sync again to view this receipt.");
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(await response.blob());
+        link.download = "receipt.jpg";
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+      }),
+    );
   }
   if (row.receipt) {
     const a = node("a", "Download local receipt");
