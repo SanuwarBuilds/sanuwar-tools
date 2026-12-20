@@ -546,6 +546,27 @@ class JalsaTest(unittest.TestCase):
                     r["version"] for r in result["entries"] if r["id"] == item["id"]
                 )
 
+            pledge = dict(row("Donation", 0), pledge=45675)
+            write(change(dict(pledge, anonymous=True)), token, 400)
+            write(change(dict(pledge, label=" ")), token, 400)
+            write(change(dict(pledge, pledge=-1)), token, 400)
+            write(change(row("Donation", 0)), token, 400)
+            write(change(dict(row("Membership", 10), pledge=100)), token, 400)
+            result = write(change(pledge), token)
+            pledged_version = version(result, pledge)
+            part = dict(row("Donation", 5675), pledgeId=pledge["id"])
+            result = write(change(part), token)
+            write(change(pledge, pledged_version, "delete"), token, 409)
+            write(change(dict(pledge, pledge=5000), pledged_version), token, 409)
+            final = dict(row("Donation", 40000), pledgeId=pledge["id"])
+            result = write(change(final), token)
+            write(change(dict(row("Donation", 1), pledgeId=pledge["id"])), token, 409)
+            for payment in [final, part, pledge]:
+                result = write(
+                    change(payment, version(result, payment), "delete"), token
+                )
+            write(change(dict(row("Donation", 1), pledgeId=pledge["id"])), token, 409)
+
             for entry in [
                 second,
                 row("Donation", 30000),

@@ -247,6 +247,15 @@ async function exportLedger(s, data, mode) {
     await summary([[title, money(total)]]);
   }
   await summary([["Total donations", money(s.direct + s.extra)]]);
+  if (s.promises.length) {
+    await heading("Donation pledges");
+    await table(
+      ["Date", "Donor", "Promised", "Received", "Pending"],
+      [16, 30, 18, 18, 18],
+      s.promises.map((r) => [r.date, label(r), money(r.pledge), money(r.paid), money(r.pending)]),
+    );
+    await summary([["Pending donations", money(s.donationPending)]]);
+  }
   await heading("E   Expenses by category");
   let serial = 0;
   for (const [name, total] of s.categories) {

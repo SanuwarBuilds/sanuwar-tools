@@ -6,10 +6,10 @@
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
 <title>Kawadanga Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=2">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=3">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=5"></script>
+<script defer src="/assets/js/{{ script }}.js?v=6"></script>
 {% endfor %}
 </head>
 <body>
@@ -31,6 +31,13 @@
 {% for kind in ['Membership','Donation','Expense'] %}<button data-add="{{ kind }}">＋ Add {{ kind }}</button>{% endfor %}
 <button class="primary" id="pdf">Export Complete PDF Report ↓</button>
 </div>
+<section id="dues" class="breakdown" hidden>
+<div class="bar"><h2>Pending payments</h2><strong id="due-total"></strong></div>
+<p id="due-empty" hidden>No pending membership fees or donations.</p>
+<div class="columns" id="due-list">
+<div id="member-dues"></div><div id="donor-dues"></div>
+</div>
+</section>
 <div class="columns">
 <section class="breakdown"><h2>Membership overview</h2>
 <div class="bar"><span id="percent"></span><button data-add="Member">＋ Register member</button></div>

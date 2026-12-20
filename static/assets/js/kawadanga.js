@@ -263,6 +263,8 @@ async function save(item, previous, op = "save", reason = "") {
     !snapshot?.entries.some((row) => row.id === item.id)
   ) {
     const linked = pending.find((c) => c.item.id === item.id)?.item.newMember;
+    if (pending.some((c) => c.item.pledgeId === item.id))
+      throw Error("Remove linked donor payments first.");
     if (linked && pending.some((c) => c.item.member === linked))
       throw Error("Remove linked installments first.");
     localStorage.removeItem(key);
@@ -306,12 +308,42 @@ function summaryLine(target, title, value) {
   row.append(node("b", value));
   target.append(row);
 }
+function renderDues(s) {
+  const total = s.pending + s.donationPending;
+  $id("dues").hidden = !snapshot;
+  $id("due-list").hidden = !total;
+  $id("due-empty").hidden = !!total;
+  $id("due-total").textContent = money(total);
+  function group(id, title, entries, sum, kind) {
+    const target = $id(id);
+    target.replaceChildren();
+    summaryLine(target, title, money(sum));
+    if (!sum) target.append(node("small", "All clear"));
+    for (const entry of entries.filter((e) => e.pending > 0)) {
+      const row = node("div");
+      row.className = "row due-person";
+      const name = node("span", entry.label);
+      const expected = entry.pledge || initialFee;
+      name.append(node("small", money(entry.paid) + " of " + money(expected) +
+        " paid · " + entry.id.slice(-6)));
+      row.append(name, node("b", money(entry.pending)));
+      if (!preview && !entry.implicit) {
+        row.append(button("Record payment", () => edit(kind, null,
+          kind === "Membership" ? entry.id : "", entry)));
+      }
+      target.append(row);
+    }
+  }
+  group("member-dues", "Members", s.people, s.pending, "Membership");
+  group("donor-dues", "Donors", s.promises, s.donationPending, "Donation");
+}
 function render() {
   readPending();
   const rows = snapshot?.entries || [];
   official = calculateLedger(rows);
   projected = calculateLedger(merge(rows, pending));
   const s = preview ? projected : official;
+  renderDues(s);
   $id("scope").textContent = preview
     ? "Unofficial local preview"
     : "Official report";
@@ -342,6 +374,7 @@ function render() {
   for (const [label, value] of [
     ["Membership", money(s.fees)],
     ["Donations", money(s.direct + s.extra)],
+    ["Pending donations", money(s.donationPending)],
     ["Cash received", money(s.cash)],
     ["Online received", money(s.online)],
     ["Donors", s.donors],
@@ -380,7 +413,7 @@ function actions(row) {
   const writable = row.local || snapshot?.role;
   if (
     writable &&
-    !row.deleted &&
+    !row.deleted && row.amount > 0 &&
     ["Donation", "Membership"].includes(row.kind)
   ) {
     menu.append(
@@ -420,7 +453,7 @@ function actions(row) {
         ])
           delete item[key];
         try {
-          await save(item, row, item.amount ? "save" : "delete", "Refund");
+          await save(item, row, item.amount || item.pledge ? "save" : "delete", "Refund");
         } catch (error) {
           alert(error.message);
         }
@@ -452,6 +485,8 @@ function actions(row) {
           projected.people.find((m) => m.id === row.id)?.history.length
         )
           throw Error("Reverse the member’s payments first.");
+        if (row.pledge && projected.donations.some((d) => d.pledgeId === row.id))
+          throw Error("Reverse the linked payments before deleting this pledge.");
         await save(
           {
             id: row.id,
@@ -500,6 +535,7 @@ function details(row) {
       continue;
     const text = [
       "amount",
+      "pledge",
       "paid",
       "fee",
       "pending",
@@ -700,6 +736,12 @@ function renderHistory() {
           .join(" · "),
       ),
     );
+    if (row.pledge) {
+      const pledge = (local ? projected : official).promises.find((p) => p.id === row.id);
+      if (pledge) article.append(node("strong", "Promised " + money(pledge.pledge) +
+        " · Received " + money(pledge.paid) + " · Pending " + money(pledge.pending)));
+    }
+    if (row.pledgeId) article.append(node("small", "Payment for pledge " + row.pledgeId.slice(-6)));
     if (row.reason) article.append(node("strong", row.reason));
     if (row.kind === "Income")
       article.append(
@@ -731,7 +773,7 @@ function renderHistory() {
     list.append(article);
   });
 }
-function edit(kind, row = null, memberId = "") {
+function edit(kind, row = null, memberId = "", due = null) {
   const form = $id("entry"),
     fields = $id("fields");
   const originalKind = kind;
@@ -739,6 +781,12 @@ function edit(kind, row = null, memberId = "") {
   const willSync = active() && !isLocal;
   const formToken = token;
   const initial = row || {};
+  const pledgeId = initial.pledgeId || (kind === "Donation" ? due?.id : "");
+  const account = willSync ? official : projected;
+  const parent = account.promises.find((p) => p.id === pledgeId);
+  const linked = account.promises.find((p) => p.id === initial.id);
+  const alreadyPaid = linked ? linked.paid - linked.amount : 0;
+  if (pledgeId && !parent) return alert("Publish the donation pledge first.");
   const original = pending.find((c) => c.item.id === row?.id)?.item;
   const id = row?.id || uid();
   /** @param {string | Array<string | string[]>} type */
@@ -849,6 +897,9 @@ function edit(kind, row = null, memberId = "") {
     } else if (kind === "Member") {
       field("label", "Member name (optional)");
       field("phone", "Phone number", "tel");
+    } else if (kind === "Donation" && parent) {
+      fields.append(node("strong", parent.label + " · " + money(parent.pending) + " pending"));
+      field("collector", "Collected by");
     } else if (kind === "Donation") {
       const anon = /** @type {HTMLInputElement} */ (
         field("anonymous", "Anonymous donation", "checkbox")
@@ -899,10 +950,10 @@ function edit(kind, row = null, memberId = "") {
       const amount = /** @type {HTMLInputElement} */ (
         field(
           "amount",
-          kind === "Membership" ? "Amount received (₹)" : kind + " amount (₹)",
+          kind === "Expense" ? "Expense amount (₹)" : "Amount received (₹)",
           "number",
           true,
-          initial.amount ? initial.amount / 100 : "",
+          initial.amount != null ? initial.amount / 100 : due ? due.pending / 100 : "",
         )
       );
       amount.min = "0.01";
@@ -910,6 +961,42 @@ function edit(kind, row = null, memberId = "") {
       amount.max = "100000000";
       amount.inputMode = "decimal";
       amount.readOnly = originalKind === "Income";
+      if (parent) amount.max = String((parent.pending + (initial.amount || 0)) / 100);
+      if (kind === "Donation" && !parent) {
+        const pledge = /** @type {HTMLInputElement} */ (field(
+          "pledge", "Total promised (₹)", "number", !!alreadyPaid,
+          initial.pledge ? initial.pledge / 100 : "",
+        ));
+        pledge.placeholder = "Optional for paid donations";
+        pledge.inputMode = "decimal";
+        pledge.step = "0.01";
+        pledge.min = "0.01";
+        pledge.max = "100000000";
+        const hint = node("p");
+        hint.className = "pledge-note";
+        hint.setAttribute("aria-live", "polite");
+        fields.append(hint);
+        const anon = /** @type {HTMLInputElement} */ (fields.querySelector('[name="anonymous"]'));
+        const name = /** @type {HTMLInputElement} */ (fields.querySelector('[name="label"]'));
+        const update = () => {
+          const promised = Math.round(Number(pledge.value) * 100);
+          const left = promised - alreadyPaid - Math.round(Number(amount.value) * 100);
+          amount.min = promised ? "0" : "0.01";
+          anon.disabled = !!promised || !!alreadyPaid;
+          pledge.disabled = anon.checked;
+          name.required = !!promised;
+          name.setCustomValidity(promised && (!name.value.trim() || name.value.trim().toLowerCase() === "anonymous")
+            ? "Enter the donor’s name for a pledge." : "");
+          pledge.setCustomValidity(promised && left < 0 ? "The promised total must cover all payments." : "");
+          hint.hidden = anon.checked;
+          hint.textContent = promised
+            ? (alreadyPaid ? money(alreadyPaid) + " in later payments · " : "") +
+              (left < 0 ? "Payments exceed the promised total." : "Pending " + money(left) + (left ? " · The donor name and balance will be public after sync." : ""))
+            : "For a pending donation, enter the donor’s name and total promised. Enter 0 received if unpaid.";
+        };
+        for (const input of [amount, pledge, anon, name]) input.addEventListener("input", update);
+        update();
+      }
       field(
         "date",
         kind === "Membership" ? "Payment date" : kind + " date",
@@ -929,7 +1016,7 @@ function edit(kind, row = null, memberId = "") {
     }
   }
   build();
-  $id("title").textContent = (row ? "Edit " : "Add ") + originalKind;
+  $id("title").textContent = due ? "Record payment · " + due.label : (row ? "Edit " : "Add ") + originalKind;
   $id("notice").textContent = willSync
     ? "This will update the official report."
     : "Local Only · Saved in this browser.";
@@ -946,6 +1033,11 @@ function edit(kind, row = null, memberId = "") {
     if (kind === "Membership" && !item.member)
       item.newMember = original?.newMember || uid();
     if (item.amount) item.amount = Math.round(Number(item.amount) * 100);
+    if (item.pledge) item.pledge = Math.round(Number(item.pledge) * 100);
+    if (parent) {
+      item.pledgeId = parent.id;
+      item.label = parent.label;
+    }
     if (item.anonymous) item.anonymous = true;
     if (kind === "Donation" && !item.label) item.label = "Anonymous";
     if (item.category === "Custom Category")

@@ -16,6 +16,11 @@ const money = (value) =>
 const tempName = (id) => "Member " + id.slice(0, 10).toUpperCase();
 
 function calculateLedger(rows) {
+  const pledges = new Map();
+  for (const row of rows) {
+    if (row.kind === "Donation" && row.pledge)
+      pledges.set(row.id, { ...row, paid: row.amount });
+  }
   const members = new Map(),
     donors = new Set(),
     categories = new Map();
@@ -92,9 +97,14 @@ function calculateLedger(rows) {
         donors.add("member:" + id);
       }
     } else if (item.kind === "Donation") {
+      const parent = pledges.get(item.pledgeId);
+      if (parent) {
+        parent.paid += n;
+        item.label = parent.label;
+      }
       item.label = item.anonymous || !item.label ? "Anonymous" : item.label;
       direct += n;
-      donors.add(
+      if (n) donors.add(
         item.label === "Anonymous" ? item.id : item.label.trim().toLowerCase(),
       );
       donations.push({ ...item, source: "Direct Donation" });
@@ -111,6 +121,9 @@ function calculateLedger(rows) {
     balance += item.kind === "Expense" ? -n : n;
     ledger.push({ ...item, balance });
   }
+  const promises = [...pledges.values()];
+  for (const pledge of promises) pledge.pending = Math.max(0, pledge.pledge - pledge.paid);
+  const donationPending = promises.reduce((sum, p) => sum + p.pending, 0);
   const people = [...members.values()];
   for (const m of people) {
     m.fee = Math.min(initialFee, m.paid);
@@ -123,6 +136,8 @@ function calculateLedger(rows) {
   const expected = people.length * initialFee;
   return {
     people,
+    promises,
+    donationPending,
     full,
     unpaid,
     partial: people.length - full - unpaid,

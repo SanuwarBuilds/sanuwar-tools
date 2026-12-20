@@ -477,3 +477,12 @@ input[type="checkbox"] {
     gap: 8px;
   }
 }
+#dues { border-top: 4px solid #ce892e; margin: 18px 0; }
+#dues .columns { margin: 12px 0 0; }
+#due-total, #dues .due-person b { color: #914808; overflow-wrap: anywhere; }
+#due-total { font-size: 1.3rem; }
+#dues .row:first-child { font-weight: 700; }
+.due-person { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; }
+.due-person small, #dues > .columns small { color: var(--muted); }
+.due-person button { grid-column: 1/-1; justify-self: start; text-decoration: underline; text-underline-offset: 4px; }
+.pledge-note { grid-column: 1/-1; background: #fff3dd; border-radius: 10px; color: #754008; padding: 10px 12px; }

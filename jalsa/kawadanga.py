@@ -151,7 +151,7 @@ def validate(item):
         isinstance(item, dict)
         and set(item)
         <= (TEXT - {"createdBy", "modifiedBy", "bill"})
-        | {"amount", "anonymous", "receipt"}
+        | {"amount", "anonymous", "receipt", "pledge", "pledgeId"}
     )
     for key in TEXT.intersection(item):
         require(
@@ -168,8 +168,24 @@ def validate(item):
     if kind == "Member":
         require(set(item) <= {"id", "kind", "label", "phone"})
         return
+    if "pledge" in item or "pledgeId" in item:
+        require(
+            kind == "Donation" and not item.get("anonymous"), "Choose a named donation."
+        )
+        if "pledge" in item:
+            require(
+                "pledgeId" not in item
+                and type(item["pledge"]) is int
+                and 0 < item["pledge"] <= 10_000_000_000
+                and item.get("label")
+                and item["label"].casefold() != "anonymous",
+                "Enter a donor name and a positive promised amount.",
+            )
+        else:
+            require(valid_id(item["pledgeId"]), "Invalid donation link.")
     require(
-        type(item.get("amount")) is int and 0 < item["amount"] <= 10_000_000_000,
+        type(item.get("amount")) is int
+        and (0 if "pledge" in item else 1) <= item["amount"] <= 10_000_000_000,
         "Invalid amount",
     )
     require(item.get("method") in METHODS, "Choose a payment method.")
@@ -190,6 +206,48 @@ def validate(item):
             item["label"] = "Anonymous"
             for field in ("phone", "village"):
                 item.pop(field, None)
+
+
+def check_pledge(c, item, old, deleting):
+    # The transaction holds the report write lock, including for concurrent installments.
+    if deleting:
+        if old.get("pledge"):
+            require(
+                not any(r.get("pledgeId") == old["id"] for r in records(c).values()),
+                "Reverse the linked payments before deleting this pledge.",
+                409,
+            )
+        return
+    if old:
+        require(
+            item.get("pledgeId") == old.get("pledgeId"), "Payment link cannot change."
+        )
+    if not (item.get("pledgeId") or item.get("pledge") or old.get("pledge")):
+        return
+    rows = records(c)
+    key = item.get("pledgeId", item["id"])
+    parent = rows.get(key) if "pledgeId" in item else item
+    installments = sum(
+        r["amount"]
+        for r in rows.values()
+        if r.get("pledgeId") == key and r["id"] != item["id"]
+    )
+    if "pledgeId" in item:
+        require(
+            parent and parent.get("pledge") and key != item["id"],
+            "Publish the donor pledge first.",
+            409,
+        )
+        item["label"] = parent["label"]
+        installments += item["amount"]
+    elif not item.get("pledge"):
+        require(not installments, "Keep the pledge while payments are linked.", 409)
+        return
+    require(
+        parent["amount"] + installments <= parent["pledge"],
+        "Payments exceed the promised amount. Refresh and review the balance.",
+        409,
+    )
 
 
 def receipt(c, encoded, uid):
@@ -274,7 +332,7 @@ def save(c, change, user, role):
             old.get("kind") in ("Membership", "Donation")
             and type(item.get("amount")) is int
             and 0 <= item["amount"] < old["amount"]
-            and (op == "delete") == (item["amount"] == 0),
+            and (op == "delete") == (item["amount"] == 0 and not old.get("pledge")),
             "Invalid refund",
         )
 
@@ -302,9 +360,11 @@ def save(c, change, user, role):
                 "Reverse the member’s payments before deleting their record.",
                 409,
             )
+        check_pledge(c, item, old, True)
         item = dict(old)
     else:
         validate(item)
+        check_pledge(c, item, old, False)
         if item["kind"] == "Expense":
             if item.get("receipt"):
                 item["bill"] = receipt(c, item.pop("receipt"), user["id"])

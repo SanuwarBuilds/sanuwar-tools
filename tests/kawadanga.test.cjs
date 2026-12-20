@@ -66,3 +66,21 @@ test("cashbook balances exclude unclassified income and count each paise once", 
   rows.splice(3, 1);
   assert.equal(calculate(rows).balance, 170005);
 });
+test("custom pledges track each donor separately and only received cash is counted", () => {
+  const pledge = { ...payment(0, "first"), kind: "Donation", label: "A", pledge: 45675 };
+  const other = { ...pledge, id: "other", amount: 50000, pledge: 150000 };
+  const part = { ...payment(56.75, "part"), kind: "Donation", pledgeId: pledge.id };
+  const rows = [member, payment(300), pledge, other, part];
+  const s = calculate(rows);
+  assert.equal(s.donationPending, 140000);
+  assert.equal(s.promises[0].pending, 40000);
+  assert.equal(s.promises[1].pending, 100000);
+  assert.equal(s.pending, 70000);
+  assert.equal(s.received, 85675);
+  assert.equal(s.balance, 85675);
+  assert.equal(calculate([pledge]).donors, 0);
+  rows.push({ ...part, amount: 40000, id: "final" });
+  assert.equal(calculate(rows).promises[0].pending, 0);
+  rows.pop();
+  assert.equal(calculate(rows).promises[0].pending, 40000);
+});
