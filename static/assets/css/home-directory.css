@@ -185,3 +185,22 @@ body:is(.file-home, .wd-directory-page) #main .wp-tiles svg {
     overflow-wrap: anywhere;
   }
 }
+
+.wp-task-links { align-items: center; }
+.wp-task-links a.wp-jalsa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .55rem 1.15rem;
+  border-radius: 999px;
+  background: #155b42;
+  color: #fff;
+  font-weight: 650;
+  text-decoration: none;
+}
+.wp-task-links a.wp-jalsa:hover { background: #104731; }
+.wp-task-links a.wp-jalsa:focus-visible { outline: 3px solid currentColor; outline-offset: -5px; }
+@media (max-width: 560px) {
+  .wp-task-links a.wp-jalsa { flex-basis: 100%; }
+}
