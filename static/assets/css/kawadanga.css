@@ -601,3 +601,61 @@ html[lang="as"] body { line-height: 1.65; }
   .roster input { padding: 7px; min-height: 40px; }
   .roster h2 { font-size: 15px; }
 }
+
+@media (max-width: 740px) {
+  .records {
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  .records h2 { font-size: 17px; }
+  .records .filters { margin: 0 0 8px; gap: 12px; font-size: 13px; }
+  #query { min-height: 40px; padding: 7px 10px; }
+  #query::placeholder { font-size: 13px; }
+  .records > details > summary {
+    padding: 12px 0;
+    min-height: 44px;
+  }
+  .records > details:not([open]) { float: left; margin-right: 8px; }
+  #hint {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: 44px;
+    text-align: right;
+    font-size: 12px;
+  }
+  #list { clear: both; }
+  #list article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 2px 6px;
+    padding: 8px 0 4px;
+    font-size: 12px;
+  }
+  #list article > * { grid-column: 1 / -1; }
+  #list article .bar { font-size: 14px; font-weight: 650; }
+  #list article > strong { font-weight: 550; }
+  #list article > br { display: none; }
+  /* Full transaction ID and audit information expand with Actions. */
+  #list article:not(:has(details[open])) > small:last-of-type { display: none; }
+  #list article > small { font-size: 12px; }
+  #list article .badge {
+    grid-column: 1;
+    justify-self: start;
+    font-size: 11px;
+    margin: 0;
+    padding: 3px 7px;
+  }
+  #list article details { margin: 0; font-size: 13px; }
+  #list article details:not([open]) { grid-column: 2; }
+  #list article summary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 10px;
+  }
+  #list article button { padding: 4px 9px; }
+}
