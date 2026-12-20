@@ -939,7 +939,7 @@ function edit(kind, row = null, memberId = "", due = null) {
         other.parentElement.hidden = !other.required;
       };
       category.dispatchEvent(new Event("change"));
-      field("reason", "Detailed expense reason", "textarea", true);
+      field("reason", "Detailed expense reason (optional)", "textarea");
       field("paidTo", "Paid to");
       field("paidBy", "Paid by");
       const file = /** @type {HTMLInputElement} */ (
@@ -1043,9 +1043,9 @@ function edit(kind, row = null, memberId = "", due = null) {
     if (kind === "Donation" && !item.label) item.label = "Anonymous";
     if (item.category === "Custom Category")
       item.category = form.custom.value.trim();
-    if (kind === "Expense" && (!item.category || !item.label || !item.reason)) {
+    if (kind === "Expense" && (!item.category || !item.label)) {
       $id("notice").textContent =
-        tr("Enter a title, category and detailed reason.");
+        tr("Enter a title and category.");
       return;
     }
     try {

@@ -570,6 +570,7 @@ class JalsaTest(unittest.TestCase):
             for entry in [
                 second,
                 row("Donation", 30000),
+                dict(row("Expense", 30000), category="Lighting"),
                 dict(
                     row("Expense", 30000), reason="Lighting hire", category="Lighting"
                 ),

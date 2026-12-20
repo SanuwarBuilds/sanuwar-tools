@@ -129,7 +129,7 @@ const assameseLabels = {
   "Expense title": "খৰচৰ শিৰোনাম",
   "Choose a category": "শিতান বাছক",
   "Custom category": "নিজৰ শিতান",
-  "Detailed expense reason": "খৰচৰ সবিশেষ কাৰণ",
+  "Detailed expense reason (optional)": "খৰচৰ সবিশেষ কাৰণ (ঐচ্ছিক)",
   "Paid to": "ধন লওঁতা",
   "Paid by": "ধন দিওঁতা",
   "Receipt image (up to 350 KB)": "ৰচিদৰ ছবি (সৰ্বাধিক ৩৫০ KB)",
@@ -191,8 +191,8 @@ const assameseLabels = {
   "Reverse the linked payments before deleting this pledge.":
     "প্ৰতিশ্ৰুতি মচাৰ আগতে ইয়াৰ কিস্তিসমূহ বাতিল কৰক।",
   "Publish the donation pledge first.": "প্ৰথমে অনুদানৰ প্ৰতিশ্ৰুতি প্ৰকাশ কৰক।",
-  "Enter a title, category and detailed reason.":
-    "শিৰোনাম, শিতান আৰু সবিশেষ কাৰণ লিখক।",
+  "Enter a title and category.":
+    "শিৰোনাম আৰু শিতান লিখক।",
   "Choose an image smaller than 350 KB.": "৩৫০ KB তকৈ সৰু ছবি বাছক।",
   "Sync expired. Reopen this form to save locally.":
     "ছিংকৰ সময় শেষ হৈছে। স্থানীয়ভাৱে ৰাখিবলৈ ফৰ্মখন পুনৰ খোলক।",

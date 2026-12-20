@@ -277,7 +277,7 @@ async function exportLedger(s, data, mode) {
           ++serial,
           r.date,
           translate(name) + "\n" + label(r),
-          r.reason || translate("Legacy record"),
+          r.reason || "—",
           translate(r.method) || "—",
           money(r.amount),
         ]),

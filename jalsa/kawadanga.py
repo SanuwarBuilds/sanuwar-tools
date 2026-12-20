@@ -195,8 +195,8 @@ def validate(item):
         require(False, "Invalid date")
     if kind == "Expense":
         require(
-            all(item.get(k) for k in ("category", "reason", "label")),
-            "Enter title, category and reason.",
+            all(item.get(k) for k in ("category", "label")),
+            "Enter a title and category.",
         )
     else:
         require("receipt" not in item)
