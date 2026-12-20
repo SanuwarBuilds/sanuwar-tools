@@ -492,6 +492,43 @@ class JalsaTest(unittest.TestCase):
             item["phone"] = "private"
             first = change(item)
             report = write(first, token)
+            original = client.get(ROOT + "/report-feed").json["entries"]
+            legacy = row("Income", 800000)
+            with self.db.begin() as c:
+                c.execute(
+                    store.records.insert().values(
+                        id="kj-" + legacy["id"],
+                        event=kawadanga.EVENT,
+                        module="public_entry",
+                        version=1,
+                        status="Published",
+                        data=legacy,
+                    )
+                )
+            deletion = change(legacy, 1, "delete")
+            self.assertEqual(
+                client.post(
+                    sync, json={"change": deletion}, headers=headers
+                ).status_code,
+                403,
+            )
+            access = client.post(
+                auth,
+                json={"code": code, "publishId": deletion["requestId"]},
+                headers=headers,
+            )
+            removed = client.post(
+                sync,
+                json={"change": deletion},
+                headers={**headers, "X-Jalsa-Sync": access.json["token"]},
+            )
+            self.assertEqual(removed.status_code, 200)
+            self.assertEqual(removed.json["entries"], original)
+            self.assertNotIn(legacy["id"], [r["id"] for r in removed.json["entries"]])
+            with self.db.begin() as c:
+                stored = store.one(c, store.records, id="kj-" + legacy["id"])
+                self.assertEqual(stored["status"], "Reversed")
+                self.assertEqual(stored["data"]["amount"], legacy["amount"])
             self.assertEqual(write(first, token)["entries"], report["entries"])
             self.assertEqual(
                 write(dict(first, failed=True), token)["entries"], report["entries"]

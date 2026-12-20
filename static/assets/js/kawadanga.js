@@ -434,7 +434,7 @@ function actions(row) {
   editAction.disabled =
     !writable || (legacy && snapshot?.role !== "Super Admin");
   if (!row.deleted) menu.append(editAction);
-  if (!legacy && !row.deleted) {
+  if (!row.deleted) {
     const remove = button("Delete Entry", async () => {
       if (
         (row.local || active()) &&
@@ -705,7 +705,7 @@ function renderHistory() {
       article.append(
         node(
           "p",
-          "Historical amount awaiting admin classification. Excluded from totals.",
+          "Historical income excluded from totals. Use Actions to delete with a PIN. Only an admin can classify it.",
         ),
       );
     if (row.excess && !row.parent)

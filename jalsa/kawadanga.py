@@ -280,10 +280,13 @@ def save(c, change, user, role):
 
     now = int(time.time())
     actor = user["name"]
-    if old.get("kind") == "Income":
+    if old.get("kind") == "Income" and op == "delete":
+        # Reverse the stored entry without classifying it or changing its amount.
+        require(role in (ADMIN, TREASURER), "Authorisation required.", 403)
+        require(item.get("kind") == "Income", "Entry type cannot change.")
+    elif old.get("kind") == "Income":
         require(
             role == ADMIN
-            and op == "save"
             and item.get("kind") in ("Donation", "Membership")
             and item.get("amount") == old["amount"],
             "Admin classification required.",

@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="/assets/css/kawadanga.css?v=2">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=4"></script>
+<script defer src="/assets/js/{{ script }}.js?v=5"></script>
 {% endfor %}
 </head>
 <body>
@@ -44,7 +44,7 @@
 <div class="filters"><button id="published">Synchronized</button><button id="drafts">On this device</button></div>
 <input id="query" type="search" placeholder="Search names, phones, IDs or reasons" aria-label="Search transactions">
 <details><summary>Filter and sort</summary><div class="fields">
-<label>Type<select id="kind"><option value="">All entries</option><option>Membership</option><option>Donation</option><option>Expense</option></select></label>
+<label>Type<select id="kind"><option value="">All entries</option><option>Membership</option><option>Donation</option><option>Expense</option><option value="Income">Historical income</option></select></label>
 <label>Status<select id="status"><option value="">All statuses</option><option>Local Only</option><option>Synchronized</option><option>Synchronization Failed</option></select></label>
 <label>From<input type="date" id="from"></label><label>To<input type="date" id="to"></label>
 <label>Payment method<select id="method"><option value="">All methods</option>{% for method in methods %}<option>{{ method }}</option>{% endfor %}</select></label>
