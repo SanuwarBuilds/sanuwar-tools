@@ -180,3 +180,25 @@ function calculateLedger(rows) {
     legacy,
   };
 }
+
+// A donor is one gift (including its installments) or one member's excess.
+function donorId(gift) {
+  return gift.parent
+    ? gift.member || gift.newMember || gift.parent
+    : gift.pledgeId || gift.id;
+}
+
+function donorProfile(report, id) {
+  const donor = report.donorRows.find((entry) => entry.id === id);
+  if (!donor) return null;
+  const gifts = report.donations.filter((gift) => donorId(gift) === id);
+  const original = gifts.find((gift) => gift.id === id) || gifts[0];
+  return {
+    ...donor,
+    phone: donor.anonymous ? undefined : original?.phone,
+    village: donor.anonymous ? undefined : original?.village,
+    pledge: original?.pledge,
+    status: !donor.paid ? "Unpaid" : donor.pending ? "Partially Paid" : "Fully Paid",
+    history: gifts,
+  };
+}

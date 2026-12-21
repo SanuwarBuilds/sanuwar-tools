@@ -688,7 +688,7 @@ html[lang="as"] body { line-height: 1.65; }
   #metrics { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 #expense-categories summary { padding-bottom: 0; font-size: 14px; }
-.member-name {
+:is(.member-name, .donor-name) {
   font-weight: 700;
   text-align: left;
   min-height: 0;
@@ -698,9 +698,9 @@ html[lang="as"] body { line-height: 1.65; }
   text-decoration-color: #91bba9;
   text-underline-offset: 3px;
 }
-#member-list .member-name { flex: 1; }
-#member-list .member-name small { color: var(--muted); }
-#list .member-name, #people .member-name { padding: 0; }
+:is(#member-list, #donor-list) :is(.member-name, .donor-name) { flex: 1; }
+:is(#member-list, #donor-list) :is(.member-name, .donor-name) small { color: var(--muted); }
+#list :is(.member-name, .donor-name), #people :is(.member-name, .donor-name) { padding: 0; }
 #profile { width: min(480px, calc(100% - 24px)); overflow-wrap: anywhere; }
 #profile-name, .profile-payment b { color: var(--green); }
 #profile [data-close] { flex: none; }

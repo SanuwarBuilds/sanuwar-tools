@@ -309,18 +309,19 @@ function summaryLine(target, title, value) {
   row.append(node("b", value));
   target.append(row);
 }
-function memberName(member, draft = preview) {
+function profileName(person, kind, draft = preview) {
   const link = button("", () => {
     const dialog = $id("profile");
-    dialog.dataset.member = member.id;
+    dialog.dataset.person = person.id;
+    dialog.dataset.kind = kind;
     dialog.dataset.draft = String(draft);
     if (renderProfile()) {
       dialog.showModal();
       dialog.scrollTop = 0;
     }
   });
-  link.className = "member-name";
-  link.textContent = member.label;
+  link.className = kind + "-name";
+  link.textContent = person.anonymous ? tr("Anonymous") : person.label;
   link.setAttribute("aria-haspopup", "dialog");
   return link;
 }
@@ -328,46 +329,57 @@ function memberName(member, draft = preview) {
 function renderProfile() {
   const dialog = $id("profile");
   const draft = dialog.dataset.draft === "true";
-  const member = (draft ? projected : official).people.find((m) => m.id === dialog.dataset.member);
+  const report = draft ? projected : official;
+  const donor = dialog.dataset.kind === "donor";
+  const id = dialog.dataset.person;
+  const person = donor ? donorProfile(report, id) : report.people.find((m) => m.id === id);
   const body = $id("profile-body");
   body.replaceChildren();
-  if (!member) {
+  if (!person) {
     dialog.close();
     return false;
   }
-  $id("profile-name").textContent = member.label;
-  const meta = node("p", [tr("ID") + " " + member.id, member.phone && tr("Phone number") + " · " + member.phone]
+  $id("profile-name").textContent = person.anonymous ? tr("Anonymous") : person.label;
+  const meta = node("p", [
+    donor && tr(person.source),
+    tr("ID") + " " + person.id,
+    person.phone && tr("Phone number") + " · " + person.phone,
+    person.village && tr("Address or village") + " · " + person.village,
+  ]
     .filter(Boolean).join("\n"));
   body.append(meta);
-  const status = node("strong", tr(member.status));
-  status.className = member.pending ? "partial" : "full";
+  const status = node("strong", tr(person.status));
+  status.className = person.pending ? "partial" : "full";
   body.append(status);
   if (draft) body.append(node("p", tr("Unofficial local preview")));
   const totals = node("div");
   totals.className = "profile-totals";
   for (const [title, amount] of [
-    ["Required", initialFee], ["Paid", member.paid], ["Pending", member.pending],
+    donor ? ["Promised", person.pledge] : ["Required", initialFee],
+    [donor ? "Received" : "Paid", person.paid],
+    ["Pending", person.pending],
   ]) {
     const cell = node("div", tr(title));
-    cell.append(node("b", money(amount)));
+    cell.append(node("b", amount == null ? "—" : money(amount)));
     totals.append(cell);
   }
   body.append(totals);
-  if (member.excess) {
-    summaryLine(body, "Fee", money(member.fee));
-    summaryLine(body, "Donation", money(member.excess));
+  if (person.excess) {
+    summaryLine(body, "Fee", money(person.fee));
+    summaryLine(body, "Donation", money(person.excess));
   }
   body.append(node("h3", tr("Payment history")));
-  if (!member.history.length) body.append(node("p", tr("No payments yet")));
-  for (const payment of [...member.history].reverse()) {
+  if (!person.paid) body.append(node("p", tr("No payments yet")));
+  for (const payment of [...person.history].reverse()) {
     const item = node("div");
     item.className = "profile-payment";
     const line = node("div");
     line.className = "bar";
-    line.append(node("strong", [payment.date.split("-").reverse().join("/"), tr(payment.method)]
-      .filter(Boolean).join(" · ")), node("b", money(payment.amount)));
+    line.append(node("strong", [payment.date.split("-").reverse().join("/"), payment.amount && tr(payment.method)]
+      .filter(Boolean).join(" · ")), node("b", payment.amount ? money(payment.amount) : tr("Promised") + " " + money(payment.pledge)));
     item.append(line);
     if (payment.local) item.append(badge(payment));
+    if (payment.collector) item.append(node("p", tr("Collected by") + " · " + payment.collector));
     if (payment.reference) item.append(node("p", tr("Transaction reference") + " · " + payment.reference));
     if (payment.remarks) item.append(node("p", tr("Remarks") + " · " + payment.remarks));
     body.append(item);
@@ -390,7 +402,7 @@ function renderDues(s) {
       const row = node("div");
       row.className = "row due-person";
       const name = node("span");
-      name.append(kind === "Membership" ? memberName(entry) : entry.label);
+      name.append(profileName(entry, kind === "Membership" ? "member" : "donor"));
       const expected = entry.pledge || initialFee;
       name.append(node("small", (isAssamese()
         ? money(expected) + "ৰ ভিতৰত " + money(entry.paid) + " জমা"
@@ -449,7 +461,7 @@ function renderRoster() {
       if (query && !name.toLowerCase().includes(query) && !entry.id.includes(query)) continue;
       count++;
       const row = node("li");
-      const identity = key === "member" ? memberName(entry) : node("strong", name);
+      const identity = profileName(entry, key);
       const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
       identity.append(node("small", source + "ID " + entry.id.slice(-6)));
       const amounts = node("b", tr("Paid") + " " + money(entry.fee ?? entry.paid));
@@ -754,7 +766,7 @@ function renderPeople() {
       continue;
     const article = node("article");
     const title = node("strong", ++count + ". ");
-    title.append(memberName(m), " · " + tr(m.status));
+    title.append(profileName(m, "member"), " · " + tr(m.status));
     title.className = !m.paid ? "unpaid" : m.pending ? "partial" : "full";
     article.append(
       title,
@@ -834,7 +846,9 @@ function renderHistory() {
   const expanded = historyToggle.getAttribute("aria-expanded") === "true";
   historyToggle.hidden = rows.length <= 5;
   historyToggle.textContent = tr(expanded ? "Show less" : "View all");
-  const people = new Map((local ? projected : official).people.map((m) => [m.id, m]));
+  const report = local ? projected : official;
+  const people = new Map(report.people.map((m) => [m.id, m]));
+  const donors = new Map(report.donorRows.map((d) => [d.id, d]));
   (expanded ? rows : rows.slice(0, 5)).forEach((row) => {
     const article = node("article"),
       head = node("div");
@@ -848,8 +862,10 @@ function renderHistory() {
       tr(row.kind);
     const member = row.kind === "Member" || row.kind === "Membership"
       ? people.get(row.member || row.newMember || row.id) : null;
+    const donor = row.kind === "Donation" || row.parent ? donors.get(donorId(row)) : null;
     head.append(
-      member ? memberName(member, local) : node("span", label),
+      donor ? profileName(donor, "donor", local) :
+        member ? profileName(member, "member", local) : node("span", label),
       node(
         "b",
         row.amount

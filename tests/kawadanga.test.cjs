@@ -166,3 +166,26 @@ test("roster includes unpaid members and named pledges without duplicating insta
   assert.equal(s.donorRows.reduce((sum, r) => sum + r.paid, 0), s.direct + s.extra);
   assert.equal(calculate([]).donorRows.length, 0);
 });
+
+test("donor profiles separate names and count only linked installments or excess", () => {
+  const profile = vm.runInNewContext(
+    fs.readFileSync(path.join(__dirname, "../static/assets/js/kawadanga-ledger.js"), "utf8") + "\ndonorProfile",
+  );
+  const gift = {kind: "Donation", label: "A", date: "2026-12-10", method: "Cash", amount: 0};
+  const report = calculate([
+    member, payment(1100), payment(100, "q"),
+    {...gift, id: "d", pledge: 50000, village: "Village"},
+    {...gift, id: "single", amount: 3000},
+    {...gift, id: "part", pledgeId: "d", amount: 20000},
+    {...gift, id: "anon", anonymous: true, phone: "hidden", amount: 1000},
+  ]);
+  const pledge = profile(report, "d");
+  assert.equal(pledge.village, "Village");
+  assert.equal(pledge.pending, 30000);
+  assert.equal(pledge.paid, 20000);
+  assert.equal(pledge.history.length, 2);
+  assert.equal(profile(report, "single").history.length, 1);
+  assert.equal(profile(report, "anon").phone, undefined);
+  assert.equal(profile(report, "a").history.reduce((sum, r) => sum + r.amount, 0), 20000);
+  assert.equal(profile(report, "missing"), null);
+});
