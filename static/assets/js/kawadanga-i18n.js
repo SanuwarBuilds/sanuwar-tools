@@ -3,6 +3,7 @@ const assameseLabels = {
   "Kawadanga Purabosti Jalsa": "কাৱাদাঙা পুৰাবস্তি জলছা",
   "Kawadanga Purabosti Jalsa · Financial report": "কাৱাদাঙা পুৰাবস্তি জলছা · আৰ্থিক প্ৰতিবেদন",
   "Uttar Kawadanga · Darrang, Assam": "উত্তৰ কাৱাদাঙা · দৰং, অসম",
+  Install: "ইনষ্টল",
   "Install app": "এপ ইনষ্টল কৰক",
   "Install Jalsa": "জলছা এপ ইনষ্টল কৰক",
   "Open this page in Safari. Tap Share → Add to Home Screen. Turn on Open as Web App if shown, then tap Add.": "Safari-ত এই পৃষ্ঠাটো খোলক। Share → Add to Home Screen বাছক। Open as Web App দেখিলে অন কৰি Add টিপক।",
