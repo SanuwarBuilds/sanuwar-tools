@@ -691,9 +691,34 @@ html[lang="as"] body {
 }
 #list article {
   position: relative;
-  padding: 9px 44px 9px 0;
+  padding: 7px 44px 7px 36px;
+  min-height: 52px;
   font-size: 13px;
   line-height: 1.4;
+}
+#list article::before {
+  content: "–";
+  position: absolute;
+  top: 13px;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--line);
+  font: bold 18px/1 Arial, sans-serif;
+}
+#list article.incoming::before {
+  content: "↙︎";
+}
+#list article.outgoing::before {
+  content: "↗︎";
+}
+#list article > p {
+  margin: 1px 0 0;
+  color: var(--muted);
+  font-size: 0.92em;
 }
 #list .bar {
   font-size: 15px;
@@ -701,16 +726,24 @@ html[lang="as"] body {
   align-items: center;
 }
 #list .bar b:not(:empty) {
-  border-radius: 7px;
-  padding: 2px 7px;
+  max-width: 50%;
 }
-#list .incoming .bar b {
+#list article.incoming::before {
   color: #086342;
   background: #ddf3e6;
 }
-#list .outgoing .bar b {
+#list article.outgoing::before {
   color: #a12c20;
   background: #ffe6dd;
+}
+#list .incoming .bar b {
+  color: var(--green);
+}
+#list .outgoing .bar b {
+  color: #a12c20;
+}
+.dark #list .outgoing .bar b {
+  color: var(--coral);
 }
 #list article > br {
   display: none;
@@ -1192,6 +1225,19 @@ header .back {
 }
 .records > summary .icon:first-child {
   color: var(--green);
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+    .panel::details-content {
+      interpolate-size: allow-keywords;
+      block-size: 0;
+      overflow: clip;
+      transition: block-size 200ms ease, content-visibility 200ms allow-discrete;
+    }
+    .panel[open]::details-content {
+      block-size: auto;
+    }
+  }
 }
 .panel > summary .icon:last-child {
   width: 1.05em;

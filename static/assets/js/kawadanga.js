@@ -600,13 +600,48 @@ $id("theme").onclick = () => {
   theme(dark);
   try { localStorage.setItem("kawadanga.theme", dark ? "dark" : "light"); } catch { /* session only */ }
 };
+// Only tween the displayed paise. The ledger and exports always use exact totals.
+const amountCounters = new Map();
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 function showAmounts(s) {
   const masked = $id("conceal").getAttribute("aria-pressed") === "true";
   for (const key of ["received", "spent", "balance"]) {
-    const value = snapshot ? money(s[key]) : "—";
-    $id(key).textContent = masked ? "••••" : value;
-    $id(key).classList.toggle("long", value.length > 8);
-    $id(key).classList.toggle("wide", value.length > 12);
+    const el = $id(key);
+    const previous = amountCounters.get(key);
+    const target = masked || !snapshot ? null : s[key];
+    const animate = !document.hidden && !reducedMotion.matches;
+    if (previous && previous.target === target && animate) continue;
+    if (previous) cancelAnimationFrame(previous.frame);
+    const start = animate && previous ? previous.current : target;
+    const counter = { current: start, target, frame: 0 };
+    amountCounters.set(key, counter);
+    const finalText = masked ? "••••" : target === null ? "—" : money(target);
+    function size(length) {
+      el.classList.toggle("long", length > 8);
+      el.classList.toggle("wide", length > 12);
+    }
+    if (start === null || target === null || start === target) {
+      counter.current = target;
+      el.textContent = finalText;
+      size(finalText.length);
+      continue;
+    }
+    size(Math.max(money(start).length, finalText.length));
+    const unit = start % 100 || target % 100 ? 1 : 100;
+    const began = performance.now();
+    function tick(now) {
+      const t = Math.min(1, Math.max(0, now - began) / 500);
+      if (t === 1 || reducedMotion.matches || document.hidden) {
+        counter.current = target;
+        el.textContent = finalText;
+        size(finalText.length);
+        return;
+      }
+      counter.current = Math.round((target + (start - target) * (1 - t) ** 3) / unit) * unit;
+      el.textContent = money(counter.current);
+      counter.frame = requestAnimationFrame(tick);
+    }
+    counter.frame = requestAnimationFrame(tick);
   }
 }
 $id("conceal").onclick = () => {
