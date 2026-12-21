@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#115c49">
 <script src="/assets/js/kawadanga-install.js?v=1"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=23">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=24">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
 <script defer src="/assets/js/{{ script }}.js?v=26"></script>
@@ -22,8 +22,9 @@
 {{ symbols() }}
 
 <header><div class="wrap bar">
-<a href="/" class="back">← SanuwarTools</a>
+<a href="/" class="back" aria-label="SanuwarTools">←<span>SanuwarTools</span></a>
 <button id="theme" aria-label="Dark mode" aria-pressed="false">{{ icon('moon') }}{{ icon('sun') }}</button>
+<button id="install-app" hidden aria-controls="install-help"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Install app</button>
 <button id="sync" role="switch" aria-checked="false">Data Sync <i></i></button>
 </div></header>
 <main class="wrap">
@@ -32,8 +33,7 @@
 <option value="en" lang="en">English</option>
 <option value="as" lang="as">অসমীয়া</option>
 </select>
-<div><h1>Kawadanga Purabosti Jalsa</h1><div class="install-row"><p>Uttar Kawadanga · Darrang, Assam</p>
-<button id="install-app" hidden aria-controls="install-help"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Install app</button></div></div>
+<div><h1>Kawadanga Purabosti Jalsa</h1><p>Uttar Kawadanga · Darrang, Assam</p></div>
 </div>
 <div class="bar"><strong id="scope">Official report</strong><button id="preview">Local preview</button></div>
 <p id="message" role="status"></p>

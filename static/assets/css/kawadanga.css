@@ -855,7 +855,6 @@ html[lang="as"] body { line-height: 1.65; }
 .totals strong.long { font-size: clamp(17px, 3vw, 25px); }
 .totals strong.wide { font-size: 15px; }
 @media (max-width: 400px) {
-  header .bar { gap: 4px; font-size: 12px; }
   .records #refresh { float: none; }
 }
 .dark {
@@ -926,12 +925,10 @@ html[lang="as"] body { line-height: 1.65; }
     }
   }
 }
-.install-row {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 2px 10px;
-}
+header .back { gap: 4px; }
+header #theme { margin-left: auto; flex-shrink: 0; }
+header .bar { gap: 10px; }
+header button { white-space: nowrap; }
 #install-app:not([hidden]) {
   display: inline-flex;
   gap: 4px;
@@ -942,6 +939,18 @@ html[lang="as"] body { line-height: 1.65; }
   border-radius: 18px;
   background: #ddf3e6;
   color: #115c49;
+}
+@media (max-width: 440px) {
+  header .bar { gap: 5px; font-size: 12px; }
+  #install-app:not([hidden]) { padding: 0 6px; gap: 3px; }
+  #sync { gap: 4px; }
+}
+@media (max-width: 379px) {
+  #install-app svg { display: none; }
+}
+@media (max-width: 359px) {
+  header:has(#install-app:not([hidden])) .back span { display: none; }
+  header:has(#install-app:not([hidden])) .back { min-width: 36px; font-size: 20px; }
 }
 #install-app:hover { background: #c3ebd5; }
 #install-help p { margin-top: 12px; }
