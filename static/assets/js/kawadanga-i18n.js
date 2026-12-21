@@ -158,6 +158,8 @@ const assameseLabels = {
   "Payments exceed the promised total.": "জমা ধন প্ৰতিশ্ৰুত ধনতকৈ বেছি।",
   "For a pending donation, enter the donor’s name and total promised. Enter 0 received if unpaid.":
     "বাকী অনুদানৰ বাবে দাতাৰ নাম আৰু প্ৰতিশ্ৰুত মুঠ ধন লিখক। ধন পোৱা নাই যদি প্ৰাপ্ত ধনত ০ লিখক।",
+  "Payment history": "পৰিশোধৰ বিৱৰণ",
+  "No payments yet": "এতিয়ালৈকে কোনো ধন জমা হোৱা নাই",
   "Payment date": "পৰিশোধৰ তাৰিখ",
   "Donation date": "অনুদানৰ তাৰিখ",
   "Expense date": "খৰচৰ তাৰিখ",

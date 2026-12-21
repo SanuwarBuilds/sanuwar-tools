@@ -1,7 +1,7 @@
 "use strict";
 /** @typedef {{method:HTMLSelectElement,category:HTMLSelectElement,options:HTMLTemplateElement,
  * authorize:HTMLFormElement,entry:HTMLFormElement,progress:HTMLProgressElement,
- * access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,details:HTMLDialogElement}} Controls */
+ * access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,profile:HTMLDialogElement,details:HTMLDialogElement}} Controls */
 /** @template {string} K
  * @param {K} id
  * @returns {K extends keyof Controls ? Controls[K] : HTMLInputElement} */
@@ -137,7 +137,8 @@ function off() {
   token = "";
   if (snapshot?.role) {
     snapshot = null;
-    for (const dialog of [$id("details"), $id("members"), $id("editor")]) dialog.close();
+    for (const dialog of [$id("details"), $id("profile"), $id("members"), $id("editor")]) dialog.close();
+    $id("profile-body").replaceChildren();
     $id("info").replaceChildren();
     $id("people").replaceChildren();
     $id("fields").replaceChildren();
@@ -308,6 +309,72 @@ function summaryLine(target, title, value) {
   row.append(node("b", value));
   target.append(row);
 }
+function memberName(member, draft = preview) {
+  const link = button("", () => {
+    const dialog = $id("profile");
+    dialog.dataset.member = member.id;
+    dialog.dataset.draft = String(draft);
+    if (renderProfile()) {
+      dialog.showModal();
+      dialog.scrollTop = 0;
+    }
+  });
+  link.className = "member-name";
+  link.textContent = member.label;
+  link.setAttribute("aria-haspopup", "dialog");
+  return link;
+}
+
+function renderProfile() {
+  const dialog = $id("profile");
+  const draft = dialog.dataset.draft === "true";
+  const member = (draft ? projected : official).people.find((m) => m.id === dialog.dataset.member);
+  const body = $id("profile-body");
+  body.replaceChildren();
+  if (!member) {
+    dialog.close();
+    return false;
+  }
+  $id("profile-name").textContent = member.label;
+  const meta = node("p", [tr("ID") + " " + member.id, member.phone && tr("Phone number") + " · " + member.phone]
+    .filter(Boolean).join("\n"));
+  body.append(meta);
+  const status = node("strong", tr(member.status));
+  status.className = member.pending ? "partial" : "full";
+  body.append(status);
+  if (draft) body.append(node("p", tr("Unofficial local preview")));
+  const totals = node("div");
+  totals.className = "profile-totals";
+  for (const [title, amount] of [
+    ["Required", initialFee], ["Paid", member.paid], ["Pending", member.pending],
+  ]) {
+    const cell = node("div", tr(title));
+    cell.append(node("b", money(amount)));
+    totals.append(cell);
+  }
+  body.append(totals);
+  if (member.excess) {
+    summaryLine(body, "Fee", money(member.fee));
+    summaryLine(body, "Donation", money(member.excess));
+  }
+  body.append(node("h3", tr("Payment history")));
+  if (!member.history.length) body.append(node("p", tr("No payments yet")));
+  for (const payment of [...member.history].reverse()) {
+    const item = node("div");
+    item.className = "profile-payment";
+    const line = node("div");
+    line.className = "bar";
+    line.append(node("strong", [payment.date.split("-").reverse().join("/"), tr(payment.method)]
+      .filter(Boolean).join(" · ")), node("b", money(payment.amount)));
+    item.append(line);
+    if (payment.local) item.append(badge(payment));
+    if (payment.reference) item.append(node("p", tr("Transaction reference") + " · " + payment.reference));
+    if (payment.remarks) item.append(node("p", tr("Remarks") + " · " + payment.remarks));
+    body.append(item);
+  }
+  return true;
+}
+
 function renderDues(s) {
   const total = s.pending + s.donationPending;
   $id("dues").hidden = !snapshot;
@@ -322,7 +389,8 @@ function renderDues(s) {
     for (const entry of entries.filter((e) => e.pending > 0)) {
       const row = node("div");
       row.className = "row due-person";
-      const name = node("span", entry.label);
+      const name = node("span");
+      name.append(kind === "Membership" ? memberName(entry) : entry.label);
       const expected = entry.pledge || initialFee;
       name.append(node("small", (isAssamese()
         ? money(expected) + "ৰ ভিতৰত " + money(entry.paid) + " জমা"
@@ -381,7 +449,7 @@ function renderRoster() {
       if (query && !name.toLowerCase().includes(query) && !entry.id.includes(query)) continue;
       count++;
       const row = node("li");
-      const identity = node("strong", name);
+      const identity = key === "member" ? memberName(entry) : node("strong", name);
       const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
       identity.append(node("small", source + "ID " + entry.id.slice(-6)));
       const amounts = node("b", tr("Paid") + " " + money(entry.fee ?? entry.paid));
@@ -436,18 +504,8 @@ function render() {
     el.append(node("strong", String(value)));
     $id("metrics").append(el);
   }
-  $id("summary").replaceChildren();
-  for (const [label, value] of [
-    ["Membership", money(s.fees)],
-    ["Donations", money(s.direct + s.extra)],
-    ["Pending donations", money(s.donationPending)],
-    ["Cash received", money(s.cash)],
-    ["Online received", money(s.online)],
-    ["Donor records with payments", s.donors],
-    ["Financial entries", s.ledger.length],
-  ]) {
-    summaryLine($id("summary"), label, value);
-  }
+  if ($id("profile").open) renderProfile();
+  $id("expense-categories").hidden = !s.categories.size;
   $id("categories").replaceChildren();
   for (const [name, n] of s.categories)
     summaryLine($id("categories"), name, money(n));
@@ -695,7 +753,8 @@ function renderPeople() {
     )
       continue;
     const article = node("article");
-    const title = node("strong", ++count + ". " + m.label + " · " + tr(m.status));
+    const title = node("strong", ++count + ". ");
+    title.append(memberName(m), " · " + tr(m.status));
     title.className = !m.paid ? "unpaid" : m.pending ? "partial" : "full";
     article.append(
       title,
@@ -775,6 +834,7 @@ function renderHistory() {
   const expanded = historyToggle.getAttribute("aria-expanded") === "true";
   historyToggle.hidden = rows.length <= 5;
   historyToggle.textContent = tr(expanded ? "Show less" : "View all");
+  const people = new Map((local ? projected : official).people.map((m) => [m.id, m]));
   (expanded ? rows : rows.slice(0, 5)).forEach((row) => {
     const article = node("article"),
       head = node("div");
@@ -786,8 +846,10 @@ function renderHistory() {
       (row.anonymous || row.label === "Anonymous" ? tr("Anonymous") : row.label) ||
       projected.people.find((m) => m.id === row.member)?.label ||
       tr(row.kind);
+    const member = row.kind === "Member" || row.kind === "Membership"
+      ? people.get(row.member || row.newMember || row.id) : null;
     head.append(
-      node("span", label),
+      member ? memberName(member, local) : node("span", label),
       node(
         "b",
         row.amount
