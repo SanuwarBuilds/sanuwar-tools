@@ -14,6 +14,10 @@ const assameseLabels = {
   "＋ Add Membership": "＋ সদস্যৰ বৰঙণি",
   "＋ Add Donation": "＋ অনুদান",
   "＋ Add Expense": "＋ খৰচ",
+  "Download simple PDF ↓": "সহজ হিচাপৰ PDF ডাউনলোড কৰক ↓",
+  Name: "নাম",
+  "Pending amounts are not included in the available balance.": "বাকী থকা ধন হাতত থকা ধনৰ লগত যোগ কৰা হোৱা নাই।",
+  "+ Money received     − Money spent": "+ জমা ধন     − খৰচ হোৱা ধন",
   "Export Complete PDF Report ↓": "সম্পূৰ্ণ প্ৰতিবেদন PDF ডাউনলোড কৰক ↓",
   "Pending payments": "বাকী থকা ধন",
   "No pending membership fees or donations.":

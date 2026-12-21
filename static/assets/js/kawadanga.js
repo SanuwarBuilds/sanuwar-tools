@@ -1138,7 +1138,7 @@ $id("drafts").onclick = () => {
   render();
 };
 $id("refresh").onclick = refresh;
-for (const key of ["pdf", "local-pdf", "private-pdf"]) {
+for (const key of ["pdf", "detailed-pdf", "local-pdf", "private-pdf"]) {
   $id(key).onclick = async () => {
     const trigger = $id(key);
     trigger.disabled = true;

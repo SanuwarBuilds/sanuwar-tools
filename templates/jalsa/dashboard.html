@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="/assets/css/kawadanga.css?v=9">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=11"></script>
+<script defer src="/assets/js/{{ script }}.js?v=14"></script>
 {% endfor %}
 </head>
 <body>
@@ -34,7 +34,7 @@
 </div>
 <div class="quick">
 {% for kind in ['Membership','Donation','Expense'] %}<button data-add="{{ kind }}">＋ Add {{ kind }}</button>{% endfor %}
-<button class="primary" id="pdf">Export Complete PDF Report ↓</button>
+<button class="primary" id="pdf">Download simple PDF ↓</button>
 </div>
 <section id="dues" class="breakdown" hidden>
 <div class="bar"><h2>Pending payments</h2><strong id="due-total"></strong></div>
@@ -75,7 +75,7 @@
 <label>Sort by<select id="sort"><option>Newest</option><option>Oldest</option><option>Amount</option><option>Category</option></select></label></div></details>
 <p id="hint"></p><div id="list"></div>
 </section>
-<div class="quick"><button id="local-pdf">Unofficial preview PDF ↓</button><button id="private-pdf" hidden>Private detailed PDF ↓</button></div>
+<div class="quick"><button id="detailed-pdf">Export Complete PDF Report ↓</button><button id="local-pdf">Unofficial preview PDF ↓</button><button id="private-pdf" hidden>Private detailed PDF ↓</button></div>
 </main>
 <dialog id="editor"><form id="entry">
 <div class="bar"><h2 id="title"></h2><button type="button" data-close aria-label="Close">×</button></div>

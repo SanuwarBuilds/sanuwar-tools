@@ -60,8 +60,8 @@ async function exportLedger(s, data, mode) {
     return true;
   }
   const segments = new Intl.Segmenter("en", { granularity: "grapheme" });
-  function wrap(value, width) {
-    ctx.font = "9px Arial, Assamese, sans-serif";
+  function wrap(value, width, size = 9) {
+    ctx.font = size + "px Arial, Assamese, sans-serif";
     const lines = [];
     for (const para of String(value ?? "").split("\n")) {
       let line = "";
@@ -143,204 +143,355 @@ async function exportLedger(s, data, mode) {
           .join(" · ")
       : "";
   const label = (r) => [r.anonymous ? translate("Anonymous") : r.label, notes(r)].filter(Boolean).join("\n");
+  // Keep the everyday report separate from the full registers and audit IDs.
+  async function simpleReport() {
+    const day = (date) => date.split("-").reverse().join("/");
+    const muted = "#486158", amber = "#914900", red = "#a6382a";
+    const fill = (x, top, width, height, color) => {
+      ctx.fillStyle = color;
+      ctx.fillRect(x, top, width, height);
+    };
+    function fit(value, x, top, width, size, color, right = false, bold = true) {
+      ctx.textAlign = right ? "right" : "left";
+      ctx.font = (bold ? "bold " : "") + size + "px Arial, Assamese, sans-serif";
+      const measured = ctx.measureText(value).width;
+      text(value, x, top, measured > width ? size * width / measured : size, bold, color);
+      ctx.textAlign = "left";
+    }
+    function section(title, total = "") {
+      fit(translate(title), 32, y, total ? 300 : 531, 16, green);
+      if (total) fit(total, 563, y, 220, 16, amber, true);
+      y += 27;
+    }
+    function breakdown(x, title, rows, color) {
+      text(translate(title), x, y, 14, true, color);
+      rows.forEach(([key, amount], i) => {
+        const top = y + 26 + 23 * i;
+        fit(translate(key), x, top, 133, 12, navy, false, false);
+        fit(money(amount), x + 250, top, 112, 12, color, true);
+      });
+    }
+    // Only the description wraps. Amounts stay aligned and never break across rows.
+    async function list(title, columns, rows, total = "", note = "") {
+      if (!rows.length) return;
+      const head = () => {
+        section(title, total);
+        if (note) {
+          fit(note, 32, y, 531, 11, muted, false, false);
+          y += 21;
+        }
+        fill(32, y, 531, 26, "#e5efe9");
+        for (const [key, x, width, right] of columns)
+          fit(translate(key), x, y + 6, width, 11, green, right);
+        y += 26;
+      };
+      for (const [index, row] of rows.entries()) {
+        const lines = wrap(row[0], columns[0][2], 12);
+        const rowHeight = 16 * lines.length + 12;
+        if (!index) {
+          // Keep short tables together and avoid a heading with just one entry.
+          const reserve = rows.length <= 8
+            ? rows.reduce((sum, r) => sum + 12 + 16 * wrap(r[0], columns[0][2], 12).length, 0)
+            : rowHeight + 28;
+          await room(53 + (note ? 21 : 0) + Math.min(reserve, 640));
+          head();
+        } else if (await room(Math.min(rowHeight, 640))) head();
+        let offset = 0;
+        while (offset < lines.length) {
+          const n = Math.min(lines.length - offset, Math.floor((795 - y - 12) / 16));
+          const height = n * 16 + 12;
+          if (index % 2) fill(32, y, 531, height, "#f6f9f7");
+          for (let i = 0; i < n; i++)
+            text(lines[offset + i], 40, y + 6 + 16 * i, 12, false);
+          if (!offset) {
+            for (let i = 1; i < columns.length; i++) {
+              const [, x, width, right, color] = columns[i];
+              fit(row[i], x, y + 6, width, 12, color || navy, right, !!color);
+            }
+          }
+          y += height;
+          fill(32, y - 0.6, 531, 0.6, "#d6e1db");
+          offset += n;
+          if (offset < lines.length) {
+            await flush();
+            start();
+            head();
+          }
+        }
+      }
+      y += 20;
+    }
+
+    fit(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 531, 21, navy);
+    y += 33;
+    const dates = s.ledger.map((r) => day(r.date));
+    const period = dates.length
+      ? dates[0] === dates.at(-1) ? dates[0] : dates[0] + " – " + dates.at(-1)
+      : translate("No transactions");
+    text(translate("Financial summary"), 32, y, 14, true, green);
+    fit(period, 563, y, 270, 12, muted, true, false);
+    y += 26;
+    const totals = [
+      ["Total received", s.received],
+      ["Total expenses", s.spent],
+      ["Available balance", s.balance],
+    ];
+    totals.forEach(([key, amount], i) => {
+      const x = 32 + i * 177;
+      fill(x, y, 177, 78, i === 2 ? green : "#eef5f1");
+      const color = i === 2 ? "white" : i === 1 ? red : green;
+      fit(translate(key), x + 12, y + 12, 153, 12, color);
+      fit(money(amount), x + 12, y + 35, 153, 23, color);
+    });
+    y += 98;
+    breakdown(32, "Total received", [
+      ["Membership", s.fees], ["Donations", s.direct + s.extra],
+    ], green);
+    breakdown(313, "Pending payments", [
+      ["Pending fees", s.pending], ["Pending donations", s.donationPending],
+    ], amber);
+    y += 77;
+    fill(32, y, 531, 1, "#c7d9cf");
+    y += 13;
+    const counts = [["Registered members", s.people.length], ["Fully paid", s.full],
+      ["Partially paid", s.partial], ["Unpaid", s.unpaid]];
+    counts.forEach(([key, count], i) => {
+      const x = 32 + i * 134;
+      fit(translate(key), x, y, 127, 11.5, muted, false, false);
+      text(count, x, y + 18, 17, true);
+    });
+    y += 53;
+    const due = [...s.people, ...s.promises].filter((r) => r.pending > 0);
+    await list("Pending payments", [
+      ["Name", 40, 191], ["Type", 235, 98], ["Paid", 433, 94, true],
+      ["Pending", 555, 115, true, amber],
+    ], due.map((r) => [label(r), translate(r.kind === "Member" ? "Member" : "Donor"),
+      money(r.paid), money(r.pending)]), money(s.pending + s.donationPending),
+      translate("Pending amounts are not included in the available balance."));
+    if (!due.length) {
+      text(translate("No pending membership fees or donations."), 32, y, 12, true, green);
+      y += 34;
+    }
+    await list("Expenses by category", [
+      ["Category", 40, 345], ["Amount", 555, 160, true, red],
+    ], Array.from(s.categories, ([key, value]) => [translate(key), money(value)]));
+    await list("Transaction history", [
+      ["Description", 40, 216], ["Date", 257, 74],
+      ["Amount", 439, 103, true, navy], ["Balance", 555, 110, true, green],
+    ], s.ledger.filter((r) => r.amount !== 0).map((r) => {
+      const detail = [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label,
+        r.kind === "Expense" ? translate(r.category) : "", r.reason].filter(Boolean);
+      if (r.excess) detail.push(translate("Donation") + " " + money(r.excess));
+      const sign = r.kind === "Expense" ? "−" : "+";
+      return [detail.join(" · "), day(r.date), sign + money(r.amount), money(r.balance)];
+    }), "", translate("+ Money received     − Money spent"));
+    await list("Historical receipts awaiting classification · excluded from totals", [
+      ["Description", 40, 263], ["Date", 310, 85], ["Amount", 555, 145, true, muted],
+    ], s.legacy.map((r) => [label(r), day(r.date), money(r.amount)]));
+  }
+
+  async function detailedReport() {
+    text(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 19, true);
+    y += 29;
+    text(translate("Jalsa Management Committee"), 32, y, 12, true, green);
+    y += 20;
+    text(
+      translate("Uttar Kawadanga, Darrang, Assam") + (postal ? " – " + postal : ""),
+      32,
+      y,
+      11,
+    );
+    y += 24;
+    text(translate("A   Complete Financial Report"), 32, y, 16, true);
+    y += 25;
+    const dates = [...s.ledger, ...s.legacy].map((r) => r.date).sort();
+    text(
+      translate("Period") + "  " +
+        (dates.length ? dates[0] + " – " + dates.at(-1) : translate("No transactions")) +
+        "    ·    " +
+        at +
+        " IST",
+      32,
+      y,
+      10,
+    );
+    y += 16;
+    for (const line of wrap(
+      translate("Generated by") + " " +
+        (privateCopy ? data.actor : translate("Jalsa Management Committee")) +
+        " · " +
+        marker,
+      531,
+    )) {
+      text(line, 32, y);
+      y += 15;
+    }
+    y += 10;
+    await heading("B   Executive financial summary");
+    await summary([
+      ["Registered members", s.people.length],
+      ["Fully paid", s.full],
+      ["Partially paid", s.partial],
+      ["Unpaid", s.unpaid],
+      ["Membership collection", money(s.fees)],
+      ["Pending fees", money(s.pending)],
+      ["Public donations including excess", money(s.direct + s.extra)],
+      ["Total received", money(s.received)],
+      ["Total expenses", money(s.spent)],
+      ["Available balance", money(s.balance)],
+    ]);
+    await heading("C   Membership register");
+    await table(
+      ["#", "Member", "Required", "Paid", "Fee", "Pending", "Donation", "Status"],
+      [5, 19, 12, 12, 11, 12, 13, 16],
+      s.people.map((m, i) => [
+        i + 1,
+        label(m),
+        money(initialFee),
+        money(m.paid),
+        money(m.fee),
+        money(m.pending),
+        money(m.excess),
+        translate(m.status),
+      ]),
+    );
+    await summary([
+      ["Expected", money(s.expected)],
+      ["Collected fees", money(s.fees)],
+      ["Pending", money(s.pending)],
+    ]);
+    await heading("Membership installments");
+    await table(
+      ["Date", "Member", "ID", "Payment", "Fee", "Excess"],
+      [14, 20, 25, 15, 13, 13],
+      s.payments.map((r) => [
+        r.date,
+        label(r),
+        r.id,
+        money(r.amount),
+        money(r.fee),
+        money(r.excess),
+      ]),
+    );
+    await heading("D   Donation register");
+    for (const [title, linked, total] of [
+      ["Direct Donation", false, s.direct],
+      ["Excess Membership Payment", true, s.extra],
+    ]) {
+      await heading(title);
+      await table(
+        ["#", "Date", "Donor", "Method", "Source ID", "Amount"],
+        [6, 15, 25, 14, 24, 16],
+        s.donations
+          .filter((r) => !!r.parent === linked)
+          .map((r, i) => [
+            i + 1,
+            r.date,
+            label(r),
+            translate(r.method) || "—",
+            r.id,
+            money(r.amount),
+          ]),
+      );
+      await summary([[title, money(total)]]);
+    }
+    await summary([["Total donations", money(s.direct + s.extra)]]);
+    if (s.promises.length) {
+      await heading("Donation pledges");
+      await table(
+        ["Date", "Donor", "Promised", "Received", "Pending"],
+        [16, 30, 18, 18, 18],
+        s.promises.map((r) => [r.date, label(r), money(r.pledge), money(r.paid), money(r.pending)]),
+      );
+      await summary([["Pending donations", money(s.donationPending)]]);
+    }
+    await heading("E   Expenses by category");
+    let serial = 0;
+    for (const [name, total] of s.categories) {
+      await table(
+        [
+          "#",
+          "Date",
+          "Expense & category",
+          "Detailed reason",
+          "Method",
+          "Amount",
+        ],
+        [6, 14, 23, 27, 14, 16],
+        s.expenses
+          .filter((r) => r.category === name)
+          .map((r) => [
+            ++serial,
+            r.date,
+            translate(name) + "\n" + label(r),
+            r.reason || "—",
+            translate(r.method) || "—",
+            money(r.amount),
+          ]),
+      );
+      await summary([[translate(name) + " " + translate("subtotal"), money(total)]]);
+    }
+    await summary([["Total expenditure", money(s.spent)]]);
+    await heading("F   Category-wise financial summary");
+    await summary([
+      ["Membership", money(s.fees)],
+      ["Direct donations", money(s.direct)],
+      ["Excess donations", money(s.extra)],
+      ...[...s.categories].map(([k, n]) => [k, money(n)]),
+      ["Cash received", money(s.cash)],
+      ["Online received", money(s.online)],
+      ["Received", money(s.received)],
+      ["Spent", money(s.spent)],
+      ["Remaining balance", money(s.balance)],
+    ]);
+    await heading("G   Chronological transaction ledger");
+    await table(
+      ["Date", "Transaction ID", "Description", "Received", "Spent", "Balance"],
+      [14, 20, 24, 14, 13, 15],
+      s.ledger.map((r) => [
+        r.date,
+        r.id,
+        [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label, r.reason].filter(Boolean).join(" · "),
+        r.kind === "Expense" ? "—" : money(r.amount),
+        r.kind === "Expense" ? money(r.amount) : "—",
+        money(r.balance),
+      ]),
+    );
+    if (s.legacy.length) {
+      await heading(
+        "Historical receipts awaiting classification · excluded from totals",
+      );
+      await table(
+        ["Date", "ID", "Description", "Amount"],
+        [18, 32, 30, 20],
+        s.legacy.map((r) => [r.date, r.id, r.label, money(r.amount)]),
+      );
+    }
+    await room(176);
+    await heading("H   Declaration and signatures");
+    text(
+      translate("The undersigned have reviewed this statement against the supporting records."),
+      32,
+      y,
+      10,
+    );
+    [
+      "President",
+      "Secretary",
+      "Vice Secretary",
+      "Treasurer",
+      "Committee Seal",
+    ].forEach((label, i) => {
+      const x = 32 + (i % 3) * 180,
+        top = y + 58 + Math.floor(i / 3) * 65;
+      ctx.fillStyle = green;
+      ctx.fillRect(x, top, 145, 0.7);
+      text(translate(label), x, top + 6, 10, true);
+    });
+  }
   start();
-  text(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 19, true);
-  y += 29;
-  text(translate("Jalsa Management Committee"), 32, y, 12, true, green);
-  y += 20;
-  text(
-    translate("Uttar Kawadanga, Darrang, Assam") + (postal ? " – " + postal : ""),
-    32,
-    y,
-    11,
-  );
-  y += 24;
-  text(translate("A   Complete Financial Report"), 32, y, 16, true);
-  y += 25;
-  const dates = [...s.ledger, ...s.legacy].map((r) => r.date).sort();
-  text(
-    translate("Period") + "  " +
-      (dates.length ? dates[0] + " – " + dates.at(-1) : translate("No transactions")) +
-      "    ·    " +
-      at +
-      " IST",
-    32,
-    y,
-    10,
-  );
-  y += 16;
-  for (const line of wrap(
-    translate("Generated by") + " " +
-      (privateCopy ? data.actor : translate("Jalsa Management Committee")) +
-      " · " +
-      marker,
-    531,
-  )) {
-    text(line, 32, y);
-    y += 15;
-  }
-  y += 10;
-  await heading("B   Executive financial summary");
-  await summary([
-    ["Registered members", s.people.length],
-    ["Fully paid", s.full],
-    ["Partially paid", s.partial],
-    ["Unpaid", s.unpaid],
-    ["Membership collection", money(s.fees)],
-    ["Pending fees", money(s.pending)],
-    ["Public donations including excess", money(s.direct + s.extra)],
-    ["Total received", money(s.received)],
-    ["Total expenses", money(s.spent)],
-    ["Available balance", money(s.balance)],
-  ]);
-  await heading("C   Membership register");
-  await table(
-    ["#", "Member", "Required", "Paid", "Fee", "Pending", "Donation", "Status"],
-    [5, 19, 12, 12, 11, 12, 13, 16],
-    s.people.map((m, i) => [
-      i + 1,
-      label(m),
-      money(initialFee),
-      money(m.paid),
-      money(m.fee),
-      money(m.pending),
-      money(m.excess),
-      translate(m.status),
-    ]),
-  );
-  await summary([
-    ["Expected", money(s.expected)],
-    ["Collected fees", money(s.fees)],
-    ["Pending", money(s.pending)],
-  ]);
-  await heading("Membership installments");
-  await table(
-    ["Date", "Member", "ID", "Payment", "Fee", "Excess"],
-    [14, 20, 25, 15, 13, 13],
-    s.payments.map((r) => [
-      r.date,
-      label(r),
-      r.id,
-      money(r.amount),
-      money(r.fee),
-      money(r.excess),
-    ]),
-  );
-  await heading("D   Donation register");
-  for (const [title, linked, total] of [
-    ["Direct Donation", false, s.direct],
-    ["Excess Membership Payment", true, s.extra],
-  ]) {
-    await heading(title);
-    await table(
-      ["#", "Date", "Donor", "Method", "Source ID", "Amount"],
-      [6, 15, 25, 14, 24, 16],
-      s.donations
-        .filter((r) => !!r.parent === linked)
-        .map((r, i) => [
-          i + 1,
-          r.date,
-          label(r),
-          translate(r.method) || "—",
-          r.id,
-          money(r.amount),
-        ]),
-    );
-    await summary([[title, money(total)]]);
-  }
-  await summary([["Total donations", money(s.direct + s.extra)]]);
-  if (s.promises.length) {
-    await heading("Donation pledges");
-    await table(
-      ["Date", "Donor", "Promised", "Received", "Pending"],
-      [16, 30, 18, 18, 18],
-      s.promises.map((r) => [r.date, label(r), money(r.pledge), money(r.paid), money(r.pending)]),
-    );
-    await summary([["Pending donations", money(s.donationPending)]]);
-  }
-  await heading("E   Expenses by category");
-  let serial = 0;
-  for (const [name, total] of s.categories) {
-    await table(
-      [
-        "#",
-        "Date",
-        "Expense & category",
-        "Detailed reason",
-        "Method",
-        "Amount",
-      ],
-      [6, 14, 23, 27, 14, 16],
-      s.expenses
-        .filter((r) => r.category === name)
-        .map((r) => [
-          ++serial,
-          r.date,
-          translate(name) + "\n" + label(r),
-          r.reason || "—",
-          translate(r.method) || "—",
-          money(r.amount),
-        ]),
-    );
-    await summary([[translate(name) + " " + translate("subtotal"), money(total)]]);
-  }
-  await summary([["Total expenditure", money(s.spent)]]);
-  await heading("F   Category-wise financial summary");
-  await summary([
-    ["Membership", money(s.fees)],
-    ["Direct donations", money(s.direct)],
-    ["Excess donations", money(s.extra)],
-    ...[...s.categories].map(([k, n]) => [k, money(n)]),
-    ["Cash received", money(s.cash)],
-    ["Online received", money(s.online)],
-    ["Received", money(s.received)],
-    ["Spent", money(s.spent)],
-    ["Remaining balance", money(s.balance)],
-  ]);
-  await heading("G   Chronological transaction ledger");
-  await table(
-    ["Date", "Transaction ID", "Description", "Received", "Spent", "Balance"],
-    [14, 20, 24, 14, 13, 15],
-    s.ledger.map((r) => [
-      r.date,
-      r.id,
-      [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label, r.reason].filter(Boolean).join(" · "),
-      r.kind === "Expense" ? "—" : money(r.amount),
-      r.kind === "Expense" ? money(r.amount) : "—",
-      money(r.balance),
-    ]),
-  );
-  if (s.legacy.length) {
-    await heading(
-      "Historical receipts awaiting classification · excluded from totals",
-    );
-    await table(
-      ["Date", "ID", "Description", "Amount"],
-      [18, 32, 30, 20],
-      s.legacy.map((r) => [r.date, r.id, r.label, money(r.amount)]),
-    );
-  }
-  await room(176);
-  await heading("H   Declaration and signatures");
-  text(
-    translate("The undersigned have reviewed this statement against the supporting records."),
-    32,
-    y,
-    10,
-  );
-  [
-    "President",
-    "Secretary",
-    "Vice Secretary",
-    "Treasurer",
-    "Committee Seal",
-  ].forEach((label, i) => {
-    const x = 32 + (i % 3) * 180,
-      top = y + 58 + Math.floor(i / 3) * 65;
-    ctx.fillStyle = green;
-    ctx.fillRect(x, top, 145, 0.7);
-    text(translate(label), x, top + 6, 10, true);
-  });
+  if (mode === "pdf") await simpleReport();
+  else await detailedReport();
   await flush();
   const a = document.createElement("a");
   a.href = URL.createObjectURL(
@@ -348,7 +499,7 @@ async function exportLedger(s, data, mode) {
   );
   a.download =
     (localCopy ? "Unofficial_" : privateCopy ? "Private_" : "") +
-    "Jalsa_Financial_Report_" +
+    (mode === "pdf" ? "Jalsa_Summary_" : "Jalsa_Financial_Report_") +
     at.slice(0, 16).replace(" ", "_").replace(":", "-") +
     ".pdf";
   document.body.append(a);
