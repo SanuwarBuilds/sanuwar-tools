@@ -1,6 +1,9 @@
 "use strict";
 const assameseLabels = {
   "Darrang, Assam": "দৰং, অসম",
+  "Download PDF": "PDF ডাউনলোড",
+  "Total members": "মুঠ সদস্য",
+  Partial: "আংশিক",
   Expenses: "খৰচ",
   "Add member": "সদস্য যোগ কৰক",
   Filter: "বাছনি",

@@ -1,6 +1,6 @@
 "use strict";
 /** @typedef {{method:HTMLSelectElement,category:HTMLSelectElement,options:HTMLTemplateElement,
- * authorize:HTMLFormElement,entry:HTMLFormElement,progress:HTMLProgressElement,
+ * authorize:HTMLFormElement,entry:HTMLFormElement,progress:HTMLProgressElement,"paid-meter":HTMLProgressElement,
  * access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,details:HTMLDialogElement}} Controls */
 /** @template {string} K
  * @param {K} id
@@ -302,10 +302,15 @@ async function save(item, previous, op = "save", reason = "") {
     setBusy(false);
   }
 }
+function reportIcon(key) {
+  const template = /** @type {HTMLTemplateElement} */ (document.getElementById("symbol-" + key));
+  return template.content.cloneNode(true);
+}
 function summaryLine(target, title, value) {
   const row = node("div", tr(title));
   row.className = "row";
   row.append(node("b", value));
+  if (target.id === "summary") row.prepend(reportIcon(title));
   target.append(row);
 }
 function avatar(name) {
@@ -335,28 +340,25 @@ bindExpand($id("all-dues"), () => renderDues(preview ? projected : official));
 bindExpand($id("toggle-metrics"), () => {
   $id("more-metrics").hidden = $id("toggle-metrics").getAttribute("aria-expanded") !== "true";
 });
-$id("member-total").onclick = () => showMembers("All");
 function distribution(s) {
   const total = s.people.length;
-  $id("member-total").textContent = total + " " + tr(total === 1 ? "Member" : "Members");
   const target = $id("distribution");
   target.replaceChildren();
   for (const [title, filter, count] of [
+    ["Total members", "All", total],
     ["Paid in full", "Fully Paid", s.full],
-    ["Partial payment", "Partially Paid", s.partial],
+    ["Partial", "Partially Paid", s.partial],
     ["Unpaid", "Unpaid", s.unpaid],
   ]) {
     if (filter === "Unpaid" && !count) continue;
     const row = button(title, () => showMembers(filter));
     row.disabled = !total;
-    const meter = node("progress");
-    meter.max = total || 1;
-    meter.value = count;
-    meter.setAttribute("aria-label", tr(title));
-    const share = total ? Math.round(count * 100 / total) : 0;
-    row.append(meter, node("b", count + " (" + share + "%)"));
+    row.prepend(node("b", String(count)));
     target.append(row);
   }
+  const percent = total ? Math.round(s.full * 100 / total) : 0;
+  $id("paid-meter").value = percent;
+  $id("paid-label").textContent = percent + (isAssamese() ? "% সম্পূৰ্ণ পৰিশোধ" : "% paid");
 }
 function renderDues(s) {
   const total = s.pending + s.donationPending;
@@ -383,8 +385,10 @@ function renderDues(s) {
         : money(entry.paid) + " of " + money(expected) + " paid") + " · " + entry.id.slice(-6)));
       row.append(avatar(entry.label), name, node("b", money(entry.pending)));
       if (!preview && !entry.implicit) {
-        row.append(button("Pay", () => edit(kind, null,
-          kind === "Membership" ? entry.id : "", entry)));
+        const pay = button("Pay", () => edit(kind, null,
+          kind === "Membership" ? entry.id : "", entry));
+        pay.prepend(reportIcon("Pay"));
+        row.append(pay);
       }
       target.append(row);
     }
