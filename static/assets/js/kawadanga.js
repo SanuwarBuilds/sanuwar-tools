@@ -118,6 +118,7 @@ function accept(data) {
   render();
 }
 async function refresh() {
+  if (activePeriod && periodDay !== today()) renderHistory();
   try {
     const currentToken = token;
     const data = await request("report-feed");
@@ -943,6 +944,41 @@ function renderPeople() {
   }
   if (!count) list.append(node("p", tr("No matching members.")));
 }
+const dateButtons = document.querySelectorAll(".date-shortcuts button");
+let activePeriod = "";
+let periodDay = "";
+function setPeriod(period) {
+  activePeriod = period;
+  periodDay = today();
+  // Use UTC only for calendar arithmetic on the Kolkata date, independent of device timezone.
+  const start = new Date(periodDay + "T00:00:00Z");
+  if (period === "yesterday") start.setUTCDate(start.getUTCDate() - 1);
+  if (period === "week") start.setUTCDate(start.getUTCDate() - (start.getUTCDay() + 6) % 7);
+  if (period === "month") start.setUTCDate(1);
+  $id("from").value = period ? start.toISOString().slice(0, 10) : "";
+  $id("to").value = period === "yesterday" ? $id("from").value : period ? periodDay : "";
+}
+function selectPeriod(period) {
+  setPeriod(activePeriod === period ? "" : period);
+  historyToggle.setAttribute("aria-expanded", "false");
+  renderHistory();
+}
+for (const button of dateButtons) {
+  button.addEventListener("click", () => selectPeriod(button.getAttribute("data-period")));
+}
+$id("clear-dates").onclick = () => {
+  selectPeriod("");
+  if (dateButtons[0] instanceof HTMLElement) dateButtons[0].focus();
+};
+function updateDateSelection(from, to) {
+  for (const button of dateButtons)
+    button.setAttribute("aria-pressed", String(activePeriod === button.getAttribute("data-period")));
+  $id("date-selection").hidden = !from && !to;
+  const format = (date) => date.split("-").reverse().join("/");
+  $id("date-range").textContent = from && to
+    ? from === to ? format(from) : format(from) + " – " + format(to)
+    : from ? tr("From") + " " + format(from) : to ? tr("To") + " " + format(to) : "";
+}
 const historyToggle = $id("more-history");
 historyToggle.onclick = () => {
   const expanded = historyToggle.getAttribute("aria-expanded") === "true";
@@ -951,6 +987,9 @@ historyToggle.onclick = () => {
   if (expanded) $id("list").scrollIntoView({ block: "start" });
 };
 function renderHistory() {
+  if (activePeriod && periodDay !== today()) setPeriod(activePeriod);
+  const from = $id("from").value, to = $id("to").value;
+  updateDateSelection(from, to);
   const val = (id) => $id(id).value;
   const s = official;
   let rows = local ? pending.map(asLocal) : [...s.ledger, ...s.legacy];
@@ -965,10 +1004,7 @@ function renderHistory() {
       (val("category") && r.category !== val("category"))
     )
       return false;
-    if (
-      (val("from") && r.date < val("from")) ||
-      (val("to") && r.date > val("to"))
-    )
+    if ((from || to) && (!r.date || (from && r.date < from) || (to && r.date > to)))
       return false;
     return [r.label, r.phone, r.id, r.reason, r.category, r.remarks, r.member]
       .join(" ")
@@ -986,7 +1022,7 @@ function renderHistory() {
   $id("hint").textContent = local
     ? (isAssamese() ? "মূল হিচাপত ধৰা হোৱা নাই" : "Excluded from official totals")
     : "";
-  if (!rows.length) list.append(node("p", tr("No matches")));
+  if (!rows.length) list.append(node("p", tr(from && to && from > to ? "Check date order" : "No matches")));
   const expanded = historyToggle.getAttribute("aria-expanded") === "true";
   historyToggle.hidden = rows.length <= 5;
   historyToggle.textContent = tr(expanded ? "Show less" : "View all");
@@ -1388,6 +1424,10 @@ for (const key of [
   "status",
 ]) {
   $id(key).oninput = () => {
+    if (key === "from" || key === "to") {
+      activePeriod = "";
+      historyToggle.setAttribute("aria-expanded", "false");
+    }
     if (key === "status" && $id(key).value) {
       local = $id(key).value !== "Synchronized";
       render();

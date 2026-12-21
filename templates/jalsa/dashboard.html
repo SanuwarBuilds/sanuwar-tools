@@ -6,10 +6,10 @@
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=21">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=22">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=24"></script>
+<script defer src="/assets/js/{{ script }}.js?v=25"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -83,6 +83,15 @@
 <button id="refresh">Refresh ↻</button>
 <div class="filters"><button id="published">Synchronized</button><button id="drafts">On this device</button></div>
 <input id="query" type="search" placeholder="Search names, phones, IDs or reasons" aria-label="Search transactions">
+<div class="date-shortcuts" role="group" aria-label="Filter by date">
+{% for key, label in [('today','Today'), ('yesterday','Yesterday'), ('week','This week'), ('month','This month')] %}
+<button type="button" data-period="{{ key }}" aria-pressed="false" aria-controls="list">{{ label }}</button>
+{% endfor %}
+</div>
+<div id="date-selection" hidden>
+<span id="date-range" role="status"></span>
+<button type="button" id="clear-dates">Clear dates</button>
+</div>
 <details><summary>Filter and sort</summary><div class="fields">
 <label>Type<select id="kind"><option value="">All entries</option><option>Membership</option><option>Donation</option><option>Expense</option><option value="Income">Historical income</option></select></label>
 <label>Status<select id="status"><option value="">All statuses</option><option>Local Only</option><option>Synchronized</option><option>Synchronization Failed</option></select></label>
