@@ -929,20 +929,27 @@ header .back { gap: 4px; }
 header #theme { margin-left: auto; flex-shrink: 0; }
 header .bar { gap: 10px; }
 header button { white-space: nowrap; }
+#install-app svg { width: 13px; height: 13px; }
+#install-app::before {
+  content: "";
+  position: absolute;
+  inset: -7px 0;
+}
 #install-app:not([hidden]) {
   display: inline-flex;
-  gap: 4px;
+  position: relative;
+  gap: 3px;
   align-items: center;
-  font-size: 12px;
-  min-height: 36px;
-  padding: 0 9px;
-  border-radius: 18px;
+  font-size: 11px;
+  min-height: 30px;
+  padding: 0 7px;
+  border-radius: 15px;
   background: #ddf3e6;
   color: #115c49;
 }
 @media (max-width: 440px) {
   header .bar { gap: 5px; font-size: 12px; }
-  #install-app:not([hidden]) { padding: 0 6px; gap: 3px; }
+  #install-app:not([hidden]) { padding: 0 5px; }
   #sync { gap: 4px; }
 }
 @media (max-width: 379px) {
