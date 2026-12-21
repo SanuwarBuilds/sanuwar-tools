@@ -561,6 +561,14 @@ html[lang="as"] body { line-height: 1.65; }
   }
 }
 
+.totals a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+#expenses { margin-bottom: 18px; scroll-margin-top: 76px; }
+#expenses .bar { color: #86311f; background: #fff0e9; overflow-wrap: anywhere; }
+#expenses-total { text-align: right; }
+#expense-search { margin-top: 8px; }
+#expense-list b { color: #a23624; flex-shrink: 0; }
+#expense-list small:first-of-type { color: var(--muted); }
+#expense-list small + small { margin-top: 3px; white-space: pre-line; }
 .roster .columns {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin: 14px 0 0;

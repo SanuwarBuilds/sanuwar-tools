@@ -6,10 +6,10 @@
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
 <title>Kawadanga Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=9">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=12">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=14"></script>
+<script defer src="/assets/js/{{ script }}.js?v=15"></script>
 {% endfor %}
 </head>
 <body>
@@ -29,7 +29,7 @@
 <p id="message" role="status"></p>
 <div class="totals">
 {% for key, name in [('received','Total received'),('spent','Total expenses'),('balance','Available balance')] %}
-<section><span>{{ name }}</span><strong id="{{ key }}">—</strong></section>
+<section>{% if key == 'spent' %}<a href="#expenses">{{ name }} <span aria-hidden="true">↓</span></a>{% else %}<span>{{ name }}</span>{% endif %}<strong id="{{ key }}">—</strong></section>
 {% endfor %}
 </div>
 <div class="quick">
@@ -42,6 +42,11 @@
 <div class="columns" id="due-list">
 <div id="member-dues"></div><div id="donor-dues"></div>
 </div>
+</section>
+<section class="breakdown roster" id="expenses" aria-labelledby="expenses-heading" tabindex="-1" hidden>
+<div class="bar"><h2 id="expenses-heading">Expenses</h2><strong id="expenses-total"></strong></div>
+<input id="expense-search" type="search" placeholder="Search expenses" aria-label="Search expenses" hidden>
+<ul id="expense-list" tabindex="0" aria-labelledby="expenses-heading"></ul>
 </section>
 <section class="breakdown roster" id="roster" hidden>
 <input id="roster-search" type="search" placeholder="Search by name or ID" aria-label="Search members and donors by name or ID">

@@ -338,6 +338,38 @@ function renderDues(s) {
   group("member-dues", "Members", s.people, s.pending, "Membership");
   group("donor-dues", "Donors", s.promises, s.donationPending, "Donation");
 }
+function renderExpenses() {
+  const report = preview ? projected : official;
+  $id("expenses").hidden = !snapshot;
+  if (!report) return;
+  const search = $id("expense-search");
+  const query = search.value.trim().toLowerCase();
+  search.hidden = report.expenses.length <= 5 && !search.value;
+  const rows = document.createDocumentFragment();
+  let count = 0;
+  let total = 0;
+  // The ledger is chronological. Walk it backwards without changing PDF order.
+  for (let i = report.expenses.length - 1; i >= 0; i--) {
+    const entry = report.expenses[i];
+    const date = entry.date.split("-").reverse().join("/");
+    const meta = [date, tr(entry.category), tr(entry.method)].filter(Boolean).join(" · ");
+    if (query && ![entry.label, entry.reason, meta, entry.category, entry.date, entry.method]
+      .join(" ").toLowerCase().includes(query)) continue;
+    const row = node("li");
+    const info = node("span");
+    info.append(node("strong", entry.label), node("small", meta));
+    if (entry.reason) info.append(node("small", entry.reason));
+    row.append(info, node("b", money(entry.amount)));
+    rows.append(row);
+    count++;
+    total += entry.amount;
+  }
+  if (!count) rows.append(node("li", tr(query ? "No matches" : "No expenses yet")));
+  const countLabel = query ? count + " / " + report.expenses.length : String(count);
+  $id("expenses-total").textContent = countLabel + " · " + money(total);
+  $id("expense-list").replaceChildren(rows);
+}
+$id("expense-search").oninput = renderExpenses;
 function renderRoster() {
   const report = preview ? projected : official;
   $id("roster").hidden = !snapshot;
@@ -379,6 +411,7 @@ function render() {
   projected = calculateLedger(merge(rows, pending));
   const s = preview ? projected : official;
   renderDues(s);
+  renderExpenses();
   renderRoster();
   $id("scope").textContent = preview
     ? tr("Unofficial local preview")
