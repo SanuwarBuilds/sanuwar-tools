@@ -105,6 +105,7 @@ def authenticate():
         "jalsa.signin",
         "jalsa.logout",
         "jalsa.dashboard",
+        "jalsa.app_worker",
         "jalsa.report_feed",
         "jalsa.authorize_report",
         "jalsa.sync_report",
@@ -176,6 +177,14 @@ def dashboard():
         methods=kawadanga.METHODS,
         postal=os.getenv("KAWADANGA_POSTAL", ""),
     )
+
+
+@bp.get("/sw.js")
+def app_worker():
+    response = current_app.send_static_file("js/kawadanga-sw.js")
+    # The dashboard URL has no trailing slash.
+    response.headers["Service-Worker-Allowed"] = "/jalsa-management"
+    return response
 
 
 @bp.get("/committee")

@@ -5,11 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
+<link rel="manifest" href="/assets/jalsa.webmanifest">
+<link rel="apple-touch-icon" href="/assets/jalsa-192.png">
+<meta name="apple-mobile-web-app-title" content="Jalsa">
+<meta name="theme-color" content="#115c49">
+<script src="/assets/js/kawadanga-install.js?v=1"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=22">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=23">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=25"></script>
+<script defer src="/assets/js/{{ script }}.js?v=26"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -27,7 +32,8 @@
 <option value="en" lang="en">English</option>
 <option value="as" lang="as">অসমীয়া</option>
 </select>
-<div><h1>Kawadanga Purabosti Jalsa</h1><p>Uttar Kawadanga · Darrang, Assam</p></div>
+<div><h1>Kawadanga Purabosti Jalsa</h1><div class="install-row"><p>Uttar Kawadanga · Darrang, Assam</p>
+<button id="install-app" hidden aria-controls="install-help"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Install app</button></div></div>
 </div>
 <div class="bar"><strong id="scope">Official report</strong><button id="preview">Local preview</button></div>
 <p id="message" role="status"></p>
@@ -104,6 +110,13 @@
 </details>
 <div class="quick"><button id="detailed-pdf">Export Complete PDF Report ↓</button><button id="local-pdf">Unofficial preview PDF ↓</button><button id="private-pdf" hidden>Private detailed PDF ↓</button></div>
 </main>
+<dialog id="install-help" aria-labelledby="install-title">
+<div class="bar"><h2 id="install-title">Install Jalsa</h2><button data-close aria-label="Close">×</button></div>
+<p id="install-ios" hidden>Open this page in Safari. Tap Share → Add to Home Screen. Turn on Open as Web App if shown, then tap Add.</p>
+<p id="install-android" hidden>Open this page in Chrome. Tap ⋮ → Add to Home screen → Install.</p>
+<p id="install-desktop" hidden>In Chrome or Edge, look for the install icon in the address bar. In Safari on Mac, choose File → Add to Dock.</p>
+<p>Connect to the internet to load the latest report. Sync any local drafts before switching to the app.</p>
+</dialog>
 <dialog id="editor"><form id="entry">
 <div class="bar"><h2 id="title"></h2><button type="button" data-close aria-label="Close">×</button></div>
 <div id="fields" class="fields"></div>

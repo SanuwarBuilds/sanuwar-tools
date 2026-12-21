@@ -926,3 +926,26 @@ html[lang="as"] body { line-height: 1.65; }
     }
   }
 }
+.install-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+}
+#install-app:not([hidden]) {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  font-size: 12px;
+  min-height: 36px;
+  padding: 0 9px;
+  border-radius: 18px;
+  background: #ddf3e6;
+  color: #115c49;
+}
+#install-app:hover { background: #c3ebd5; }
+#install-help p { margin-top: 12px; }
+#install-help p:last-child { color: var(--muted); font-size: 13px; }
+@media (display-mode: standalone) {
+  #install-app:not([hidden]) { display: none; }
+}
