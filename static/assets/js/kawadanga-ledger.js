@@ -51,6 +51,7 @@ function calculateLedger(rows) {
       kind: "Member",
       label: row.label || tempName(row.newMember),
       phone: row.phone,
+      village: row.village,
       paid: 0,
       history: [],
       local: true,
@@ -75,6 +76,7 @@ function calculateLedger(rows) {
           history: [],
           implicit: true,
           phone: item.phone,
+          village: item.village,
         });
       const member = members.get(id);
       item.label = member.label;
@@ -196,7 +198,7 @@ function donorProfile(report, id) {
   return {
     ...donor,
     phone: donor.anonymous ? undefined : original?.phone,
-    village: donor.anonymous ? undefined : original?.village,
+    village: donor.anonymous ? undefined : original?.village || report.people.find((m) => m.id === id)?.village,
     pledge: original?.pledge,
     status: !donor.paid ? "Unpaid" : donor.pending ? "Partially Paid" : "Fully Paid",
     history: gifts,

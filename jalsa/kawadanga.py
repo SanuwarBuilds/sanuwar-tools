@@ -126,7 +126,15 @@ def records(c):
                 ("legacy:" + item["id"]).encode()
             ).hexdigest()[:32]
             result.setdefault(
-                mid, {"id": mid, "kind": "Member", "label": item["label"], "version": 0}
+                mid,
+                {
+                    "id": mid,
+                    "kind": "Member",
+                    "label": item["label"],
+                    "phone": item.get("phone", ""),
+                    "village": item.get("village", ""),
+                    "version": 0,
+                },
             )
         result[item["id"]] = item
     return result
@@ -166,7 +174,7 @@ def validate(item):
         "Choose a supported entry type.",
     )
     if kind == "Member":
-        require(set(item) <= {"id", "kind", "label", "phone"})
+        require(set(item) <= {"id", "kind", "label", "phone", "village"})
         return
     if "pledge" in item or "pledgeId" in item:
         require(
@@ -387,6 +395,7 @@ def save(c, change, user, role):
                     "kind": "Member",
                     "label": item.get("label", ""),
                     "phone": item.get("phone", ""),
+                    "village": item.get("village", ""),
                     "createdBy": actor,
                     "modifiedBy": actor,
                     "createdAt": now,
@@ -413,6 +422,7 @@ def save(c, change, user, role):
                     409,
                 )
             item.pop("phone", None)
+            item.pop("village", None)
             item.pop("label", None)
     revision += 1
     item.update(

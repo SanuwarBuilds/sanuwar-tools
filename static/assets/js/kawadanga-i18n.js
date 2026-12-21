@@ -101,6 +101,8 @@ const assameseLabels = {
   Donors: "দাতাসকল",
   "Expense entries": "খৰচৰ সংখ্যা",
   "Financial entries": "লেনদেনৰ সংখ্যা",
+  "Pay": "জমা",
+  "Enable Data Sync to view saved private details": "সংৰক্ষিত ব্যক্তিগত তথ্য চাবলৈ তথ্য ছিংক চালু কৰক",
   "Record payment": "ধন জমা কৰক",
   "All clear": "বাকী নাই",
   Member: "সদস্য",

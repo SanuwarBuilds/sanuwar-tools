@@ -490,6 +490,7 @@ class JalsaTest(unittest.TestCase):
             write(change(row("Expense", 300)), token, 400)
             item = row("Membership", 60000)
             item["phone"] = "private"
+            item["village"] = "private village"
             first = change(item)
             report = write(first, token)
             original = client.get(ROOT + "/report-feed").json["entries"]
@@ -535,6 +536,10 @@ class JalsaTest(unittest.TestCase):
             )
             mid = next(r["member"] for r in report["entries"] if r["id"] == item["id"])
             self.assertNotIn("private", client.get(ROOT + "/report-feed").text)
+            person = next(r for r in report["entries"] if r["id"] == mid)
+            self.assertEqual(person["village"], "private village")
+            installment = next(r for r in report["entries"] if r["id"] == item["id"])
+            self.assertNotIn("village", installment)
             second = dict(row("Membership", 70000), member=mid)
             result = write(change(second), token)
             self.assertEqual(
@@ -549,7 +554,9 @@ class JalsaTest(unittest.TestCase):
             linked = {"id": mid, "kind": "Member"}
             write(change(linked, version(result, linked), "delete"), token, 409)
             standalone = {"id": store.ident(), "kind": "Member", "label": "Test"}
+            standalone["village"] = "private address"
             registered = write(change(standalone), token)
+            self.assertNotIn("private address", client.get(ROOT + "/report-feed").text)
             deletion = change(standalone, version(registered, standalone), "delete")
             removed = write(deletion, token)
             self.assertEqual(removed["entries"], result["entries"])

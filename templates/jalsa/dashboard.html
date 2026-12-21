@@ -6,10 +6,10 @@
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
 <title>Kawadanga Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=15">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=16">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=18"></script>
+<script defer src="/assets/js/{{ script }}.js?v=19"></script>
 {% endfor %}
 </head>
 <body>
@@ -40,8 +40,15 @@
 <section id="dues" class="breakdown" hidden>
 <div class="bar"><h2>Pending payments</h2><strong id="due-total"></strong></div>
 <p id="due-empty" hidden>No pending membership fees or donations.</p>
-<div class="columns" id="due-list">
-<div id="member-dues"></div><div id="donor-dues"></div>
+<div id="due-list">
+<div class="due-switch">
+{% for key, label in [('member', 'Members'), ('donor', 'Donors')] %}
+<button id="{{ key }}-switch" aria-pressed="false" aria-controls="{{ key }}-dues">{{ label }} <b id="{{ key }}-due-total"></b></button>
+{% endfor %}
+</div>
+{% for key in ['member','donor'] %}
+<div class="due-scroll" id="{{ key }}-dues" tabindex="0" role="region" aria-labelledby="{{ key }}-switch" hidden></div>
+{% endfor %}
 </div>
 </section>
 <section class="breakdown roster" id="expenses" aria-labelledby="expenses-heading" tabindex="-1" hidden>
