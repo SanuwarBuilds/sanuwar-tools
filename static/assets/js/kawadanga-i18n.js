@@ -1,5 +1,18 @@
 "use strict";
 const assameseLabels = {
+  "Darrang, Assam": "দৰং, অসম",
+  Expenses: "খৰচ",
+  "Add member": "সদস্য যোগ কৰক",
+  Filter: "বাছনি",
+  "View all": "সকলো চাওক",
+  "Show less": "কমকৈ দেখুৱাওক",
+  "All metrics": "সকলো হিচাপ",
+  "More details": "সবিশেষ",
+  "Export PDF": "PDF ডাউনলোড কৰক",
+  Pay: "জমা",
+  "Paid in full": "সম্পূৰ্ণ পৰিশোধ",
+  "Partial payment": "আংশিক পৰিশোধ",
+  "No transactions yet": "এতিয়াও লেনদেন নাই",
   "Kawadanga Jalsa": "কাৱাডাঙা জলছা",
   "Kawadanga Jalsa · Financial report": "কাৱাডাঙা জলছা · আৰ্থিক প্ৰতিবেদন",
   "Uttar Kawadanga · Darrang, Assam": "উত্তৰ কাৱাডাঙা · দৰং, অসম",
@@ -201,8 +214,7 @@ const assameseLabels = {
   "Reverse the linked payments before deleting this pledge.":
     "প্ৰতিশ্ৰুতি মচাৰ আগতে ইয়াৰ কিস্তিসমূহ বাতিল কৰক।",
   "Publish the donation pledge first.": "প্ৰথমে অনুদানৰ প্ৰতিশ্ৰুতি প্ৰকাশ কৰক।",
-  "Enter a title and category.":
-    "শিৰোনাম আৰু শিতান লিখক।",
+  "Enter a title and category.": "শিৰোনাম আৰু শিতান লিখক।",
   "Choose an image smaller than 350 KB.": "৩৫০ KB তকৈ সৰু ছবি বাছক।",
   "Sync expired. Reopen this form to save locally.":
     "ছিংকৰ সময় শেষ হৈছে। স্থানীয়ভাৱে ৰাখিবলৈ ফৰ্মখন পুনৰ খোলক।",

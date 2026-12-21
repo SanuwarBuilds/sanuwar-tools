@@ -308,49 +308,108 @@ function summaryLine(target, title, value) {
   row.append(node("b", value));
   target.append(row);
 }
+function avatar(name) {
+  const parts = name.trim().split(/\s+/u);
+  const initials = parts.slice(0, 2).map((part) => Array.from(part)[0]).join("").toUpperCase();
+  const icon = node("i", initials);
+  icon.className = "avatar";
+  icon.setAttribute("aria-hidden", "true");
+  return icon;
+}
+
+function listLimit(control, count, limit) {
+  control.hidden = count <= limit;
+  const expanded = control.getAttribute("aria-expanded") === "true";
+  control.textContent = tr(expanded ? "Show less" : "View all");
+  return expanded ? count : limit;
+}
+function bindExpand(control, update) {
+  control.onclick = () => {
+    const open = control.getAttribute("aria-expanded") !== "true";
+    control.setAttribute("aria-expanded", String(open));
+    update();
+  };
+}
+bindExpand($id("all-history"), renderHistory);
+bindExpand($id("all-dues"), () => renderDues(preview ? projected : official));
+bindExpand($id("toggle-metrics"), () => {
+  $id("more-metrics").hidden = $id("toggle-metrics").getAttribute("aria-expanded") !== "true";
+});
+$id("member-total").onclick = () => showMembers("All");
+function distribution(s) {
+  const total = s.people.length;
+  $id("member-total").textContent = total + " " + tr(total === 1 ? "Member" : "Members");
+  const target = $id("distribution");
+  target.replaceChildren();
+  for (const [title, filter, count] of [
+    ["Paid in full", "Fully Paid", s.full],
+    ["Partial payment", "Partially Paid", s.partial],
+    ["Unpaid", "Unpaid", s.unpaid],
+  ]) {
+    if (filter === "Unpaid" && !count) continue;
+    const row = button(title, () => showMembers(filter));
+    row.disabled = !total;
+    const meter = node("progress");
+    meter.max = total || 1;
+    meter.value = count;
+    meter.setAttribute("aria-label", tr(title));
+    const share = total ? Math.round(count * 100 / total) : 0;
+    row.append(meter, node("b", count + " (" + share + "%)"));
+    target.append(row);
+  }
+}
 function renderDues(s) {
   const total = s.pending + s.donationPending;
   $id("dues").hidden = !snapshot;
   $id("due-list").hidden = !total;
   $id("due-empty").hidden = !!total;
   $id("due-total").textContent = money(total);
-  function group(id, title, entries, sum, kind) {
+  const members = s.people.filter((r) => r.pending > 0);
+  const donors = s.promises.filter((r) => r.pending > 0);
+  const limit = listLimit($id("all-dues"), members.length + donors.length, 2);
+  const memberLimit = Math.min(members.length, limit - (donors.length ? 1 : 0));
+  function group(id, title, entries, kind) {
     const target = $id(id);
     target.replaceChildren();
-    summaryLine(target, title, money(sum));
-    if (!sum) target.append(node("small", tr("All clear")));
-    for (const entry of entries.filter((e) => e.pending > 0)) {
+
+    for (const entry of entries) {
       const row = node("div");
       row.className = "row due-person";
       const name = node("span", entry.label);
+      name.append(node("em", tr(title)));
       const expected = entry.pledge || initialFee;
       name.append(node("small", (isAssamese()
         ? money(expected) + "ৰ ভিতৰত " + money(entry.paid) + " জমা"
         : money(entry.paid) + " of " + money(expected) + " paid") + " · " + entry.id.slice(-6)));
-      row.append(name, node("b", money(entry.pending)));
+      row.append(avatar(entry.label), name, node("b", money(entry.pending)));
       if (!preview && !entry.implicit) {
-        row.append(button("Record payment", () => edit(kind, null,
+        row.append(button("Pay", () => edit(kind, null,
           kind === "Membership" ? entry.id : "", entry)));
       }
       target.append(row);
     }
   }
-  group("member-dues", "Members", s.people, s.pending, "Membership");
-  group("donor-dues", "Donors", s.promises, s.donationPending, "Donation");
+  group("member-dues", "Member", members.slice(0, memberLimit), "Membership");
+  group("donor-dues", "Donor", donors.slice(0, limit - memberLimit), "Donation");
 }
 function renderRoster() {
   const report = preview ? projected : official;
   $id("roster").hidden = !snapshot;
   if (!report) return;
-  const query = $id("roster-search").value.trim().toLowerCase();
+
   function group(key, rows, empty) {
+    const query = $id(key + "-search").value.trim().toLowerCase();
+    const panel = $id(key + "-panel");
+    const more = panel.querySelector("button");
     const list = $id(key + "-list");
     const fragment = document.createDocumentFragment();
+    const expanded = more.getAttribute("aria-expanded") === "true";
     let count = 0;
     for (const entry of rows) {
       const name = entry.anonymous ? tr("Anonymous") : entry.label;
       if (query && !name.toLowerCase().includes(query) && !entry.id.includes(query)) continue;
       count++;
+      if (!expanded && count > 3) continue;
       const row = node("li");
       const identity = node("strong", name);
       const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
@@ -361,31 +420,43 @@ function renderRoster() {
         : tr("Fully paid"));
       if (entry.pending) status.className = "outstanding";
       amounts.append(status);
-      row.append(identity, amounts);
+      row.className = entry.pending ? "waiting" : "settled";
+      row.append(avatar(name), identity, amounts);
       fragment.append(row);
     }
     if (!count) fragment.append(node("li", tr(query ? "No matches" : empty)));
     $id(key + "-count").textContent = query ? count + " / " + rows.length : String(count);
+    panel.classList.toggle("expanded", expanded);
+    more.hidden = !expanded && count <= 3;
+    more.textContent = tr(expanded ? "Show less" : "View all");
     list.replaceChildren(fragment);
   }
   group("member", report.people, "No registered members yet");
   group("donor", report.donorRows, "No donations yet");
 }
-$id("roster-search").oninput = renderRoster;
+for (const key of ["member", "donor"]) {
+  $id(key + "-search").oninput = renderRoster;
+  bindExpand($id(key + "-panel").querySelector(".expand"), renderRoster);
+}
 function render() {
   readPending();
   const rows = snapshot?.entries || [];
   official = calculateLedger(rows);
   projected = calculateLedger(merge(rows, pending));
   const s = preview ? projected : official;
+  distribution(s);
   renderDues(s);
   renderRoster();
   $id("scope").textContent = preview
     ? tr("Unofficial local preview")
     : tr("Official report");
   $id("preview").textContent = preview ? tr("Show official") : tr("Local preview");
-  for (const key of ["received", "spent", "balance"])
-    $id(key).textContent = snapshot ? money(s[key]) : "—";
+  for (const key of ["received", "spent", "balance"]) {
+    const value = snapshot ? money(s[key]) : "—";
+    $id(key).textContent = value;
+    $id(key).classList.toggle("long", value.length >= 9);
+    $id(key).classList.toggle("very-long", value.length >= 12);
+  }
   $id("progress").value = s.percent;
   $id("percent").textContent = s.percent + (isAssamese() ? "% সংগৃহীত" : "% collected");
   $id("metrics").replaceChildren();
@@ -407,6 +478,7 @@ function render() {
     $id("metrics").append(el);
   }
   $id("summary").replaceChildren();
+  $id("extra-summary").replaceChildren();
   for (const [label, value] of [
     ["Membership", money(s.fees)],
     ["Donations", money(s.direct + s.extra)],
@@ -417,13 +489,16 @@ function render() {
     ["Expense entries", s.expenses.length],
     ["Financial entries", s.ledger.length],
   ]) {
-    summaryLine($id("summary"), label, value);
+    summaryLine($id(["Membership", "Donations"].includes(String(label)) ? "summary" : "extra-summary"), label, value);
   }
   $id("categories").replaceChildren();
   for (const [name, n] of s.categories)
     summaryLine($id("categories"), name, money(n));
   $id("private-pdf").hidden = snapshot?.role !== "Super Admin";
   $id("drafts").textContent = tr("On this device") + " (" + pending.length + ")";
+  $id("draft-alert").hidden = !pending.length || local;
+  $id("draft-alert").textContent = $id("drafts").textContent + " ›";
+  if (local) showHistoryOptions(true);
   $id("drafts").setAttribute("aria-pressed", String(local));
   $id("published").setAttribute("aria-pressed", String(!local));
   const selected = $id("category").value;
@@ -472,7 +547,10 @@ async function deleteEntry(row) {
 
 function actions(row) {
   const menu = node("details");
-  menu.append(node("summary", tr("Actions ▾")));
+  const toggle = node("summary", "⋮");
+  toggle.setAttribute("aria-label", tr("Actions ▾"));
+  toggle.title = tr("Actions ▾");
+  menu.append(toggle);
   menu.append(button("View Details", () => details(row)));
   const writable = row.local || snapshot?.role;
   if (
@@ -699,6 +777,12 @@ function renderPeople() {
   }
   if (!count) list.append(node("p", tr("No matching members.")));
 }
+function showHistoryOptions(open) {
+  $id("history-options").hidden = !open;
+  $id("filter-toggle").setAttribute("aria-expanded", String(open));
+}
+$id("filter-toggle").onclick = () => showHistoryOptions($id("history-options").hidden);
+$id("draft-alert").onclick = () => $id("drafts").click();
 function renderHistory() {
   const val = (id) => $id(id).value;
   const s = official;
@@ -736,20 +820,25 @@ function renderHistory() {
     rows.length +
     (isAssamese() ? "টা তথ্য" : " entries") +
     (local ? (isAssamese() ? " · মূল হিচাপত ধৰা হোৱা নাই" : " · Excluded from official totals") : "");
-  rows.forEach((row, index) => {
+  const filtered = ["query", "kind", "status", "from", "to", "method", "category"].some(val);
+  $id("filter-toggle").textContent = (local ? tr("On this device") : tr("Filter")) + (filtered ? " •" : "");
+  const limit = listLimit($id("all-history"), rows.length, local || filtered ? rows.length : 2);
+  if (!rows.length) list.append(node("p", tr((local ? pending.length : s.ledger.length + s.legacy.length) ? "No matches" : "No transactions yet")));
+  rows.slice(0, limit).forEach((row) => {
     const article = node("article"),
       head = node("div");
     head.className = "bar";
+    article.className = row.deleted || row.kind === "Income" || !row.amount ? "neutral" : row.kind === "Expense" ? "expense" : "incoming";
     const label =
       (row.anonymous || row.label === "Anonymous" ? tr("Anonymous") : row.label) ||
       projected.people.find((m) => m.id === row.member)?.label ||
       tr(row.kind);
     head.append(
-      node("span", index + 1 + ". " + label),
+      node("span", label),
       node(
         "b",
-        row.amount
-          ? (row.kind === "Expense" ? "−" : "") + money(row.amount)
+        row.amount != null
+          ? (row.deleted ? "" : row.kind === "Expense" ? "−" : row.amount && row.kind !== "Income" ? "+" : "") + money(row.amount)
           : "",
       ),
     );
