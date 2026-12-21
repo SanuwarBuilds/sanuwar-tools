@@ -520,11 +520,6 @@ function renderExpenses() {
   $id("expense-list").replaceChildren(rows);
 }
 $id("expense-search").oninput = renderExpenses;
-function initials(name) {
-  const words = name.trim().split(/\s+/u);
-  return [words[0], words.length > 1 ? words.at(-1) : ""]
-    .map((word) => Array.from(word)[0] || "").join("").toUpperCase();
-}
 const directoryKeys = ["member", "donor"];
 for (const key of directoryKeys) {
   const more = $id(key + "-more");
@@ -541,39 +536,37 @@ function renderRoster() {
   if (!report) return;
   const query = $id("roster-search").value.trim().toLowerCase();
   function group(key, rows, empty) {
-    const list = $id(key + "-list");
     const more = $id(key + "-more");
     const full = more.getAttribute("aria-expanded") === "true";
+    const list = $id(key + "-list");
     const fragment = document.createDocumentFragment();
     let count = 0;
     for (const entry of rows) {
       const name = entry.anonymous ? tr("Anonymous") : entry.label;
-      const match = name.toLowerCase().indexOf(query);
-      if (query && match < 0 && !entry.id.includes(query)) continue;
+      if (query && !name.toLowerCase().includes(query) && !entry.id.includes(query)) continue;
       count++;
       if (!full && count > 3) continue;
       const row = node("li");
-      const avatar = node("i", entry.anonymous ? "?" : initials(name));
-      avatar.setAttribute("aria-hidden", "true");
       const identity = profileName(entry, key);
-      if (query && match >= 0) {
-        identity.replaceChildren(name.slice(0, match), node("mark", name.slice(match, match + query.length)),
-          name.slice(match + query.length));
-      }
-      if (full || query || entry.source === "Excess Membership Payment") {
-        const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
-        identity.append(node("small", source + "ID " + entry.id.slice(-6)));
-      }
-      const status = node("span", tr(!entry.pending ? "Paid" : entry.paid ? "Partial" : "Unpaid"));
-      status.className = !entry.pending ? "settled" : entry.paid ? "partial" : "unpaid";
-      row.append(avatar, identity, node("b", money(entry.fee ?? entry.paid)), status);
+      const match = name.toLowerCase().indexOf(query);
+      if (query && match >= 0) identity.replaceChildren(name.slice(0, match),
+        node("mark", name.slice(match, match + query.length)), name.slice(match + query.length));
+      const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
+      identity.append(node("small", source + "ID " + entry.id.slice(-6)));
+      const amounts = node("b", tr("Paid") + " " + money(entry.fee ?? entry.paid));
+      const status = node("small", entry.pending
+        ? tr("Pending") + " " + money(entry.pending)
+        : tr("Fully paid"));
+      if (entry.pending) status.className = "outstanding";
+      amounts.append(status);
+      row.append(identity, amounts);
       fragment.append(row);
     }
     if (!count) fragment.append(node("li", tr(query ? "No matches" : empty)));
-    $id(key + "-count").textContent = query ? count + " / " + rows.length : String(count);
-    list.replaceChildren(fragment);
     more.hidden = count <= 3;
     more.textContent = full ? tr("Show less") : tr(key === "member" ? "View all members" : "View all donors") + " →";
+    $id(key + "-count").textContent = query ? count + " / " + rows.length : String(count);
+    list.replaceChildren(fragment);
   }
   group("member", report.people, "No registered members yet");
   group("donor", report.donorRows, "No donations yet");
@@ -583,7 +576,7 @@ $id("roster-search").oninput = () => {
   for (const key of directoryKeys) {
     const panel = /** @type {HTMLDetailsElement} */ (document.getElementById(key + "-panel"));
     if (searching && panel.dataset.beforeSearch == null) panel.dataset.beforeSearch = String(panel.open);
-    panel.open = searching || panel.dataset.beforeSearch === "true";
+    if (panel.dataset.beforeSearch != null) panel.open = searching || panel.dataset.beforeSearch === "true";
     if (!searching) delete panel.dataset.beforeSearch;
     $id(key + "-more").setAttribute("aria-expanded", "false");
   }
@@ -668,11 +661,9 @@ function render() {
     ? tr("Unofficial local preview")
     : tr("Official report");
   $id("preview").textContent = preview ? tr("Show official") : tr("Local preview");
-  $id("history-preview").textContent = $id("preview").textContent;
-  $id("scope").parentElement.hidden = !preview && !pending.length;
   showAmounts(s);
   $id("progress").value = s.percent;
-  $id("percent").textContent = Math.round(s.percent) + "%";
+  $id("percent").textContent = s.percent + (isAssamese() ? "% সংগৃহীত" : "% collected");
   $id("metrics").replaceChildren();
   for (const [label, value, filter, style] of [
     ["Registered members", s.people.length, "All"],
@@ -1404,7 +1395,7 @@ for (const key of [
   };
 }
 $id("find").oninput = renderPeople;
-$id("history-preview").onclick = $id("preview").onclick = () => {
+$id("preview").onclick = () => {
   preview = !preview;
   render();
 };

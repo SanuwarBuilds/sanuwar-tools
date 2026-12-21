@@ -6,60 +6,43 @@
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=20">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=21">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=23"></script>
+<script defer src="/assets/js/{{ script }}.js?v=24"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
 <body>
 {{ symbols() }}
+
 <header><div class="wrap bar">
-<a href="/" class="back">{{ icon('back') }}SanuwarTools</a>
+<a href="/" class="back">← SanuwarTools</a>
 <button id="theme" aria-label="Dark mode" aria-pressed="false">{{ icon('moon') }}{{ icon('sun') }}</button>
 <button id="sync" role="switch" aria-checked="false">Data Sync <i></i></button>
 </div></header>
 <main class="wrap">
 <div class="heading">
-<div><h1>Kawadanga Purabosti Jalsa</h1><p>{{ icon('pin') }}Darrang, Assam</p></div>
-<div class="picker">
 <select id="language" aria-label="Language / ভাষা">
 <option value="en" lang="en">English</option>
 <option value="as" lang="as">অসমীয়া</option>
 </select>
-<span aria-hidden="true"></span>{{ icon('down') }}
+<div><h1>Kawadanga Purabosti Jalsa</h1><p>Uttar Kawadanga · Darrang, Assam</p></div>
 </div>
-</div>
+<div class="bar"><strong id="scope">Official report</strong><button id="preview">Local preview</button></div>
 <p id="message" role="status"></p>
-<div class="bar scope" hidden><strong id="scope">Official report</strong><button id="preview">Local preview</button></div>
 <div class="totals">
-<button id="conceal" aria-pressed="false" aria-label="Hide amounts">Available balance {{ icon('eye') }}</button>
-<strong id="balance">—</strong>
-<div class="flow">
-<div><i>{{ icon('arrow') }}</i><span>Received</span><strong id="received">—</strong></div>
-<a href="#expenses"><i>{{ icon('arrow') }}</i><span>Expenses</span><strong id="spent">—</strong></a>
-</div></div>
-<div class="quick">
-{% for kind, label in [('Membership','Member'),('Donation','Donation'),('Expense','Expense')] %}
-<button data-add="{{ kind }}">{{ icon(kind) }}{{ label }}</button>
+{% for key, name in [('received','Total received'),('spent','Total expenses'),('balance','Available balance')] %}
+<section>{% if key == 'spent' %}<a href="#expenses">{{ name }} <span aria-hidden="true">↓</span></a>{% elif key == 'balance' %}<button id="conceal" aria-label="Hide amounts" aria-pressed="false">{{ name }} {{ icon('eye') }}</button>{% else %}<span>{{ name }}</span>{% endif %}<strong id="{{ key }}">—</strong></section>
 {% endfor %}
-<button id="pdf" aria-label="Download simple PDF ↓">{{ icon('pdf') }}PDF</button>
+</div>
+<div class="quick">
+{% for kind in ['Membership','Donation','Expense'] %}<button data-add="{{ kind }}">＋ Add {{ kind }}</button>{% endfor %}
+<button class="primary" id="pdf">Download simple PDF ↓</button>
 </div>
 <div class="dashboard-lists">
-<div id="roster" hidden>
-<label class="search">{{ icon('search') }}<input id="roster-search" type="search" placeholder="Search members &amp; donors" aria-label="Search members and donors by name or ID"></label>
-{% for key, title, symbol in [('member','Registered members','member'),('donor','Donors','heart')] %}
-<details class="panel directory" id="{{ key }}-panel" {% if key == 'member' %}open{% endif %}>
-<summary>{{ icon(symbol) }}<span id="{{ key }}-heading">{{ title }}</span><b id="{{ key }}-count"></b>{{ icon('down') }}</summary>
-<ul id="{{ key }}-list" aria-labelledby="{{ key }}-heading"></ul>
-<button id="{{ key }}-more" class="more" aria-controls="{{ key }}-list" aria-expanded="false" hidden>View all</button>
-</details>
-{% endfor %}
-</div>
-<details id="dues" class="panel" hidden>
-<summary>{{ icon('clock') }}<span>Pending payments</span><strong id="due-total"></strong>{{ icon('down') }}</summary>
-<div class="inside">
+<details open id="dues" class="panel breakdown" hidden>
+<summary class="bar"><h2>Pending payments</h2><strong id="due-total"></strong></summary>
 <p id="due-empty" hidden>No pending membership fees or donations.</p>
 <div id="due-list">
 <div class="due-switch">
@@ -71,23 +54,33 @@
 <div class="due-scroll" id="{{ key }}-dues" tabindex="0" role="region" aria-labelledby="{{ key }}-switch" hidden></div>
 {% endfor %}
 </div>
-</div></details>
-<details class="panel" id="expenses" hidden>
-<summary>{{ icon('bill') }}<span id="expenses-heading">Expenses</span><strong id="expenses-total"></strong>{{ icon('down') }}</summary>
-<div class="inside">
+</details>
+<details open class="panel breakdown roster" id="expenses" aria-labelledby="expenses-heading" tabindex="-1" hidden>
+<summary class="bar"><h2 id="expenses-heading">Expenses</h2><strong id="expenses-total"></strong></summary>
 <input id="expense-search" type="search" placeholder="Search expenses" aria-label="Search expenses" hidden>
 <ul id="expense-list" tabindex="0" aria-labelledby="expenses-heading"></ul>
 <details id="expense-categories"><summary>Expenses by category</summary><div id="categories"></div></details>
-</div></details>
-<details class="panel membership">
-<summary>{{ icon('chart') }}<span>Membership overview</span><progress id="progress" max="100" value="0" aria-label="Membership collection"></progress><strong id="percent"></strong>{{ icon('down') }}</summary>
-<div class="inside">
-<button data-add="Member">＋ Register member</button>
-<div id="metrics"></div></div></details>
-<details class="panel records">
-<summary>{{ icon('history') }}<span>Transaction history</span>{{ icon('down') }}</summary>
-<div class="inside">
-<div class="bar"><button id="history-preview">Local preview</button><button id="refresh">Refresh ↻</button></div>
+</details>
+<section class="breakdown roster" id="roster" hidden>
+<input id="roster-search" type="search" placeholder="Search by name or ID" aria-label="Search members and donors by name or ID">
+<div class="columns">
+{% for key, title in [('member', 'Registered members'), ('donor', 'Donors')] %}
+<details open class="panel" id="{{ key }}-panel">
+<summary class="bar"><h2 id="{{ key }}-heading">{{ title }}</h2><b id="{{ key }}-count"></b></summary>
+<ul id="{{ key }}-list" tabindex="0" aria-labelledby="{{ key }}-heading"></ul>
+<button id="{{ key }}-more" aria-expanded="false" hidden></button>
+</details>
+{% endfor %}
+</div>
+</section>
+</div>
+<details open class="panel breakdown membership"><summary class="bar"><h2>Membership overview</h2></summary>
+<div class="bar"><span id="percent"></span><button data-add="Member">＋ Register member</button></div>
+<progress id="progress" max="100" value="0" aria-label="Membership collection"></progress>
+<div id="metrics"></div></details>
+<details open class="panel records">
+<summary class="bar"><h2>Transaction history</h2></summary>
+<button id="refresh">Refresh ↻</button>
 <div class="filters"><button id="published">Synchronized</button><button id="drafts">On this device</button></div>
 <input id="query" type="search" placeholder="Search names, phones, IDs or reasons" aria-label="Search transactions">
 <details><summary>Filter and sort</summary><div class="fields">
@@ -99,9 +92,8 @@
 <label>Sort by<select id="sort"><option>Newest</option><option>Oldest</option><option>Amount</option><option>Category</option></select></label></div></details>
 <p id="hint"></p><div id="list"></div>
 <button id="more-history" aria-expanded="false" aria-controls="list" hidden>View all</button>
-<div class="exports"><button id="detailed-pdf">Export Complete PDF Report ↓</button><button id="local-pdf">Unofficial preview PDF ↓</button><button id="private-pdf" hidden>Private detailed PDF ↓</button></div>
-</div></details>
-</div>
+</details>
+<div class="quick"><button id="detailed-pdf">Export Complete PDF Report ↓</button><button id="local-pdf">Unofficial preview PDF ↓</button><button id="private-pdf" hidden>Private detailed PDF ↓</button></div>
 </main>
 <dialog id="editor"><form id="entry">
 <div class="bar"><h2 id="title"></h2><button type="button" data-close aria-label="Close">×</button></div>
