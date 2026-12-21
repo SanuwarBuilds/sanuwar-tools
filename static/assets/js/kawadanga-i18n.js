@@ -1,7 +1,7 @@
 "use strict";
 const assameseLabels = {
-  "Kawadanga Jalsa": "কাৱাডাঙা জলছা",
-  "Kawadanga Jalsa · Financial report": "কাৱাডাঙা জলছা · আৰ্থিক প্ৰতিবেদন",
+  "Kawadanga Purabosti Jalsa": "কাৱাডাঙা পুৰাবস্তি জলছা",
+  "Kawadanga Purabosti Jalsa · Financial report": "কাৱাডাঙা পুৰাবস্তি জলছা · আৰ্থিক প্ৰতিবেদন",
   "Uttar Kawadanga · Darrang, Assam": "উত্তৰ কাৱাডাঙা · দৰং, অসম",
   "Data Sync": "তথ্য ছিংক",
   "Official report": "মূল প্ৰতিবেদন",

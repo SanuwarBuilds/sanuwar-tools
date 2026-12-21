@@ -420,7 +420,7 @@ class JalsaTest(unittest.TestCase):
         from werkzeug.security import generate_password_hash
 
         client = app.test_client()
-        self.assertIn("Kawadanga Jalsa", client.get(ROOT).text)
+        self.assertIn("Kawadanga Purabosti Jalsa", client.get(ROOT).text)
         with client.session_transaction() as sess:
             headers = {"X-CSRF-Token": sess["csrf_token"]}
         auth = ROOT + "/report-authorize"

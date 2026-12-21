@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
-<title>Kawadanga Jalsa · Financial report</title>
+<title>Kawadanga Purabosti Jalsa · Financial report</title>
 <link rel="stylesheet" href="/assets/css/kawadanga.css?v=17">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=19"></script>
+<script defer src="/assets/js/{{ script }}.js?v=20"></script>
 {% endfor %}
 </head>
 <body>
@@ -23,7 +23,7 @@
 <option value="en" lang="en">English</option>
 <option value="as" lang="as">অসমীয়া</option>
 </select>
-<div><h1>Kawadanga Jalsa</h1><p>Uttar Kawadanga · Darrang, Assam</p></div>
+<div><h1>Kawadanga Purabosti Jalsa</h1><p>Uttar Kawadanga · Darrang, Assam</p></div>
 </div>
 <div class="bar"><strong id="scope">Official report</strong><button id="preview">Local preview</button></div>
 <p id="message" role="status"></p>

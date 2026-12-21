@@ -112,7 +112,7 @@ test("Assamese labels preserve submitted values, names and language preference",
   }
   const option = new Option();
   const document = {
-    title: "Kawadanga Jalsa",
+    title: "Kawadanga Purabosti Jalsa",
     documentElement: {},
     getElementById: () => picker,
     body: { querySelectorAll: () => [option] },
@@ -133,6 +133,7 @@ test("Assamese labels preserve submitted values, names and language preference",
     },
   );
   assert.equal(document.documentElement.lang, "as");
+  assert.equal(document.title, "কাৱাডাঙা পুৰাবস্তি জলছা");
   assert.equal(option.childNodes[0].textContent, "অনুদান");
   assert.equal(option.value, "Donation");
   assert.equal(tr("Pending"), "বাকী");
