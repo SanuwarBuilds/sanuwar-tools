@@ -1,8 +1,8 @@
 "use strict";
 const assameseLabels = {
-  "Kawadanga Purabosti Jalsa": "কাৱাডাঙা পুৰাবস্তি জলছা",
-  "Kawadanga Purabosti Jalsa · Financial report": "কাৱাডাঙা পুৰাবস্তি জলছা · আৰ্থিক প্ৰতিবেদন",
-  "Uttar Kawadanga · Darrang, Assam": "উত্তৰ কাৱাডাঙা · দৰং, অসম",
+  "Kawadanga Purabosti Jalsa": "কাৱাদাঙা পুৰাবস্তি জলছা",
+  "Kawadanga Purabosti Jalsa · Financial report": "কাৱাদাঙা পুৰাবস্তি জলছা · আৰ্থিক প্ৰতিবেদন",
+  "Uttar Kawadanga · Darrang, Assam": "উত্তৰ কাৱাদাঙা · দৰং, অসম",
   "Data Sync": "তথ্য ছিংক",
   "Official report": "মূল প্ৰতিবেদন",
   "Local preview": "স্থানীয় খচৰা চাওক",
@@ -242,11 +242,11 @@ const assameseLabels = {
   "UNOFFICIAL · Includes local changes": "খচৰা · স্থানীয় পৰিৱৰ্তনসহ",
   "PRIVATE · Administrator copy": "গোপন · প্ৰশাসকৰ প্ৰতিলিপি",
   "Official · Synchronized records": "মূল প্ৰতিবেদন · ছিংক কৰা তথ্য",
-  "KAWADANGA  /  JALSA": "কাৱাডাঙা  /  জলছা",
+  "KAWADANGA  /  JALSA": "কাৱাদাঙা  /  জলছা",
   "Uttar Kawadanga First Annual Islamic Jalsa":
-    "উত্তৰ কাৱাডাঙা প্ৰথম বাৰ্ষিক ইছলামিক জলছা",
+    "উত্তৰ কাৱাদাঙা প্ৰথম বাৰ্ষিক ইছলামিক জলছা",
   "Jalsa Management Committee": "জলছা পৰিচালনা সমিতি",
-  "Uttar Kawadanga, Darrang, Assam": "উত্তৰ কাৱাডাঙা, দৰং, অসম",
+  "Uttar Kawadanga, Darrang, Assam": "উত্তৰ কাৱাদাঙা, দৰং, অসম",
   "A   Complete Financial Report": "ক   সম্পূৰ্ণ আৰ্থিক প্ৰতিবেদন",
   "No transactions": "কোনো লেনদেন নাই",
   "B   Executive financial summary": "খ   আৰ্থিক সাৰাংশ",

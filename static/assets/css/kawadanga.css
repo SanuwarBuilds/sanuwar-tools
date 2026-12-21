@@ -110,23 +110,28 @@ h1 {
   text-wrap: balance;
 }
 @supports (background-clip: text) or (-webkit-background-clip: text) {
-  @media (forced-colors: none) {
+  @media screen and (forced-colors: none) {
     .heading h1 {
-      background: linear-gradient(110deg, #07513d 0%, #007755 22%, #965309 42%, #de9d19 48%, #985207 54%, #007755 75%, #07513d 100%);
-      background-size: 180% 100%;
-      background-position: 50% center;
+      background-image:
+        linear-gradient(110deg, transparent 41%, #ffae00 47%, #fff5a8 49.5%,
+          #ffcb20 51%, #dd7400 54%, transparent 59%),
+        linear-gradient(100deg, #004d39, #00865d 26%, #a44c00 48%, #b55a00 60%, #007959 78%, #004537);
+      background-size: 240% 100%, 100% 100%;
+      background-position: 50% center, center;
+      -webkit-text-stroke: 0.32px #54330080;
+      filter: drop-shadow(0 1px 2px #eaa20945);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
     @media (prefers-reduced-motion: no-preference) {
-      .heading h1 { animation: title-shine 4.5s ease-in-out infinite alternate; }
+      .heading h1 { animation: title-shine 3.4s ease-in-out infinite alternate; }
     }
   }
 }
 @keyframes title-shine {
-  from { background-position: 100% center; }
-  to { background-position: 0% center; }
+  from { background-position: 100% center, center; }
+  to { background-position: 0% center, center; }
 }
 @media print {
   .heading h1 { background: none; color: var(--green); animation: none; }
