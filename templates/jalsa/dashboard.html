@@ -6,10 +6,10 @@
 <meta name="csrf" content="{{ csrf_token }}">
 <meta name="postal" content="{{ postal }}">
 <title>Kawadanga Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=12">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=13">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=15"></script>
+<script defer src="/assets/js/{{ script }}.js?v=16"></script>
 {% endfor %}
 </head>
 <body>
@@ -36,6 +36,7 @@
 {% for kind in ['Membership','Donation','Expense'] %}<button data-add="{{ kind }}">＋ Add {{ kind }}</button>{% endfor %}
 <button class="primary" id="pdf">Download simple PDF ↓</button>
 </div>
+<div class="dashboard-lists">
 <section id="dues" class="breakdown" hidden>
 <div class="bar"><h2>Pending payments</h2><strong id="due-total"></strong></div>
 <p id="due-empty" hidden>No pending membership fees or donations.</p>
@@ -59,6 +60,7 @@
 {% endfor %}
 </div>
 </section>
+</div>
 <div class="columns">
 <section class="breakdown"><h2>Membership overview</h2>
 <div class="bar"><span id="percent"></span><button data-add="Member">＋ Register member</button></div>
@@ -79,6 +81,7 @@
 <label>Expense category<select id="category"><option value="">All categories</option></select></label>
 <label>Sort by<select id="sort"><option>Newest</option><option>Oldest</option><option>Amount</option><option>Category</option></select></label></div></details>
 <p id="hint"></p><div id="list"></div>
+<button id="more-history" aria-expanded="false" aria-controls="list" hidden>View all</button>
 </section>
 <div class="quick"><button id="detailed-pdf">Export Complete PDF Report ↓</button><button id="local-pdf">Unofficial preview PDF ↓</button><button id="private-pdf" hidden>Private detailed PDF ↓</button></div>
 </main>

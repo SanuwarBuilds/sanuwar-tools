@@ -94,6 +94,8 @@ const assameseLabels = {
   "Search members and donors by name or ID": "সদস্য বা দাতাৰ নাম বা আইডি বিচাৰক",
   "No registered members yet": "এতিয়াও কোনো সদস্য পঞ্জীয়ন কৰা হোৱা নাই",
   "No donations yet": "এতিয়াও কোনো অনুদান নাই",
+  "View all": "সকলো চাওক",
+  "Show less": "কমকৈ দেখুৱাওক",
   "No matches": "কোনো মিল পোৱা নগ’ল",
   "Donor records with payments": "ধন দিয়া দাতাৰ তথ্য",
   Donors: "দাতাসকল",

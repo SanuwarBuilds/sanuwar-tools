@@ -346,7 +346,6 @@ function renderExpenses() {
   const query = search.value.trim().toLowerCase();
   search.hidden = report.expenses.length <= 5 && !search.value;
   const rows = document.createDocumentFragment();
-  let count = 0;
   let total = 0;
   // The ledger is chronological. Walk it backwards without changing PDF order.
   for (let i = report.expenses.length - 1; i >= 0; i--) {
@@ -361,12 +360,10 @@ function renderExpenses() {
     if (entry.reason) info.append(node("small", entry.reason));
     row.append(info, node("b", money(entry.amount)));
     rows.append(row);
-    count++;
     total += entry.amount;
   }
-  if (!count) rows.append(node("li", tr(query ? "No matches" : "No expenses yet")));
-  const countLabel = query ? count + " / " + report.expenses.length : String(count);
-  $id("expenses-total").textContent = countLabel + " · " + money(total);
+  if (!rows.childElementCount) rows.append(node("li", tr(query ? "No matches" : "No expenses yet")));
+  $id("expenses-total").textContent = money(total);
   $id("expense-list").replaceChildren(rows);
 }
 $id("expense-search").oninput = renderExpenses;
@@ -447,7 +444,6 @@ function render() {
     ["Cash received", money(s.cash)],
     ["Online received", money(s.online)],
     ["Donor records with payments", s.donors],
-    ["Expense entries", s.expenses.length],
     ["Financial entries", s.ledger.length],
   ]) {
     summaryLine($id("summary"), label, value);
@@ -732,6 +728,13 @@ function renderPeople() {
   }
   if (!count) list.append(node("p", tr("No matching members.")));
 }
+const historyToggle = $id("more-history");
+historyToggle.onclick = () => {
+  const expanded = historyToggle.getAttribute("aria-expanded") === "true";
+  historyToggle.setAttribute("aria-expanded", String(!expanded));
+  renderHistory();
+  if (expanded) $id("list").scrollIntoView({ block: "start" });
+};
 function renderHistory() {
   const val = (id) => $id(id).value;
   const s = official;
@@ -765,24 +768,30 @@ function renderHistory() {
         : (val("sort") === "Oldest" ? 1 : -1) *
           dateOrder({ ...a, date: a.date || "" }, { ...b, date: b.date || "" }),
   );
-  $id("hint").textContent =
-    rows.length +
-    (isAssamese() ? "টা তথ্য" : " entries") +
-    (local ? (isAssamese() ? " · মূল হিচাপত ধৰা হোৱা নাই" : " · Excluded from official totals") : "");
-  rows.forEach((row, index) => {
+  $id("hint").textContent = local
+    ? (isAssamese() ? "মূল হিচাপত ধৰা হোৱা নাই" : "Excluded from official totals")
+    : "";
+  if (!rows.length) list.append(node("p", tr("No matches")));
+  const expanded = historyToggle.getAttribute("aria-expanded") === "true";
+  historyToggle.hidden = rows.length <= 5;
+  historyToggle.textContent = tr(expanded ? "Show less" : "View all");
+  (expanded ? rows : rows.slice(0, 5)).forEach((row) => {
     const article = node("article"),
       head = node("div");
     head.className = "bar";
+    const expense = row.kind === "Expense";
+    const neutral = row.deleted || row.kind === "Income" || !row.amount;
+    article.className = neutral ? "neutral" : expense ? "outgoing" : "incoming";
     const label =
       (row.anonymous || row.label === "Anonymous" ? tr("Anonymous") : row.label) ||
       projected.people.find((m) => m.id === row.member)?.label ||
       tr(row.kind);
     head.append(
-      node("span", index + 1 + ". " + label),
+      node("span", label),
       node(
         "b",
         row.amount
-          ? (row.kind === "Expense" ? "−" : "") + money(row.amount)
+          ? (neutral ? "" : expense ? "−" : "+") + money(row.amount)
           : "",
       ),
     );
@@ -793,7 +802,7 @@ function renderHistory() {
         [
           tr(row.deleted ? "Deletion" : row.source || row.kind),
           tr(row.category),
-          row.date,
+          row.date?.split("-").reverse().join("/"),
           tr(row.method),
         ]
           .filter(Boolean)
@@ -834,6 +843,10 @@ function renderHistory() {
       badge(row),
       actions(row.parent ? s.ledger.find((r) => r.id === row.parent) : row),
     );
+    const toggle = article.querySelector("summary");
+    toggle.setAttribute("aria-label", tr("Actions ▾") + " · " + label);
+    toggle.title = tr("Actions ▾");
+    toggle.textContent = "⋮";
     list.append(article);
   });
 }
