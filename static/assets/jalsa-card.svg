@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="140" viewBox="0 0 220 140">
+<defs>
+<pattern id="tile" patternUnits="userSpaceOnUse" width="44" height="44" patternTransform="rotate(15)">
+<g fill="none" stroke="#efc33b" stroke-width=".8">
+<path d="M0 0h9l4 9h18l4-9h9v9l-9 4v18l9 4v9h-9l-4-9H13l-4 9H0v-9l9-4V13L0 9Z"/>
+<path d="M22 3 41 22 22 41 3 22Z M9 9h26v26H9Z"/>
+</g></pattern>
+<linearGradient id="fade" x1="0" x2="1" y1="1" y2=".25"><stop offset=".58"/><stop offset="1" stop-color="white"/></linearGradient>
+<mask id="mask"><rect width="220" height="140" fill="url(#fade)"/></mask>
+</defs>
+<rect width="220" height="140" mask="url(#mask)" fill="url(#tile)" opacity=".82"/>
+<g transform="translate(77 9)" fill="none" stroke="#ffda5f" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6">
+<path d="M0 65V54h16V34h7v19h10V43C28 31 50 27 53 19c3 8 25 12 20 24v10h10V34h7v20h16v11M16 34q-1-5 3.5-9 4.5 4 3.5 9m-3.5-9v-4m63.5 13q-1-5 3.5-9 4.5 4 3.5 9m-3.5-9v-4M53 19v-4M33 43h40M24 65h19v-6q0-5 10-10 10 5 10 10v6h19M3 54q-1-5 6-10 6 5 5 10m78 0q-1-5 6-10 6 5 5 10"/>
+<path d="M52 0a7.5 7.5 0 1 0 8 11A8 8 0 0 1 52 0Z"/>
+</g></svg>

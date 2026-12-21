@@ -1,7 +1,7 @@
 "use strict";
 /** @typedef {{method:HTMLSelectElement,category:HTMLSelectElement,options:HTMLTemplateElement,
  * authorize:HTMLFormElement,entry:HTMLFormElement,progress:HTMLProgressElement,
- * access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,profile:HTMLDialogElement,details:HTMLDialogElement}} Controls */
+ * access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,profile:HTMLDialogElement,expenses:HTMLDetailsElement,details:HTMLDialogElement}} Controls */
 /** @template {string} K
  * @param {K} id
  * @returns {K extends keyof Controls ? Controls[K] : HTMLInputElement} */
@@ -520,6 +520,21 @@ function renderExpenses() {
   $id("expense-list").replaceChildren(rows);
 }
 $id("expense-search").oninput = renderExpenses;
+function initials(name) {
+  const words = name.trim().split(/\s+/u);
+  return [words[0], words.length > 1 ? words.at(-1) : ""]
+    .map((word) => Array.from(word)[0] || "").join("").toUpperCase();
+}
+const directoryKeys = ["member", "donor"];
+for (const key of directoryKeys) {
+  const more = $id(key + "-more");
+  more.onclick = () => {
+    const full = more.getAttribute("aria-expanded") === "true";
+    more.setAttribute("aria-expanded", String(!full));
+    renderRoster();
+    if (full) $id(key + "-panel").scrollIntoView({block:"nearest"});
+  };
+}
 function renderRoster() {
   const report = preview ? projected : official;
   $id("roster").hidden = !snapshot;
@@ -527,33 +542,84 @@ function renderRoster() {
   const query = $id("roster-search").value.trim().toLowerCase();
   function group(key, rows, empty) {
     const list = $id(key + "-list");
+    const more = $id(key + "-more");
+    const full = more.getAttribute("aria-expanded") === "true";
     const fragment = document.createDocumentFragment();
     let count = 0;
     for (const entry of rows) {
       const name = entry.anonymous ? tr("Anonymous") : entry.label;
-      if (query && !name.toLowerCase().includes(query) && !entry.id.includes(query)) continue;
+      const match = name.toLowerCase().indexOf(query);
+      if (query && match < 0 && !entry.id.includes(query)) continue;
       count++;
+      if (!full && count > 3) continue;
       const row = node("li");
+      const avatar = node("i", entry.anonymous ? "?" : initials(name));
+      avatar.setAttribute("aria-hidden", "true");
       const identity = profileName(entry, key);
-      const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
-      identity.append(node("small", source + "ID " + entry.id.slice(-6)));
-      const amounts = node("b", tr("Paid") + " " + money(entry.fee ?? entry.paid));
-      const status = node("small", entry.pending
-        ? tr("Pending") + " " + money(entry.pending)
-        : tr("Fully paid"));
-      if (entry.pending) status.className = "outstanding";
-      amounts.append(status);
-      row.append(identity, amounts);
+      if (query && match >= 0) {
+        identity.replaceChildren(name.slice(0, match), node("mark", name.slice(match, match + query.length)),
+          name.slice(match + query.length));
+      }
+      if (full || query || entry.source === "Excess Membership Payment") {
+        const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
+        identity.append(node("small", source + "ID " + entry.id.slice(-6)));
+      }
+      const status = node("span", tr(!entry.pending ? "Paid" : entry.paid ? "Partial" : "Unpaid"));
+      status.className = !entry.pending ? "settled" : entry.paid ? "partial" : "unpaid";
+      row.append(avatar, identity, node("b", money(entry.fee ?? entry.paid)), status);
       fragment.append(row);
     }
     if (!count) fragment.append(node("li", tr(query ? "No matches" : empty)));
     $id(key + "-count").textContent = query ? count + " / " + rows.length : String(count);
     list.replaceChildren(fragment);
+    more.hidden = count <= 3;
+    more.textContent = full ? tr("Show less") : tr(key === "member" ? "View all members" : "View all donors") + " →";
   }
   group("member", report.people, "No registered members yet");
   group("donor", report.donorRows, "No donations yet");
 }
-$id("roster-search").oninput = renderRoster;
+$id("roster-search").oninput = () => {
+  const searching = !!$id("roster-search").value.trim();
+  for (const key of directoryKeys) {
+    const panel = /** @type {HTMLDetailsElement} */ (document.getElementById(key + "-panel"));
+    if (searching && panel.dataset.beforeSearch == null) panel.dataset.beforeSearch = String(panel.open);
+    panel.open = searching || panel.dataset.beforeSearch === "true";
+    if (!searching) delete panel.dataset.beforeSearch;
+    $id(key + "-more").setAttribute("aria-expanded", "false");
+  }
+  renderRoster();
+};
+
+function theme(dark) {
+  document.documentElement.classList.toggle("dark", dark);
+  $id("theme").setAttribute("aria-pressed", String(dark));
+}
+try { theme(localStorage.getItem("kawadanga.theme") === "dark"); } catch { theme(false); }
+$id("theme").onclick = () => {
+  const dark = !document.documentElement.classList.contains("dark");
+  theme(dark);
+  try { localStorage.setItem("kawadanga.theme", dark ? "dark" : "light"); } catch { /* session only */ }
+};
+function showAmounts(s) {
+  const masked = $id("conceal").getAttribute("aria-pressed") === "true";
+  for (const key of ["received", "spent", "balance"]) {
+    const value = snapshot ? money(s[key]) : "—";
+    $id(key).textContent = masked ? "••••" : value;
+    $id(key).classList.toggle("long", value.length > 8);
+    $id(key).classList.toggle("wide", value.length > 12);
+  }
+}
+$id("conceal").onclick = () => {
+  $id("conceal").setAttribute("aria-pressed", String($id("conceal").getAttribute("aria-pressed") !== "true"));
+  showAmounts(preview ? projected : official);
+};
+function revealExpenses() {
+  if (location.hash === "#expenses") $id("expenses").open = true;
+}
+window.addEventListener("hashchange", revealExpenses);
+document.querySelector('a[href="#expenses"]').addEventListener("click", () => { $id("expenses").open = true; });
+revealExpenses();
+
 function render() {
   readPending();
   const rows = snapshot?.entries || [];
@@ -567,10 +633,11 @@ function render() {
     ? tr("Unofficial local preview")
     : tr("Official report");
   $id("preview").textContent = preview ? tr("Show official") : tr("Local preview");
-  for (const key of ["received", "spent", "balance"])
-    $id(key).textContent = snapshot ? money(s[key]) : "—";
+  $id("history-preview").textContent = $id("preview").textContent;
+  $id("scope").parentElement.hidden = !preview && !pending.length;
+  showAmounts(s);
   $id("progress").value = s.percent;
-  $id("percent").textContent = s.percent + (isAssamese() ? "% সংগৃহীত" : "% collected");
+  $id("percent").textContent = Math.round(s.percent) + "%";
   $id("metrics").replaceChildren();
   for (const [label, value, filter, style] of [
     ["Registered members", s.people.length, "All"],
@@ -1302,7 +1369,7 @@ for (const key of [
   };
 }
 $id("find").oninput = renderPeople;
-$id("preview").onclick = () => {
+$id("history-preview").onclick = $id("preview").onclick = () => {
   preview = !preview;
   render();
 };
