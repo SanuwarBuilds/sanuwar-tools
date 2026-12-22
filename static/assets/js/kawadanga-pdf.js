@@ -65,14 +65,18 @@ async function exportLedger(s, data, mode) {
       ctx.font = "10px Arial, Assamese, sans-serif";
       ctx.fillText(manager, 297.64, 793, 531);
     }
-    ctx.translate(595.28 / 2, 841.89 / 2);
-    ctx.rotate(-Math.PI / 7);
     ctx.fillStyle = green;
     ctx.globalCompositeOperation = "multiply";
     ctx.globalAlpha = 0.085;
     ctx.font = "bold 23px Arial, Assamese, sans-serif";
-    ctx.fillText(source, 0, -17, 558);
-    ctx.fillText(manager, 0, 17, 558);
+    for (const centerY of [180, 410, 640]) {
+      ctx.save();
+      ctx.translate(595.28 / 2, centerY);
+      ctx.rotate(-Math.PI / 10);
+      ctx.fillText(source, 0, -16, 540);
+      ctx.fillText(manager, 0, 16, 540);
+      ctx.restore();
+    }
     ctx.restore();
   }
   async function flush() {
