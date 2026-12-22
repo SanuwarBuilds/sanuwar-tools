@@ -44,7 +44,27 @@ async function exportLedger(s, data, mode) {
     text(translate("Page") + " " + page, 506, 811, 8);
     y = 54;
   }
+  function watermark() {
+    ctx.save();
+    ctx.translate(595.28 / 2, 841.89 / 2);
+    ctx.rotate(-Math.PI / 7);
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = green;
+    ctx.globalCompositeOperation = "multiply";
+    ctx.globalAlpha = 0.11;
+    ctx.font = "bold 120px Arial, sans-serif";
+    ctx.fillText("©", 0, -57);
+    ctx.globalAlpha = 0.18;
+    ctx.font = "bold 17px Arial, Assamese, sans-serif";
+    ctx.fillText("This PDF was downloaded from sanuwartools.online", 0, 13, 500);
+    ctx.fillText("Site managed by Sanuwar Hussain (Kawadanga)", 0, 36, 500);
+    ctx.fillText("এই পিডিএফটো sanuwartools.online-ৰ পৰা ডাউনলোড কৰা হৈছে।", 0, 68, 500);
+    ctx.fillText("এই ৱেবছাইটটো ছানুৱাৰ হুছেইন (কাৱাদাঙা)-এ পৰিচালনা কৰে।", 0, 94, 500);
+    ctx.restore();
+  }
   async function flush() {
+    watermark();
     const bytes = await new Promise((resolve) =>
       canvas.toBlob(resolve, "image/jpeg", 0.94),
     );
