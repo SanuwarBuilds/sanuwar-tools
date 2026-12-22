@@ -44,23 +44,35 @@ async function exportLedger(s, data, mode) {
     text(translate("Page") + " " + page, 506, 811, 8);
     y = 54;
   }
+  const source = as
+    ? "© এই পিডিএফটো sanuwartools.online-ৰ পৰা ডাউনলোড কৰা হৈছে।"
+    : "© This PDF was downloaded from sanuwartools.online";
+  const manager = as
+    ? "ৱেবছাইটৰ পৰিচালক ছানুৱাৰ হুছেইন (কাৱাদাঙা)"
+    : "Site managed by Sanuwar Hussain (Kawadanga)";
   function watermark() {
     ctx.save();
-    ctx.translate(595.28 / 2, 841.89 / 2);
-    ctx.rotate(-Math.PI / 7);
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
+    // Only use the clear space above the timestamp and page number.
+    if (y <= 754) {
+      ctx.fillStyle = "#c9ddd6";
+      ctx.fillRect(32, 762, 531, 1);
+      ctx.fillStyle = green;
+      ctx.font = "bold 10px Arial, Assamese, sans-serif";
+      ctx.fillText(source, 297.64, 777, 531);
+      ctx.fillStyle = navy;
+      ctx.font = "10px Arial, Assamese, sans-serif";
+      ctx.fillText(manager, 297.64, 793, 531);
+    }
+    ctx.translate(595.28 / 2, 841.89 / 2);
+    ctx.rotate(-Math.PI / 7);
     ctx.fillStyle = green;
     ctx.globalCompositeOperation = "multiply";
-    ctx.globalAlpha = 0.11;
-    ctx.font = "bold 120px Arial, sans-serif";
-    ctx.fillText("©", 0, -57);
-    ctx.globalAlpha = 0.18;
-    ctx.font = "bold 17px Arial, Assamese, sans-serif";
-    ctx.fillText("This PDF was downloaded from sanuwartools.online", 0, 13, 500);
-    ctx.fillText("Site managed by Sanuwar Hussain (Kawadanga)", 0, 36, 500);
-    ctx.fillText("এই পিডিএফটো sanuwartools.online-ৰ পৰা ডাউনলোড কৰা হৈছে।", 0, 68, 500);
-    ctx.fillText("এই ৱেবছাইটটো ছানুৱাৰ হুছেইন (কাৱাদাঙা)-এ পৰিচালনা কৰে।", 0, 94, 500);
+    ctx.globalAlpha = 0.085;
+    ctx.font = "bold 23px Arial, Assamese, sans-serif";
+    ctx.fillText(source, 0, -17, 558);
+    ctx.fillText(manager, 0, 17, 558);
     ctx.restore();
   }
   async function flush() {
