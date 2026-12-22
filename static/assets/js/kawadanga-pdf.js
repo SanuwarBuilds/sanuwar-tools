@@ -68,13 +68,13 @@ async function exportLedger(s, data, mode) {
     ctx.fillStyle = green;
     ctx.globalCompositeOperation = "multiply";
     ctx.globalAlpha = 0.085;
-    ctx.font = "bold 23px Arial, Assamese, sans-serif";
+    ctx.font = "bold 16px Arial, Assamese, sans-serif";
     for (const centerY of [180, 410, 640]) {
       ctx.save();
       ctx.translate(595.28 / 2, centerY);
       ctx.rotate(-Math.PI / 10);
-      ctx.fillText(source, 0, -16, 540);
-      ctx.fillText(manager, 0, 16, 540);
+      ctx.fillText(source, 0, -12, 540);
+      ctx.fillText(manager, 0, 12, 540);
       ctx.restore();
     }
     ctx.restore();
