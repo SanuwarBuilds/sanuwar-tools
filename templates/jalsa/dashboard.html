@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="as">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="/assets/css/kawadanga.css?v=27">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=33"></script>
+<script defer src="/assets/js/{{ script }}.js?v=34"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -30,8 +30,8 @@
 <main class="wrap">
 <div class="heading">
 <select id="language" aria-label="Language / ভাষা">
+<option value="as" lang="as" selected>অসমীয়া</option>
 <option value="en" lang="en">English</option>
-<option value="as" lang="as">অসমীয়া</option>
 </select>
 <div><h1>Kawadanga Purabosti Jalsa</h1><p>Uttar Kawadanga · Darrang, Assam</p></div>
 </div>

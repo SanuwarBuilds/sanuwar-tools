@@ -383,9 +383,11 @@ function tr(label) {
     : label;
 }
 const applyLanguage = (() => {
-  const key = "kawadanga.language";
+  // The old key also stored the automatic English default on every visit.
+  const key = "kawadanga.languageChoice";
+  languagePicker.value = "as";
   try {
-    languagePicker.value = localStorage.getItem(key) === "as" ? "as" : "en";
+    if (localStorage.getItem(key) === "en") languagePicker.value = "en";
   } catch {
     /* The picker still works when storage is disabled. */
   }
@@ -411,10 +413,11 @@ const applyLanguage = (() => {
       if (original) updates.push(() => el.setAttribute(attr, tr(original)));
     }
   }
-  return () => {
+  return (remember = true) => {
     document.documentElement.lang = languagePicker.value;
     document.title = tr(title);
     updates.forEach((update) => update());
+    if (!remember) return;
     try {
       localStorage.setItem(key, languagePicker.value);
     } catch {
@@ -422,4 +425,4 @@ const applyLanguage = (() => {
     }
   };
 })();
-applyLanguage();
+applyLanguage(false);

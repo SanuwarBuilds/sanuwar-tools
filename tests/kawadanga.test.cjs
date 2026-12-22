@@ -96,7 +96,7 @@ test("custom pledges track each donor separately and only received cash is count
 
 test("Assamese labels preserve submitted values, names and language preference", () => {
   const picker = { value: "en" };
-  const storage = new Map([["kawadanga.language", "as"]]);
+  const storage = new Map([["kawadanga.language", "en"]]);
   class Option {
     textContent = "Donation";
     childNodes = [{ nodeType: 3, textContent: this.textContent }];
@@ -133,6 +133,7 @@ test("Assamese labels preserve submitted values, names and language preference",
     },
   );
   assert.equal(document.documentElement.lang, "as");
+  assert.equal(storage.has("kawadanga.languageChoice"), false);
   assert.equal(document.title, "কাৱাদাঙা পুৰাবস্তি জলছা");
   assert.equal(option.childNodes[0].textContent, "অনুদান");
   assert.equal(option.value, "Donation");
@@ -141,7 +142,7 @@ test("Assamese labels preserve submitted values, names and language preference",
   picker.value = "en";
   applyLanguage();
   assert.equal(option.childNodes[0].textContent, "Donation");
-  assert.equal(storage.get("kawadanga.language"), "en");
+  assert.equal(storage.get("kawadanga.languageChoice"), "en");
   assert.equal(tr("Pending"), "Pending");
 });
 
