@@ -65,14 +65,23 @@ async function exportLedger(s, data, mode) {
       ctx.font = "10px Arial, Assamese, sans-serif";
       ctx.fillText(manager, 297.64, 793, 531);
     }
-    ctx.fillStyle = green;
     ctx.globalCompositeOperation = "multiply";
-    ctx.globalAlpha = 0.085;
+    // Increase contrast only below the report, fading in across the blank margin.
+    const blankStart = y + 8;
+    const tilt = -Math.PI / 10;
+    const dx = Math.sin(tilt), dy = Math.cos(tilt);
     ctx.font = "bold 16px Arial, Assamese, sans-serif";
     for (const centerY of [180, 410, 640]) {
       ctx.save();
+      const offset = blankStart - centerY;
+      const ink = ctx.createLinearGradient(
+        dx * offset, dy * offset, dx * (offset + 36), dy * (offset + 36),
+      );
+      ink.addColorStop(0, "rgba(16, 85, 72, 0.085)");
+      ink.addColorStop(1, "rgba(16, 85, 72, 0.32)");
+      ctx.fillStyle = ink;
       ctx.translate(595.28 / 2, centerY);
-      ctx.rotate(-Math.PI / 10);
+      ctx.rotate(tilt);
       ctx.fillText(source, 0, -12, 540);
       ctx.fillText(manager, 0, 12, 540);
       ctx.restore();
