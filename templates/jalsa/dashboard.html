@@ -11,10 +11,10 @@
 <meta name="theme-color" content="#115c49">
 <script src="/assets/js/kawadanga-install.js?v=1"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=27">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=28">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=34"></script>
+<script defer src="/assets/js/{{ script }}.js?v=35"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -80,10 +80,19 @@
 </div>
 </section>
 </div>
-<details open class="panel breakdown membership"><summary class="bar"><h2>Membership overview</h2></summary>
-<div class="bar"><span id="percent"></span><button data-add="Member">＋ Register member</button></div>
-<progress id="progress" max="100" value="0" aria-label="Membership collection"></progress>
-<div id="metrics"></div></details>
+<div class="overviews">
+{% for prefix, title, kind, action, collection in [
+  ('', 'Membership overview', 'Member', '＋ Register member', 'Membership collection'),
+  ('donor-', 'Donor overview', 'Donation', '＋ Add Donation', 'Donation collection')
+] %}
+<details open class="panel breakdown overview {{ 'donor-overview' if prefix else 'membership' }}">
+<summary class="bar"><h2>{{ title }}</h2><strong id="{{ prefix }}percent"></strong></summary>
+<progress id="{{ prefix }}progress" max="100" value="0" aria-label="{{ collection }}"></progress>
+<div id="{{ prefix }}metrics" class="metrics"></div>
+<button class="overview-add" data-add="{{ kind }}">{{ action }}</button>
+</details>
+{% endfor %}
+</div>
 <details open class="panel records">
 <summary class="bar"><h2>Transaction history</h2></summary>
 <button id="refresh">Refresh ↻</button>

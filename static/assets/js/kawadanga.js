@@ -38,7 +38,8 @@ let snapshot = null,
   timer,
   busy = false,
   expires = 0;
-let memberFilter = "All",
+let donorView = false,
+  memberFilter = "All",
   official,
   projected,
   pending = [];
@@ -663,26 +664,8 @@ function render() {
     : tr("Official report");
   $id("preview").textContent = preview ? tr("Show official") : tr("Local preview");
   showAmounts(s);
-  $id("progress").value = s.percent;
-  $id("percent").textContent = s.percent + (isAssamese() ? "% সংগৃহীত" : "% collected");
-  $id("metrics").replaceChildren();
-  for (const [label, value, filter, style] of [
-    ["Registered members", s.people.length, "All"],
-    ["Have paid", s.people.length - s.unpaid, "Paid"],
-    ["Fully paid", s.full, "Fully Paid", "full"],
-    ["Partially paid", s.partial, "Partially Paid", "partial"],
-    ["Unpaid", s.unpaid, "Unpaid", "unpaid"],
-    ["Expected", money(s.expected), "All"],
-    ["Fees received", money(s.fees), "Paid"],
-    ["Pending fees", money(s.pending), "Pending"],
-    ["Excess donations", money(s.extra), "Excess"],
-    ["Collection", s.percent + "%", "All"],
-  ]) {
-    const el = button(label, () => showMembers(filter));
-    el.className = style || "";
-    el.append(node("strong", String(value)));
-    $id("metrics").append(el);
-  }
+  renderOverview(s, false);
+  renderOverview(s, true);
   if ($id("profile").open) renderProfile();
   $id("expense-categories").hidden = !s.categories.size;
   $id("categories").replaceChildren();
@@ -881,14 +864,73 @@ function details(row) {
   }
   if (!$id("details").open) $id("details").showModal();
 }
-function showMembers(filter) {
+function renderOverview(s, donors) {
+  const prefix = donors ? "donor-" : "";
+  const rows = donors ? s.donorRows : s.people;
+  const received = donors ? s.direct + s.extra : s.fees;
+  const pendingAmount = donors ? s.donationPending : s.pending;
+  const expected = received + pendingAmount;
+  const percent = donors ? (expected ? Math.round(received * 10000 / expected) / 100 : 0) : s.percent;
+  const paid = donors ? s.donors : rows.length - s.unpaid;
+  const full = donors ? rows.filter(r => r.paid && !r.pending).length : s.full;
+  $id(prefix + "progress").value = percent;
+  $id(prefix + "percent").textContent = percent + "%";
+  const grid = $id(prefix + "metrics");
+  grid.replaceChildren();
+  for (const [label, value, filter, style] of [
+    [donors ? "Donors" : "Members", rows.length, "All"],
+    [donors ? "Paid donors" : "Have paid", paid, "Paid"],
+    [donors ? "Direct donations" : "Excess donations", money(donors ? s.direct : s.extra), donors ? "Direct" : "Excess"],
+    ["Fully paid", full, "Fully Paid", "full"],
+    ["Partially paid", paid - full, "Partially Paid", "partial"],
+    ["Unpaid", rows.length - paid, "Unpaid", "unpaid"],
+    ["Expected", money(expected), "All"],
+    ["Received", money(received), "Paid", "full"],
+    ["Pending", money(pendingAmount), "Pending", "partial"],
+  ]) {
+    const el = button(label, () => showMembers(filter, donors));
+    el.className = style || "";
+    const amount = node("strong", String(value));
+    if (String(value).length > 9) amount.className = "long";
+    el.append(amount);
+    grid.append(el);
+  }
+}
+function showMembers(filter, donors) {
+  donorView = donors;
   memberFilter = filter;
   $id("find").value = "";
   renderPeople();
   $id("members").showModal();
 }
 function renderPeople() {
-  const people = (preview ? projected : official).people;
+  const report = preview ? projected : official;
+  const field = $id("find");
+  field.placeholder = tr(donorView ? "Donor name or ID" : "Search member name, ID or phone");
+  field.setAttribute("aria-label", tr(donorView ? "Search donors" : "Search members"));
+  if (donorView) {
+    const list = $id("people");
+    list.replaceChildren();
+    const label = memberFilter === "Direct" ? "Direct donations" : memberFilter;
+    $id("member-title").textContent = tr("Donors") + " · " + tr(label);
+    const query = field.value.trim().toLowerCase();
+    for (const donor of report.donorRows) {
+      const status = !donor.paid ? "Unpaid" : donor.pending ? "Partially Paid" : "Fully Paid";
+      if (!(memberFilter === "All" || memberFilter === status ||
+        (memberFilter === "Paid" && donor.paid) ||
+        (memberFilter === "Pending" && donor.pending) ||
+        (memberFilter === "Direct" && donor.source === "Direct Donation"))) continue;
+      const name = donor.anonymous ? tr("Anonymous") : donor.label;
+      if (!(name + " " + donor.id).toLowerCase().includes(query)) continue;
+      const article = node("article");
+      article.append(profileName(donor, "donor"), " · " + tr(status),
+        node("p", tr("Paid") + " " + money(donor.paid) + " · " + tr("Pending") + " " + money(donor.pending)));
+      list.append(article);
+    }
+    if (!list.childElementCount) list.append(node("p", tr("No matches")));
+    return;
+  }
+  const people = report.people;
   $id("member-title").textContent = tr(memberFilter) + (isAssamese() ? " সদস্য" : " members");
   const list = $id("people");
   list.replaceChildren();

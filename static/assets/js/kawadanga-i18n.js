@@ -36,6 +36,11 @@ const assameseLabels = {
   "Pending payments": "বাকী থকা ধন",
   "No pending membership fees or donations.":
     "সদস্যৰ বৰঙণি বা অনুদানৰ ধন বাকী নাই।",
+  "Donor overview": "দাতাৰ হিচাপ",
+  "Donation collection": "সংগৃহীত অনুদান",
+  "Search donors": "দাতা বিচাৰক",
+  "Donor name or ID": "দাতাৰ নাম বা আইডি",
+  "Paid donors": "ধন দিয়া দাতা",
   "Membership overview": "সদস্যৰ বৰঙণিৰ হিচাপ",
   "＋ Register member": "＋ সদস্য পঞ্জীয়ন",
   "Membership collection": "সদস্যৰ পৰা সংগৃহীত ধন",
