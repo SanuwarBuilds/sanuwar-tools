@@ -110,6 +110,7 @@ def authenticate():
         "jalsa.authorize_report",
         "jalsa.sync_report",
         "jalsa.cashbook_history",
+        "jalsa.cashbook_activity",
         "jalsa.report_receipt",
     ):
         return
@@ -801,10 +802,22 @@ def authorize_report():
 def sync_report():
     with db.transaction(database(), True) as c:
         role, user = report_access(c, writing=True)
-        kawadanga.save(c, g.b.get("change"), user, role)
+        change = g.b.get("change")
+        if isinstance(change, dict) and change.get("op") == "restore":
+            require("kawadanga_access" in session, "Enable Data Sync", 403)
+        kawadanga.save(c, change, user, role)
         if "kawadanga_access" not in session:
             return jsonify(kawadanga.feed(c))
         return jsonify(kawadanga.feed(c, role, user))
+
+
+@bp.get("/cashbook-activity")
+def cashbook_activity():
+    with db.transaction(database()) as c:
+        require(report_access(c)[0], "Access denied", 403)
+        before = request.args.get("before", type=int)
+        require(before is None or 0 < before < 2**63)
+        return kawadanga.activity(c, before, request.args.get("deleted") == "1")
 
 
 @bp.get("/cashbook-history/<key>")

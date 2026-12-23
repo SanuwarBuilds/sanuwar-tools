@@ -1,6 +1,6 @@
 "use strict";
 /** @typedef {{method:HTMLSelectElement,category:HTMLSelectElement,options:HTMLTemplateElement,
- * authorize:HTMLFormElement,entry:HTMLFormElement,progress:HTMLProgressElement,
+ * activity:HTMLDetailsElement,authorize:HTMLFormElement,entry:HTMLFormElement,progress:HTMLProgressElement,
  * access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,profile:HTMLDialogElement,expenses:HTMLDetailsElement,details:HTMLDialogElement}} Controls */
 /** @template {string} K
  * @param {K} id
@@ -685,6 +685,7 @@ function render() {
   $id("category").value = selected;
   renderHistory();
   if ($id("members").open) renderPeople();
+  updateActivity();
 }
 function badge(row) {
   const b = node("span", tr(statusOf(row)));
@@ -1515,6 +1516,95 @@ languagePicker.onchange = () => {
   message("");
   render();
 };
+let activityRequest = 0;
+let activityCursor = 0;
+let activityKey = "";
+const activityList = $id("activity-list");
+const activityNote = $id("activity-note");
+const deletedOnly = () => $id("activity-deleted").getAttribute("aria-pressed") === "true";
+
+function updateActivity() {
+  const enabled = active() && !!snapshot?.role;
+  $id("unlock-activity").hidden = enabled;
+  $id("activity-body").hidden = !enabled;
+  if (!enabled || !$id("activity").open) {
+    activityRequest++;
+    activityKey = "";
+    activityList.replaceChildren();
+    activityNote.textContent = "";
+    return;
+  }
+  const key = [snapshot.revision, deletedOnly(), languagePicker.value].join("/");
+  if (activityKey !== key) {
+    activityKey = key;
+    loadActivity();
+  }
+}
+async function loadActivity(more = false) {
+  if (!active() || !snapshot?.role) return;
+  const serial = ++activityRequest;
+  if (!more) activityList.replaceChildren();
+  $id("activity-more").hidden = true;
+  activityNote.textContent = tr("Loading…");
+  const query = new URLSearchParams({deleted: deletedOnly() ? "1" : "0"});
+  if (more) query.set("before", String(activityCursor));
+  try {
+    const result = await request("cashbook-activity?" + query);
+    if (serial !== activityRequest || !active()) return;
+    for (const entry of result.items) {
+      const article = node("article");
+      const name = entry.label && entry.label !== "Anonymous" ? entry.label : tr(entry.label || entry.kind);
+      const amount = [entry.before, entry.after].filter(v => v != null)
+        .map(money).filter((v, i, a) => !i || v !== a[i - 1]).join(" → ");
+      const when = new Date(entry.at * 1000).toLocaleString("en-IN", {
+        timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "medium",
+      });
+      const line = node("div");
+      line.append(node("strong", [tr(entry.action), tr(entry.kind), name === tr(entry.kind) ? "" : name, amount].filter(Boolean).join(" · ")),
+        node("small", when + " IST · " + entry.actor + " · #" + entry.id.slice(-6)));
+      article.append(line);
+      if (entry.backup) article.append(button("Restore", () => restoreEntry(entry, line)));
+      activityList.append(article);
+      activityCursor = entry.version;
+    }
+    activityNote.textContent = activityList.childElementCount ? "" : tr("No matches");
+    $id("activity-more").hidden = !result.more;
+  } catch (error) {
+    if (serial !== activityRequest) return;
+    activityNote.textContent = tr(error.message);
+    $id("activity-more").hidden = !more;
+  }
+}
+async function restoreEntry(entry, line) {
+  if (!active() || busy || !confirm(tr("Restore this entry to the official report?") + "\n" + line.innerText)) return;
+  const sessionToken = token;
+  setBusy(true);
+  try {
+    const result = await request("report-sync", {change: {
+      op: "restore", item: {id: entry.id}, backup: entry.backup,
+      version: entry.version, requestId: uid(),
+    }});
+    if (sessionToken !== token) return;
+    accept(result);
+    message(tr("Restored"));
+  } catch (error) {
+    if (sessionToken === token) activityNote.textContent = tr(error.message);
+    refresh();
+  } finally {
+    setBusy(false);
+  }
+}
+$id("activity").ontoggle = updateActivity;
+$id("unlock-activity").onclick = () => authorize();
+$id("activity-refresh").onclick = () => loadActivity();
+$id("activity-more").onclick = () => loadActivity(true);
+for (const id of ["activity-all", "activity-deleted"]) {
+  $id(id).onclick = () => {
+    $id("activity-all").setAttribute("aria-pressed", String(id === "activity-all"));
+    $id("activity-deleted").setAttribute("aria-pressed", String(id === "activity-deleted"));
+    updateActivity();
+  };
+}
 window.addEventListener("storage", render);
 window.addEventListener("pageshow", () => {
   off();

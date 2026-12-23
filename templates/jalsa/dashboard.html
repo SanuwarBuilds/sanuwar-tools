@@ -11,10 +11,10 @@
 <meta name="theme-color" content="#115c49">
 <script src="/assets/js/kawadanga-install.js?v=1"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=28">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=29">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=35"></script>
+<script defer src="/assets/js/{{ script }}.js?v=36"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -116,6 +116,21 @@
 <label>Sort by<select id="sort"><option>Newest</option><option>Oldest</option><option>Amount</option><option>Category</option></select></label></div></details>
 <p id="hint"></p><div id="list"></div>
 <button id="more-history" aria-expanded="false" aria-controls="list" hidden>View all</button>
+</details>
+<details id="activity" class="panel breakdown">
+<summary class="bar"><h2>Activity history &amp; backups</h2></summary>
+<p>Each synced change is saved automatically. Restore deleted entries here. Local drafts are not backed up.</p>
+<button id="unlock-activity">Enable Data Sync</button>
+<div id="activity-body" hidden>
+<div class="filters">
+<button id="activity-all" aria-pressed="true">All changes</button>
+<button id="activity-deleted" aria-pressed="false">Deleted entries</button>
+<button id="activity-refresh">Refresh ↻</button>
+</div>
+<p id="activity-note" role="status"></p>
+<div id="activity-list"></div>
+<button id="activity-more" hidden>Load more</button>
+</div>
 </details>
 <div class="quick"><button id="detailed-pdf">Export Complete PDF Report ↓</button><button id="local-pdf">Unofficial preview PDF ↓</button><button id="private-pdf" hidden>Private detailed PDF ↓</button></div>
 </main>

@@ -286,7 +286,7 @@ def receipt(c, encoded, uid):
 def save(c, change, user, role):
     require(isinstance(change, dict) and valid_id(change.get("requestId")))
     op = change.get("op")
-    require(op in ("save", "delete"))
+    require(op in ("save", "delete", "restore"))
     item = change.get("item")
     require(isinstance(item, dict) and valid_id(item.get("id")))
     # A failed response adds a device-only flag, even if the commit succeeded.
@@ -327,14 +327,34 @@ def save(c, change, user, role):
             )
     key = "kj-" + item["id"]
     existing = db.one(c, db.records, id=key)
+    restoring = op == "restore"
     require(
         type(change.get("version")) is int
         and change["version"] == (existing["version"] if existing else 0)
-        and (not existing or existing["status"] == "Published"),
+        and (
+            (not existing and not restoring)
+            or (existing and existing["event"] == EVENT
+                and existing["status"] == ("Reversed" if restoring else "Published"))
+        ),
         "Entry changed on another device. Refresh and review.",
         409,
     )
     old = existing["data"] if existing else {}
+    if restoring:
+        # Restore only the exact server-side copy from the current deletion.
+        require(set(item) == {"id"} and not change.get("reason"))
+        require(valid_id(change.get("backup")))
+        backup = db.one(c, db.audit, event=EVENT, id=change.get("backup"), result="delete")
+        require(backup and backup["details"].get("reversed")
+                and backup["details"]["version"] == existing["version"]
+                and backup["details"]["after"] == old, "Backup unavailable.", 409)
+        item = dict(backup["details"]["before"])
+        require(item["id"] == old["id"] and item["kind"] == old["kind"])
+        check_pledge(c, item, old, False)
+        if item.get("member"):
+            member = db.one(c, db.records, event=EVENT, id="kj-" + item["member"])
+            require(member and member["status"] == "Published"
+                    and member["data"]["kind"] == "Member", "Restore the member first.", 409)
     if change.get("reason") == "Refund":
         require(
             old.get("kind") in ("Membership", "Donation")
@@ -346,7 +366,7 @@ def save(c, change, user, role):
 
     now = int(time.time())
     actor = user["name"]
-    if old.get("kind") == "Income" and op == "delete":
+    if old.get("kind") == "Income" and op in ("delete", "restore"):
         # Reverse the stored entry without classifying it or changing its amount.
         require(role in (ADMIN, TREASURER), "Authorisation required.", 403)
         require(item.get("kind") == "Income", "Entry type cannot change.")
@@ -370,7 +390,7 @@ def save(c, change, user, role):
             )
         check_pledge(c, item, old, True)
         item = dict(old)
-    else:
+    elif not restoring:
         validate(item)
         check_pledge(c, item, old, False)
         if item["kind"] == "Expense":
@@ -461,6 +481,50 @@ def save(c, change, user, role):
     )
     if c.dialect.name == "postgresql":
         notify_report(c, revision)
+
+
+def activity(c, before=None, deleted=False):
+    # The audit snapshots are written atomically with each cashbook change.
+    a, r = db.audit, db.records
+    version = a.c.details["version"].as_integer()
+    entry_id = a.c.details["after"]["id"].as_string()
+    member_id = a.c.details["after"]["member"].as_string()
+    member = r.alias("member")
+    query = (
+        sa.select(a, r.c.version.label("current_version"), r.c.status,
+                  member.c.data["label"].as_string().label("member_label"))
+        .select_from(a)
+        .outerjoin(r, sa.and_(r.c.event == EVENT, r.c.id == "kj-" + entry_id))
+        .outerjoin(member, sa.and_(member.c.event == EVENT, member.c.id == "kj-" + member_id))
+        .where(a.c.event == EVENT, version.is_not(None))
+        .order_by(version.desc())
+    )
+    if before is not None:
+        query = query.where(version < before)
+    if deleted:
+        query = query.where(a.c.result == "delete", r.c.status == "Reversed",
+                            r.c.version == version)
+    items = []
+    for row in c.execute(query.limit(31)):
+        d = row.details
+        previous, entry = d["before"], d["after"]
+        action = row.result
+        if action == "save":
+            action = "Edited" if previous else "Added"
+        elif action == "delete":
+            action = "Deleted"
+        elif action == "restore":
+            action = "Restored"
+        label = row.member_label or entry.get("label", "")
+        items.append({
+            "id": entry["id"], "kind": entry["kind"], "label": label,
+            "action": action, "at": row.at, "actor": row.name, "version": d["version"],
+            "before": None if action == "Restored" else previous.get("amount"),
+            "after": None if d.get("reversed") else entry.get("amount"),
+            "backup": row.id if action == "Deleted" and row.status == "Reversed"
+                      and row.current_version == d["version"] else None,
+        })
+    return {"items": items[:30], "more": len(items) > 30}
 
 
 def notify_report(c, revision):

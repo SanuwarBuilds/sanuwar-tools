@@ -416,6 +416,52 @@ class JalsaTest(unittest.TestCase):
         self.publish(self.a)
         self.assertEqual(self.totals()["members"], 2)
 
+    def test_cashbook_recovery_and_activity(self):
+        from werkzeug.security import generate_password_hash
+
+        client = app.test_client()
+        client.get(ROOT)
+        with client.session_transaction() as session:
+            headers = {"X-CSRF-Token": session["csrf_token"]}
+        activity = ROOT + "/cashbook-activity"
+        self.assertEqual(client.get(activity).status_code, 403)
+        with patch.dict(os.environ, KAWADANGA_PIN_HASH=generate_password_hash(self.code)):
+            auth = client.post(ROOT + "/report-authorize", json={"code": self.code}, headers=headers)
+        headers["X-Jalsa-Sync"] = auth.json["token"]
+
+        def write(item, version=0, op="save", status=200, **kwargs):
+            change = dict(requestId=store.ident(), item=item, version=version, op=op, **kwargs)
+            response = client.post(ROOT + "/report-sync", json={"change": change}, headers=headers)
+            self.assertEqual(response.status_code, status, response.json)
+            return response.json
+
+        item = dict(id=store.ident(), kind="Donation", amount=5000, label="Demo",
+                    date=DATE, method="Cash", pledge=10000)
+        first = write(item)
+        edited = write(dict(item, amount=6000), first["revision"])
+        key = {"id": item["id"]}
+        deleted = write(dict(key, kind="Donation"), edited["revision"], "delete")
+        history = client.get(activity, headers=headers).json["items"]
+        self.assertEqual([r["action"] for r in history[:3]], ["Deleted", "Edited", "Added"])
+        self.assertEqual(history[1]["before"], 5000)
+        backup = history[0]["backup"]
+        self.assertTrue(backup)
+        archived = client.get(activity + "?deleted=1", headers=headers).json["items"]
+        self.assertEqual(archived[0]["backup"], backup)
+        older = client.get(activity + "?before=" + str(deleted["revision"]), headers=headers)
+        self.assertEqual(older.json["items"][0]["action"], "Edited")
+        write(dict(key, amount=1), deleted["revision"], "restore", 400, backup=backup)
+        write(key, deleted["revision"], "restore", 409, backup=store.ident())
+        result = write(key, deleted["revision"], "restore", backup=backup)
+        restored = next(r for r in result["entries"] if r["id"] == item["id"])
+        self.assertEqual(restored["amount"], 6000)
+        self.assertEqual(restored["pledge"], 10000)
+        write(key, deleted["revision"], "restore", 409, backup=backup)
+        self.assertEqual(client.get(activity, headers=headers).json["items"][0]["action"], "Restored")
+        archived = client.get(activity + "?deleted=1", headers=headers).json["items"]
+        self.assertFalse(any(row["id"] == item["id"] for row in archived))
+        self.assertEqual(client.get(activity, headers=headers | {"X-Jalsa-Sync": ""}).status_code, 403)
+
     def test_public_report_pin_without_committee_login(self):
         from werkzeug.security import generate_password_hash
 

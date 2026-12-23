@@ -983,3 +983,22 @@ header button { white-space: nowrap; }
 @media (display-mode: standalone) {
   #install-app:not([hidden]) { display: none; }
 }
+
+#activity { margin-top: 14px; padding: 0 12px; }
+#activity h2 { font-size: 16px; }
+#activity p, #activity small { color: var(--muted); font-size: 12px; }
+#activity .filters { gap: 12px; font-size: 13px; flex-wrap: wrap; margin-bottom: 0; }
+#activity-list { max-height: 55vh; overflow: auto; }
+#activity-list article {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+#activity-list small { display: block; }
+#activity-list button { flex-shrink: 0; padding: 0 8px; border: 1px solid var(--line); border-radius: 10px; }
+#activity-note:not(:empty) { padding: 12px 0; }
