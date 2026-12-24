@@ -159,6 +159,7 @@ def feed(c, role="", user=None):
             hidden = PRIVATE
             if item["kind"] == "Expense":
                 hidden = PRIVATE - PUBLIC_EXPENSE_FIELDS
+            item.pop("payerIds", None)
             for key in hidden:
                 item.pop(key, None)
     event = db.one(c, db.events, id=EVENT)
@@ -176,12 +177,12 @@ def validate(item):
         isinstance(item, dict)
         and set(item)
         <= (TEXT - {"createdBy", "modifiedBy", "bill"})
-        | {"amount", "anonymous", "receipt", "pledge", "pledgeId"}
+        | {"amount", "anonymous", "receipt", "pledge", "pledgeId", "payerIds"}
     )
     for key in TEXT.intersection(item):
         require(
             isinstance(item[key], str)
-            and len(item[key]) <= (500 if key in ("reason", "remarks", "descriptionEn", "descriptionAs") else 100)
+            and len(item[key]) <= (500 if key in ("reason", "remarks", "descriptionEn", "descriptionAs", "paidBy") else 100)
         )
         item[key] = item[key].strip()
     require(valid_id(item.get("id")))
@@ -191,6 +192,15 @@ def validate(item):
         "Choose a supported entry type.",
     )
     require(kind == "Expense" or EXPENSE_DETAILS.isdisjoint(item))
+    if "payerIds" in item:
+        ids = item["payerIds"]
+        require(
+            kind == "Expense" and item.get("paidBy")
+            and isinstance(ids, list) and 1 <= len(ids) <= item["paidBy"].count(", ") + 1
+            and all(valid_id(mid) for mid in ids)
+            and len(set(ids)) == len(ids),
+            "Invalid payer selection",
+        )
     if kind == "Member":
         require(set(item) <= {"id", "kind", "label", "phone", "village"})
         return

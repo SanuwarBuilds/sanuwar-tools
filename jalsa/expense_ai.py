@@ -91,7 +91,7 @@ def generate(body):
     facts = {"amount": body["amount"]}
     for key in ("category", *FIELDS):
         value = body.get(key, "")
-        require(isinstance(value, str) and len(value) <= 100)
+        require(isinstance(value, str) and len(value) <= (500 if key == "paidBy" else 100))
         if value.strip():
             facts[key] = value.strip()
     require("category" in facts)

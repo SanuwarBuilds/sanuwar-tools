@@ -655,6 +655,24 @@ class JalsaTest(unittest.TestCase):
             standalone["village"] = "private address"
             registered = write(change(standalone), token)
             self.assertNotIn("private address", client.get(ROOT + "/report-feed").text)
+            expense = dict(
+                row("Expense", 20000), category="Travel",
+                paidBy=person["label"] + ", Test", payerIds=[mid, standalone["id"]],
+            )
+            write(change(dict(expense, payerIds=[mid, mid])), token, 400)
+            write(change(dict(expense, kind="Donation")), token, 400)
+            saved = write(change(expense), token)
+            public = client.get(ROOT + "/report-feed").json
+            for report in (saved, public):
+                rows = [r for r in report["entries"] if r["id"] == expense["id"]]
+                self.assertEqual(len(rows), 1)
+                self.assertEqual(rows[0]["amount"], 20000)
+                self.assertEqual(rows[0]["paidBy"], expense["paidBy"])
+                if report is saved:
+                    self.assertEqual(rows[0]["payerIds"], expense["payerIds"])
+                else:
+                    self.assertNotIn("payerIds", rows[0])
+            write(change(expense, version(saved, expense), "delete"), token)
             deletion = change(standalone, version(registered, standalone), "delete")
             removed = write(deletion, token)
             self.assertEqual(removed["entries"], result["entries"])

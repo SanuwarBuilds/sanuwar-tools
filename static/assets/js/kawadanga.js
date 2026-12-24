@@ -837,7 +837,7 @@ function details(row) {
   info.replaceChildren();
   for (const [key, value] of Object.entries(row)) {
     if (
-      ["receipt", "bill", "history", "local", "failed", "deleted"].includes(
+      ["payerIds", "receipt", "bill", "history", "local", "failed", "deleted"].includes(
         key,
       ) ||
       !value
@@ -1151,7 +1151,103 @@ function expenseText(row) {
     row.descriptionEn || row.descriptionAs || "";
 }
 
-function expensePreview(form, fields, field, sessionToken) {
+// paidBy remains a readable snapshot for historical reports, including free text.
+// IDs are only for restoring checkbox selections when editing an expense.
+function expensePayers(fields, field, people, initial) {
+  const members = people.filter(person => !person.implicit)
+    .sort((a, b) => a.label.localeCompare(b.label));
+  const byId = new Map(members.map(person => [person.id, person]));
+  const selected = new Set(initial.payerIds || []);
+  const names = () => [...selected].map(id => byId.get(id).label).join(", ");
+  let manual = initial.paidBy || "";
+  if (selected.size) {
+    const prefix = [...selected].every(id => byId.has(id)) && names();
+    if (prefix && (manual === prefix || manual.startsWith(prefix + ", ")))
+      manual = manual.slice(prefix.length + 2);
+    else selected.clear(); // Preserve old names after a rename or removal.
+  }
+
+  const group = node("fieldset");
+  group.className = "expense-payers";
+  const chips = node("div");
+  chips.className = "payer-chips";
+  const picker = node("details");
+  picker.append(node("summary", tr("Select members") + " (" + members.length + ")"));
+  const search = node("input");
+  search.type = "search";
+  search.placeholder = tr("Search members");
+  search.setAttribute("aria-label", search.placeholder);
+  search.onkeydown = event => {
+    if (event.key === "Enter") event.preventDefault();
+  };
+  const list = node("div");
+  list.className = "payer-options";
+  const empty = node("small", tr("No matches"));
+  const done = button("Done", () => {
+    picker.open = false;
+    picker.querySelector("summary").focus();
+  });
+  picker.append(search, list, empty, done);
+  group.append(node("legend", tr("Paid by")), chips,
+    members.length ? picker : node("small", tr("No registered members yet")));
+  fields.append(group);
+  const other = field("paidBy", "Other payer names (optional)", "text", false, manual);
+  other.maxLength = 500;
+  group.append(other.parentElement);
+  const value = () => [names(), other.value.trim()].filter(Boolean).join(", ");
+  const choices = new Map();
+  function refresh() {
+    chips.replaceChildren();
+    for (const id of selected) {
+      const person = byId.get(id);
+      const chip = button("", () => {
+        const input = choices.get(id);
+        input.checked = false;
+        input.dispatchEvent(new Event("change"));
+      });
+      chip.textContent = person.label + " ×";
+      chip.setAttribute("aria-label", tr("Remove payer") + " " + person.label + " " + id.slice(0, 6));
+      chips.append(chip);
+    }
+    other.dispatchEvent(new Event("input"));
+  }
+  for (const person of members) {
+    const label = node("label");
+    const input = node("input");
+    input.type = "checkbox";
+    input.checked = selected.has(person.id);
+    input.onchange = () => {
+      if (input.checked) selected.add(person.id);
+      else selected.delete(person.id);
+      refresh();
+    };
+    choices.set(person.id, input);
+    label.append(input, node("span", person.label), node("small", person.id.slice(0, 6)));
+    list.append(label);
+  }
+  function filter() {
+    const query = search.value.trim().toLowerCase();
+    for (const person of members)
+      choices.get(person.id).parentElement.hidden =
+        !(person.label + " " + person.id).toLowerCase().includes(query);
+    empty.hidden = !!list.querySelector("label:not([hidden])");
+  }
+  search.oninput = filter;
+  picker.ontoggle = () => {
+    if (!picker.open) {
+      search.value = "";
+      filter();
+    }
+  };
+  other.oninput = () => other.setCustomValidity(
+    value().length > 500 ? tr("Payer names must fit within 500 characters.") : "",
+  );
+  filter();
+  refresh();
+  return { value, ids: () => [...selected] };
+}
+
+function expensePreview(form, fields, field, sessionToken, payers) {
   const panel = node("details");
   panel.className = "expense-preview";
   panel.append(node("summary", tr("AI descriptions · English + অসমীয়া")));
@@ -1182,7 +1278,7 @@ function expensePreview(form, fields, field, sessionToken) {
   panel.open = !!sessionToken || hasText();
   const { label, amount, category, custom, location, paidBy } = form.elements;
   const facts = () => ({
-    purpose: label.value.trim(), location: location.value.trim(), paidBy: paidBy.value.trim(),
+    purpose: label.value.trim(), location: location.value.trim(), paidBy: payers.value(),
     category: category.value === "Custom Category" ? custom.value.trim() : category.value,
     amount: Math.round(amount.valueAsNumber * 100),
   });
@@ -1220,6 +1316,7 @@ function expensePreview(form, fields, field, sessionToken) {
   async function run(manual) {
     if (!authorized()) return idle("Reopen with Data Sync enabled.");
     const body = facts();
+    if (!paidBy.validity.valid) return idle("Payer names must fit within 500 characters.");
     if (!body.category || !body.amount || !amount.validity.valid || (!manual && !body.purpose))
       return idle("Enter the amount and category. Add a purpose for automatic generation.");
     if (modified && !confirm(tr("Replace both descriptions with new AI drafts?"))) {
@@ -1256,7 +1353,7 @@ function edit(kind, row = null, memberId = "", due = null) {
   if (kind === "Expense" && row && !canEditExpense()) return;
   const form = $id("entry"),
     fields = $id("fields");
-  let reviewExpense;
+  let reviewExpense, payers;
   const originalKind = kind;
   const isLocal = !!row?.local;
   const willSync = active() && !isLocal;
@@ -1423,7 +1520,7 @@ function edit(kind, row = null, memberId = "", due = null) {
         other.parentElement.hidden = !other.required;
       };
       category.dispatchEvent(new Event("change"));
-      field("paidBy", "Paid by");
+      payers = expensePayers(fields, field, account.people, initial);
     }
     if (kind !== "Member") {
       const amount = /** @type {HTMLInputElement} */ (
@@ -1443,7 +1540,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       if (parent) amount.max = String((parent.pending + (initial.amount || 0)) / 100);
       if (kind === "Expense") {
         field("paidTo", "Paid to");
-        reviewExpense = expensePreview(form, fields, field, willSync ? formToken : "");
+        reviewExpense = expensePreview(form, fields, field, willSync ? formToken : "", payers);
         field("reason", "Detailed expense reason (optional)", "textarea");
         const file = /** @type {HTMLInputElement} */ (
           field("file", "Receipt image (up to 350 KB)", "file")
@@ -1521,6 +1618,10 @@ function edit(kind, row = null, memberId = "", due = null) {
       if (typeof v !== "string" || ["classification", "custom"].includes(k))
         continue;
       if (v.trim()) item[k] = v.trim();
+    }
+    if (kind === "Expense" && payers.ids().length) {
+      item.payerIds = payers.ids();
+      item.paidBy = payers.value();
     }
     if (kind === "Membership" && !item.member)
       item.newMember = original?.newMember || uid();
