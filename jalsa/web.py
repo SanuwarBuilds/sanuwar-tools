@@ -111,6 +111,7 @@ def authenticate():
         "jalsa.sync_report",
         "jalsa.cashbook_history",
         "jalsa.cashbook_activity",
+        "jalsa.delete_activity",
         "jalsa.authorize_activity",
         "jalsa.report_receipt",
     ):
@@ -818,7 +819,8 @@ def authorize_activity():
 
 
 def require_activity(c):
-    require(report_access(c)[0], "Access denied", 403)
+    role, user = report_access(c)
+    require(role, "Access denied", 403)
     grant = session.get("activity_access")
     supplied = request.headers.get("X-Jalsa-Activity", "")
     require(
@@ -827,6 +829,7 @@ def require_activity(c):
         and hmac.compare_digest(grant[1], hashlib.sha256(supplied.encode()).hexdigest()),
         "Unlock activity history.", 403,
     )
+    return user
 
 
 @bp.post("/report-sync")
@@ -840,6 +843,22 @@ def sync_report():
         if "kawadanga_access" not in session:
             return jsonify(kawadanga.feed(c))
         return jsonify(kawadanga.feed(c, role, user))
+
+
+@bp.post("/cashbook-activity/delete")
+def delete_activity():
+    # Remove from both history views without destroying recovery snapshots.
+    with db.transaction(database(), True) as c:
+        user = require_activity(c)
+        key = g.b.get("activityId")
+        require(valid_id(key))
+        query = sa.select(db.audit.c.id).filter_by(id=key, event=kawadanga.EVENT).where(
+            db.audit.c.details["version"].as_integer().is_not(None),
+            kawadanga.visible_activity(),
+        )
+        require(c.execute(query).first(), "Activity unavailable", 404)
+        db.log(c, kawadanga.EVENT, user, "RemoveActivity", {"removedActivity": key})
+    return {"ok": True}
 
 
 @bp.get("/cashbook-activity")
@@ -860,6 +879,7 @@ def cashbook_history(key):
             sa.select(db.audit)
             .filter_by(event=kawadanga.EVENT)
             .where(db.audit.c.details["after"]["id"].as_string() == key)
+            .where(kawadanga.visible_activity())
             .order_by(db.audit.c.at.desc())
         )
         return {

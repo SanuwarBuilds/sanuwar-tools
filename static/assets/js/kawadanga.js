@@ -1465,7 +1465,7 @@ for (const key of ["pdf", "detailed-pdf", "local-pdf", "private-pdf"]) {
         throw Error("Administrator access required.");
       const rows =
         key === "local-pdf" ? merge(data.entries, drafts()) : data.entries;
-      await exportLedger(calculateLedger(rows), data, key);
+      await exportLedger(calculateLedger(rows), {asOf: data.asOf, actor: data.actor}, key);
     } catch (error) {
       message((isAssamese() ? "PDF তৈয়াৰ হোৱা নাই। " : "PDF export failed. ") + tr(error.message));
     } finally {
@@ -1562,7 +1562,13 @@ async function loadActivity(more = false) {
       line.append(node("strong", [tr(entry.action), tr(entry.kind), name === tr(entry.kind) ? "" : name, amount].filter(Boolean).join(" · ")),
         node("small", when + " IST · " + entry.actor + " · #" + entry.id.slice(-6)));
       article.append(line);
-      if (entry.backup) article.append(button("Restore", () => restoreEntry(entry, line)));
+      if (deletedOnly()) {
+        if (entry.backup) article.append(button("Restore", () => restoreEntry(entry, line)));
+      } else {
+        const remove = button("Delete", () => deleteActivity(entry, line));
+        remove.className = "remove-activity";
+        article.append(remove);
+      }
       activityList.append(article);
       activityCursor = entry.version;
     }
@@ -1572,6 +1578,20 @@ async function loadActivity(more = false) {
     if (serial !== activityRequest) return;
     activityNote.textContent = tr(error.message);
     $id("activity-more").hidden = !more;
+  }
+}
+async function deleteActivity(entry, line) {
+  if (!active() || !activityToken || busy) return;
+  if (!confirm(tr("Delete this activity from history? The financial entry and backup will stay unchanged.") + "\n" + line.innerText)) return;
+  const grant = activityToken;
+  setBusy(true);
+  try {
+    await request("cashbook-activity/delete", {activityId: entry.activityId});
+    if (grant === activityToken) await loadActivity();
+  } catch (error) {
+    if (grant === activityToken) activityNote.textContent = tr(error.message);
+  } finally {
+    setBusy(false);
   }
 }
 async function restoreEntry(entry, line) {

@@ -461,6 +461,16 @@ class JalsaTest(unittest.TestCase):
         self.assertEqual(history[1]["before"], 5000)
         backup = history[0]["backup"]
         self.assertTrue(backup)
+        delete_url = activity + "/delete"
+        payload = {"activityId": history[0]["activityId"]}
+        denied = client.post(delete_url, json=payload, headers=headers | {"X-Jalsa-Activity": ""})
+        self.assertEqual(denied.status_code, 403)
+        self.assertEqual(client.post(delete_url, json=payload, headers=headers).status_code, 200)
+        visible = client.get(activity, headers=headers).json["items"]
+        self.assertEqual(visible[0]["action"], "Edited")
+        corrections = client.get(ROOT + "/cashbook-history/" + item["id"], headers=headers)
+        self.assertNotIn("delete", [event["action"] for event in corrections.json["items"]])
+        self.assertEqual(client.get(ROOT + "/report-feed").json["revision"], deleted["revision"])
         archived = client.get(activity + "?deleted=1", headers=headers).json["items"]
         self.assertEqual(archived[0]["backup"], backup)
         older = client.get(activity + "?before=" + str(deleted["revision"]), headers=headers)

@@ -971,3 +971,9 @@ header button { white-space: nowrap; }
 .dark .roster-totals button { background: #25473a; color: var(--green); }
 .dark .roster-totals button:last-child { background: #352c49; color: var(--purple); }
 .expense-edit { width: 100%; margin-top: 12px; }
+
+#activity-list .remove-activity { color: #a23624; }
+.dark #activity-list .remove-activity { color: var(--coral); }
+#activity-login { margin: 12px 0; gap: 8px; }
+#activity-login label { font-size: 14px; }
+#activity-error:empty { display: none; }

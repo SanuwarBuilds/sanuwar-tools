@@ -483,6 +483,17 @@ def save(c, change, user, role):
         notify_report(c, revision)
 
 
+def visible_activity():
+    # Audit is append-only. A removal applies to history views, never recovery.
+    marker = db.audit.alias("removed_activity")
+    removed_id = marker.c.details["removedActivity"].as_string()
+    return db.audit.c.id.not_in(
+        sa.select(removed_id).where(marker.c.event == EVENT,
+                                    marker.c.result == "RemoveActivity",
+                                    removed_id.is_not(None))
+    )
+
+
 def activity(c, before=None, deleted=False):
     # The audit snapshots are written atomically with each cashbook change.
     a, r = db.audit, db.records
@@ -501,7 +512,9 @@ def activity(c, before=None, deleted=False):
     )
     if before is not None:
         query = query.where(version < before)
-    if deleted:
+    if not deleted:
+        query = query.where(visible_activity())
+    else:
         query = query.where(a.c.result == "delete", r.c.status == "Reversed",
                             r.c.version == version)
     items = []
@@ -517,6 +530,7 @@ def activity(c, before=None, deleted=False):
             action = "Restored"
         label = row.member_label or entry.get("label", "")
         items.append({
+            "activityId": row.id,
             "id": entry["id"], "kind": entry["kind"], "label": label,
             "action": action, "at": row.at, "actor": row.name, "version": d["version"],
             "before": None if action == "Restored" else previous.get("amount"),
