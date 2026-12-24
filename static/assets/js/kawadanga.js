@@ -389,6 +389,8 @@ function privateDetailsPrompt(body) {
   body.append(unlock);
 }
 
+const canEditExpense = () => active() && !!snapshot?.role;
+
 function renderExpenseProfile(body, entry, draft) {
   if (!entry) {
     $id("profile").close();
@@ -421,15 +423,13 @@ function renderExpenseProfile(body, entry, draft) {
     } else summaryLine(body, title, value);
   }
   appendReceipt(body, entry);
+  if (!canEditExpense()) return true;
   const editExpense = button("Edit Expense", () => {
-    const openEditor = () => {
-      const current = entry.local ? entry : official.expenses.find(row => row.id === entry.id);
-      if (!current) return;
-      $id("profile").close();
-      edit("Expense", current);
-    };
-    if (entry.local || (active() && snapshot?.role)) openEditor();
-    else authorize(null, openEditor);
+    if (!canEditExpense()) return;
+    const current = entry.local ? entry : official.expenses.find(row => row.id === entry.id);
+    if (!current) return;
+    $id("profile").close();
+    edit("Expense", current);
   });
   editExpense.className = "primary expense-edit";
   body.append(editExpense);
@@ -809,7 +809,7 @@ function actions(row) {
   );
   editAction.disabled =
     !writable || (legacy && snapshot?.role !== "Super Admin");
-  if (!row.deleted) menu.append(editAction);
+  if (!row.deleted && (row.kind !== "Expense" || canEditExpense())) menu.append(editAction);
   if (!row.deleted) {
     const remove = button("Delete Entry", () => deleteEntry(row));
     if (!writable) remove.textContent = tr("Delete Entry (PIN)");
@@ -1253,6 +1253,7 @@ function expensePreview(form, fields, field, sessionToken) {
 }
 
 function edit(kind, row = null, memberId = "", due = null) {
+  if (kind === "Expense" && row && !canEditExpense()) return;
   const form = $id("entry"),
     fields = $id("fields");
   let reviewExpense;
