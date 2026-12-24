@@ -1002,3 +1002,28 @@ header button { white-space: nowrap; }
 #activity-list small { display: block; }
 #activity-list button { flex-shrink: 0; padding: 0 8px; border: 1px solid var(--line); border-radius: 10px; }
 #activity-note:not(:empty) { padding: 12px 0; }
+
+.roster-totals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.roster-totals div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 9px 10px;
+  border-radius: 10px;
+  background: #e4f5eb;
+  color: #115c49;
+  font-size: 12px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.roster-totals div:last-child { background: #f0eaff; color: #60409a; }
+.roster-totals strong { font-size: 19px; font-variant-numeric: tabular-nums; }
+.roster-totals strong.long { font-size: 16px; }
+.roster-totals strong.wide { font-size: 13px; }
+.dark .roster-totals div { background: #25473a; color: var(--green); }
+.dark .roster-totals div:last-child { background: #352c49; color: var(--purple); }
+.expense-edit { width: 100%; margin-top: 12px; }

@@ -11,10 +11,10 @@
 <meta name="theme-color" content="#115c49">
 <script src="/assets/js/kawadanga-install.js?v=1"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=29">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=30">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=36"></script>
+<script defer src="/assets/js/{{ script }}.js?v=37"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -68,7 +68,10 @@
 <details id="expense-categories"><summary>Expenses by category</summary><div id="categories"></div></details>
 </details>
 <section class="breakdown roster" id="roster" hidden>
-<input id="roster-search" type="search" placeholder="Search by name or ID" aria-label="Search members and donors by name or ID">
+<div class="roster-totals">
+<div>From registered members<strong id="member-collected">—</strong></div>
+<div>From donors<strong id="donor-collected">—</strong></div>
+</div>
 <div class="columns">
 {% for key, title in [('member', 'Registered members'), ('donor', 'Donors')] %}
 <details open class="panel" id="{{ key }}-panel">

@@ -121,6 +121,8 @@ const assameseLabels = {
   "Partially Paid": "আংশিক পৰিশোধ",
   Unpaid: "পৰিশোধ কৰা নাই",
   Expected: "পাবলগীয়া মুঠ ধন",
+  "From registered members": "পঞ্জীয়নভুক্ত সদস্যৰ পৰা সংগ্ৰহ",
+  "From donors": "দাতাৰ পৰা সংগ্ৰহ",
   "Fees received": "প্ৰাপ্ত বৰঙণি",
   "Pending fees": "বাকী বৰঙণি",
   "Excess donations": "অতিৰিক্ত অনুদান",

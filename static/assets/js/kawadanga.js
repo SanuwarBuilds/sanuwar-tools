@@ -169,7 +169,7 @@ function deletionLabel(item) {
     item.amount ? money(item.amount) : "", "ID " + item.id.slice(-8),
   ].filter(Boolean).join(" · ");
 }
-function authorize(change = null) {
+function authorize(change = null, afterUnlock = null) {
   const deleting = change?.op === "delete";
   if (
     change && !deleting &&
@@ -220,7 +220,9 @@ function authorize(change = null) {
         await refresh();
         if (active()) message("Data Sync on. Older drafts remain local.");
       }
+      const unlocked = $id("access").open && active() && snapshot?.role;
       $id("access").close();
+      if (unlocked && afterUnlock) afterUnlock();
     } catch (error) {
       token = "";
       $id("error").textContent = tr(error.message);
@@ -384,7 +386,18 @@ function renderExpenseProfile(body, entry, draft) {
     if (value) summaryLine(body, title, value);
   }
   appendReceipt(body, entry);
-  if (!entry.local) privateDetailsPrompt(body);
+  const editExpense = button("Edit Expense", () => {
+    const openEditor = () => {
+      const current = entry.local ? entry : official.expenses.find(row => row.id === entry.id);
+      if (!current) return;
+      $id("profile").close();
+      edit("Expense", current);
+    };
+    if (entry.local || (active() && snapshot?.role)) openEditor();
+    else authorize(null, openEditor);
+  });
+  editExpense.className = "primary expense-edit";
+  body.append(editExpense);
   return true;
 }
 
@@ -536,23 +549,15 @@ function renderRoster() {
   const report = preview ? projected : official;
   $id("roster").hidden = !snapshot;
   if (!report) return;
-  const query = $id("roster-search").value.trim().toLowerCase();
   function group(key, rows, empty) {
     const more = $id(key + "-more");
     const full = more.getAttribute("aria-expanded") === "true";
     const list = $id(key + "-list");
     const fragment = document.createDocumentFragment();
-    let count = 0;
-    for (const entry of rows) {
-      const name = entry.anonymous ? tr("Anonymous") : entry.label;
-      if (query && !name.toLowerCase().includes(query) && !entry.id.includes(query)) continue;
-      count++;
-      if (!full && count > 3) continue;
+    const count = rows.length;
+    for (const entry of full ? rows : rows.slice(0, 3)) {
       const row = node("li");
       const identity = profileName(entry, key);
-      const match = name.toLowerCase().indexOf(query);
-      if (query && match >= 0) identity.replaceChildren(name.slice(0, match),
-        node("mark", name.slice(match, match + query.length)), name.slice(match + query.length));
       const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
       identity.append(node("small", source + "ID " + entry.id.slice(-6)));
       const amounts = node("b", tr("Paid") + " " + money(entry.fee ?? entry.paid));
@@ -564,27 +569,15 @@ function renderRoster() {
       row.append(identity, amounts);
       fragment.append(row);
     }
-    if (!count) fragment.append(node("li", tr(query ? "No matches" : empty)));
+    if (!count) fragment.append(node("li", tr(empty)));
     more.hidden = count <= 3;
     more.textContent = full ? tr("Show less") : tr(key === "member" ? "View all members" : "View all donors") + " →";
-    $id(key + "-count").textContent = query ? count + " / " + rows.length : String(count);
+    $id(key + "-count").textContent = String(count);
     list.replaceChildren(fragment);
   }
   group("member", report.people, "No registered members yet");
   group("donor", report.donorRows, "No donations yet");
 }
-$id("roster-search").oninput = () => {
-  const searching = !!$id("roster-search").value.trim();
-  for (const key of directoryKeys) {
-    const panel = /** @type {HTMLDetailsElement} */ (document.getElementById(key + "-panel"));
-    if (searching && panel.dataset.beforeSearch == null) panel.dataset.beforeSearch = String(panel.open);
-    if (panel.dataset.beforeSearch != null) panel.open = searching || panel.dataset.beforeSearch === "true";
-    if (!searching) delete panel.dataset.beforeSearch;
-    $id(key + "-more").setAttribute("aria-expanded", "false");
-  }
-  renderRoster();
-};
-
 function theme(dark) {
   document.documentElement.classList.toggle("dark", dark);
   $id("theme").setAttribute("aria-pressed", String(dark));
@@ -598,12 +591,15 @@ $id("theme").onclick = () => {
 // Only tween the displayed paise. The ledger and exports always use exact totals.
 const amountCounters = new Map();
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
-function showAmounts(s) {
+function showAmounts(s = {}) {
   const masked = $id("conceal").getAttribute("aria-pressed") === "true";
-  for (const key of ["received", "spent", "balance"]) {
+  // Excess membership payments appear in the donor register, not in fees.
+  const totals = { received: s.received, spent: s.spent, balance: s.balance,
+    "member-collected": s.fees, "donor-collected": s.direct + s.extra };
+  for (const [key, amount] of Object.entries(totals)) {
     const el = $id(key);
     const previous = amountCounters.get(key);
-    const target = masked || !snapshot ? null : s[key];
+    const target = masked || !snapshot ? null : amount;
     const animate = !document.hidden && !reducedMotion.matches;
     if (previous && previous.target === target && animate) continue;
     if (previous) cancelAnimationFrame(previous.frame);
