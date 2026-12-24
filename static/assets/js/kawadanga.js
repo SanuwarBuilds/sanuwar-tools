@@ -331,13 +331,40 @@ const committeeRoles = new Map([
   ["প্ৰচাৰসম্পাদক", "publicity"], ["প্ৰ্চাৰসম্পাদক", "publicity"],
 ]);
 
+function committeeRole(name) {
+  const suffix = name.match(/\(([^()]*)\)\s*$/u);
+  if (!suffix) return;
+  const key = suffix[1].toLowerCase().replace(/[\s:ঃ.\-\u200c\u200d]/gu, "");
+  return committeeRoles.get(key);
+}
+
+const committeeRank = new Map([
+  ["president", 0], ["secretary", 1], ["vice-president", 2],
+  ["assistant", 3], ["publicity", 4],
+]);
+
+function registeredMembers(people) {
+  // Preserve ledger order within each designation and for other members.
+  const rank = person => committeeRank.get(committeeRole(person.label)) ?? committeeRank.size;
+  return [...people].sort((a, b) => rank(a) - rank(b));
+}
+
 function memberLabel(name) {
   const label = node("span", name);
-  const suffix = name.match(/\(([^()]*)\)\s*$/u);
-  if (suffix) {
-    const key = suffix[1].toLowerCase().replace(/[\s:ঃ.\-\u200c\u200d]/gu, "");
-    const role = committeeRoles.get(key);
-    if (role) label.dataset.committee = role;
+  const role = committeeRole(name);
+  if (role) label.dataset.committee = role;
+  if (role === "president" || role === "secretary") {
+    const ns = "http://www.w3.org/2000/svg";
+    const arc = document.createElementNS(ns, "svg");
+    arc.setAttribute("viewBox", "0 0 180 12");
+    arc.setAttribute("preserveAspectRatio", "none");
+    arc.setAttribute("aria-hidden", "true");
+    arc.setAttribute("focusable", "false");
+    const path = document.createElementNS(ns, "path");
+    path.setAttribute("d", "M1 6 23 5 31 3 28 7 54 5 61 8 80 2 74 9 107 4 115 6 137 3 132 8 150 5 179 6");
+    path.setAttribute("pathLength", "100");
+    arc.append(path, path.cloneNode());
+    label.append(arc);
   }
   return label;
 }
@@ -662,7 +689,7 @@ function renderRoster() {
     $id(key + "-count").textContent = String(count);
     list.replaceChildren(fragment);
   }
-  group("member", report.people, "No registered members yet");
+  group("member", registeredMembers(report.people), "No registered members yet");
   group("donor", report.donorRows, "No donations yet");
 }
 function theme(dark) {
@@ -985,7 +1012,7 @@ function renderPeople() {
     if (!list.childElementCount) list.append(node("p", tr("No matches")));
     return;
   }
-  const people = report.people;
+  const people = registeredMembers(report.people);
   $id("member-title").textContent = tr("Registered members");
   const list = $id("people");
   list.replaceChildren();

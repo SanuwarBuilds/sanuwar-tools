@@ -1069,3 +1069,60 @@ header button { white-space: nowrap; }
 }
 .dark [data-committee] { color: var(--role-light); }
 .member-name:has([data-committee]) { text-decoration: none; }
+
+[data-committee="president"] { --spark: #ff1671; }
+[data-committee="secretary"] { --spark: #9235ff; }
+:is([data-committee="president"], [data-committee="secretary"]) {
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 1px 3px 8px 1.16em;
+  background: none;
+  text-shadow: 0 0 7px color-mix(in srgb, var(--spark) 25%, transparent);
+}
+:is([data-committee="president"], [data-committee="secretary"])::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .12em;
+  width: 1em;
+  height: 1.35em;
+  background: linear-gradient(130deg, var(--spark) 34%, currentColor 65%);
+  clip-path: polygon(52% 0, 96% 0, 60% 40%, 98% 40%, 17% 100%, 39% 57%, 3% 57%);
+}
+[data-committee] > svg {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 10px;
+  pointer-events: none;
+  fill: none;
+  stroke: var(--spark);
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 2px var(--spark));
+}
+[data-committee] path:last-child {
+  stroke: white;
+  stroke-width: 1.1;
+  stroke-dasharray: 19 110;
+  stroke-dashoffset: -36;
+}
+.dark [data-committee] > svg { filter: drop-shadow(0 0 2px var(--spark)) drop-shadow(0 0 4px var(--spark)); }
+@media (prefers-reduced-motion: no-preference) {
+  [data-committee] path:last-child { animation: jalsa-arc 3s ease-out infinite; }
+  [data-committee] > svg { animation: jalsa-charge 3s ease-in-out infinite; }
+  [data-committee="secretary"] :is(svg, path:last-child) { animation-delay: -.95s; }
+}
+@keyframes jalsa-arc {
+  0% { stroke-dashoffset: 20; }
+  54%, 100% { stroke-dashoffset: -107; }
+}
+@keyframes jalsa-charge {
+  0%, 60%, 100% { opacity: .65; }
+  16%, 39% { opacity: 1; }
+  28% { opacity: .84; }
+}
