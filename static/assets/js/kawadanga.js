@@ -319,6 +319,29 @@ function summaryLine(target, title, value) {
   row.append(node("b", value));
   target.append(row);
 }
+// Match the designation, including older spellings, without rewriting the ledger.
+const committeeRoles = new Map([
+  ["president", "president"], ["সভাপতি", "president"],
+  ["vicepresident", "vice-president"], ["উপসভাপতি", "vice-president"],
+  ["উপসভপতি", "vice-president"],
+  ["secretary", "secretary"], ["সম্পাদক", "secretary"],
+  ["vicesecretary", "assistant"], ["assistantsecretary", "assistant"],
+  ["সহকাৰীসম্পাদক", "assistant"], ["উপসম্পাদক", "assistant"],
+  ["prosarsecretary", "publicity"], ["publicitysecretary", "publicity"],
+  ["প্ৰচাৰসম্পাদক", "publicity"], ["প্ৰ্চাৰসম্পাদক", "publicity"],
+]);
+
+function memberLabel(name) {
+  const label = node("span", name);
+  const suffix = name.match(/\(([^()]*)\)\s*$/u);
+  if (suffix) {
+    const key = suffix[1].toLowerCase().replace(/[\s:ঃ.\-\u200c\u200d]/gu, "");
+    const role = committeeRoles.get(key);
+    if (role) label.dataset.committee = role;
+  }
+  return label;
+}
+
 function profileName(person, kind, draft = preview) {
   const link = button("", () => {
     const dialog = $id("profile");
@@ -331,7 +354,8 @@ function profileName(person, kind, draft = preview) {
     }
   });
   link.className = kind + "-name";
-  link.textContent = person.anonymous ? tr("Anonymous") : person.label;
+  if (kind === "member") link.append(memberLabel(person.label));
+  else link.textContent = person.anonymous ? tr("Anonymous") : person.label;
   link.setAttribute("aria-haspopup", "dialog");
   return link;
 }
@@ -477,7 +501,8 @@ function renderProfile() {
     dialog.close();
     return false;
   }
-  $id("profile-name").textContent = person.anonymous ? tr("Anonymous") : person.label;
+  if (donor) $id("profile-name").textContent = person.anonymous ? tr("Anonymous") : person.label;
+  else $id("profile-name").replaceChildren(memberLabel(person.label));
   const meta = node("p", [
     donor && tr(person.source),
     tr("ID") + " " + person.id,
@@ -1249,7 +1274,7 @@ function expensePayers(fields, field, people, initial) {
       refresh();
     };
     choices.set(person.id, input);
-    label.append(input, node("span", person.label), node("small", person.id.slice(0, 6)));
+    label.append(input, memberLabel(person.label), node("small", person.id.slice(0, 6)));
     list.append(label);
   }
   function filter() {

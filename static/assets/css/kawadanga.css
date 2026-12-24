@@ -1053,3 +1053,19 @@ header button { white-space: nowrap; }
 }
 .member-actions button:last-child { color: #ab3423; }
 .dark .member-actions button:last-child { color: var(--coral); }
+
+[data-committee="president"] { --role-ink: #c20b50; --role-light: #ff99bd; }
+[data-committee="vice-president"] { --role-ink: #124cdb; --role-light: #93bfff; }
+[data-committee="secretary"] { --role-ink: #7a22cd; --role-light: #d9a6ff; }
+[data-committee="assistant"] { --role-ink: #007461; --role-light: #54f2cd; }
+[data-committee="publicity"] { --role-ink: #b33c00; --role-light: #ffb374; }
+[data-committee] {
+  color: var(--role-ink);
+  font-weight: 800;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  border-radius: 4px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.dark [data-committee] { color: var(--role-light); }
+.member-name:has([data-committee]) { text-decoration: none; }
