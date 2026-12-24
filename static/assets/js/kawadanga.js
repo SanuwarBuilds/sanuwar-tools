@@ -389,7 +389,7 @@ function privateDetailsPrompt(body) {
   body.append(unlock);
 }
 
-const canEditExpense = () => active() && !!snapshot?.role;
+const canManageRecords = () => active() && !!snapshot?.role;
 
 function renderExpenseProfile(body, entry, draft) {
   if (!entry) {
@@ -423,9 +423,9 @@ function renderExpenseProfile(body, entry, draft) {
     } else summaryLine(body, title, value);
   }
   appendReceipt(body, entry);
-  if (!canEditExpense()) return true;
+  if (!canManageRecords()) return true;
   const editExpense = button("Edit Expense", () => {
-    if (!canEditExpense()) return;
+    if (!canManageRecords()) return;
     const current = entry.local ? entry : official.expenses.find(row => row.id === entry.id);
     if (!current) return;
     $id("profile").close();
@@ -434,6 +434,31 @@ function renderExpenseProfile(body, entry, draft) {
   editExpense.className = "primary expense-edit";
   body.append(editExpense);
   return true;
+}
+
+function memberHasPayments(id) {
+  return [official, projected].some(report =>
+    report.people.some(member => member.id === id && member.history.length > 0)
+  );
+}
+
+function memberActions(body, person) {
+  const controls = node("div");
+  controls.className = "member-actions";
+  const rename = button("Edit name", () => {
+    if (!canManageRecords() || busy) return;
+    $id("profile").close();
+    edit("Member", person);
+    $id("entry").elements.namedItem("label").select();
+  });
+  const remove = button("Delete member", () => {
+    if (canManageRecords()) deleteEntry(person);
+  });
+  remove.disabled = memberHasPayments(person.id);
+  controls.append(rename, remove);
+  body.append(controls);
+  if (remove.disabled)
+    body.append(node("p", tr("This member has linked payments and cannot be deleted.")));
 }
 
 function renderProfile() {
@@ -478,6 +503,8 @@ function renderProfile() {
     totals.append(cell);
   }
   body.append(totals);
+  if (!donor && !person.implicit && !person.origin && canManageRecords())
+    memberActions(body, person);
   if (person.excess) {
     summaryLine(body, "Fee", money(person.fee));
     summaryLine(body, "Donation", money(person.excess));
@@ -723,9 +750,8 @@ function badge(row) {
 }
 async function deleteEntry(row) {
   if (busy) return;
-  if (row.kind === "Member" && [official, projected].some((report) =>
-    report.people.some((person) => person.id === row.id && person.history.length)
-  )) {
+  if (row.kind === "Member" && !canManageRecords()) return;
+  if (row.kind === "Member" && memberHasPayments(row.id)) {
     alert(tr("This member has payments. Review them in Transaction history before removing the member."));
     return;
   }
@@ -809,8 +835,9 @@ function actions(row) {
   );
   editAction.disabled =
     !writable || (legacy && snapshot?.role !== "Super Admin");
-  if (!row.deleted && (row.kind !== "Expense" || canEditExpense())) menu.append(editAction);
-  if (!row.deleted) {
+  if (!row.deleted && (!["Expense", "Member"].includes(row.kind) || canManageRecords()))
+    menu.append(editAction);
+  if (!row.deleted && (row.kind !== "Member" || canManageRecords())) {
     const remove = button("Delete Entry", () => deleteEntry(row));
     if (!writable) remove.textContent = tr("Delete Entry (PIN)");
     menu.append(remove);
@@ -1350,7 +1377,7 @@ function expensePreview(form, fields, field, sessionToken, payers) {
 }
 
 function edit(kind, row = null, memberId = "", due = null) {
-  if (kind === "Expense" && row && !canEditExpense()) return;
+  if (["Expense", "Member"].includes(kind) && row && !canManageRecords()) return;
   const form = $id("entry"),
     fields = $id("fields");
   let reviewExpense, payers;
@@ -1475,7 +1502,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       };
       member.dispatchEvent(new Event("change"));
     } else if (kind === "Member") {
-      field("label", "Member name (optional)");
+      field("label", row ? "Member name" : "Member name (optional)", "text", !!row);
       field("phone", "Phone number", "tel");
       field("village", "Address or village");
     } else if (kind === "Donation" && parent) {
@@ -1618,6 +1645,10 @@ function edit(kind, row = null, memberId = "", due = null) {
       if (typeof v !== "string" || ["classification", "custom"].includes(k))
         continue;
       if (v.trim()) item[k] = v.trim();
+    }
+    if (kind === "Member" && row && !item.label) {
+      $id("notice").textContent = tr("Enter a member name.");
+      return;
     }
     if (kind === "Expense" && payers.ids().length) {
       item.payerIds = payers.ids();

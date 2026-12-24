@@ -294,6 +294,10 @@ const assameseLabels = {
   "Discard this local change?": "এই ডিভাইচৰ পৰিৱৰ্তন বাতিল কৰিবনে?",
   "Enter a valid refund up to the payment amount.":
     "জমা ধনৰ সীমাৰ ভিতৰত সঠিক পৰিমাণ লিখক।",
+  "Edit name": "নাম সলনি কৰক",
+  "Member name": "সদস্যৰ নাম",
+  "Enter a member name.": "সদস্যৰ নাম দিয়ক।",
+  "This member has linked payments and cannot be deleted.": "এই সদস্যৰ নামত ধন জমা আছে বাবে সদস্যজনক মচিব নোৱাৰি।",
   "Delete member": "সদস্য মচক",
   "This member has payments. Review them in Transaction history before removing the member.":
     "এই সদস্যৰ নামত ধন জমা আছে। সদস্য মচাৰ আগতে লেনদেনৰ বিৱৰণত জমা ধন পৰীক্ষা কৰক।",

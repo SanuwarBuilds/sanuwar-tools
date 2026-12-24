@@ -1042,3 +1042,14 @@ header button { white-space: nowrap; }
   min-height: 34px; padding: 5px 10px; max-width: 100%; overflow-wrap: anywhere;
   background: #57ae8426; border-radius: 16px; font-size: 14px;
 }
+
+.member-actions { display: flex; gap: 8px; margin-top: 12px; }
+.member-actions button {
+  flex: 1;
+  padding: 7px;
+  border: 1px solid currentColor;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.member-actions button:last-child { color: #ab3423; }
+.dark .member-actions button:last-child { color: var(--coral); }
