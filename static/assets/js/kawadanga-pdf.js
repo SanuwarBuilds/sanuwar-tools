@@ -6,6 +6,8 @@ async function exportLedger(s, data, mode) {
   const pdf = await window["PDFLib"].PDFDocument.create();
   const privateCopy = mode === "private-pdf",
     localCopy = mode === "local-pdf";
+  const detailText = (row) => [row.reason, (privateCopy || (localCopy && row.local))
+    ? (as ? row.descriptionAs : row.descriptionEn) : ""].filter(Boolean).join(" · ");
   const stamp = new Date(data.asOf * 1000);
   const at = stamp.toLocaleString("sv-SE", { timeZone: "Asia/Kolkata" });
   const marker = translate(localCopy
@@ -321,7 +323,7 @@ async function exportLedger(s, data, mode) {
       ["Amount", 439, 103, true, navy], ["Balance", 555, 110, true, green],
     ], s.ledger.filter((r) => r.amount !== 0).map((r) => {
       const detail = [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label,
-        r.kind === "Expense" ? translate(r.category) : "", r.reason].filter(Boolean);
+        r.kind === "Expense" ? translate(r.category) : "", detailText(r)].filter(Boolean);
       if (r.excess) detail.push(translate("Donation") + " " + money(r.excess));
       const sign = r.kind === "Expense" ? "−" : "+";
       return [detail.join(" · "), day(r.date), sign + money(r.amount), money(r.balance)];
@@ -465,7 +467,7 @@ async function exportLedger(s, data, mode) {
             ++serial,
             r.date,
             translate(name) + "\n" + label(r),
-            r.reason || "—",
+            detailText(r) || "—",
             translate(r.method) || "—",
             money(r.amount),
           ]),
@@ -492,7 +494,7 @@ async function exportLedger(s, data, mode) {
       s.ledger.map((r) => [
         r.date,
         r.id,
-        [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label, r.reason].filter(Boolean).join(" · "),
+        [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label, detailText(r)].filter(Boolean).join(" · "),
         r.kind === "Expense" ? "—" : money(r.amount),
         r.kind === "Expense" ? money(r.amount) : "—",
         money(r.balance),

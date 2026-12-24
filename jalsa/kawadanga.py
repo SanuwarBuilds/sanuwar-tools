@@ -18,7 +18,8 @@ from . import store as db
 from .ledger import ADMIN, METHODS, TREASURER, require, valid_id
 
 EVENT = "kawadanga-public"
-PRIVATE = {
+EXPENSE_DETAILS = {"location", "descriptionEn", "descriptionAs"}
+PRIVATE = EXPENSE_DETAILS | {
     "phone",
     "reference",
     "remarks",
@@ -45,6 +46,14 @@ CATEGORIES = [
     "Islamic Speakers",
     "Speaker Honorarium",
     "Transportation",
+    "Transport",
+    "Travel",
+    "Accommodation",
+    "Office Expenses",
+    "Medical",
+    "Shopping",
+    "Communication",
+    "Maintenance",
     "Stage",
     "Pandal",
     "Sound System",
@@ -164,7 +173,7 @@ def validate(item):
     for key in TEXT.intersection(item):
         require(
             isinstance(item[key], str)
-            and len(item[key]) <= (500 if key in ("reason", "remarks") else 100)
+            and len(item[key]) <= (500 if key in ("reason", "remarks", "descriptionEn", "descriptionAs") else 100)
         )
         item[key] = item[key].strip()
     require(valid_id(item.get("id")))
@@ -173,6 +182,7 @@ def validate(item):
         kind in ("Membership", "Donation", "Expense", "Member"),
         "Choose a supported entry type.",
     )
+    require(kind == "Expense" or EXPENSE_DETAILS.isdisjoint(item))
     if kind == "Member":
         require(set(item) <= {"id", "kind", "label", "phone", "village"})
         return

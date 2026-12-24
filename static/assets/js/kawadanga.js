@@ -382,7 +382,10 @@ function renderExpenseProfile(body, entry, draft) {
     ["Expense date", entry.date.split("-").reverse().join("/")],
     ["Expense category", tr(entry.category)],
     ["Payment method", tr(entry.method)],
+    ["Location", entry.location],
     ["Detailed reason", entry.reason],
+    ["English description", entry.descriptionEn],
+    ["অসমীয়া", entry.descriptionAs],
     ["Transaction reference", entry.reference],
     ["Remarks", entry.remarks],
   ]) {
@@ -523,12 +526,12 @@ function renderExpenses() {
     const entry = report.expenses[i];
     const date = entry.date.split("-").reverse().join("/");
     const meta = [date, tr(entry.category), tr(entry.method)].filter(Boolean).join(" · ");
-    if (query && ![entry.label, entry.reason, meta, entry.category, entry.date, entry.method]
+    if (query && ![entry.label, entry.reason, entry.descriptionEn, entry.descriptionAs, entry.location, meta, entry.category, entry.date, entry.method]
       .join(" ").toLowerCase().includes(query)) continue;
     const row = node("li");
     const info = profileName(entry, "expense");
     info.append(node("small", meta));
-    if (entry.reason) info.append(node("small", entry.reason));
+    if (expenseText(entry)) info.append(node("small", expenseText(entry)));
     row.append(info, node("b", money(entry.amount)));
     rows.append(row);
     total += entry.amount;
@@ -1011,7 +1014,7 @@ function renderHistory() {
       return false;
     if ((from || to) && (!r.date || (from && r.date < from) || (to && r.date > to)))
       return false;
-    return [r.label, r.phone, r.id, r.reason, r.category, r.remarks, r.member]
+    return [r.label, r.phone, r.id, r.reason, r.descriptionEn, r.descriptionAs, r.location, r.category, r.remarks, r.member]
       .join(" ")
       .toLowerCase()
       .includes(val("query").toLowerCase());
@@ -1079,7 +1082,7 @@ function renderHistory() {
         " · " + tr("Received") + " " + money(pledge.paid) + " · " + tr("Pending") + " " + money(pledge.pending)));
     }
     if (row.pledgeId) article.append(node("small", (isAssamese() ? "প্ৰতিশ্ৰুতিৰ কিস্তি " : "Payment for pledge ") + row.pledgeId.slice(-6)));
-    if (row.reason) article.append(node("strong", row.reason));
+    if (expenseText(row)) article.append(node("strong", expenseText(row)));
     if (row.kind === "Income")
       article.append(
         node(
@@ -1114,9 +1117,116 @@ function renderHistory() {
     list.append(article);
   });
 }
+function expenseText(row) {
+  return (isAssamese() ? row.descriptionAs : row.descriptionEn) || row.reason ||
+    row.descriptionEn || row.descriptionAs || "";
+}
+
+function expensePreview(form, fields, field, sessionToken) {
+  const panel = node("details");
+  panel.className = "expense-preview";
+  panel.append(node("summary", tr("AI descriptions · English + অসমীয়া")));
+  const hint = node("small", tr(sessionToken
+    ? "Gemini or Cloudflare receives purpose, category and location. Keep personal details out of these fields. Payer spelling stays unchanged."
+    : "Enable Data Sync before opening a new expense to use AI. You can write both descriptions here."));
+  const auto = node("input");
+  auto.type = "checkbox";
+  const toggle = node("label");
+  toggle.append(auto, document.createTextNode(tr("Auto-generate")));
+  const status = node("small");
+  status.setAttribute("role", "status");
+  const generate = button("Generate", () => run(true));
+  const actions = node("div");
+  actions.append(toggle, generate);
+  actions.hidden = !sessionToken;
+  panel.append(hint, actions, status);
+  const en = field("descriptionEn", "English description", "textarea");
+  const as = field("descriptionAs", "অসমীয়া", "textarea");
+  en.lang = "en";
+  as.lang = "as";
+  for (const input of [en, as]) {
+    input.rows = 3;
+    panel.append(input.parentElement);
+  }
+  fields.append(panel);
+  const hasText = () => !!(en.value.trim() || as.value.trim());
+  panel.open = !!sessionToken || hasText();
+  const { label, amount, category, custom, location, paidBy } = form.elements;
+  const facts = () => ({
+    purpose: label.value.trim(), location: location.value.trim(), paidBy: paidBy.value.trim(),
+    category: category.value === "Custom Category" ? custom.value.trim() : category.value,
+    amount: Math.round(amount.valueAsNumber * 100),
+  });
+  let timer, serial = 0, modified = hasText(), stale = false;
+  let last = hasText() ? JSON.stringify(facts()) : "";
+  function idle(text = "") {
+    clearTimeout(timer);
+    timer = undefined;
+    serial++;
+    generate.disabled = false;
+    generate.textContent = tr(hasText() ? "Regenerate" : "Generate");
+    status.textContent = tr(text);
+    panel.setAttribute("aria-busy", "false");
+  }
+  function changed() {
+    const same = JSON.stringify(facts()) === last;
+    stale = hasText() && !same;
+    idle(stale ? "Details changed. Review or regenerate both descriptions." : "");
+    if (auto.checked && !modified && !same && amount.value && amount.validity.valid)
+      timer = setTimeout(() => run(false), 1100);
+  }
+  for (const input of [label, amount, category, custom, location, paidBy])
+    input.addEventListener("input", changed);
+  for (const input of [en, as]) input.oninput = () => {
+    modified = hasText();
+    auto.checked = false;
+    stale = false;
+    last = JSON.stringify(facts());
+    idle();
+  };
+  auto.onchange = changed;
+  function authorized() {
+    return sessionToken && active() && sessionToken === token && panel.isConnected && $id("editor").open;
+  }
+  async function run(manual) {
+    if (!authorized()) return idle("Reopen with Data Sync enabled.");
+    const body = facts();
+    if (!body.category || !body.amount || !amount.validity.valid || (!manual && !body.purpose))
+      return idle("Enter the amount and category. Add a purpose for automatic generation.");
+    if (modified && !confirm(tr("Replace both descriptions with new AI drafts?"))) {
+      auto.checked = false;
+      return;
+    }
+    idle("Generating both descriptions…");
+    const id = serial;
+    panel.setAttribute("aria-busy", "true");
+    generate.disabled = true;
+    try {
+      const data = await request("expense-description", body);
+      if (serial !== id || !authorized()) return;
+      en.value = data.descriptionEn;
+      as.value = data.descriptionAs;
+      last = JSON.stringify(body);
+      modified = stale = false;
+      idle("Check both drafts and edit before saving.");
+    } catch {
+      if (serial === id) idle("AI unavailable. Retry or write the descriptions yourself.");
+    }
+  }
+  idle();
+  $id("editor").addEventListener("close", () => idle(), { once: true });
+  return () => {
+    if (stale && !confirm(tr("Details changed. Save with the current descriptions?"))) return false;
+    if ((generate.disabled || timer) && !confirm(tr("Save without waiting for AI?"))) return false;
+    idle();
+    return true;
+  };
+}
+
 function edit(kind, row = null, memberId = "", due = null) {
   const form = $id("entry"),
     fields = $id("fields");
+  let reviewExpense;
   const originalKind = kind;
   const isLocal = !!row?.local;
   const willSync = active() && !isLocal;
@@ -1168,7 +1278,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       typeof type === "string" &&
       ["text", "tel", "textarea"].includes(type)
     )
-      input.maxLength = ["remarks", "reason"].includes(key) ? 500 : 100;
+      input.maxLength = ["remarks", "reason", "descriptionEn", "descriptionAs"].includes(key) ? 500 : 100;
     fields.append(wrap);
     wrap.append(input);
     return input;
@@ -1261,7 +1371,8 @@ function edit(kind, row = null, memberId = "", due = null) {
       anon.dispatchEvent(new Event("change"));
       field("collector", "Collected by");
     } else {
-      field("label", "Expense title", "text", true);
+      field("label", "Expense title / purpose", "text", true);
+      field("location", "Location");
       const custom = initial.category && !categories.includes(initial.category);
       const category = field(
         "category",
@@ -1282,13 +1393,7 @@ function edit(kind, row = null, memberId = "", due = null) {
         other.parentElement.hidden = !other.required;
       };
       category.dispatchEvent(new Event("change"));
-      field("reason", "Detailed expense reason (optional)", "textarea");
-      field("paidTo", "Paid to");
       field("paidBy", "Paid by");
-      const file = /** @type {HTMLInputElement} */ (
-        field("file", "Receipt image (up to 350 KB)", "file")
-      );
-      file.accept = "image/jpeg,image/png,image/webp";
     }
     if (kind !== "Member") {
       const amount = /** @type {HTMLInputElement} */ (
@@ -1306,6 +1411,15 @@ function edit(kind, row = null, memberId = "", due = null) {
       amount.inputMode = "decimal";
       amount.readOnly = originalKind === "Income";
       if (parent) amount.max = String((parent.pending + (initial.amount || 0)) / 100);
+      if (kind === "Expense") {
+        field("paidTo", "Paid to");
+        reviewExpense = expensePreview(form, fields, field, willSync ? formToken : "");
+        field("reason", "Detailed expense reason (optional)", "textarea");
+        const file = /** @type {HTMLInputElement} */ (
+          field("file", "Receipt image (up to 350 KB)", "file")
+        );
+        file.accept = "image/jpeg,image/png,image/webp";
+      }
       if (kind === "Donation" && !parent) {
         const pledge = /** @type {HTMLInputElement} */ (field(
           "pledge", "Total promised (₹)", "number", !!alreadyPaid,
@@ -1368,6 +1482,7 @@ function edit(kind, row = null, memberId = "", due = null) {
   form.onsubmit = async (event) => {
     event.preventDefault();
     if (busy) return;
+    if (reviewExpense && !reviewExpense()) return;
     const item = { id, kind };
     for (const [k, v] of new FormData(form)) {
       if (typeof v !== "string" || ["classification", "custom"].includes(k))

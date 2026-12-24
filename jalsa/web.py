@@ -27,7 +27,7 @@ from werkzeug.exceptions import BadRequest
 
 import security
 
-from . import accounts, kawadanga
+from . import accounts, expense_ai, kawadanga
 from . import store as db
 from .ledger import (
     ADMIN,
@@ -109,6 +109,7 @@ def authenticate():
         "jalsa.report_feed",
         "jalsa.authorize_report",
         "jalsa.sync_report",
+        "jalsa.describe_expense",
         "jalsa.cashbook_history",
         "jalsa.cashbook_activity",
         "jalsa.delete_activity",
@@ -830,6 +831,17 @@ def require_activity(c):
         "Unlock activity history.", 403,
     )
     return user
+
+
+@bp.post("/expense-description")
+def describe_expense():
+    require((request.content_length or 0) <= 8192)
+    with db.transaction(database()) as c:
+        role, user = report_access(c)
+        require(role in (ADMIN, TREASURER), "Enable Data Sync", 403)
+    require(not security.limited(("expense-ai", user["id"]), maximum=10, window=60),
+            "Try later", 429)
+    return jsonify(expense_ai.generate(g.b))
 
 
 @bp.post("/report-sync")

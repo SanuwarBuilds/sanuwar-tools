@@ -490,6 +490,29 @@ class JalsaTest(unittest.TestCase):
             session["activity_access"] = session["activity_access"][:2] + [0]
         self.assertEqual(client.get(activity, headers=headers).status_code, 403)
 
+    def test_expense_preview_requires_sync_and_never_writes(self):
+        client = app.test_client()
+        client.get(ROOT)
+        with client.session_transaction() as sess:
+            headers = {"X-CSRF-Token": sess["csrf_token"]}
+        path = ROOT + "/expense-description"
+        body = {"amount": 20000, "category": "Transport"}
+        with patch("jalsa.expense_ai.generate", return_value={
+            "descriptionEn": "Travel", "descriptionAs": "যাতায়াত"
+        }) as generate:
+            self.assertEqual(client.post(path, json=body, headers=headers).status_code, 403)
+            generate.assert_not_called()
+            with client.session_transaction() as sess:
+                sess["kawadanga_access"] = ["test", time.time() + 60, "pin:dummy", None]
+            headers["X-Jalsa-Sync"] = "test"
+            before = client.get(ROOT + "/report-feed").json
+            response = client.post(path, json=body, headers=headers)
+            self.assertEqual(response.status_code, 200)
+            generate.assert_called_once_with(body)
+            after = client.get(ROOT + "/report-feed").json
+            self.assertEqual(before["entries"], after["entries"])
+            self.assertEqual(before["revision"], after["revision"])
+
     def test_public_report_pin_without_committee_login(self):
         from werkzeug.security import generate_password_hash
 
@@ -660,12 +683,21 @@ class JalsaTest(unittest.TestCase):
                 second,
                 row("Donation", 30000),
                 dict(row("Expense", 30000), category="Lighting"),
+                dict(row("Expense", 30000), category="Transport",
+                     location="Mangaldai", descriptionAs="মঙলদৈলৈ", descriptionEn="Travel"),
                 dict(
                     row("Expense", 30000), reason="Lighting hire", category="Lighting"
                 ),
             ]:
                 if entry != second:
                     result = write(change(entry), token)
+                if "descriptionAs" in entry:
+                    saved = next(r for r in result["entries"] if r["id"] == entry["id"])
+                    public = client.get(ROOT + "/report-feed").json
+                    shared = next(r for r in public["entries"] if r["id"] == entry["id"])
+                    for key in kawadanga.EXPENSE_DETAILS:
+                        self.assertEqual(saved[key], entry[key])
+                        self.assertNotIn(key, shared)
                 rev = version(result, entry)
                 edited = dict(entry, amount=20000)
                 result = write(change(edited, rev), token)

@@ -977,3 +977,25 @@ header button { white-space: nowrap; }
 #activity-login { margin: 12px 0; gap: 8px; }
 #activity-login label { font-size: 14px; }
 #activity-error:empty { display: none; }
+
+.expense-preview {
+  grid-column: 1 / -1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #83ad9a;
+  border-radius: 12px;
+  background: #57ae8410;
+}
+.expense-preview summary { padding: 0; font-size: 15px; font-weight: 700; cursor: pointer; }
+.expense-preview :is(label, small, textarea) { display: block; margin-top: 8px; }
+.expense-preview div, .expense-preview div label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0;
+}
+.expense-preview div { justify-content: space-between; }
+.expense-preview textarea { resize: vertical; line-height: 1.5; }
+.expense-preview [role=status] { font-weight: 600; }
+.expense-preview[aria-busy=true] button { opacity: .55; cursor: progress; }
