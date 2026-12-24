@@ -11,10 +11,10 @@
 <meta name="theme-color" content="#115c49">
 <script src="/assets/js/kawadanga-install.js?v=1"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=30">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=31">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=37"></script>
+<script defer src="/assets/js/{{ script }}.js?v=38"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -69,32 +69,22 @@
 </details>
 <section class="breakdown roster" id="roster" hidden>
 <div class="roster-totals">
-<div>From registered members<strong id="member-collected">—</strong></div>
-<div>From donors<strong id="donor-collected">—</strong></div>
+<button id="member-directory" aria-haspopup="dialog">From registered members<strong id="member-collected">—</strong></button>
+<button id="donor-directory" aria-haspopup="dialog">From donors<strong id="donor-collected">—</strong></button>
 </div>
 <div class="columns">
 {% for key, title in [('member', 'Registered members'), ('donor', 'Donors')] %}
 <details open class="panel" id="{{ key }}-panel">
 <summary class="bar"><h2 id="{{ key }}-heading">{{ title }}</h2><b id="{{ key }}-count"></b></summary>
 <ul id="{{ key }}-list" tabindex="0" aria-labelledby="{{ key }}-heading"></ul>
+<div class="roster-actions">
 <button id="{{ key }}-more" aria-expanded="false" hidden></button>
+{% if key == 'member' %}<button data-add="Member">＋ Register member</button>{% endif %}
+</div>
 </details>
 {% endfor %}
 </div>
 </section>
-</div>
-<div class="overviews">
-{% for prefix, title, kind, action, collection in [
-  ('', 'Membership overview', 'Member', '＋ Register member', 'Membership collection'),
-  ('donor-', 'Donor overview', 'Donation', '＋ Add Donation', 'Donation collection')
-] %}
-<details open class="panel breakdown overview {{ 'donor-overview' if prefix else 'membership' }}">
-<summary class="bar"><h2>{{ title }}</h2><strong id="{{ prefix }}percent"></strong></summary>
-<progress id="{{ prefix }}progress" max="100" value="0" aria-label="{{ collection }}"></progress>
-<div id="{{ prefix }}metrics" class="metrics"></div>
-<button class="overview-add" data-add="{{ kind }}">{{ action }}</button>
-</details>
-{% endfor %}
 </div>
 <details open class="panel records">
 <summary class="bar"><h2>Transaction history</h2></summary>

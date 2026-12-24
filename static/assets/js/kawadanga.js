@@ -1,6 +1,6 @@
 "use strict";
 /** @typedef {{method:HTMLSelectElement,category:HTMLSelectElement,options:HTMLTemplateElement,
- * activity:HTMLDetailsElement,authorize:HTMLFormElement,entry:HTMLFormElement,progress:HTMLProgressElement,
+ * activity:HTMLDetailsElement,authorize:HTMLFormElement,entry:HTMLFormElement,
  * access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,profile:HTMLDialogElement,expenses:HTMLDetailsElement,details:HTMLDialogElement}} Controls */
 /** @template {string} K
  * @param {K} id
@@ -39,7 +39,6 @@ let snapshot = null,
   busy = false,
   expires = 0;
 let donorView = false,
-  memberFilter = "All",
   official,
   projected,
   pending = [];
@@ -660,8 +659,6 @@ function render() {
     : tr("Official report");
   $id("preview").textContent = preview ? tr("Show official") : tr("Local preview");
   showAmounts(s);
-  renderOverview(s, false);
-  renderOverview(s, true);
   if ($id("profile").open) renderProfile();
   $id("expense-categories").hidden = !s.categories.size;
   $id("categories").replaceChildren();
@@ -861,41 +858,10 @@ function details(row) {
   }
   if (!$id("details").open) $id("details").showModal();
 }
-function renderOverview(s, donors) {
-  const prefix = donors ? "donor-" : "";
-  const rows = donors ? s.donorRows : s.people;
-  const received = donors ? s.direct + s.extra : s.fees;
-  const pendingAmount = donors ? s.donationPending : s.pending;
-  const expected = received + pendingAmount;
-  const percent = donors ? (expected ? Math.round(received * 10000 / expected) / 100 : 0) : s.percent;
-  const paid = donors ? s.donors : rows.length - s.unpaid;
-  const full = donors ? rows.filter(r => r.paid && !r.pending).length : s.full;
-  $id(prefix + "progress").value = percent;
-  $id(prefix + "percent").textContent = percent + "%";
-  const grid = $id(prefix + "metrics");
-  grid.replaceChildren();
-  for (const [label, value, filter, style] of [
-    [donors ? "Donors" : "Members", rows.length, "All"],
-    [donors ? "Paid donors" : "Have paid", paid, "Paid"],
-    [donors ? "Direct donations" : "Excess donations", money(donors ? s.direct : s.extra), donors ? "Direct" : "Excess"],
-    ["Fully paid", full, "Fully Paid", "full"],
-    ["Partially paid", paid - full, "Partially Paid", "partial"],
-    ["Unpaid", rows.length - paid, "Unpaid", "unpaid"],
-    ["Expected", money(expected), "All"],
-    ["Received", money(received), "Paid", "full"],
-    ["Pending", money(pendingAmount), "Pending", "partial"],
-  ]) {
-    const el = button(label, () => showMembers(filter, donors));
-    el.className = style || "";
-    const amount = node("strong", String(value));
-    if (String(value).length > 9) amount.className = "long";
-    el.append(amount);
-    grid.append(el);
-  }
-}
-function showMembers(filter, donors) {
+$id("member-directory").onclick = () => showMembers(false);
+$id("donor-directory").onclick = () => showMembers(true);
+function showMembers(donors) {
   donorView = donors;
-  memberFilter = filter;
   $id("find").value = "";
   renderPeople();
   $id("members").showModal();
@@ -908,15 +874,10 @@ function renderPeople() {
   if (donorView) {
     const list = $id("people");
     list.replaceChildren();
-    const label = memberFilter === "Direct" ? "Direct donations" : memberFilter;
-    $id("member-title").textContent = tr("Donors") + " · " + tr(label);
+    $id("member-title").textContent = tr("Donors");
     const query = field.value.trim().toLowerCase();
     for (const donor of report.donorRows) {
       const status = !donor.paid ? "Unpaid" : donor.pending ? "Partially Paid" : "Fully Paid";
-      if (!(memberFilter === "All" || memberFilter === status ||
-        (memberFilter === "Paid" && donor.paid) ||
-        (memberFilter === "Pending" && donor.pending) ||
-        (memberFilter === "Direct" && donor.source === "Direct Donation"))) continue;
       const name = donor.anonymous ? tr("Anonymous") : donor.label;
       if (!(name + " " + donor.id).toLowerCase().includes(query)) continue;
       const article = node("article");
@@ -928,19 +889,11 @@ function renderPeople() {
     return;
   }
   const people = report.people;
-  $id("member-title").textContent = tr(memberFilter) + (isAssamese() ? " সদস্য" : " members");
+  $id("member-title").textContent = tr("Registered members");
   const list = $id("people");
   list.replaceChildren();
   let count = 0;
   for (const m of people) {
-    if (!(
-      memberFilter === "All" ||
-      memberFilter === m.status ||
-      (memberFilter === "Paid" && m.paid) ||
-      (memberFilter === "Pending" && m.pending) ||
-      (memberFilter === "Excess" && m.excess)
-    ))
-      continue;
     if (
       ![m.id, m.label, m.phone]
         .join(" ")

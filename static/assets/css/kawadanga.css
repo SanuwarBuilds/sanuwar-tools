@@ -199,13 +199,6 @@ small {
 #error {
   color: #a23624;
 }
-progress {
-  width: 100%;
-  height: 7px;
-  accent-color: var(--green);
-  display: block;
-  margin-top: 6px;
-}
 #split .row {
   border: 0;
   padding-bottom: 0;
@@ -287,8 +280,7 @@ header {
 }
 .totals,
 .quick,
-.fields,
-.metrics {
+.fields {
   display: grid;
   gap: 12px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -328,60 +320,16 @@ header {
   background: white;
   padding: 8px;
 }
-.overviews {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 10px;
-  margin-top: 12px;
-  align-items: start;
-}
-.overviews .overview { padding: 0 12px; border-radius: 14px; }
-.overview .bar { gap: 6px; }
-.overview h2 { font-size: 16px; }
-.overview summary strong { font-size: 14px; }
-.overview progress { margin: 0 0 4px; height: 5px; }
-.donor-overview progress { accent-color: #7752b6; }
-.donor-overview summary strong { color: #7044a4; }
-.dark .donor-overview summary strong { color: var(--purple); }
-.metrics {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0;
-}
-.metrics button {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  text-align: left;
-  padding: 6px 3px;
-  border-bottom: 1px solid var(--line);
-  font-size: 12px;
-  line-height: 1.3;
-  color: var(--muted);
-  overflow-wrap: anywhere;
-  min-width: 0;
-}
-.metrics strong {
-  font-size: 15px;
-  color: #103e34;
-  max-width: 100%;
-  margin-top: 2px;
-}
-.metrics strong.long { font-size: 12px; }
-.overview-add { width: 100%; font-size: 13px; }
-.metrics button:hover,
 .quick button:hover {
   background: #e0ede6;
   color: #164334;
 }
-.metrics .full strong,
 .full {
   color: #147045;
 }
-.metrics .partial strong,
 .partial {
   color: #a24d05;
 }
-.metrics .unpaid strong,
 .unpaid {
   color: #af3030;
 }
@@ -766,9 +714,6 @@ html[lang="as"] body { line-height: 1.65; }
   #hint:empty { min-height: 0; }
 }
 
-@media (min-width: 860px) {
-  .overviews { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
 #expense-categories summary { padding-bottom: 0; font-size: 14px; }
 :is(.member-name, .donor-name, .expense-name) {
   font-weight: 700;
@@ -908,7 +853,6 @@ html[lang="as"] body { line-height: 1.65; }
     #more-history,
     article summary,
     .due-switch button,
-    .metrics button:hover,
     #list article details[open] summary,
     #list article summary:hover,
     #expense-list li:has(button):hover
@@ -924,9 +868,6 @@ html[lang="as"] body { line-height: 1.65; }
   background: #107450;
   color: white;
 }
-.dark .metrics strong {
-  color: var(--ink);
-}
 .dark .profile-totals div:first-child {
   background: #263e36;
 }
@@ -934,9 +875,9 @@ html[lang="as"] body { line-height: 1.65; }
   color: var(--muted);
 }
 .dark #language, .dark #due-total { background: #25473a; }
-.dark .metrics .full strong, .dark .full { color: var(--green); }
-.dark .metrics .partial strong, .dark .partial, .dark .due-person b { color: #ffd290; }
-.dark .metrics .unpaid strong, .dark .unpaid,
+.dark .full { color: var(--green); }
+.dark .partial, .dark .due-person b { color: #ffd290; }
+.dark .unpaid,
 .dark #expense-list .expense-name, .dark #expense-list b { color: var(--coral); }
 @supports (background-clip: text) or (-webkit-background-clip: text) {
   @media screen and (forced-colors: none) {
@@ -1008,7 +949,10 @@ header button { white-space: nowrap; }
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
 }
-.roster-totals div {
+.roster-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 8px; }
+.roster-actions button { font-size: 13px; }
+.roster-totals button {
+  text-align: left;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1020,10 +964,10 @@ header button { white-space: nowrap; }
   font-weight: 600;
   overflow-wrap: anywhere;
 }
-.roster-totals div:last-child { background: #f0eaff; color: #60409a; }
+.roster-totals button:last-child { background: #f0eaff; color: #60409a; }
 .roster-totals strong { font-size: 19px; font-variant-numeric: tabular-nums; }
 .roster-totals strong.long { font-size: 16px; }
 .roster-totals strong.wide { font-size: 13px; }
-.dark .roster-totals div { background: #25473a; color: var(--green); }
-.dark .roster-totals div:last-child { background: #352c49; color: var(--purple); }
+.dark .roster-totals button { background: #25473a; color: var(--green); }
+.dark .roster-totals button:last-child { background: #352c49; color: var(--purple); }
 .expense-edit { width: 100%; margin-top: 12px; }
