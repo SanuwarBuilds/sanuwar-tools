@@ -111,6 +111,7 @@ def authenticate():
         "jalsa.sync_report",
         "jalsa.cashbook_history",
         "jalsa.cashbook_activity",
+        "jalsa.authorize_activity",
         "jalsa.report_receipt",
     ):
         return
@@ -779,6 +780,7 @@ def report_receipt(key):
 
 @bp.post("/report-authorize")
 def authorize_report():
+    session.pop("activity_access", None)
     session.pop("kawadanga_access", None)
     code = g.b.get("code")
     if code is None:
@@ -798,13 +800,42 @@ def authorize_report():
     return {"token": token, "seconds": expiry - int(time.time())}
 
 
+@bp.post("/activity-authorize")
+def authorize_activity():
+    with db.transaction(database(), True) as c:
+        require(report_access(c)[0], "Enable Data Sync", 403)
+        expected = os.environ.get("KAWADANGA_ACTIVITY_HASH", "")
+        require(expected.startswith("scrypt:"), "Activity password is not configured.", 503)
+        address = hashlib.sha256((request.remote_addr or "unknown").encode()).hexdigest()
+        accepted = kawadanga.authorize(
+            c, "activity:" + address, g.b.get("password"), expected, activity=True
+        )
+    require(accepted, "Incorrect activity password.", 403)
+    token = secrets.token_urlsafe(32)
+    sync, expiry = session["kawadanga_access"][:2]
+    session["activity_access"] = [sync, hashlib.sha256(token.encode()).hexdigest(), min(expiry, int(time.time()) + 300)]
+    return {"token": token}
+
+
+def require_activity(c):
+    require(report_access(c)[0], "Access denied", 403)
+    grant = session.get("activity_access")
+    supplied = request.headers.get("X-Jalsa-Activity", "")
+    require(
+        grant and grant[0] == session["kawadanga_access"][0]
+        and grant[2] > time.time()
+        and hmac.compare_digest(grant[1], hashlib.sha256(supplied.encode()).hexdigest()),
+        "Unlock activity history.", 403,
+    )
+
+
 @bp.post("/report-sync")
 def sync_report():
     with db.transaction(database(), True) as c:
         role, user = report_access(c, writing=True)
         change = g.b.get("change")
         if isinstance(change, dict) and change.get("op") == "restore":
-            require("kawadanga_access" in session, "Enable Data Sync", 403)
+            require_activity(c)
         kawadanga.save(c, change, user, role)
         if "kawadanga_access" not in session:
             return jsonify(kawadanga.feed(c))
@@ -814,7 +845,7 @@ def sync_report():
 @bp.get("/cashbook-activity")
 def cashbook_activity():
     with db.transaction(database()) as c:
-        require(report_access(c)[0], "Access denied", 403)
+        require_activity(c)
         before = request.args.get("before", type=int)
         require(before is None or 0 < before < 2**63)
         return kawadanga.activity(c, before, request.args.get("deleted") == "1")
@@ -824,7 +855,7 @@ def cashbook_activity():
 def cashbook_history(key):
     require(valid_id(key))
     with db.transaction(database()) as c:
-        require(report_access(c)[0], "Access denied", 403)
+        require_activity(c)
         query = (
             sa.select(db.audit)
             .filter_by(event=kawadanga.EVENT)

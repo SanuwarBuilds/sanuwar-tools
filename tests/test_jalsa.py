@@ -416,6 +416,18 @@ class JalsaTest(unittest.TestCase):
         self.publish(self.a)
         self.assertEqual(self.totals()["members"], 2)
 
+    def unlock_history(self, client, headers):
+        from werkzeug.security import generate_password_hash
+
+        password = secrets.token_urlsafe(15)
+        endpoint = ROOT + "/activity-authorize"
+        with patch.dict(os.environ, KAWADANGA_ACTIVITY_HASH=generate_password_hash(password)):
+            bad = client.post(endpoint, json={"password": "wrong"}, headers=headers)
+            self.assertEqual(bad.status_code, 403)
+            result = client.post(endpoint, json={"password": password}, headers=headers)
+            self.assertEqual(result.status_code, 200)
+            return result.json["token"]
+
     def test_cashbook_recovery_and_activity(self):
         from werkzeug.security import generate_password_hash
 
@@ -441,6 +453,9 @@ class JalsaTest(unittest.TestCase):
         edited = write(dict(item, amount=6000), first["revision"])
         key = {"id": item["id"]}
         deleted = write(dict(key, kind="Donation"), edited["revision"], "delete")
+        self.assertEqual(client.get(activity, headers=headers).status_code, 403)
+        write(key, deleted["revision"], "restore", 403, backup=store.ident())
+        headers["X-Jalsa-Activity"] = self.unlock_history(client, headers)
         history = client.get(activity, headers=headers).json["items"]
         self.assertEqual([r["action"] for r in history[:3]], ["Deleted", "Edited", "Added"])
         self.assertEqual(history[1]["before"], 5000)
@@ -461,6 +476,9 @@ class JalsaTest(unittest.TestCase):
         archived = client.get(activity + "?deleted=1", headers=headers).json["items"]
         self.assertFalse(any(row["id"] == item["id"] for row in archived))
         self.assertEqual(client.get(activity, headers=headers | {"X-Jalsa-Sync": ""}).status_code, 403)
+        with client.session_transaction() as session:
+            session["activity_access"] = session["activity_access"][:2] + [0]
+        self.assertEqual(client.get(activity, headers=headers).status_code, 403)
 
     def test_public_report_pin_without_committee_login(self):
         from werkzeug.security import generate_password_hash
@@ -652,10 +670,11 @@ class JalsaTest(unittest.TestCase):
             refund = change(dict(item, member=mid, amount=25000), version(result, item))
             refund["reason"] = "Refund"
             write(refund, token)
-            history = self.a.get(
-                ROOT + "/cashbook-history/" + item["id"],
-                headers={"X-Jalsa-Sync": token},
-            )
+            history_url = ROOT + "/cashbook-history/" + item["id"]
+            sync_headers = {"X-Jalsa-Sync": token, "X-CSRF-Token": "csrf"}
+            self.assertEqual(self.a.get(history_url, headers=sync_headers).status_code, 403)
+            sync_headers["X-Jalsa-Activity"] = self.unlock_history(self.a, sync_headers)
+            history = self.a.get(history_url, headers=sync_headers)
             self.assertEqual(history.status_code, 200)
             self.assertTrue(
                 any(row["action"] == "Refund" for row in history.json["items"])

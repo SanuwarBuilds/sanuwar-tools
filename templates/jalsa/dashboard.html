@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="/assets/css/kawadanga.css?v=31">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=38"></script>
+<script defer src="/assets/js/{{ script }}.js?v=39"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -114,11 +114,17 @@
 <summary class="bar"><h2>Activity history &amp; backups</h2></summary>
 <p>Each synced change is saved automatically. Restore deleted entries here. Local drafts are not backed up.</p>
 <button id="unlock-activity">Enable Data Sync</button>
+<form id="activity-login" hidden>
+<label>Activity password<input id="activity-password" type="password" autocomplete="off" required maxlength="128"></label>
+<p role="alert" id="activity-error"></p>
+<button class="primary">Unlock history</button>
+</form>
 <div id="activity-body" hidden>
 <div class="filters">
 <button id="activity-all" aria-pressed="true">All changes</button>
 <button id="activity-deleted" aria-pressed="false">Deleted entries</button>
 <button id="activity-refresh">Refresh ↻</button>
+<button id="activity-lock">Lock</button>
 </div>
 <p id="activity-note" role="status"></p>
 <div id="activity-list"></div>

@@ -88,7 +88,7 @@ def permission(c, user):
     return next((role for role in (ADMIN, TREASURER) if role in roles), "")
 
 
-def authorize(c, identity, code, expected):
+def authorize(c, identity, code, expected, *, activity=False):
     now = int(time.time())
     key = "kawadanga:" + identity
     state = db.one(c, db.limits, id=key)
@@ -102,7 +102,7 @@ def authorize(c, identity, code, expected):
     c.execute(db.limits.delete().where(db.limits.c.id == key))
     if (
         isinstance(code, str)
-        and re.fullmatch("[0-9]{6}", code)
+        and (1 <= len(code) <= 128 if activity else re.fullmatch("[0-9]{6}", code))
         and check_password_hash(expected, code)
     ):
         return True

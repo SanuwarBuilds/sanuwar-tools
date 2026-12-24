@@ -98,6 +98,8 @@ async function request(path, body) {
   };
   if (body) headers["Content-Type"] = "application/json";
   if (token && path !== "report-authorize") headers["X-Jalsa-Sync"] = token;
+  if (activityToken && (path.startsWith("cashbook-") || body?.change?.op === "restore"))
+    headers["X-Jalsa-Activity"] = activityToken;
   const res = await fetch(apiRoot + path, {
     headers,
     method: body ? "POST" : "GET",
@@ -106,7 +108,8 @@ async function request(path, body) {
   });
   const data = await res.json();
   if (!res.ok) {
-    if ([401, 403].includes(res.status) && path === "report-sync") off();
+    if (res.status === 403 && (path.startsWith("cashbook-") || body?.change?.op === "restore")) lockActivity();
+    else if ([401, 403].includes(res.status) && path === "report-sync") off();
     throw Error(data.error || "Request failed. Please retry.");
   }
   return data;
@@ -133,6 +136,7 @@ async function refresh() {
   }
 }
 function off() {
+  lockActivity();
   clearTimeout(timer);
   expires = 0;
   token = "";
@@ -833,7 +837,16 @@ function details(row) {
     info.append(
       button("Correction history", async () => {
         try {
+          if (!activityToken) {
+            $id("details").close();
+            $id("activity").open = true;
+            updateActivity();
+            $id("activity-password").focus();
+            return;
+          }
+          const grant = activityToken;
           const log = await request("cashbook-history/" + row.id);
+          if (grant !== activityToken || !$id("details").open) return;
           info.replaceChildren();
           for (const event of log.items)
             info.append(
@@ -1465,6 +1478,41 @@ languagePicker.onchange = () => {
   message("");
   render();
 };
+let activityToken = "";
+let activityTimer;
+function lockActivity() {
+  clearTimeout(activityTimer);
+  if (activityToken) {
+    $id("details").close();
+    $id("info").replaceChildren();
+  }
+  activityToken = "";
+  $id("activity-password").value = "";
+  $id("activity-error").textContent = "";
+  updateActivity();
+}
+$id("activity-lock").onclick = lockActivity;
+$id("activity-login").onsubmit = async (event) => {
+  event.preventDefault();
+  const field = $id("activity-password");
+  const sessionToken = token;
+  const serial = activityRequest;
+  if (!active() || field.disabled) return;
+  field.disabled = true;
+  try {
+    const result = await request("activity-authorize", {password: field.value});
+    if (serial !== activityRequest || !active() || token !== sessionToken || !$id("activity").open) return;
+    activityToken = result.token;
+    $id("activity-error").textContent = "";
+    activityTimer = setTimeout(lockActivity, 300000);
+    updateActivity();
+  } catch (error) {
+    if (serial === activityRequest) $id("activity-error").textContent = tr(error.message);
+  } finally {
+    field.value = "";
+    field.disabled = false;
+  }
+};
 let activityRequest = 0;
 let activityCursor = 0;
 let activityKey = "";
@@ -1473,8 +1521,10 @@ const activityNote = $id("activity-note");
 const deletedOnly = () => $id("activity-deleted").getAttribute("aria-pressed") === "true";
 
 function updateActivity() {
-  const enabled = active() && !!snapshot?.role;
-  $id("unlock-activity").hidden = enabled;
+  const synced = active() && !!snapshot?.role;
+  const enabled = synced && !!activityToken;
+  $id("unlock-activity").hidden = synced;
+  $id("activity-login").hidden = !synced || enabled;
   $id("activity-body").hidden = !enabled;
   if (!enabled || !$id("activity").open) {
     activityRequest++;
@@ -1490,7 +1540,7 @@ function updateActivity() {
   }
 }
 async function loadActivity(more = false) {
-  if (!active() || !snapshot?.role) return;
+  if (!active() || !snapshot?.role || !activityToken) return;
   const serial = ++activityRequest;
   if (!more) activityList.replaceChildren();
   $id("activity-more").hidden = true;
@@ -1543,7 +1593,7 @@ async function restoreEntry(entry, line) {
     setBusy(false);
   }
 }
-$id("activity").ontoggle = updateActivity;
+$id("activity").ontoggle = () => $id("activity").open ? updateActivity() : lockActivity();
 $id("unlock-activity").onclick = () => authorize();
 $id("activity-refresh").onclick = () => loadActivity();
 $id("activity-more").onclick = () => loadActivity(true);
