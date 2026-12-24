@@ -172,6 +172,7 @@ function deletionLabel(item) {
     item.amount ? money(item.amount) : "", "ID " + item.id.slice(-8),
   ].filter(Boolean).join(" · ");
 }
+const expenseNotice = "Once synced, all expense fields and the receipt will be public on the dashboard and in PDFs.";
 function authorize(change = null, afterUnlock = null) {
   const deleting = change?.op === "delete";
   if (
@@ -193,6 +194,8 @@ function authorize(change = null, afterUnlock = null) {
     : change
     ? tr("This changes the official report once. Sync will remain off.")
     : tr("Only new actions will sync for up to 15 minutes. Saved drafts stay on this device.");
+  if (change?.item.kind === "Expense" && !deleting)
+    $id("consent").textContent += " " + tr(expenseNotice);
   $id("error").textContent = "";
   form.reset();
   $id("access").showModal();
@@ -333,7 +336,27 @@ function profileName(person, kind, draft = preview) {
   return link;
 }
 
+function expenseReceiptUrl(row) {
+  if (row.receipt) return "data:image/jpeg;base64," + row.receipt;
+  return apiRoot + "receipt/" + encodeURIComponent(row.bill) + "?expense=" + encodeURIComponent(row.id);
+}
+
 function appendReceipt(info, row) {
+  if (row.kind === "Expense" && (row.receipt || row.bill)) {
+    const image = node("img");
+    image.alt = tr("Receipt image");
+    image.className = "expense-receipt";
+    image.src = expenseReceiptUrl(row);
+    const download = node("a", tr("Download receipt"));
+    download.href = image.src;
+    download.download = row.receipt ? "receipt" : "receipt.jpg";
+    image.onerror = () => {
+      image.hidden = true;
+      download.replaceWith(node("p", tr("Receipt unavailable")));
+    };
+    info.append(image, download);
+    return;
+  }
   if (row.bill) {
     info.append(
       button("Download receipt", async () => {
@@ -389,7 +412,13 @@ function renderExpenseProfile(body, entry, draft) {
     ["Transaction reference", entry.reference],
     ["Remarks", entry.remarks],
   ]) {
-    if (value) summaryLine(body, title, value);
+    if (!value) continue;
+    if (["Detailed reason", "English description", "অসমীয়া", "Remarks"].includes(title)) {
+      const block = node("section");
+      block.className = "expense-description";
+      block.append(node("strong", tr(title)), node("p", value));
+      body.append(block);
+    } else summaryLine(body, title, value);
   }
   appendReceipt(body, entry);
   const editExpense = button("Edit Expense", () => {
@@ -526,7 +555,7 @@ function renderExpenses() {
     const entry = report.expenses[i];
     const date = entry.date.split("-").reverse().join("/");
     const meta = [date, tr(entry.category), tr(entry.method)].filter(Boolean).join(" · ");
-    if (query && ![entry.label, entry.reason, entry.descriptionEn, entry.descriptionAs, entry.location, meta, entry.category, entry.date, entry.method]
+    if (query && ![entry.label, entry.reason, entry.descriptionEn, entry.descriptionAs, entry.location, entry.paidBy, entry.paidTo, entry.reference, entry.remarks, meta, entry.category, entry.date, entry.method]
       .join(" ").toLowerCase().includes(query)) continue;
     const row = node("li");
     const info = profileName(entry, "expense");
@@ -1478,6 +1507,9 @@ function edit(kind, row = null, memberId = "", due = null) {
   $id("notice").textContent = willSync
     ? tr("This will update the official report.")
     : tr("Local Only · Saved in this browser.");
+  if (kind === "Expense") {
+    $id("notice").textContent += " " + tr(expenseNotice);
+  }
   $id("save").textContent = willSync ? tr("Save and sync") : tr("Save locally");
   form.onsubmit = async (event) => {
     event.preventDefault();

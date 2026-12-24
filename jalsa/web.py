@@ -772,7 +772,19 @@ def report_feed():
 @bp.get("/receipt/<key>")
 def report_receipt(key):
     with db.transaction(database()) as c:
-        require(report_access(c)[0], "Access denied", 403)
+        expense_id = request.args.get("expense")
+        if expense_id is not None:
+            # Only the current bill of a published expense is public.
+            require(valid_id(expense_id), "Receipt unavailable", 404)
+            expense = db.one(c, db.records, id="kj-" + expense_id,
+                             event=kawadanga.EVENT, status="Published")
+            require(
+                expense and expense["data"].get("kind") == "Expense"
+                and expense["data"].get("bill") == key,
+                "Receipt unavailable", 404,
+            )
+        else:
+            require(report_access(c)[0], "Access denied", 403)
         row = db.one(c, db.files, id=key, event=kawadanga.EVENT)
         require(row, "Receipt unavailable", 404)
         return send_file(

@@ -6,8 +6,6 @@ async function exportLedger(s, data, mode) {
   const pdf = await window["PDFLib"].PDFDocument.create();
   const privateCopy = mode === "private-pdf",
     localCopy = mode === "local-pdf";
-  const detailText = (row) => [row.reason, (privateCopy || (localCopy && row.local))
-    ? (as ? row.descriptionAs : row.descriptionEn) : ""].filter(Boolean).join(" · ");
   const stamp = new Date(data.asOf * 1000);
   const at = stamp.toLocaleString("sv-SE", { timeZone: "Asia/Kolkata" });
   const marker = translate(localCopy
@@ -103,15 +101,21 @@ async function exportLedger(s, data, mode) {
     return true;
   }
   const segments = new Intl.Segmenter("en", { granularity: "grapheme" });
-  function wrap(value, width, size = 9) {
+  function wrap(value, width, size = 9, keepWords = false) {
     ctx.font = size + "px Arial, Assamese, sans-serif";
     const lines = [];
     for (const para of String(value ?? "").split("\n")) {
       let line = "";
       for (const { segment } of segments.segment(para)) {
         if (ctx.measureText(line + segment).width > width - 12) {
-          lines.push(line);
-          line = "";
+          const split = keepWords ? line.lastIndexOf(" ") : -1;
+          if (split > 0 && ctx.measureText(line.slice(split + 1) + segment).width <= width - 12) {
+            lines.push(line.slice(0, split));
+            line = line.slice(split + 1);
+          } else {
+            lines.push(line);
+            line = "";
+          }
         }
         line += segment;
       }
@@ -186,6 +190,84 @@ async function exportLedger(s, data, mode) {
           .join(" · ")
       : "";
   const label = (r) => [r.anonymous ? translate("Anonymous") : r.label, notes(r)].filter(Boolean).join("\n");
+  // Both reports use the same published expense fields. Keep figures separate
+  // from descriptive text, including when a long entry continues on a new page.
+  async function expenseCard(row, serial) {
+    const date = row.date.split("-").reverse().join("/");
+    const parts = [
+      ["Expense title", row.label],
+      ["Location", row.location],
+      ["Paid by", row.paidBy],
+      ["Paid to", row.paidTo],
+      ["Payment method", translate(row.method)],
+      ["Transaction reference", row.reference],
+      ["Detailed reason", row.reason],
+      ["English description", row.descriptionEn],
+      ["অসমীয়া", row.descriptionAs],
+      ["Remarks", row.remarks],
+    ].filter(([, value]) => value).map(([title, value]) => ({
+      title: translate(title), lines: wrap(value, 396, 11, true),
+    }));
+    let receipt, imageHeight = 0;
+    if (row.bill || row.receipt) {
+      try {
+        const image = new Image();
+        image.src = expenseReceiptUrl(row);
+        await image.decode();
+        receipt = image;
+        imageHeight = Math.min(320, 507 * image.height / image.width);
+      } catch {
+        parts.push({title: translate("Receipt image"), lines: [translate("Receipt unavailable")]});
+      }
+    }
+    const height = 40 + parts.reduce((h, part) => h + part.lines.length * 16 + 8, 0)
+      + (receipt ? imageHeight + 30 : 0);
+    await room(Math.min(height + (serial === 1 ? 23 : 0), 735));
+    if (serial === 1) await heading(mode === "pdf" ? "Expense details" : "E   Expenses by category");
+    function header(continued) {
+      ctx.fillStyle = "#faeae4";
+      ctx.fillRect(32, y, 531, 29);
+      const title = translate("Expense") + " #" + serial + "   " + date + "   ·   " + translate(row.category)
+        + (continued ? "  (" + translate("Continued") + ")" : "");
+      ctx.save();
+      ctx.fillStyle = "#85351e";
+      ctx.font = "bold 11px Arial, Assamese, sans-serif";
+      ctx.textBaseline = "middle";
+      ctx.fillText(title, 42, y + 15, 365);
+      ctx.textAlign = "right";
+      ctx.font = "bold 13px Arial, Assamese, sans-serif";
+      ctx.fillText(money(row.amount), 551, y + 15, 136);
+      ctx.restore();
+      y += 29;
+    }
+    header(false);
+    for (const {title, lines} of parts) {
+      while (lines.length) {
+        if (await room(24)) header(true);
+        const count = Math.min(lines.length, Math.floor((795 - y - 8) / 16));
+        const h = count * 16 + 8;
+        ctx.fillStyle = "#f0f6f3";
+        ctx.fillRect(32, y, 127, h);
+        ctx.fillStyle = "#dce7e1";
+        ctx.fillRect(32, y + h - 1, 531, 1);
+        ctx.fillStyle = green;
+        ctx.font = "bold 10px Arial, Assamese, sans-serif";
+        ctx.textBaseline = "top";
+        ctx.fillText(title, 41, y + 5, 110);
+        lines.splice(0, count).forEach((line, i) => text(line, 168, y + 5 + i * 16, 11));
+        y += h;
+      }
+    }
+    if (receipt) {
+      if (await room(imageHeight + 30)) header(true);
+      const width = imageHeight * receipt.width / receipt.height;
+      text(translate("Receipt image"), 41, y + 6, 10, true, green);
+      ctx.drawImage(receipt, (595 - width) / 2, y + 23, width, imageHeight);
+      y += imageHeight + 30;
+    }
+    y += 10;
+  }
+
   // Keep the everyday report separate from the full registers and audit IDs.
   async function simpleReport() {
     const day = (date) => date.split("-").reverse().join("/");
@@ -323,7 +405,7 @@ async function exportLedger(s, data, mode) {
       ["Amount", 439, 103, true, navy], ["Balance", 555, 110, true, green],
     ], s.ledger.filter((r) => r.amount !== 0).map((r) => {
       const detail = [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label,
-        r.kind === "Expense" ? translate(r.category) : "", detailText(r)].filter(Boolean);
+        r.kind === "Expense" ? translate(r.category) : "", r.reason].filter(Boolean);
       if (r.excess) detail.push(translate("Donation") + " " + money(r.excess));
       const sign = r.kind === "Expense" ? "−" : "+";
       return [detail.join(" · "), day(r.date), sign + money(r.amount), money(r.balance)];
@@ -331,6 +413,8 @@ async function exportLedger(s, data, mode) {
     await list("Historical receipts awaiting classification · excluded from totals", [
       ["Description", 40, 263], ["Date", 310, 85], ["Amount", 555, 145, true, muted],
     ], s.legacy.map((r) => [label(r), day(r.date), money(r.amount)]));
+    let serial = 0;
+    for (const row of s.expenses) await expenseCard(row, ++serial);
   }
 
   async function detailedReport() {
@@ -448,30 +532,12 @@ async function exportLedger(s, data, mode) {
       );
       await summary([["Pending donations", money(s.donationPending)]]);
     }
-    await heading("E   Expenses by category");
+    if (!s.expenses.length) await heading("E   Expenses by category");
     let serial = 0;
     for (const [name, total] of s.categories) {
-      await table(
-        [
-          "#",
-          "Date",
-          "Expense & category",
-          "Detailed reason",
-          "Method",
-          "Amount",
-        ],
-        [6, 14, 23, 27, 14, 16],
-        s.expenses
-          .filter((r) => r.category === name)
-          .map((r) => [
-            ++serial,
-            r.date,
-            translate(name) + "\n" + label(r),
-            detailText(r) || "—",
-            translate(r.method) || "—",
-            money(r.amount),
-          ]),
-      );
+      for (const row of s.expenses) {
+        if (row.category === name) await expenseCard(row, ++serial);
+      }
       await summary([[translate(name) + " " + translate("subtotal"), money(total)]]);
     }
     await summary([["Total expenditure", money(s.spent)]]);
@@ -494,7 +560,7 @@ async function exportLedger(s, data, mode) {
       s.ledger.map((r) => [
         r.date,
         r.id,
-        [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label, detailText(r)].filter(Boolean).join(" · "),
+        [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label, r.reason].filter(Boolean).join(" · "),
         r.kind === "Expense" ? "—" : money(r.amount),
         r.kind === "Expense" ? money(r.amount) : "—",
         money(r.balance),

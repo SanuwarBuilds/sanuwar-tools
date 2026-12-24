@@ -1,3 +1,4 @@
+import base64
 import io
 import os
 import secrets
@@ -679,12 +680,21 @@ class JalsaTest(unittest.TestCase):
                 )
             write(change(dict(row("Donation", 1), pledgeId=pledge["id"])), token, 409)
 
+            from PIL import Image
+
+            image = io.BytesIO()
+            Image.new("RGB", (32, 32), "white").save(image, "PNG")
+            receipt = base64.b64encode(image.getvalue()).decode()
             for entry in [
                 second,
                 row("Donation", 30000),
                 dict(row("Expense", 30000), category="Lighting"),
-                dict(row("Expense", 30000), category="Transport",
-                     location="Mangaldai", descriptionAs="মঙলদৈলৈ", descriptionEn="Travel"),
+                dict(
+                    row("Expense", 30000), category="Transport", location="Mangaldai",
+                    descriptionAs="মঙলদৈলৈ", descriptionEn="Travel", paidBy="Payer",
+                    paidTo="Driver", remarks="Round trip", reference="ABC",
+                    reason="Permission", receipt=receipt,
+                ),
                 dict(
                     row("Expense", 30000), reason="Lighting hire", category="Lighting"
                 ),
@@ -695,15 +705,25 @@ class JalsaTest(unittest.TestCase):
                     saved = next(r for r in result["entries"] if r["id"] == entry["id"])
                     public = client.get(ROOT + "/report-feed").json
                     shared = next(r for r in public["entries"] if r["id"] == entry["id"])
-                    for key in kawadanga.EXPENSE_DETAILS:
-                        self.assertEqual(saved[key], entry[key])
+                    for key in entry.keys() - {"receipt"}:
+                        self.assertEqual(shared[key], entry[key])
+                    for key in ("createdBy", "modifiedBy", "receipt", "phone", "village"):
                         self.assertNotIn(key, shared)
+                    self.assertEqual(shared["bill"], saved["bill"])
+                    url = ROOT + "/receipt/" + saved["bill"]
+                    public_url = url + "?expense=" + entry["id"]
+                    self.assertEqual(client.get(public_url).mimetype, "image/jpeg")
+                    self.assertEqual(client.get(url).status_code, 403)
+                    self.assertEqual(client.get(url + "?expense=" + mid).status_code, 404)
+                    entry.pop("receipt")
                 rev = version(result, entry)
                 edited = dict(entry, amount=20000)
                 result = write(change(edited, rev), token)
                 write(change(entry, rev), token, 409)
                 result = write(change(edited, version(result, entry), "delete"), token)
                 self.assertFalse(any(r["id"] == entry["id"] for r in result["entries"]))
+                if "descriptionAs" in entry:
+                    self.assertEqual(client.get(public_url).status_code, 404)
                 with self.db.begin() as c:
                     self.assertEqual(
                         store.one(c, store.records, id="kj-" + entry["id"])["status"],

@@ -19,6 +19,9 @@ from .ledger import ADMIN, METHODS, TREASURER, require, valid_id
 
 EVENT = "kawadanga-public"
 EXPENSE_DETAILS = {"location", "descriptionEn", "descriptionAs"}
+PUBLIC_EXPENSE_FIELDS = EXPENSE_DETAILS | {
+    "paidBy", "paidTo", "reference", "remarks", "bill",
+}
 PRIVATE = EXPENSE_DETAILS | {
     "phone",
     "reference",
@@ -152,7 +155,12 @@ def records(c):
 def feed(c, role="", user=None):
     rows = list(records(c).values())
     if not role:
-        rows = [{k: v for k, v in item.items() if k not in PRIVATE} for item in rows]
+        for item in rows:
+            hidden = PRIVATE
+            if item["kind"] == "Expense":
+                hidden = PRIVATE - PUBLIC_EXPENSE_FIELDS
+            for key in hidden:
+                item.pop(key, None)
     event = db.one(c, db.events, id=EVENT)
     return {
         "entries": rows,
