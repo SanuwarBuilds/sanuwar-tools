@@ -26,3 +26,8 @@ syntax_check.html
 # Private licensing state and keys
 *.sqlite*
 *.pem
+
+# Jalsa offline recovery material
+*.enc
+*.dump
+*.key

@@ -29,7 +29,15 @@ The event stream broadcasts invalidations only. Clients fetch fresh role-scoped 
 
 Configure managed encrypted daily snapshots and point-in-time recovery where approved. Keep a separate offline operator key in a secret manager (Fernet key, generated once) as JALSA_BACKUP_KEY. Install matching PostgreSQL client utilities. Run `python -m jalsa.backup backup /secure/backups` from an authorized operator environment, manually or via an approved private scheduler. The directory must already exist. Keep timestamped encrypted snapshots in restricted storage and log successful runs externally. Never commit database dumps. The backup covers the entire dedicated database including account bindings, code digest, files and audit history. Size memory for the complete dump.
 
-For recovery use a fresh isolated database with JALSA_RESTORE_URL and run `python -m jalsa.backup restore /secure/backups/FILE.enc`. Re-run migrate to confirm privileges and triggers. Compare record counts, last authorized sync, audit rows, receipts and balances before switching any endpoint. Test recovery regularly. Never redirect production to a test restore. Rotate credentials after a compromise.
+For recovery use a fresh isolated database named `jalsa_restore_<suffix>` with JALSA_RESTORE_URL and run `python -m jalsa.backup restore /secure/backups/FILE.enc`. Re-run migrate to confirm privileges and triggers. Compare record counts, last authorized sync, audit rows, receipts and balances before switching any endpoint. Test recovery regularly. Never redirect production to a test restore. Rotate credentials after a compromise.
+
+### Public report fallback
+
+The public report is a separate, partial copy. It excludes private fields, receipt files, audit snapshots, reversed entries, credentials and unsynced device drafts. It cannot replace a PostgreSQL backup. Keep the Fernet key outside the repository and store a recovery copy separately. Losing this key makes the archives unreadable.
+
+Run `python -m jalsa.public_backup capture DIRECTORY --key KEYFILE` on an operator device. This performs only an anonymous GET. Every archive is decrypted and reconstructed in memory before publication. A failed fetch or integrity check leaves earlier files untouched. No archives are automatically deleted.
+
+Use `python -m jalsa.public_backup verify FILE.enc --key KEYFILE` for a network-free rehearsal. To inspect the report, use `python -m jalsa.public_backup extract FILE.enc --key KEYFILE --output NEWFILE.json` in private storage. The output is unencrypted, is never uploaded, and must not replace the live database.
 
 ## Validation
 
