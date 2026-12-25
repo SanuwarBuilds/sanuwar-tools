@@ -273,7 +273,9 @@ async function exportLedger(s, data, mode) {
   }
 
   // Keep the everyday report separate from the full registers and audit IDs.
-  const pendingList = mode === "member-pending-pdf";
+  const memberPending = mode === "member-pending-pdf";
+  const donorPending = mode === "donor-pending-pdf";
+  const pendingList = memberPending || donorPending;
   const donorList = mode === "donor-received-pdf";
   async function simpleReport() {
     const day = (date) => date.split("-").reverse().join("/");
@@ -356,8 +358,9 @@ async function exportLedger(s, data, mode) {
     fit(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 531, 21, navy);
     y += 33;
     if (pendingList || donorList) {
-      const title = pendingList ? "Pending member fees" : "Donations received";
-      const records = pendingList ? s.people.filter(r => r.pending > 0) : s.donorRows;
+      const title = memberPending ? "Pending member fees" : donorPending ? "Pending donations" : "Donations received";
+      const sourceRows = memberPending ? s.people : s.donorRows;
+      const records = pendingList ? sourceRows.filter(r => r.pending > 0) : sourceRows;
       const amount = r => pendingList ? r.pending : r.paid;
       const total = money(records.reduce((sum, r) => sum + amount(r), 0));
       if (!records.length) {
@@ -631,7 +634,8 @@ async function exportLedger(s, data, mode) {
   );
   a.download =
     (localCopy ? "Unofficial_" : privateCopy ? "Private_" : "") +
-    (pendingList ? "Jalsa_Pending_Members_" : donorList ? "Jalsa_Donors_" :
+    (memberPending ? "Jalsa_Pending_Members_" : donorPending ? "Jalsa_Pending_Donors_" :
+      donorList ? "Jalsa_Donors_" :
       mode === "pdf" ? "Jalsa_Summary_" : "Jalsa_Financial_Report_") +
     at.slice(0, 16).replace(" ", "_").replace(":", "-") +
     ".pdf";
