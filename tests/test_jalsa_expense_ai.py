@@ -32,6 +32,79 @@ DRAFT = {
 @patch("jalsa.expense_ai.cloudflare.available", return_value=True)
 @patch("jalsa.expense_ai.requests.post")
 class ExpenseDescriptionTest(unittest.TestCase):
+    def test_hinglish_titles_without_amount_or_category(self, post, available):
+        os.environ["GROQ_API_KEY"] = "dummy"
+        titles = {
+            "as": {"title": "সভাৰ বাবে চাহ আৰু বিস্কুটৰ খৰচ"},
+            "en": {"title": "Tea and Biscuits for the Meeting"},
+        }
+        post.return_value.status_code = 200
+        post.return_value.json.return_value = {
+            "choices": [
+                {"finish_reason": "stop", "message": {"content": json.dumps(titles)}}
+            ]
+        }
+        result = expense_ai.generate(
+            {"mode": "titles", "purpose": "meeting chai biscuit"}
+        )
+        self.assertEqual(
+            result,
+            {
+                "titleAs": titles["as"]["title"],
+                "titleEn": titles["en"]["title"],
+                "provider": "Groq",
+            },
+        )
+        post.assert_called_once()
+        body = post.call_args.kwargs["json"]
+        self.assertNotIn("paidBy", body["messages"][1]["content"])
+        self.assertEqual(
+            body["response_format"]["json_schema"]["schema"]["properties"]["as"][
+                "required"
+            ],
+            ["title"],
+        )
+
+    def test_combined_output_uses_one_request(self, post, available):
+        os.environ["GEMINI_API_KEY"] = "dummy"
+        raw = {
+            "en": dict(DRAFT["en"], title="Fire Brigade Permission in Mangaldai"),
+            "as": dict(DRAFT["as"], title="মঙলদৈত অগ্নিনিৰ্বাপক বাহিনীৰ অনুমতি"),
+        }
+        post.return_value.status_code = 200
+        post.return_value.json.return_value = {
+            "candidates": [
+                {
+                    "finishReason": "STOP",
+                    "content": {"parts": [{"text": json.dumps(raw)}]},
+                }
+            ]
+        }
+        result = expense_ai.generate(dict(FACTS, mode="both"))
+        self.assertEqual(result["titleAs"], raw["as"]["title"])
+        self.assertEqual(result["titleEn"], raw["en"]["title"])
+        self.assertIn("₹২০০", result["descriptionAs"])
+        self.assertIn("Mohibul", result["descriptionEn"])
+        self.assertNotIn("Mohibul", json.dumps(post.call_args.kwargs["json"]))
+        post.assert_called_once()
+
+    def test_reject_empty_input_and_invalid_generated_title(self, post, available):
+        for body in [
+            {"mode": "titles", "purpose": " "},
+            {"mode": "both", "purpose": "tea"},
+            {"mode": "invalid"},
+        ]:
+            with self.assertRaises(Problem):
+                expense_ai.generate(body)
+        post.assert_not_called()
+        post.return_value.status_code = 200
+        for title in ["", "Tea", "চাহ ₹৫০০", "খৰচ ৩", "चाय", "খৰচ" * 40, "{amount} খৰচ"]:
+            post.return_value.json.return_value = {
+                "result": {"response": {"as": {"title": title}, "en": {"title": "Tea"}}}
+            }
+            with self.assertRaises(Problem):
+                expense_ai.generate({"mode": "titles", "purpose": "chai"})
+
     def test_transport_place_only_and_reopening_saved_title(self, post, available):
         os.environ["GROQ_API_KEY"] = "dummy"
         raw = {

@@ -18,7 +18,7 @@ from . import store as db
 from .ledger import ADMIN, METHODS, TREASURER, require, valid_id
 
 EVENT = "kawadanga-public"
-EXPENSE_DETAILS = {"location", "descriptionEn", "descriptionAs"}
+EXPENSE_DETAILS = {"titleAs", "titleEn", "location", "descriptionEn", "descriptionAs"}
 PUBLIC_EXPENSE_FIELDS = EXPENSE_DETAILS | {
     "paidBy", "paidTo", "reference", "remarks", "bill",
 }

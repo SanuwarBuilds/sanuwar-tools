@@ -189,13 +189,17 @@ async function exportLedger(s, data, mode) {
           .filter(Boolean)
           .join(" · ")
       : "";
-  const label = (r) => [r.anonymous ? translate("Anonymous") : r.label, notes(r)].filter(Boolean).join("\n");
+  const displayName = (r) => {
+    if (r.kind === "Expense") return expenseTitle(r, as);
+    return r.anonymous ? translate("Anonymous") : r.label;
+  };
+  const label = (r) => [displayName(r), notes(r)].filter(Boolean).join("\n");
   // Both reports use the same published expense fields. Keep figures separate
   // from descriptive text, including when a long entry continues on a new page.
   async function expenseCard(row, serial) {
     const date = row.date.split("-").reverse().join("/");
     const parts = [
-      ["Expense title", row.label],
+      ["Expense title", expenseTitle(row, as)],
       ["Location", row.location],
       ["Paid by", row.paidBy],
       ["Paid to", row.paidTo],
@@ -404,7 +408,7 @@ async function exportLedger(s, data, mode) {
       ["Description", 40, 216], ["Date", 257, 74],
       ["Amount", 439, 103, true, navy], ["Balance", 555, 110, true, green],
     ], s.ledger.filter((r) => r.amount !== 0).map((r) => {
-      const detail = [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label,
+      const detail = [translate(r.kind), displayName(r),
         r.kind === "Expense" ? translate(r.category) : "", r.reason].filter(Boolean);
       if (r.excess) detail.push(translate("Donation") + " " + money(r.excess));
       const sign = r.kind === "Expense" ? "−" : "+";
@@ -560,7 +564,7 @@ async function exportLedger(s, data, mode) {
       s.ledger.map((r) => [
         r.date,
         r.id,
-        [translate(r.kind), r.anonymous ? translate("Anonymous") : r.label, r.reason].filter(Boolean).join(" · "),
+        [translate(r.kind), displayName(r), r.reason].filter(Boolean).join(" · "),
         r.kind === "Expense" ? "—" : money(r.amount),
         r.kind === "Expense" ? money(r.amount) : "—",
         money(r.balance),

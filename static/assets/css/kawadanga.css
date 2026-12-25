@@ -1127,3 +1127,20 @@ header button { white-space: nowrap; }
   16%, 39% { opacity: 1; }
   28% { opacity: .84; }
 }
+
+.expense-titles {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 8px;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+.expense-titles > :is(label, small:first-child) { grid-column: 1 / -1; }
+.expense-titles button {
+  padding: 7px 12px;
+  border-radius: 10px;
+  background: #57ae8426;
+  font-size: 14px;
+}
+.expense-titles button:disabled { cursor: progress; }
+.expense-titles [lang="as"] { font-weight: 650; }

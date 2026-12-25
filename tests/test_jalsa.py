@@ -709,6 +709,7 @@ class JalsaTest(unittest.TestCase):
                 dict(row("Expense", 30000), category="Lighting"),
                 dict(
                     row("Expense", 30000), category="Transport", location="Mangaldai",
+                    titleAs="মঙলদৈ ভ্ৰমণ", titleEn="Travel to Mangaldai",
                     descriptionAs="মঙলদৈলৈ", descriptionEn="Travel", paidBy="Payer",
                     paidTo="Driver", remarks="Round trip", reference="ABC",
                     reason="Permission", receipt=receipt,

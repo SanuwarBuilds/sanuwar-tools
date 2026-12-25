@@ -390,6 +390,7 @@ function profileName(person, kind, draft = preview) {
   });
   link.className = kind + "-name";
   if (kind === "member") link.append(memberLabel(person.label));
+  else if (kind === "expense") link.textContent = expenseTitle(person, isAssamese());
   else link.textContent = person.anonymous ? tr("Anonymous") : person.label;
   link.setAttribute("aria-haspopup", "dialog");
   return link;
@@ -455,12 +456,14 @@ function renderExpenseProfile(body, entry, draft) {
     $id("profile").close();
     return false;
   }
-  $id("profile-name").textContent = entry.label;
+  $id("profile-name").textContent = expenseTitle(entry, isAssamese());
   if (draft) body.append(node("p", tr("Unofficial local preview")));
   const amount = node("strong", money(entry.amount));
   amount.className = "expense-amount";
   body.append(amount);
   for (const [title, value] of [
+    ["Assamese title", !isAssamese() && entry.titleAs],
+    ["English title", isAssamese() && entry.titleEn],
     ["Paid by", entry.paidBy],
     ["Paid to", entry.paidTo],
     ["Expense date", entry.date.split("-").reverse().join("/")],
@@ -642,7 +645,7 @@ function renderExpenses() {
     const entry = report.expenses[i];
     const date = entry.date.split("-").reverse().join("/");
     const meta = [date, tr(entry.category), tr(entry.method)].filter(Boolean).join(" · ");
-    if (query && ![entry.label, entry.reason, entry.descriptionEn, entry.descriptionAs, entry.location, entry.paidBy, entry.paidTo, entry.reference, entry.remarks, meta, entry.category, entry.date, entry.method]
+    if (query && ![entry.label, entry.titleAs, entry.titleEn, entry.reason, entry.descriptionEn, entry.descriptionAs, entry.location, entry.paidBy, entry.paidTo, entry.reference, entry.remarks, meta, entry.category, entry.date, entry.method]
       .join(" ").toLowerCase().includes(query)) continue;
     const row = node("li");
     const info = profileName(entry, "expense");
@@ -1130,7 +1133,7 @@ function renderHistory() {
       return false;
     if ((from || to) && (!r.date || (from && r.date < from) || (to && r.date > to)))
       return false;
-    return [r.label, r.phone, r.id, r.reason, r.descriptionEn, r.descriptionAs, r.location, r.category, r.remarks, r.member]
+    return [r.label, r.phone, r.id, r.titleAs, r.titleEn, r.reason, r.descriptionEn, r.descriptionAs, r.location, r.category, r.remarks, r.member]
       .join(" ")
       .toLowerCase()
       .includes(val("query").toLowerCase());
@@ -1335,6 +1338,25 @@ function expensePayers(fields, field, people, initial) {
 }
 
 function expensePreview(form, fields, field, sessionToken, payers) {
+  const titleBox = node("div");
+  titleBox.className = "expense-titles";
+  const titleAction = button("AI title", () => run(true, true));
+  titleAction.hidden = !sessionToken;
+  const titleStatus = node("small");
+  titleStatus.setAttribute("role", "status");
+  const titleAs = field("titleAs", "Assamese title");
+  const titleEn = field("titleEn", "English title");
+  titleAs.lang = "as";
+  titleEn.lang = "en";
+  const titles = [titleAs, titleEn];
+  const hasTitles = () => titles.some(input => input.value.trim());
+  function revealTitles() {
+    for (const input of titles) input.parentElement.hidden = false;
+  }
+  titleBox.append(titleAction, titleStatus, titleAs.parentElement, titleEn.parentElement);
+  fields.querySelector(".expense-tip").after(titleBox);
+  for (const input of titles) input.parentElement.hidden = !hasTitles();
+  titleBox.hidden = !sessionToken && !hasTitles();
   const panel = node("details");
   panel.className = "expense-preview";
   panel.append(node("summary", tr("AI descriptions · English + অসমীয়া")));
@@ -1351,7 +1373,9 @@ function expensePreview(form, fields, field, sessionToken, payers) {
   const actions = node("div");
   actions.append(toggle, generate);
   actions.hidden = !sessionToken;
-  panel.append(hint, actions, status);
+  if (sessionToken) titleBox.prepend(hint);
+  else panel.append(hint);
+  panel.append(actions, status);
   const en = field("descriptionEn", "English description", "textarea");
   const as = field("descriptionAs", "অসমীয়া", "textarea");
   en.lang = "en";
@@ -1370,15 +1394,26 @@ function expensePreview(form, fields, field, sessionToken, payers) {
     amount: Math.round(amount.valueAsNumber * 100),
   });
   let timer, serial = 0, modified = hasText(), stale = false;
+  const titleSource = () => {
+    const {purpose, location, category} = facts();
+    return {purpose, location, category};
+  };
+  const titleKey = () => JSON.stringify(titleSource());
+  let titleOrigin = titleKey();
+  let editedTitle = hasTitles();
   let lastProvider = "";
   let last = hasText() ? JSON.stringify(facts()) : "";
-  function idle(text = "") {
+  function idle(text = "", titleOnly = false) {
     clearTimeout(timer);
     timer = undefined;
     serial++;
+    titleAction.disabled = false;
+    titleAction.textContent = tr(hasTitles() ? "Regenerate title" : "AI title");
+    titleStatus.textContent = titleOnly ? tr(text) :
+      hasTitles() && titleKey() !== titleOrigin ? tr("Review the title after changing the details.") : "";
     generate.disabled = false;
     generate.textContent = tr(hasText() ? "Regenerate" : "Generate");
-    status.textContent = tr(text);
+    status.textContent = titleOnly ? "" : tr(text);
     panel.setAttribute("aria-busy", "false");
   }
   function changed() {
@@ -1397,42 +1432,67 @@ function expensePreview(form, fields, field, sessionToken, payers) {
     last = JSON.stringify(facts());
     idle();
   };
+  for (const input of titles) input.oninput = () => {
+    editedTitle = hasTitles();
+    titleOrigin = titleKey();
+    idle();
+  };
   auto.onchange = changed;
   function authorized() {
     return sessionToken && active() && sessionToken === token && panel.isConnected && $id("editor").open;
   }
-  async function run(manual) {
-    if (!authorized()) return idle("Reopen with Data Sync enabled.");
+  async function run(manual, titleOnly = false) {
+    if (!authorized()) return idle("Reopen with Data Sync enabled.", titleOnly);
     const body = facts();
-    if (!paidBy.validity.valid) return idle("Payer names must fit within 500 characters.");
-    if (!body.category || !body.amount || !amount.validity.valid || (!manual && !body.purpose && !body.location))
+    if (titleOnly && !body.purpose && !body.location)
+      return idle("Enter a few words or a location first.", true);
+    if (titleOnly && editedTitle && !confirm(tr("Replace the saved or edited titles?"))) return;
+    if (!titleOnly && !paidBy.validity.valid) return idle("Payer names must fit within 500 characters.");
+    if (!titleOnly && (!body.category || !body.amount || !amount.validity.valid || (!manual && !body.purpose && !body.location)))
       return idle("Enter the amount and category. For auto-generation, add a place or a short purpose.");
-    if (modified && !confirm(tr("Replace both descriptions with new AI drafts?"))) {
+    if (!titleOnly && modified && !confirm(tr("Replace both descriptions with new AI drafts?"))) {
       auto.checked = false;
       return;
     }
-    idle("Generating both descriptions…");
+    const mode = titleOnly ? "titles" : editedTitle || (hasTitles() && titleKey() === titleOrigin)
+      ? "descriptions" : "both";
+    idle(titleOnly ? "Writing titles…" : "Generating both descriptions…", titleOnly);
     const id = serial;
     panel.setAttribute("aria-busy", "true");
-    generate.disabled = true;
+    titleAction.disabled = generate.disabled = true;
     try {
-      const preferGroq = manual && hasText() && last === JSON.stringify(body) && lastProvider !== "Groq";
-      const data = await request("expense-description", { ...body, preferGroq });
+      const repeat = titleOnly ? hasTitles() : hasText() && last === JSON.stringify(body);
+      const preferGroq = manual && repeat && lastProvider !== "Groq";
+      const source = titleOnly ? titleSource() : body;
+      const data = await request("expense-description", { ...source, mode, preferGroq });
       if (serial !== id || !authorized()) return;
+      lastProvider = data.provider;
+      if (mode !== "descriptions") {
+        titleAs.value = data.titleAs;
+        titleEn.value = data.titleEn;
+        titleOrigin = titleKey();
+        editedTitle = false;
+        revealTitles();
+      }
+      if (titleOnly) {
+        idle("Check and edit both titles before saving.", true);
+        titleStatus.textContent = lastProvider + " · " + titleStatus.textContent;
+        return;
+      }
       en.value = data.descriptionEn;
       as.value = data.descriptionAs;
       last = JSON.stringify(body);
       modified = stale = false;
-      lastProvider = data.provider;
-      idle("Check both drafts and edit before saving.");
+      idle(mode === "both" ? "Review the titles above and both descriptions." : "Check both drafts and edit before saving.");
       if (lastProvider) status.textContent = lastProvider + " · " + status.textContent;
     } catch (error) {
-      if (serial === id) idle(error.expenseHint || "AI unavailable. Retry or write the descriptions yourself.");
+      if (serial === id) idle(error.expenseHint || "AI unavailable. Retry or write the descriptions yourself.", titleOnly);
     }
   }
   idle();
   $id("editor").addEventListener("close", () => idle(), { once: true });
   return () => {
+    if (hasTitles() && titleOrigin !== titleKey() && !confirm(tr("Details changed. Keep these titles?"))) return false;
     if (stale && !confirm(tr("Details changed. Save with the current descriptions?"))) return false;
     if ((generate.disabled || timer) && !confirm(tr("Save without waiting for AI?"))) return false;
     idle();
@@ -1593,7 +1653,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       purpose.placeholder = tr("e.g. bus ka kiraya");
       const place = field("location", "Location");
       place.placeholder = tr("e.g. Guwahati");
-      const tip = node("small", tr("A place or a few words are enough. If the title is blank, the location becomes the title."));
+      const tip = node("small", tr("Type or dictate a few words in Hinglish, English or Assamese."));
       tip.className = "expense-tip";
       fields.append(tip);
       const custom = initial.category && !categories.includes(initial.category);

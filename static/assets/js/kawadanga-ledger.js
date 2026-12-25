@@ -1,4 +1,8 @@
 "use strict";
+function expenseTitle(row, assamese) {
+  return (assamese ? row.titleAs : row.titleEn) || row.label || row.titleAs || row.titleEn;
+}
+
 const initialFee = 100000;
 const dateOrder = (a, b) =>
   a.date.localeCompare(b.date) ||
