@@ -241,6 +241,7 @@ const assameseLabels = {
   Shopping: "কিনা-কটা",
   Communication: "যোগাযোগ",
   Maintenance: "ৰক্ষণাবেক্ষণ",
+  "Original purpose": "মূল উদ্দেশ্য",
   "Expense title": "খৰচৰ শিৰোনাম",
   "Choose a category": "শিতান বাছক",
   "Custom category": "নিজৰ শিতান",

@@ -1344,7 +1344,7 @@ function expensePreview(form, fields, field, sessionToken, payers) {
   titleAction.hidden = !sessionToken;
   const titleStatus = node("small");
   titleStatus.setAttribute("role", "status");
-  const titleAs = field("titleAs", "Assamese title");
+  const titleAs = field("titleAs", "Expense title");
   const titleEn = field("titleEn", "English title");
   titleAs.lang = "as";
   titleEn.lang = "en";
@@ -1352,11 +1352,19 @@ function expensePreview(form, fields, field, sessionToken, payers) {
   const hasTitles = () => titles.some(input => input.value.trim());
   function revealTitles() {
     for (const input of titles) input.parentElement.hidden = false;
+    // Keep the original prompt for regeneration without duplicating the editable title.
+    const purpose = form.elements.label.parentElement;
+    if (titleAs.value && !titleBox.contains(purpose)) {
+      purpose.before(titleAs.parentElement);
+      purpose.firstChild.textContent = tr("Original purpose");
+      titleBox.append(purpose);
+    }
   }
   titleBox.append(titleAction, titleStatus, titleAs.parentElement, titleEn.parentElement);
   fields.querySelector(".expense-tip").after(titleBox);
   for (const input of titles) input.parentElement.hidden = !hasTitles();
   titleBox.hidden = !sessionToken && !hasTitles();
+  if (hasTitles()) revealTitles();
   const panel = node("details");
   panel.className = "expense-preview";
   panel.append(node("summary", tr("AI descriptions · English + অসমীয়া")));
@@ -1795,7 +1803,7 @@ function edit(kind, row = null, memberId = "", due = null) {
     if (kind === "Donation" && !item.label) item.label = "Anonymous";
     if (item.category === "Custom Category")
       item.category = form.custom.value.trim();
-    if (kind === "Expense" && !item.label) item.label = item.location;
+    if (kind === "Expense" && !item.label) item.label = item.location || item.titleAs || item.titleEn;
     if (kind === "Expense" && (!item.category || !item.label)) {
       $id("notice").textContent =
         tr("Select a category and enter a place or purpose.");
