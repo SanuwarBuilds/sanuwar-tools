@@ -28,10 +28,162 @@ DRAFT = {
 }
 
 
-@patch.dict(os.environ, GEMINI_API_KEY="")
+@patch.dict(os.environ, GEMINI_API_KEY="", GROQ_API_KEY="")
 @patch("jalsa.expense_ai.cloudflare.available", return_value=True)
 @patch("jalsa.expense_ai.requests.post")
 class ExpenseDescriptionTest(unittest.TestCase):
+    def test_transport_place_only_and_reopening_saved_title(self, post, available):
+        os.environ["GROQ_API_KEY"] = "dummy"
+        raw = {
+            "en": {
+                "location": "Guwahati",
+                "sentence": "{paidBy} paid {amount} to cover transportation expenses for travel associated with {location}.",
+            },
+            "as": {
+                "location": "গুৱাহাটী",
+                "sentence": "{location}ৰ সৈতে জড়িত যাতায়াতৰ খৰচ বাবদ মুঠ {amount} পৰিশোধ কৰা হয়। এই ধন পৰিশোধ কৰে {paidBy}।",
+            },
+        }
+        post.return_value.status_code = 200
+        post.return_value.json.return_value = {
+            "choices": [
+                {"finish_reason": "stop", "message": {"content": json.dumps(raw)}}
+            ]
+        }
+        for title in ("", "Guwahati", " guwahati "):
+            result = expense_ai.generate(
+                {
+                    "purpose": title,
+                    "location": "Guwahati",
+                    "category": "Transport",
+                    "paidBy": "XYZ",
+                    "amount": 20000,
+                }
+            )
+            self.assertEqual(result["descriptionEn"].count("Guwahati"), 1)
+            self.assertIn("গুৱাহাটী", result["descriptionAs"])
+            self.assertIn("₹২০০", result["descriptionAs"])
+            self.assertIn("XYZ", result["descriptionEn"])
+            body = post.call_args.kwargs["json"]
+            self.assertNotIn("purpose", json.loads(body["messages"][1]["content"]))
+            self.assertNotIn("XYZ", json.dumps(body))
+            self.assertEqual(
+                body["response_format"]["json_schema"]["schema"]["properties"]["as"][
+                    "required"
+                ],
+                ["sentence", "location"],
+            )
+
+    def test_short_input_needs_full_sentence(self, post, available):
+        facts = {"purpose": "bus fare", "category": "Transport", "amount": 10000}
+        with self.assertRaises(ValueError):
+            expense_ai.render({"sentence": "Travel {purpose} {amount}"}, facts, "en")
+        self.assertEqual(
+            expense_ai.render(
+                {"sentence": "The payment of {amount} covered the {purpose}."},
+                facts,
+                "en",
+            ),
+            "The payment of ₹100 covered the bus fare.",
+        )
+
+    def test_groq_strict_bilingual_drafts(self, post, available):
+        os.environ.update(GROQ_API_KEY="groq-test", GEMINI_API_KEY="gemini-test")
+        raw = {
+            "en": {
+                "sentence": "{paidBy} spent {amount} on {purpose}.",
+                "purpose": "bus fare paid via UPI",
+            },
+            "as": {
+                "sentence": "{purpose}ৰ বাবে {amount} খৰচ কৰা হয়। ধন দিওঁতা: {paidBy}।",
+                "purpose": "UPI-ৰে বাছৰ ভাড়া",
+            },
+        }
+        post.return_value.status_code = 200
+        post.return_value.json.return_value = {
+            "choices": [
+                {"finish_reason": "stop", "message": {"content": json.dumps(raw)}}
+            ]
+        }
+        result = expense_ai.generate(
+            {
+                "amount": 23456,
+                "category": "Transport",
+                "purpose": "UPI se bus ka kiraya",
+                "paidBy": "First, Second",
+                "preferGroq": True,
+            }
+        )
+        self.assertEqual(result["provider"], "Groq")
+        self.assertEqual(
+            result["descriptionEn"],
+            "First, Second spent ₹234.56 on bus fare paid via UPI.",
+        )
+        self.assertIn("ইউপিআই", result["descriptionAs"])
+        self.assertIn("₹২৩৪.৫৬", result["descriptionAs"])
+        post.assert_called_once()
+        self.assertIn("api.groq.com", post.call_args.args[0])
+        self.assertEqual(
+            post.call_args.kwargs["headers"], {"Authorization": "Bearer groq-test"}
+        )
+        data = post.call_args.kwargs["json"]
+        fmt = data["response_format"]["json_schema"]
+        self.assertTrue(fmt["strict"])
+        self.assertFalse(fmt["schema"]["additionalProperties"])
+        self.assertEqual(
+            fmt["schema"]["properties"]["as"]["required"], ["sentence", "purpose"]
+        )
+        for private in [
+            "First",
+            "Second",
+            "23456",
+            "groq-test",
+            "gemini-test",
+            "preferGroq",
+        ]:
+            self.assertNotIn(private, json.dumps(data))
+
+    def test_gemini_then_groq_then_cloudflare(self, post, available):
+        os.environ.update(GROQ_API_KEY="groq-test", GEMINI_API_KEY="gemini-test")
+        partial = Mock(status_code=200)
+        partial.json.return_value = {
+            "choices": [
+                {"finish_reason": "length", "message": {"content": json.dumps(DRAFT)}}
+            ]
+        }
+        fallback = Mock(status_code=200)
+        fallback.json.return_value = {"result": {"response": DRAFT}}
+        post.side_effect = [requests.Timeout(), partial, fallback]
+        self.assertEqual(expense_ai.generate(FACTS)["provider"], "Cloudflare")
+        self.assertEqual(
+            [call.args[0].split("/")[2] for call in post.call_args_list],
+            ["generativelanguage.googleapis.com", "api.groq.com", "api.cloudflare.com"],
+        )
+        self.assertNotIn("groq-test", str(post.call_args))
+
+    def test_groq_after_quota_limit(self, post, available):
+        os.environ.update(GROQ_API_KEY="groq-test", GEMINI_API_KEY="gemini-test")
+        response = Mock(status_code=200)
+        response.json.return_value = {
+            "choices": [
+                {"finish_reason": "stop", "message": {"content": json.dumps(DRAFT)}}
+            ]
+        }
+        post.side_effect = [Mock(status_code=429), response]
+        self.assertEqual(expense_ai.generate(FACTS)["provider"], "Groq")
+        self.assertEqual(post.call_count, 2)
+
+    def test_groq_timeout_and_bad_preference(self, post, available):
+        os.environ["GROQ_API_KEY"] = "groq-test"
+        available.return_value = False
+        with self.assertRaises(Problem):
+            expense_ai.generate(dict(FACTS, preferGroq="true"))
+        post.assert_not_called()
+        post.side_effect = requests.Timeout()
+        with self.assertRaises(Problem) as caught:
+            expense_ai.generate(FACTS)
+        self.assertEqual(caught.exception.status, 504)
+
     def test_gemini_preferred_and_private(self, post, available):
         os.environ["GEMINI_API_KEY"] = "dummy-key"
         post.return_value.status_code = 200

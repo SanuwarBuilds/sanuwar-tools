@@ -978,6 +978,7 @@ header button { white-space: nowrap; }
 #activity-login label { font-size: 14px; }
 #activity-error:empty { display: none; }
 
+.expense-tip { grid-column: 1 / -1; line-height: 1.5; }
 .expense-preview {
   grid-column: 1 / -1;
   min-width: 0;

@@ -110,7 +110,15 @@ async function request(path, body) {
   if (!res.ok) {
     if (res.status === 403 && (path.startsWith("cashbook-") || body?.change?.op === "restore")) lockActivity();
     else if ([401, 403].includes(res.status) && path === "report-sync") off();
-    throw Error(data.error || "Request failed. Please retry.");
+    const error = new Error(data.error || "Request failed. Please retry.");
+    if (path === "expense-description") {
+      error.expenseHint = {
+        403: "Reopen with Data Sync enabled.",
+        429: "AI request limit reached. Try again later.",
+        504: "AI timed out. Retry or write the descriptions yourself.",
+      }[res.status];
+    }
+    throw error;
   }
   return data;
 }
@@ -1331,7 +1339,7 @@ function expensePreview(form, fields, field, sessionToken, payers) {
   panel.className = "expense-preview";
   panel.append(node("summary", tr("AI descriptions · English + অসমীয়া")));
   const hint = node("small", tr(sessionToken
-    ? "Gemini or Cloudflare receives purpose, category and location. Keep personal details out of these fields. Payer spelling stays unchanged."
+    ? "Gemini, Groq or Cloudflare receives purpose, category and location. Keep personal details out of these fields. Payer spelling stays unchanged."
     : "Enable Data Sync before opening a new expense to use AI. You can write both descriptions here."));
   const auto = node("input");
   auto.type = "checkbox";
@@ -1349,7 +1357,7 @@ function expensePreview(form, fields, field, sessionToken, payers) {
   en.lang = "en";
   as.lang = "as";
   for (const input of [en, as]) {
-    input.rows = 3;
+    input.rows = 4;
     panel.append(input.parentElement);
   }
   fields.append(panel);
@@ -1362,6 +1370,7 @@ function expensePreview(form, fields, field, sessionToken, payers) {
     amount: Math.round(amount.valueAsNumber * 100),
   });
   let timer, serial = 0, modified = hasText(), stale = false;
+  let lastProvider = "";
   let last = hasText() ? JSON.stringify(facts()) : "";
   function idle(text = "") {
     clearTimeout(timer);
@@ -1396,8 +1405,8 @@ function expensePreview(form, fields, field, sessionToken, payers) {
     if (!authorized()) return idle("Reopen with Data Sync enabled.");
     const body = facts();
     if (!paidBy.validity.valid) return idle("Payer names must fit within 500 characters.");
-    if (!body.category || !body.amount || !amount.validity.valid || (!manual && !body.purpose))
-      return idle("Enter the amount and category. Add a purpose for automatic generation.");
+    if (!body.category || !body.amount || !amount.validity.valid || (!manual && !body.purpose && !body.location))
+      return idle("Enter the amount and category. For auto-generation, add a place or a short purpose.");
     if (modified && !confirm(tr("Replace both descriptions with new AI drafts?"))) {
       auto.checked = false;
       return;
@@ -1407,15 +1416,18 @@ function expensePreview(form, fields, field, sessionToken, payers) {
     panel.setAttribute("aria-busy", "true");
     generate.disabled = true;
     try {
-      const data = await request("expense-description", body);
+      const preferGroq = manual && hasText() && last === JSON.stringify(body) && lastProvider !== "Groq";
+      const data = await request("expense-description", { ...body, preferGroq });
       if (serial !== id || !authorized()) return;
       en.value = data.descriptionEn;
       as.value = data.descriptionAs;
       last = JSON.stringify(body);
       modified = stale = false;
+      lastProvider = data.provider;
       idle("Check both drafts and edit before saving.");
-    } catch {
-      if (serial === id) idle("AI unavailable. Retry or write the descriptions yourself.");
+      if (lastProvider) status.textContent = lastProvider + " · " + status.textContent;
+    } catch (error) {
+      if (serial === id) idle(error.expenseHint || "AI unavailable. Retry or write the descriptions yourself.");
     }
   }
   idle();
@@ -1577,8 +1589,13 @@ function edit(kind, row = null, memberId = "", due = null) {
       anon.dispatchEvent(new Event("change"));
       field("collector", "Collected by");
     } else {
-      field("label", "Expense title / purpose", "text", true);
-      field("location", "Location");
+      const purpose = field("label", "Expense title / purpose");
+      purpose.placeholder = tr("e.g. bus ka kiraya");
+      const place = field("location", "Location");
+      place.placeholder = tr("e.g. Guwahati");
+      const tip = node("small", tr("A place or a few words are enough. If the title is blank, the location becomes the title."));
+      tip.className = "expense-tip";
+      fields.append(tip);
       const custom = initial.category && !categories.includes(initial.category);
       const category = field(
         "category",
@@ -1718,9 +1735,10 @@ function edit(kind, row = null, memberId = "", due = null) {
     if (kind === "Donation" && !item.label) item.label = "Anonymous";
     if (item.category === "Custom Category")
       item.category = form.custom.value.trim();
+    if (kind === "Expense" && !item.label) item.label = item.location;
     if (kind === "Expense" && (!item.category || !item.label)) {
       $id("notice").textContent =
-        tr("Enter a title and category.");
+        tr("Select a category and enter a place or purpose.");
       return;
     }
     try {
