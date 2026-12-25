@@ -1057,6 +1057,8 @@ header button { white-space: nowrap; }
 
 [data-committee="president"] { --role-ink: #c20b50; --role-light: #ff99bd; }
 [data-committee="vice-president"] { --role-ink: #124cdb; --role-light: #93bfff; }
+[data-committee="treasurer"] { --role-ink: #006e91; --role-light: #5beaff; }
+[data-committee="working-president"] { --role-ink: #a31290; --role-light: #ff99ed; }
 [data-committee="secretary"] { --role-ink: #7a22cd; --role-light: #d9a6ff; }
 [data-committee="assistant"] { --role-ink: #007461; --role-light: #54f2cd; }
 [data-committee="publicity"] { --role-ink: #b33c00; --role-light: #ffb374; }

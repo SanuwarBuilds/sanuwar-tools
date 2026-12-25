@@ -343,6 +343,11 @@ function committeeRole(name) {
   const suffix = name.match(/\(([^()]*)\)\s*$/u);
   if (!suffix) return;
   const key = suffix[1].toLowerCase().replace(/[\s:ঃ.\-\u200c\u200d]/gu, "");
+  const member = name.slice(0, suffix.index).trim().toLowerCase().replace(/\s+/gu, " ");
+  if (["ছানোৱাৰ হুছাইন", "sanuwar hussain"].includes(member) &&
+      ["treasurer", "বিত্তসম্পাদক", "কোষাধ্যক্ষ"].includes(key)) return "treasurer";
+  if (["মহিবুল হুছাইন", "mohibul hussain"].includes(member) &&
+      ["workingpresident", "কাৰ্যকৰীসভাপতি"].includes(key)) return "working-president";
   return committeeRoles.get(key);
 }
 
