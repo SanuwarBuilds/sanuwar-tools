@@ -11,10 +11,10 @@
 <meta name="theme-color" content="#115c49">
 <script src="/assets/js/kawadanga-install.js?v=1"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=41">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=42">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=54"></script>
+<script defer src="/assets/js/{{ script }}.js?v=55"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -131,7 +131,13 @@
 <button id="activity-more" hidden>Load more</button>
 </div>
 </details>
-<div class="quick"><button id="detailed-pdf">Export Complete PDF Report ↓</button><button id="local-pdf">Unofficial preview PDF ↓</button><button id="private-pdf" hidden>Private detailed PDF ↓</button></div>
+<div class="quick list-downloads">
+<button id="detailed-pdf">Export Complete PDF Report ↓</button>
+<button id="member-pending-pdf" type="button"><strong>Pending member fees</strong><span>Download PDF ↓</span></button>
+<button id="local-pdf">Unofficial preview PDF ↓</button>
+<button id="donor-received-pdf" type="button"><strong>Donations received</strong><span>Download PDF ↓</span></button>
+<button id="private-pdf" hidden>Private detailed PDF ↓</button>
+</div>
 </main>
 <dialog id="install-help" aria-labelledby="install-title">
 <div class="bar"><h2 id="install-title">Install Jalsa</h2><button data-close aria-label="Close">×</button></div>

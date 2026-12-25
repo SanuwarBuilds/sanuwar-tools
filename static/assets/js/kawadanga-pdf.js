@@ -273,6 +273,8 @@ async function exportLedger(s, data, mode) {
   }
 
   // Keep the everyday report separate from the full registers and audit IDs.
+  const pendingList = mode === "member-pending-pdf";
+  const donorList = mode === "donor-received-pdf";
   async function simpleReport() {
     const day = (date) => date.split("-").reverse().join("/");
     const muted = "#486158", amber = "#914900", red = "#a6382a";
@@ -353,6 +355,23 @@ async function exportLedger(s, data, mode) {
 
     fit(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 531, 21, navy);
     y += 33;
+    if (pendingList || donorList) {
+      const title = pendingList ? "Pending member fees" : "Donations received";
+      const records = pendingList ? s.people.filter(r => r.pending > 0) : s.donorRows;
+      const amount = r => pendingList ? r.pending : r.paid;
+      const total = money(records.reduce((sum, r) => sum + amount(r), 0));
+      if (!records.length) {
+        section(title, total);
+        text(translate("No records"), 32, y, 12, false, muted);
+        y += 24;
+        return;
+      }
+      await list(title, [
+        ["Name", 40, 350],
+        [pendingList ? "Pending" : "Received", 555, 150, true, pendingList ? amber : green],
+      ], records.map(r => [displayName(r), money(amount(r))]), total);
+      return;
+    }
     const dates = s.ledger.map((r) => day(r.date));
     const period = dates.length
       ? dates[0] === dates.at(-1) ? dates[0] : dates[0] + " – " + dates.at(-1)
@@ -603,7 +622,7 @@ async function exportLedger(s, data, mode) {
     });
   }
   start();
-  if (mode === "pdf") await simpleReport();
+  if (mode === "pdf" || pendingList || donorList) await simpleReport();
   else await detailedReport();
   await flush();
   const a = document.createElement("a");
@@ -612,7 +631,8 @@ async function exportLedger(s, data, mode) {
   );
   a.download =
     (localCopy ? "Unofficial_" : privateCopy ? "Private_" : "") +
-    (mode === "pdf" ? "Jalsa_Summary_" : "Jalsa_Financial_Report_") +
+    (pendingList ? "Jalsa_Pending_Members_" : donorList ? "Jalsa_Donors_" :
+      mode === "pdf" ? "Jalsa_Summary_" : "Jalsa_Financial_Report_") +
     at.slice(0, 16).replace(" ", "_").replace(":", "-") +
     ".pdf";
   document.body.append(a);

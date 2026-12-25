@@ -320,6 +320,17 @@ header {
   background: white;
   padding: 8px;
 }
+.quick.list-downloads {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.list-downloads button { overflow-wrap: anywhere; }
+.list-downloads span { display: block; margin-top: 4px; font-size: .9em; font-weight: 500; }
+@media (max-width: 740px) {
+  .quick.list-downloads { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .list-downloads :is(#detailed-pdf, #private-pdf) { grid-column: 1 / -1; }
+  .quick.list-downloads button:not(.primary) { padding: 8px 4px; }
+}
 .quick button:hover {
   background: #e0ede6;
   color: #164334;
