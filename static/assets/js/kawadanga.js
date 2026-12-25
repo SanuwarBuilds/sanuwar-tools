@@ -352,8 +352,8 @@ function committeeRole(name) {
 }
 
 const committeeRank = new Map([
-  ["president", 0], ["secretary", 1], ["vice-president", 2],
-  ["assistant", 3], ["publicity", 4],
+  ["president", 0], ["secretary", 1], ["working-president", 2],
+  ["treasurer", 3], ["vice-president", 4], ["assistant", 5], ["publicity", 6],
 ]);
 
 function registeredMembers(people) {
