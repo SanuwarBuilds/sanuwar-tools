@@ -292,9 +292,10 @@ async function exportLedger(s, data, mode) {
       ctx.textAlign = "left";
     }
     function section(title, total = "") {
-      fit(translate(title), 32, y, total ? 300 : 531, 16, green);
-      if (total) fit(total, 563, y, 220, 16, amber, true);
-      y += 27;
+      const size = donorPending ? 13 : 16;
+      fit(translate(title), 32, y, total ? 300 : 531, size, green);
+      if (total) fit(total, 563, y, 220, size, amber, true);
+      y += donorPending ? 22 : 27;
     }
     function breakdown(x, title, rows, color) {
       text(translate(title), x, y, 14, true, color);
@@ -355,8 +356,8 @@ async function exportLedger(s, data, mode) {
       y += 20;
     }
 
-    fit(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 531, 21, navy);
-    y += 33;
+    fit(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 531, donorPending ? 16 : 21, navy);
+    y += donorPending ? 24 : 33;
     if (pendingList || donorList) {
       const title = memberPending ? "Pending member fees" : donorPending ? "Pending donations" : "Donations received";
       const sourceRows = memberPending ? s.people : s.donorRows;
@@ -371,7 +372,7 @@ async function exportLedger(s, data, mode) {
       }
       if (donorPending) {
         // Two columns of 30 fixed-height rows, read down each column.
-        const perColumn = 30, rowHeight = 21.7;
+        const perColumn = 30, rowHeight = 22.2;
         for (let first = 0; first < records.length; first += perColumn * 2) {
           if (first) {
             await flush();
@@ -392,12 +393,15 @@ async function exportLedger(s, data, mode) {
             }
             const top = y + 26 + row * rowHeight;
             if (row % 2) fill(x, top, width, rowHeight, "#f6f9f7");
-            fit(String(first + i + 1), x + 23, top + 5, 21, 10, muted, true, false);
-            const nameWidth = width - 106;
+            fit(String(first + i + 1) + ".", x + 23, top + 5, 21, 10, muted, true, false);
+            const pending = money(batch[i].pending);
+            ctx.font = "bold 12px Arial, Assamese, sans-serif";
+            const amountWidth = Math.min(64, ctx.measureText(pending).width);
+            const nameWidth = width - 42 - amountWidth;
             const name = displayName(batch[i]);
-            const lines = wrap(name, nameWidth + 12, 12, true);
+            const lines = wrap(name, nameWidth + 12, 14, true);
             if (lines.length === 1) {
-              text(name, x + 30, top + 4, 12);
+              text(name, x + 30, top + 3, 14);
             } else {
               // Split the original name only at a word or grapheme boundary.
               const split = lines.length === 2 ? lines[0].length :
@@ -406,10 +410,10 @@ async function exportLedger(s, data, mode) {
                     (name[index] === " " ? 0 : name.length / 5);
                   return score(part.index) < score(best) ? part.index : best;
                 }, lines[0].length);
-              fit(name.slice(0, split), x + 30, top + 0.5, nameWidth, 9, navy, false, false);
-              fit(name.slice(split).trimStart(), x + 30, top + 11, nameWidth, 9, navy, false, false);
+              fit(name.slice(0, split), x + 30, top + 0.5, nameWidth, 9.5, navy, false, false);
+              fit(name.slice(split).trimStart(), x + 30, top + 11.3, nameWidth, 9.5, navy, false, false);
             }
-            fit(money(batch[i].pending), right, top + 4, 64, 12, amber, true);
+            fit(pending, right, top + 4, amountWidth, 12, amber, true);
             fill(x, top + rowHeight - 0.6, width, 0.6, "#d6e1db");
           }
           y += 26 + Math.min(batch.length, perColumn) * rowHeight;
