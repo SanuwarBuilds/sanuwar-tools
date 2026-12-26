@@ -9,9 +9,9 @@
 <link rel="apple-touch-icon" href="/assets/jalsa-192.png">
 <meta name="apple-mobile-web-app-title" content="Jalsa">
 <meta name="theme-color" content="#115c49">
-<script src="/assets/js/kawadanga-install.js?v=1"></script>
+<script src="/assets/js/kawadanga-install.js?v=2"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=45">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=46">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
 <script defer src="/assets/js/{{ script }}.js?v=63"></script>
@@ -19,6 +19,28 @@
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
 <body>
+<div id="jalsa-splash" lang="as" aria-hidden="true">
+  {% for side in ['tl', 'tr', 'bl', 'br'] %}
+  <svg class="launch-corner {{ side }}" viewBox="0 0 150 150" fill="none">
+    {% if side in ['tl', 'tr'] %}
+    <defs>
+      <pattern id="lattice-{{ side }}" width="34" height="34" patternUnits="userSpaceOnUse">
+        <path d="M0 0H10L17 7L24 0H34V10L27 17L34 24V34H24L17 27L10 34H0V24L7 17L0 10Z M7 7H27V27H7Z M17 3L31 17L17 31L3 17Z" stroke="#dcae42" stroke-width=".65"/>
+      </pattern>
+    </defs>
+    <rect width="150" height="150" fill="url(#lattice-{{ side }})" opacity=".23"/>
+    {% endif %}
+    <path d="M10 135V43Q10 32 21 30Q30 29 32 20Q34 10 45 10H135" stroke="#ffce67"/>
+    <path d="M12 1Q13 11 22 12Q13 13 12 23Q11 13 2 12Q11 11 12 1Z" fill="#ffe192"/>
+  </svg>
+  {% endfor %}
+  <div class="launch-credit">
+    <div class="launch-icon"><i></i><i></i><i></i><i></i></div>
+    <div>এই ছাইটটোৰ ডিজাইন কৰিছে</div>
+    <strong>ছানোৱাৰ হুছাইন</strong>
+    <div class="launch-trail"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</div>
 {{ symbols() }}
 
 <header><div class="wrap bar">

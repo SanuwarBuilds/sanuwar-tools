@@ -1185,3 +1185,117 @@ header button { white-space: nowrap; }
 }
 .expense-titles button:disabled { cursor: progress; }
 .expense-titles [lang="as"] { font-weight: 650; }
+
+/* Installed Jalsa launch screen. The dashboard loads behind it. */
+#jalsa-splash { display: none; }
+@media screen {
+  .jalsa-launch #jalsa-splash {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 50% 45%, #064431, #00281c 32%, #00160f 85%);
+    animation: launch-exit 2s both;
+  }
+  .launch-corner {
+    position: absolute;
+    width: min(35vmin, 190px);
+    -webkit-mask-image: radial-gradient(circle at 0 0, black 32%, transparent 92%);
+    mask-image: radial-gradient(circle at 0 0, black 32%, transparent 92%);
+  }
+  .launch-corner.tl { top: 4px; left: 4px; }
+  .launch-corner.tr { top: 4px; right: 4px; transform: scaleX(-1); }
+  .launch-corner.bl { bottom: 4px; left: 4px; transform: scaleY(-1); }
+  .launch-corner.br { bottom: 4px; right: 4px; transform: scale(-1); }
+  .launch-credit {
+    text-align: center;
+    font: 500 clamp(13px, 3.5vmin, 18px)/1.5 Assamese, sans-serif;
+    color: #fff3d5;
+    animation: launch-in .48s ease-out both;
+  }
+  .launch-icon {
+    position: relative;
+    width: clamp(68px, 21vmin, 110px);
+    aspect-ratio: 1;
+    margin: 0 auto 2em;
+    background: #00412d url("/assets/jalsa-512.png") center / 120% no-repeat;
+    border: 1.5px solid #ffe394;
+    border-radius: 24%;
+    box-shadow: 0 0 5px #ffd960, 0 0 26px #82fa6e88, 0 0 66px #32db77a8;
+    animation: launch-glow .85s ease-in-out infinite alternate;
+  }
+  .launch-icon::before {
+    content: "";
+    position: absolute;
+    inset: -65%;
+    z-index: -1;
+    background: repeating-conic-gradient(#fff9a022 0deg, transparent 4deg 10deg, #a6ff851a 13deg, transparent 19deg);
+    -webkit-mask-image: radial-gradient(black 25%, transparent 70%);
+    mask-image: radial-gradient(black 25%, transparent 70%);
+    filter: blur(2px);
+  }
+  .launch-icon i, .launch-trail::after {
+    position: absolute;
+    width: 1.1em;
+    height: 1.1em;
+    background: #ffeb97;
+    clip-path: polygon(50% 0,57% 42%,100% 50%,57% 58%,50% 100%,43% 58%,0 50%,43% 42%);
+    animation: launch-star .68s ease-in-out infinite alternate;
+  }
+  .launch-icon i:nth-child(1) { top: -1.65em; left: calc(50% - .55em); }
+  .launch-icon i:nth-child(2) { right: -1.65em; top: 47%; animation-delay: -.35s; }
+  .launch-icon i:nth-child(3) { bottom: -1.65em; left: calc(50% - .55em); animation-delay: -.5s; }
+  .launch-icon i:nth-child(4) { left: -1.65em; top: 44%; animation-delay: -.2s; }
+  .launch-credit strong {
+    display: block;
+    font-size: 2.05em;
+    font-weight: 600;
+    color: #ffd36d;
+    text-shadow: 0 0 14px #ffb22855;
+    background: linear-gradient(110deg, #ffb734 36%, #fffbd1 50%, #ffcb59 64%) 100% 0 / 300% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: launch-shine 1.35s .24s both;
+  }
+  .launch-trail {
+    position: relative;
+    height: 1px;
+    margin-top: .4em;
+    background: linear-gradient(90deg, transparent, #ffb331 40%, white, #ffb331 60%, transparent);
+  }
+  .launch-trail::after {
+    content: "";
+    top: -.55em;
+    animation: launch-sweep 1.35s .24s both;
+  }
+  .launch-trail i {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 2px;
+    background: #fff2ab;
+    border-radius: 50%;
+    box-shadow: 0 0 5px 1px #ffa91e, -12px 3px #ffd778, 10px -5px #ffea98;
+    animation: launch-dust 1s ease-out infinite;
+  }
+  .launch-trail i:nth-child(2) { left: 32%; animation-delay: -.3s; }
+  .launch-trail i:nth-child(3) { left: 43%; animation-delay: -.7s; }
+  .launch-trail i:nth-child(4) { left: 59%; animation-delay: -.2s; }
+  .launch-trail i:nth-child(5) { left: 68%; animation-delay: -.8s; }
+  @media (prefers-reduced-motion: reduce) {
+    .jalsa-launch #jalsa-splash { animation-duration: .6s; }
+    #jalsa-splash *, .launch-trail::after { animation: none; }
+    .launch-trail::after { left: 48%; }
+  }
+}
+@keyframes launch-in { from { opacity: 0; transform: scale(.87); } }
+@keyframes launch-exit { 0%, 80% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+@keyframes launch-glow { to { box-shadow: 0 0 9px #ffdc69, 0 0 38px #9bff78b0, 0 0 84px #41fa8099; } }
+@keyframes launch-star { from { transform: scale(.55); opacity: .5; } to { transform: scale(1.1); } }
+@keyframes launch-shine { to { background-position: 0 0; } }
+@keyframes launch-sweep { from { left: 0; opacity: 0; } 50% { opacity: 1; } to { left: 96%; opacity: 0; } }
+@keyframes launch-dust { from { opacity: 0; } 30% { opacity: 1; } to { opacity: 0; transform: translate(5px,-13px); } }

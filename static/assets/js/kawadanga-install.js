@@ -1,4 +1,21 @@
 (() => {
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator["standalone"];
+  const navigation = performance.getEntriesByType("navigation")[0];
+  if (standalone && (!navigation || navigation.type === "navigate")) {
+    document.documentElement.classList.add("jalsa-launch");
+    document.addEventListener("DOMContentLoaded", () => {
+      const splash = document.getElementById("jalsa-splash");
+      if (!splash) return;
+      const dismiss = () => splash.remove();
+      splash.addEventListener("animationend", event => {
+        if (event.target === splash) dismiss();
+      });
+      splash.addEventListener("click", dismiss);
+      window.addEventListener("pagehide", dismiss, {once: true});
+      setTimeout(dismiss, 2300);
+    }, {once: true});
+  }
+
   let promptEvent;
   let installed = false;
   window.addEventListener("beforeinstallprompt", (event) => {
@@ -18,7 +35,7 @@
         scope: "/jalsa-management",
       }).catch((error) => console.warn("Jalsa offline screen unavailable", error));
     }
-    if (installed || matchMedia("(display-mode: standalone)").matches || navigator["standalone"]) return;
+    if (installed || standalone) return;
     const button = document.getElementById("install-app");
     const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
       (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
