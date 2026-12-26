@@ -12,7 +12,7 @@
       });
       splash.addEventListener("click", dismiss);
       window.addEventListener("pagehide", dismiss, {once: true});
-      setTimeout(dismiss, 2300);
+      setTimeout(dismiss, 3300);
     }, {once: true});
   }
 

@@ -1187,6 +1187,12 @@ header button { white-space: nowrap; }
 .expense-titles [lang="as"] { font-weight: 650; }
 
 /* Installed Jalsa launch screen. The dashboard loads behind it. */
+/* This local Galada subset contains only the Assamese designer credit. */
+@font-face {
+  font-family: "Jalsa Galada";
+  src: url("/assets/fonts/Galada-Jalsa.ttf") format("truetype");
+  font-display: swap;
+}
 #jalsa-splash { display: none; }
 @media screen {
   .jalsa-launch #jalsa-splash {
@@ -1197,7 +1203,7 @@ header button { white-space: nowrap; }
     place-items: center;
     overflow: hidden;
     background: radial-gradient(ellipse at 50% 45%, #064431, #00281c 32%, #00160f 85%);
-    animation: launch-exit 2s both;
+    animation: launch-exit 3s both;
   }
   .launch-corner {
     position: absolute;
@@ -1248,17 +1254,21 @@ header button { white-space: nowrap; }
   .launch-icon i:nth-child(2) { right: -1.65em; top: 47%; animation-delay: -.35s; }
   .launch-icon i:nth-child(3) { bottom: -1.65em; left: calc(50% - .55em); animation-delay: -.5s; }
   .launch-icon i:nth-child(4) { left: -1.65em; top: 44%; animation-delay: -.2s; }
+  .launch-byline {
+    font: 600 .76em/1.6 system-ui, sans-serif;
+    letter-spacing: .14em;
+  }
   .launch-credit strong {
     display: block;
-    font-size: 2.05em;
-    font-weight: 600;
+    font: 400 2.2em/1.55 "Jalsa Galada", Assamese, sans-serif;
+    padding-inline: .22em;
     color: #ffd36d;
     text-shadow: 0 0 14px #ffb22855;
     background: linear-gradient(110deg, #ffb734 36%, #fffbd1 50%, #ffcb59 64%) 100% 0 / 300% 100%;
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    animation: launch-shine 1.35s .24s both;
+    animation: launch-shine 2s .35s both;
   }
   .launch-trail {
     position: relative;
@@ -1269,7 +1279,7 @@ header button { white-space: nowrap; }
   .launch-trail::after {
     content: "";
     top: -.55em;
-    animation: launch-sweep 1.35s .24s both;
+    animation: launch-sweep 2s .35s both;
   }
   .launch-trail i {
     position: absolute;
