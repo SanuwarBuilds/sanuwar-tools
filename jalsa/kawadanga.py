@@ -18,6 +18,7 @@ from . import store as db
 from .ledger import ADMIN, METHODS, TREASURER, require, valid_id
 
 EVENT = "kawadanga-public"
+MEMBERSHIP_FEE_PAISE = 100_000
 EXPENSE_DETAILS = {"titleAs", "titleEn", "location", "descriptionEn", "descriptionAs"}
 PUBLIC_EXPENSE_FIELDS = EXPENSE_DETAILS | {
     "paidBy", "paidTo", "reference", "remarks", "bill",
@@ -311,10 +312,13 @@ def receipt(c, encoded, uid):
     return key
 
 
-def save(c, change, user, role):
+def save(c, change, user, role, *, waiver_authorized=False):
     require(isinstance(change, dict) and valid_id(change.get("requestId")))
     op = change.get("op")
-    require(op in ("save", "delete", "restore"))
+    require(op in ("save", "delete", "restore", "waive"))
+    if op == "waive":
+        require(waiver_authorized and role in (ADMIN, TREASURER), "Authorisation required.", 403)
+        require(set(change) == {"requestId", "op", "item", "version", "revision", "pending"})
     item = change.get("item")
     require(isinstance(item, dict) and valid_id(item.get("id")))
     # A failed response adds a device-only flag, even if the commit succeeded.
@@ -368,6 +372,22 @@ def save(c, change, user, role):
         409,
     )
     old = existing["data"] if existing else {}
+    if op == "waive":
+        require(set(item) == {"id"} and old.get("kind") == "Member")
+        require(type(change["revision"]) is int and change["revision"] == revision,
+                "Entry changed on another device. Refresh and review.", 409)
+        # Recalculate from published payments while holding the cashbook write lock.
+        paid = sum(
+            row["amount"] for row in records(c).values()
+            if row["kind"] == "Membership" and row.get("member") == item["id"]
+        )
+        remaining = MEMBERSHIP_FEE_PAISE - paid
+        require(
+            not old.get("waived") and 0 < paid < MEMBERSHIP_FEE_PAISE
+            and type(change["pending"]) is int and change["pending"] == remaining,
+            "Check the amount. Only a partially paid membership qualifies.", 409,
+        )
+        item = dict(old, waived=remaining)
     if restoring:
         # Restore only the exact server-side copy from the current deletion.
         require(set(item) == {"id"} and not change.get("reason"))
@@ -418,8 +438,11 @@ def save(c, change, user, role):
             )
         check_pledge(c, item, old, True)
         item = dict(old)
-    elif not restoring:
+    elif not restoring and op != "waive":
         validate(item)
+        # Member edits cannot grant, remove or change a server-approved waiver.
+        if old.get("waived"):
+            item["waived"] = old["waived"]
         check_pledge(c, item, old, False)
         if item["kind"] == "Expense":
             if item.get("receipt"):
@@ -556,13 +579,17 @@ def activity(c, before=None, deleted=False):
             action = "Deleted"
         elif action == "restore":
             action = "Restored"
+        elif action == "waive":
+            action = "Fee waived"
         label = row.member_label or entry.get("label", "")
         items.append({
             "activityId": row.id,
             "id": entry["id"], "kind": entry["kind"], "label": label,
             "action": action, "at": row.at, "actor": row.name, "version": d["version"],
             "before": None if action == "Restored" else previous.get("amount"),
-            "after": None if d.get("reversed") else entry.get("amount"),
+            "after": entry["waived"] if action == "Fee waived" else (
+                None if d.get("reversed") else entry.get("amount")
+            ),
             "backup": row.id if action == "Deleted" and row.status == "Reversed"
                       and row.current_version == d["version"] else None,
         })

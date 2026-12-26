@@ -429,6 +429,101 @@ class JalsaTest(unittest.TestCase):
             self.assertEqual(result.status_code, 200)
             return result.json["token"]
 
+    def test_member_hardship_waiver(self):
+        from werkzeug.security import generate_password_hash
+
+        client = app.test_client()
+        client.get(ROOT)
+        with client.session_transaction() as session:
+            headers = {"X-CSRF-Token": session["csrf_token"]}
+        password = secrets.token_urlsafe(16)
+        member = {"id": store.ident(), "kind": "Member", "label": "Waiver test"}
+
+        def send(change, secret="", status=200):
+            result = client.post(
+                ROOT + "/report-sync",
+                headers=headers,
+                json={"change": change, "password": secret},
+            )
+            self.assertEqual(result.status_code, status, result.json)
+            return result.json
+
+        def save(item, version=0, status=200):
+            return send(
+                {
+                    "requestId": store.ident(),
+                    "op": "save",
+                    "item": item,
+                    "version": version,
+                },
+                status=status,
+            )
+
+        def approve(data, pending=10000):
+            row = next(x for x in data["entries"] if x["id"] == member["id"])
+            return {
+                "requestId": store.ident(),
+                "op": "waive",
+                "pending": pending,
+                "item": {"id": member["id"]},
+                "revision": data["revision"],
+                "version": row["version"],
+            }
+
+        with patch.dict(
+            os.environ,
+            KAWADANGA_PIN_HASH=generate_password_hash(self.code),
+            KAWADANGA_ACTIVITY_HASH=generate_password_hash(password),
+        ):
+            send({"op": "waive"}, password, 403)
+            auth = client.post(
+                ROOT + "/report-authorize", json={"code": self.code}, headers=headers
+            )
+            headers["X-Jalsa-Sync"] = auth.json["token"]
+            original = save(member)
+            version = original["revision"]
+            save(dict(member, waived=50000), version, 400)
+            send(approve(original, 100000), password, 409)
+            payment = {
+                "kind": "Membership",
+                "member": member["id"],
+                "method": "Cash",
+                "date": DATE,
+            }
+            partial = save(dict(payment, id=store.ident(), amount=20000))
+            send(approve(partial, 50000), password, 409)
+            data = save(dict(payment, id=store.ident(), amount=70000))
+            change = approve(data)
+            send(dict(change, pending=50000), password, 409)
+            send(change, "incorrect", 403)
+            send(change, "", 403)
+            send(dict(change, revision=partial["revision"]), password, 409)
+            self.assertEqual(
+                client.get(ROOT + "/report-feed").json["revision"], data["revision"]
+            )
+            approved = send(change, password)
+            self.assertEqual(send(change, password)["revision"], approved["revision"])
+            send(approve(approved), password, 409)
+            self.assertEqual(
+                client.get(ROOT + "/cashbook-activity", headers=headers).status_code,
+                403,
+            )
+            self.assertEqual(len(approved["entries"]), len(data["entries"]))
+            renamed = save(dict(member, label="Updated"), approved["revision"])
+            row = next(x for x in renamed["entries"] if x["id"] == member["id"])
+            self.assertEqual(row["waived"], 10000)
+            self.assertNotIn(password, str(renamed))
+            headers["X-Jalsa-Activity"] = self.unlock_history(client, headers)
+            history = client.get(ROOT + "/cashbook-activity", headers=headers).json[
+                "items"
+            ]
+            event = next(
+                x
+                for x in history
+                if x["id"] == member["id"] and x["action"] == "Fee waived"
+            )
+            self.assertEqual(event["after"], 10000)
+
     def test_cashbook_recovery_and_activity(self):
         from werkzeug.security import generate_password_hash
 

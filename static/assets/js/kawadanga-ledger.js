@@ -4,6 +4,7 @@ function expenseTitle(row, assamese) {
 }
 
 const initialFee = 100000;
+const requiredFee = member => initialFee - (member.waived || 0);
 const dateOrder = (a, b) =>
   a.date.localeCompare(b.date) ||
   (a.createdAt || 0) - (b.createdAt || 0) ||
@@ -85,7 +86,7 @@ function calculateLedger(rows) {
       const member = members.get(id);
       item.label = member.label;
       item.phone = member.phone;
-      item.fee = Math.min(n, Math.max(0, initialFee - member.paid));
+      item.fee = Math.min(n, Math.max(0, requiredFee(member) - member.paid));
       item.excess = n - item.fee;
       member.paid += n;
       member.history.push(item);
@@ -127,8 +128,9 @@ function calculateLedger(rows) {
   const donationPending = promises.reduce((sum, p) => sum + p.pending, 0);
   const people = [...members.values()];
   for (const m of people) {
-    m.fee = Math.min(initialFee, m.paid);
-    m.pending = initialFee - m.fee;
+    m.required = requiredFee(m);
+    m.fee = Math.min(m.required, m.paid);
+    m.pending = m.required - m.fee;
     m.excess = m.paid - m.fee;
     m.status = !m.paid ? "Unpaid" : m.pending ? "Partially Paid" : "Fully Paid";
   }
@@ -157,9 +159,11 @@ function calculateLedger(rows) {
   }
   const full = people.filter((m) => !m.pending).length,
     unpaid = people.filter((m) => !m.paid).length;
-  const expected = people.length * initialFee;
+  const waived = people.reduce((sum, m) => sum + (m.waived || 0), 0);
+  const expected = people.length * initialFee - waived;
   return {
     people,
+    waived,
     promises,
     donationPending,
     full,

@@ -1,7 +1,7 @@
 "use strict";
 /** @typedef {{method:HTMLSelectElement,category:HTMLSelectElement,options:HTMLTemplateElement,
  * activity:HTMLDetailsElement,authorize:HTMLFormElement,entry:HTMLFormElement,
- * access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,profile:HTMLDialogElement,expenses:HTMLDetailsElement,details:HTMLDialogElement}} Controls */
+ * waiver:HTMLDialogElement,"waiver-form":HTMLFormElement,access:HTMLDialogElement,editor:HTMLDialogElement,members:HTMLDialogElement,profile:HTMLDialogElement,expenses:HTMLDetailsElement,details:HTMLDialogElement}} Controls */
 /** @template {string} K
  * @param {K} id
  * @returns {K extends keyof Controls ? Controls[K] : HTMLInputElement} */
@@ -74,7 +74,12 @@ function merge(rows, changes) {
   const map = new Map(rows.map((r) => [r.id, r]));
   for (const c of changes) {
     if (c.op === "delete") map.delete(c.item.id);
-    else map.set(c.item.id, asLocal(c));
+    else {
+      const draft = asLocal(c);
+      const saved = map.get(c.item.id);
+      if (draft.kind === "Member" && saved?.waived) draft.waived = saved.waived;
+      map.set(c.item.id, draft);
+    }
   }
   return [...map.values()];
 }
@@ -109,7 +114,8 @@ async function request(path, body) {
   const data = await res.json();
   if (!res.ok) {
     if (res.status === 403 && (path.startsWith("cashbook-") || body?.change?.op === "restore")) lockActivity();
-    else if ([401, 403].includes(res.status) && path === "report-sync") off();
+    else if ([401, 403].includes(res.status) && path === "report-sync" &&
+             data.error !== "Incorrect activity password.") off();
     const error = new Error(data.error || "Request failed. Please retry.");
     if (path === "expense-description") {
       error.expenseHint = {
@@ -150,7 +156,7 @@ function off() {
   token = "";
   if (snapshot?.role) {
     snapshot = null;
-    for (const dialog of [$id("details"), $id("profile"), $id("members"), $id("editor")]) dialog.close();
+    for (const dialog of [$id("details"), $id("profile"), $id("members"), $id("waiver"), $id("editor")]) dialog.close();
     $id("profile-body").replaceChildren();
     $id("info").replaceChildren();
     $id("people").replaceChildren();
@@ -562,7 +568,7 @@ function renderProfile() {
   const totals = node("div");
   totals.className = "profile-totals";
   for (const [title, amount] of [
-    donor ? ["Promised", person.pledge] : ["Required", initialFee],
+    donor ? ["Promised", person.pledge] : ["Required", person.required],
     [donor ? "Received" : "Paid", person.paid],
     ["Pending", person.pending],
   ]) {
@@ -571,6 +577,10 @@ function renderProfile() {
     totals.append(cell);
   }
   body.append(totals);
+  if (!donor && person.waived) {
+    summaryLine(body, "Fee waived", money(person.waived));
+    if (canManageRecords()) body.append(node("p", tr("Approved for financial hardship.")));
+  }
   if (!donor && !person.implicit && !person.origin && canManageRecords())
     memberActions(body, person);
   if (person.excess) {
@@ -1052,7 +1062,8 @@ function renderPeople() {
         "p",
         [
           m.phone,
-          tr("Required") + " " + money(initialFee),
+          tr("Required") + " " + money(m.required),
+          m.waived && tr("Fee waived") + " " + money(m.waived),
           tr("Paid") + " " + money(m.paid),
           tr("Fee") + " " + money(m.fee),
           tr("Pending") + " " + money(m.pending),
@@ -1514,6 +1525,61 @@ function expensePreview(form, fields, field, sessionToken, payers) {
   };
 }
 
+function waiverText(label, member) {
+  const format = value => isAssamese()
+    ? money(value).replace(/[0-9]/g, digit => "০১২৩৪৫৬৭৮৯"[Number(digit)])
+    : money(value);
+  return tr(label).replace("{paid}", format(member.paid)).replace("{pending}", format(member.pending));
+}
+
+function openWaiver(member, sessionToken, revision) {
+  const dialog = $id("waiver");
+  const password = $id("waiver-password");
+  const error = $id("waiver-error");
+  const form = $id("waiver-form");
+  const change = {op: "waive", item: {id: member.id}, version: member.version, revision, pending: member.pending, requestId: uid()};
+  $id("waiver-summary").textContent = waiverText(
+    "For financial hardship only. Accept {paid} already paid as the full fee and waive the remaining {pending}. No new money will be recorded.", member);
+  $id("approve-waiver").textContent = waiverText("Approve {pending} waiver", member);
+  $id("waiver-member").textContent = member.label + " · ID " + member.id.slice(-6);
+  error.textContent = "";
+  form.reset();
+  dialog.onclose = () => { form.reset(); form.onsubmit = null; };
+  dialog.oncancel = event => { if (busy) event.preventDefault(); };
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (busy) return;
+    setBusy(true);
+    for (const el of form.querySelectorAll("button")) el.disabled = true;
+    try {
+      if (!canManageRecords() || token !== sessionToken) throw Error("Enable Data Sync");
+      if (snapshot.revision !== revision) throw Error("Entry changed on another device. Refresh and review.");
+      if (drafts().some(c => c.item.id === member.id || c.item.member === member.id ||
+          member.history.some(r => r.id === c.item.id))) throw Error("Review the existing local change first.");
+      // Never pass the password or an approval through the offline draft queue.
+      const response = request("report-sync", {change, password: password.value});
+      password.value = "";
+      const data = await response;
+      if (!active() || token !== sessionToken) return;
+      dialog.close();
+      $id("editor").close();
+      preview = false;
+      accept(data);
+      message(waiverText("{pending} waived. Membership fee settled.", member));
+      if (activityToken && $id("activity").open) await loadActivity();
+    } catch (e) {
+      password.value = "";
+      const reason = e.message === "Incorrect activity password." ? "Incorrect special password."
+        : e.message === "Activity password is not configured." ? "Special password is not configured." : e.message;
+      error.textContent = tr(reason);
+    } finally {
+      setBusy(false);
+      for (const el of form.querySelectorAll("button")) el.disabled = false;
+    }
+  };
+  dialog.showModal();
+}
+
 function edit(kind, row = null, memberId = "", due = null) {
   if (["Expense", "Member"].includes(kind) && row && !canManageRecords()) return;
   const form = $id("entry"),
@@ -1771,6 +1837,18 @@ function edit(kind, row = null, memberId = "", due = null) {
     }
   }
   build();
+  const waiverButton = $id("waive-fee");
+  waiverButton.hidden = !(kind === "Membership" && due && willSync && canManageRecords() &&
+    due.paid > 0 && due.pending > 0 && !due.waived);
+  waiverButton.onclick = null;
+  if (!waiverButton.hidden) {
+    waiverButton.textContent = waiverText("Financial hardship · Waive {pending} instead", due);
+    const revision = snapshot.revision;
+    form.elements.namedItem("member").addEventListener("change", () => {
+      waiverButton.hidden = form.elements.namedItem("member").value !== due.id;
+    });
+    waiverButton.onclick = () => openWaiver(due, formToken, revision);
+  }
   $id("title").textContent = due ? tr("Record payment") + " · " + due.label : tr((row ? "Edit " : "Add ") + originalKind);
   $id("notice").textContent = willSync
     ? tr("This will update the official report.")

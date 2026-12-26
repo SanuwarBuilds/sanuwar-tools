@@ -191,3 +191,40 @@ test("donor profiles separate names and count only linked installments or excess
   assert.equal(profile(report, "a").history.reduce((sum, r) => sum + r.amount, 0), 20000);
   assert.equal(profile(report, "missing"), null);
 });
+
+test("a hardship waiver settles the fee without inventing receipts or a donor", () => {
+  const approved = { ...member, waived: 50000 };
+  const rows = [approved, payment(200), payment(300, "q")];
+  const s = calculate(rows);
+  assert.equal(s.people.length, 1);
+  assert.equal(s.full, 1);
+  assert.equal(s.people[0].status, "Fully Paid");
+  assert.equal(s.waived, 50000);
+  assert.equal(s.expected, 50000);
+  assert.equal(s.pending, 0);
+  assert.equal(s.received, 50000);
+  assert.equal(s.balance, 50000);
+  assert.equal(s.fees, 50000);
+  assert.equal(s.cash, 0);
+  assert.equal(s.online, 50000);
+  assert.equal(s.ledger.length, 2);
+  assert.equal(s.donorRows.length, 0);
+  assert.equal(calculate([approved, payment(200)]).pending, 30000);
+  const later = calculate([...rows, payment(100, "extra")]);
+  assert.equal(later.extra, 10000);
+  assert.equal(later.received, 60000);
+  assert.equal(later.fees, 50000);
+});
+
+test("flexible waivers settle only the remaining fee, including paise", () => {
+  for (const amount of [20000, 80000, 90000, 99999]) {
+    const waived = 100000 - amount;
+    const s = calculate([{ ...member, waived }, { ...payment(0), amount }]);
+    assert.equal(s.fees, amount);
+    assert.equal(s.balance, amount);
+    assert.equal(s.waived, waived);
+    assert.equal(s.pending, 0);
+    assert.equal(s.full, 1);
+    assert.equal(s.extra, 0);
+  }
+});

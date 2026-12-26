@@ -814,8 +814,8 @@ def authorize_report():
     return {"token": token, "seconds": expiry - int(time.time())}
 
 
-@bp.post("/activity-authorize")
-def authorize_activity():
+def verify_activity_password():
+    # Commit failed attempts before returning a password error.
     with db.transaction(database(), True) as c:
         require(report_access(c)[0], "Enable Data Sync", 403)
         expected = os.environ.get("KAWADANGA_ACTIVITY_HASH", "")
@@ -825,6 +825,11 @@ def authorize_activity():
             c, "activity:" + address, g.b.get("password"), expected, activity=True
         )
     require(accepted, "Incorrect activity password.", 403)
+
+
+@bp.post("/activity-authorize")
+def authorize_activity():
+    verify_activity_password()
     token = secrets.token_urlsafe(32)
     sync, expiry = session["kawadanga_access"][:2]
     session["activity_access"] = [sync, hashlib.sha256(token.encode()).hexdigest(), min(expiry, int(time.time()) + 300)]
@@ -858,12 +863,16 @@ def describe_expense():
 
 @bp.post("/report-sync")
 def sync_report():
+    change = g.b.get("change")
+    waiver = isinstance(change, dict) and change.get("op") == "waive"
+    if waiver:
+        # Require a fresh password for each approval, without unlocking history.
+        verify_activity_password()
     with db.transaction(database(), True) as c:
         role, user = report_access(c, writing=True)
-        change = g.b.get("change")
         if isinstance(change, dict) and change.get("op") == "restore":
             require_activity(c)
-        kawadanga.save(c, change, user, role)
+        kawadanga.save(c, change, user, role, waiver_authorized=waiver)
         if "kawadanga_access" not in session:
             return jsonify(kawadanga.feed(c))
         return jsonify(kawadanga.feed(c, role, user))

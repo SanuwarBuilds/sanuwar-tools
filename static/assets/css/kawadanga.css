@@ -324,6 +324,20 @@ header {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 8px;
 }
+#waive-fee {
+  width: 100%;
+  margin: 0 0 14px;
+  background: #fff3dd;
+  color: #783b05;
+  border: 1px solid #d9a663;
+  border-radius: 10px;
+  padding: 11px;
+}
+#waiver { max-width: min(420px, 94vw); }
+#waiver-member { display: block; overflow-wrap: anywhere; color: inherit; }
+#waiver-error { color: #bf3123; }
+.dark #waiver-error { color: #ffaaa1; }
+#approve-waiver { width: 100%; }
 #all-members-pdf {
   grid-column: 1 / -1;
   display: flex;

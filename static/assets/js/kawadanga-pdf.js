@@ -419,7 +419,8 @@ async function exportLedger(s, data, mode) {
             ctx.font = "bold 12px Arial, Assamese, sans-serif";
             const amountWidth = allMembers ? 100 : Math.min(64, ctx.measureText(pending).width);
             const nameWidth = width - 42 - amountWidth;
-            const name = displayName(batch[i]);
+            const name = displayName(batch[i]) + (allMembers && batch[i].waived
+              ? " · " + translate("Fee waived") + " " + money(batch[i].waived) : "");
             const nameSize = allMembers ? 12 : 14;
             const lines = wrap(name, nameWidth + 12, nameSize, true);
             if (lines.length === 1 || (!donorPending && ctx.measureText(name).width <= nameWidth * 1.15)) {
@@ -489,6 +490,10 @@ async function exportLedger(s, data, mode) {
       text(count, x, y + 18, 17, true);
     });
     y += 53;
+    if (s.waived) {
+      text(translate("Fee waived") + " · " + money(s.waived), 32, y, 11, true, muted);
+      y += 20;
+    }
     const due = [...s.people, ...s.promises].filter((r) => r.pending > 0);
     await list("Pending payments", [
       ["Name", 40, 191], ["Type", 235, 98], ["Paid", 433, 94, true],
@@ -577,15 +582,16 @@ async function exportLedger(s, data, mode) {
       s.people.map((m, i) => [
         i + 1,
         label(m),
-        money(initialFee),
+        money(m.required),
         money(m.paid),
         money(m.fee),
         money(m.pending),
         money(m.excess),
-        translate(m.status),
+        translate(m.status) + (m.waived ? "\n" + translate("Fee waived") + " " + money(m.waived) : ""),
       ]),
     );
     await summary([
+      ...(s.waived ? [["Fee waived", money(s.waived)]] : []),
       ["Expected", money(s.expected)],
       ["Collected fees", money(s.fees)],
       ["Pending", money(s.pending)],

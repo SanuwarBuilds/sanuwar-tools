@@ -11,10 +11,10 @@
 <meta name="theme-color" content="#115c49">
 <script src="/assets/js/kawadanga-install.js?v=1"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=44">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=45">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=60"></script>
+<script defer src="/assets/js/{{ script }}.js?v=63"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -151,8 +151,17 @@
 <p id="install-desktop" hidden>In Chrome or Edge, look for the install icon in the address bar. In Safari on Mac, choose File → Add to Dock.</p>
 <p>Connect to the internet to load the latest report. Sync any local drafts before switching to the app.</p>
 </dialog>
+<dialog id="waiver" aria-labelledby="waiver-title"><form id="waiver-form">
+<div class="bar"><h2 id="waiver-title">Special fee waiver</h2><button type="button" data-close aria-label="Close">×</button></div>
+<strong id="waiver-member"></strong>
+<p id="waiver-summary"></p>
+<label>Special password<input id="waiver-password" type="password" autocomplete="off" required maxlength="128"></label>
+<p role="alert" id="waiver-error"></p>
+<button id="approve-waiver" class="primary" type="submit"></button>
+</form></dialog>
 <dialog id="editor"><form id="entry">
 <div class="bar"><h2 id="title"></h2><button type="button" data-close aria-label="Close">×</button></div>
+<button type="button" id="waive-fee" hidden></button>
 <div id="fields" class="fields"></div>
 <p id="notice"></p><button class="primary" id="save">Save</button>
 </form></dialog>
