@@ -28,6 +28,7 @@ from werkzeug.exceptions import BadRequest
 import security
 
 from . import accounts, expense_ai, kawadanga
+from . import personal_sync as ps
 from . import store as db
 from .ledger import (
     ADMIN,
@@ -111,6 +112,7 @@ def authenticate():
         "jalsa.sync_report",
         "jalsa.describe_expense",
         "jalsa.cashbook_history",
+        "jalsa.sync_admin",
         "jalsa.cashbook_activity",
         "jalsa.delete_activity",
         "jalsa.authorize_activity",
@@ -148,7 +150,7 @@ def signin():
         "Check your login or setup code. After five failed attempts, wait 15 minutes.",
         403,
     )
-    session.pop("kawadanga_access", None)
+    close_report()
     session.update(
         jalsa_user=user,
         jalsa_signed_at=int(time.time()),
@@ -159,7 +161,7 @@ def signin():
 
 @bp.post("/logout")
 def logout():
-    session.pop("kawadanga_access", None)
+    close_report()
     session.pop("jalsa_user", None)
     session.pop("jalsa_signed_at", None)
     session["csrf_token"] = secrets.token_urlsafe(32)
@@ -742,9 +744,18 @@ def report_access(c, *, writing=False):
     if (
         len(access) == 4
         and access[1] > time.time()
-        and access[2].startswith("pin:")
+        and access[2].startswith(("pin:", "personal:"))
         and hmac.compare_digest(access[0], request.headers.get("X-Jalsa-Sync", ""))
     ):
+        data = ps.state(c)
+        personal = (
+            ps.actor(data, access[2][9:])
+            if data and access[2].startswith("personal:")
+            else None
+        )
+        if (data or access[2].startswith("personal:")) and not personal:
+            require(not writing, "Turn on Data Sync again to publish.", 403)
+            return "", None
         if access[3]:
             require(
                 writing
@@ -755,6 +766,14 @@ def report_access(c, *, writing=False):
             )
             session.pop("kawadanga_access", None)
         user = report_user()
+        if personal:
+            # Keep private finance exports and legacy classification committee-only.
+            committee_admin = (
+                personal["id"] == ps.OWNER
+                and user
+                and kawadanga.permission(c, user) == ADMIN
+            )
+            return (ADMIN if committee_admin else TREASURER), personal
         if user and kawadanga.permission(c, user) == ADMIN:
             return ADMIN, user
         return TREASURER, {"id": access[2], "name": "Sync " + access[2][4:12]}
@@ -776,12 +795,19 @@ def report_receipt(key):
         if expense_id is not None:
             # Only the current bill of a published expense is public.
             require(valid_id(expense_id), "Receipt unavailable", 404)
-            expense = db.one(c, db.records, id="kj-" + expense_id,
-                             event=kawadanga.EVENT, status="Published")
+            expense = db.one(
+                c,
+                db.records,
+                id="kj-" + expense_id,
+                event=kawadanga.EVENT,
+                status="Published",
+            )
             require(
-                expense and expense["data"].get("kind") == "Expense"
+                expense
+                and expense["data"].get("kind") == "Expense"
                 and expense["data"].get("bill") == key,
-                "Receipt unavailable", 404,
+                "Receipt unavailable",
+                404,
             )
         else:
             require(report_access(c)[0], "Access denied", 403)
@@ -792,62 +818,131 @@ def report_receipt(key):
         )
 
 
+def close_report():
+    session.pop("activity_access", None)
+    access = session.pop("kawadanga_access", None)
+    if access and access[2].startswith("personal:"):
+        with db.transaction(database(), True) as c:
+            data = ps.state(c)
+            if data:
+                ps.close(c, data, access[2][9:], "Signed out")
+
+
 @bp.post("/report-authorize")
 def authorize_report():
-    session.pop("activity_access", None)
-    session.pop("kawadanga_access", None)
+    close_report()
     code = g.b.get("code")
     if code is None:
         return {"ok": True}
-    expected = os.environ.get("KAWADANGA_PIN_HASH", "")
-    require(expected.startswith("scrypt:"), "Sync is not configured.", 503)
-    address = hashlib.sha256((request.remote_addr or "unknown").encode()).hexdigest()
-    with db.transaction(database(), True) as c:
-        accepted = kawadanga.authorize(c, "ip:" + address, code, expected)
-    require(accepted, "Incorrect code. Drafts are still on this device.", 403)
-    token = secrets.token_urlsafe(32)
-    expiry = int(time.time()) + 900
     publish_id = g.b.get("publishId")
     require(publish_id is None or valid_id(publish_id))
-    actor = session.setdefault("cashbook_device", "pin:" + db.ident())
+    address = hashlib.sha256((request.remote_addr or "unknown").encode()).hexdigest()
+    device = session.setdefault("cashbook_device", "pin:" + db.ident())
+    expiry = int(time.time()) + 900
+    with db.transaction(database(), True) as c:
+        data = ps.state(c)
+        if data:
+            agent = next(
+                (
+                    a
+                    for a in (
+                        "iPhone",
+                        "iPad",
+                        "Android",
+                        "Windows",
+                        "Macintosh",
+                        "Linux",
+                    )
+                    if a in request.user_agent.string
+                ),
+                "Browser",
+            )
+            sid = ps.login(
+                c, data, "ip:" + address, code, device, agent, expiry, bool(publish_id)
+            )
+            accepted = bool(sid)
+            actor = "personal:" + (sid or "")
+        else:
+            expected = os.environ.get("KAWADANGA_PIN_HASH", "")
+            require(expected.startswith("scrypt:"), "Sync is not configured.", 503)
+            accepted = kawadanga.authorize(c, "ip:" + address, code, expected)
+            actor = device
+    require(accepted, "Incorrect code. Drafts are still on this device.", 403)
+    token = secrets.token_urlsafe(32)
     session["kawadanga_access"] = [token, expiry, actor, publish_id]
     return {"token": token, "seconds": expiry - int(time.time())}
 
 
-def verify_activity_password():
+def verify_activity_password(*, history=False):
     # Commit failed attempts before returning a password error.
     with db.transaction(database(), True) as c:
-        require(report_access(c)[0], "Enable Data Sync", 403)
+        role, user = report_access(c)
+        require(role, "Enable Data Sync", 403)
+        if "sessionId" in user:
+            require(
+                user["id"] == ps.OWNER or (not history and "waive" in user["rights"]),
+                "Permission denied.",
+                403,
+            )
         expected = os.environ.get("KAWADANGA_ACTIVITY_HASH", "")
-        require(expected.startswith("scrypt:"), "Activity password is not configured.", 503)
-        address = hashlib.sha256((request.remote_addr or "unknown").encode()).hexdigest()
+        require(
+            expected.startswith("scrypt:"), "Activity password is not configured.", 503
+        )
+        address = hashlib.sha256(
+            (request.remote_addr or "unknown").encode()
+        ).hexdigest()
         accepted = kawadanga.authorize(
             c, "activity:" + address, g.b.get("password"), expected, activity=True
         )
+        if not accepted and "sessionId" in user:
+            ps.audit(c, user, "Failed password")
     require(accepted, "Incorrect activity password.", 403)
 
 
 @bp.post("/activity-authorize")
 def authorize_activity():
-    verify_activity_password()
+    verify_activity_password(history=True)
     token = secrets.token_urlsafe(32)
     sync, expiry = session["kawadanga_access"][:2]
-    session["activity_access"] = [sync, hashlib.sha256(token.encode()).hexdigest(), min(expiry, int(time.time()) + 300)]
+    session["activity_access"] = [
+        sync,
+        hashlib.sha256(token.encode()).hexdigest(),
+        min(expiry, int(time.time()) + 300),
+    ]
     return {"token": token}
 
 
 def require_activity(c):
     role, user = report_access(c)
     require(role, "Access denied", 403)
+    require(
+        "sessionId" not in user or user["id"] == ps.OWNER, "Permission denied.", 403
+    )
     grant = session.get("activity_access")
     supplied = request.headers.get("X-Jalsa-Activity", "")
     require(
-        grant and grant[0] == session["kawadanga_access"][0]
+        grant
+        and grant[0] == session["kawadanga_access"][0]
         and grant[2] > time.time()
-        and hmac.compare_digest(grant[1], hashlib.sha256(supplied.encode()).hexdigest()),
-        "Unlock activity history.", 403,
+        and hmac.compare_digest(
+            grant[1], hashlib.sha256(supplied.encode()).hexdigest()
+        ),
+        "Unlock activity history.",
+        403,
     )
     return user
+
+
+@bp.route("/cashbook-access", methods=["GET", "POST"])
+def sync_admin():
+    writing = request.method == "POST"
+    with db.transaction(database(), writing) as c:
+        owner = require_activity(c)
+        require(owner["id"] == ps.OWNER and "sessionId" in owner, "Owner only.", 403)
+        if writing:
+            ps.manage(c, owner, g.b)
+            return {"ok": True}
+        return jsonify(ps.review(c))
 
 
 @bp.post("/expense-description")
@@ -856,8 +951,11 @@ def describe_expense():
     with db.transaction(database()) as c:
         role, user = report_access(c)
         require(role in (ADMIN, TREASURER), "Enable Data Sync", 403)
-    require(not security.limited(("expense-ai", user["id"]), maximum=10, window=60),
-            "Try later", 429)
+    require(
+        not security.limited(("expense-ai", user["id"]), maximum=10, window=60),
+        "Try later",
+        429,
+    )
     return jsonify(expense_ai.generate(g.b))
 
 
@@ -874,6 +972,8 @@ def sync_report():
             require_activity(c)
         kawadanga.save(c, change, user, role, waiver_authorized=waiver)
         if "kawadanga_access" not in session:
+            if "sessionId" in user:
+                ps.close(c, ps.state(c), user["sessionId"], "Published once")
             return jsonify(kawadanga.feed(c))
         return jsonify(kawadanga.feed(c, role, user))
 
@@ -885,12 +985,22 @@ def delete_activity():
         user = require_activity(c)
         key = g.b.get("activityId")
         require(valid_id(key))
-        query = sa.select(db.audit.c.id).filter_by(id=key, event=kawadanga.EVENT).where(
-            db.audit.c.details["version"].as_integer().is_not(None),
-            kawadanga.visible_activity(),
+        query = (
+            sa.select(db.audit.c.id)
+            .filter_by(id=key, event=kawadanga.EVENT)
+            .where(
+                db.audit.c.details["version"].as_integer().is_not(None),
+                kawadanga.visible_activity(),
+            )
         )
         require(c.execute(query).first(), "Activity unavailable", 404)
-        db.log(c, kawadanga.EVENT, user, "RemoveActivity", {"removedActivity": key})
+        db.log(
+            c,
+            kawadanga.EVENT,
+            user,
+            "RemoveActivity",
+            {"removedActivity": key, "sessionId": user.get("sessionId", "")},
+        )
     return {"ok": True}
 
 

@@ -11,10 +11,10 @@
 <meta name="theme-color" content="#115c49">
 <script src="/assets/js/kawadanga-install.js?v=3"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=50">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=51">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
-{% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga'] %}
-<script defer src="/assets/js/{{ script }}.js?v=63"></script>
+{% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga','kawadanga-access'] %}
+<script defer src="/assets/js/{{ script }}.js?v=64"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -128,6 +128,8 @@
 <button class="primary">Unlock history</button>
 </form>
 <div id="activity-body" hidden>
+<div id="access-panel" hidden></div>
+<div id="recovery">
 <div class="filters">
 <button id="activity-all" aria-pressed="true">All changes</button>
 <button id="activity-deleted" aria-pressed="false">Deleted entries</button>
@@ -137,6 +139,7 @@
 <p id="activity-note" role="status"></p>
 <div id="activity-list"></div>
 <button id="activity-more" hidden>Load more</button>
+</div>
 </div>
 </details>
 <div class="quick list-downloads">

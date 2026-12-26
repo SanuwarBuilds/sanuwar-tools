@@ -46,7 +46,7 @@ def guard(c, uid, code, new=None):
     if new is not None:
         require(numeric(new) and new != code, "Enter a different six-digit code")
         c.execute(
-            db.security.update().values(
+            db.security.update().filter_by(id="global").values(
                 digest=generate_password_hash(new, method="scrypt")
             )
         )

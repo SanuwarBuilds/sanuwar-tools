@@ -114,7 +114,7 @@ def transaction(db, write=False):
                 "SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY"
             )
         if write:
-            c.execute(sa.select(security.c.id).with_for_update()).one()
+            c.execute(sa.select(security.c.id).filter_by(id="global").with_for_update()).one()
         yield c
 
 

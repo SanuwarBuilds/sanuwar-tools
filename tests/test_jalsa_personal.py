@@ -1,0 +1,228 @@
+"""Only disposable local SQLite accounts and financial entries."""
+
+import os
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from sqlalchemy.exc import DBAPIError
+from werkzeug.security import generate_password_hash
+
+from app import app
+from jalsa import personal_sync as ps
+from jalsa import store as db
+
+ROOT = "/jalsa-management/"
+
+
+class AccessTest(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        url = "sqlite:///" + temp.name + "/dummy.db"
+        self.engine = db.engine(url)
+        self.addCleanup(self.engine.dispose)
+        db.migrate(self.engine)
+        db.initialize(self.engine, "dummy@example.test", "111112")
+        for target, values in [
+            (app.config, {"TESTING": True, "JALSA_DATABASE_URL": url}),
+            (
+                os.environ,
+                {
+                    "KAWADANGA_ACTIVITY_HASH": generate_password_hash("dummy secret"),
+                    "KAWADANGA_PIN_HASH": generate_password_hash("111113"),
+                },
+            ),
+        ]:
+            mock = patch.dict(target, values)
+            mock.start()
+            self.addCleanup(mock.stop)
+        self.old = self.login("111113")
+        with db.transaction(self.engine, True) as c:
+            ps.activate(c, "Test owner", "123455")
+        self.owner = self.login("123455")
+        grant = self.send(
+            self.owner, "activity-authorize", {"password": "dummy secret"}
+        )
+        self.owner[1]["X-Jalsa-Activity"] = grant["token"]
+        self.manage("Add user", name="Moderator", rights=["add"], code="345677")
+        self.uid = self.review()["users"][1]["id"]
+
+    def login(self, code, status=200, client=None, **extra):
+        client = client or app.test_client()
+        with client.session_transaction() as session:
+            session["csrf_token"] = "dummy"
+        ctx = (client, {"X-CSRF-Token": "dummy"})
+        ctx[1]["X-Jalsa-Sync"] = self.send(
+            ctx, "report-authorize", dict(code=code, **extra), status
+        ).get("token", "")
+        return ctx
+
+    def send(self, ctx, path, body=None, status=200):
+        client, headers = ctx
+        r = client.open(
+            ROOT + path,
+            method="GET" if body is None else "POST",
+            json=body,
+            headers=headers,
+        )
+        self.assertEqual(r.status_code, status, r.json)
+        return r.json
+
+    def review(self):
+        return self.send(self.owner, "cashbook-access")
+
+    def manage(self, action, status=200, **kw):
+        self.send(
+            self.owner,
+            "cashbook-access",
+            dict(action=action, id=getattr(self, "uid", ""), **kw),
+            status,
+        )
+
+    def write(self, ctx, item, version=0, status=200, op="save", **extra):
+        change = {"requestId": db.ident(), "item": item, "version": version, "op": op}
+        change.update(extra)
+        return self.send(ctx, "report-sync", {"change": change}, status)
+
+    def test_revoke_reset_permissions(self):
+        self.assertFalse(self.send(self.old, "report-feed")["role"])
+        self.assertNotEqual(self.send(self.owner, "report-feed")["role"], "Super Admin")
+        self.login("111113", 403)
+        self.manage("Reset code", 400, code="123455")
+        m = self.login("345677")
+        self.send(m, "activity-authorize", {"password": "dummy secret"}, 403)
+        for path in ["cashbook-access", "cashbook-activity"]:
+            self.send(m, path, status=403)
+        self.send(m, "cashbook-activity/delete", {}, 403)
+        item = {"id": db.ident(), "kind": "Member", "label": "A"}
+        self.write(m, item)
+        self.write(m, {**item, "label": "B"}, 1, 403)
+        self.write(m, item, 1, 403, "delete")
+        self.manage("Permissions", rights=["edit"])
+        self.write(m, item, 1, 403)
+        m = self.login("345677")
+        self.write(m, {**item, "label": "B"}, 1)
+        self.manage("Force logout")
+        self.assertFalse(self.send(m, "report-feed")["role"])
+        m = self.login("345677")
+        self.manage("Reset code", code="444445")
+        self.write(m, item, 2, 403)
+        self.login("345677", 403)
+        m = self.login("444445")
+        self.manage("Disable")
+        self.write(m, item, 2, 403)
+        self.login("444445", 403)
+        self.manage("Enable")
+        self.assertFalse(self.send(m, "report-feed")["role"])
+        self.assertEqual(sum(s["changes"] for s in self.review()["sessions"]), 2)
+        self.assertNotIn("Moderator", str(self.send(self.old, "report-feed")))
+
+    def test_alerts_immutable_and_restore(self):
+        for _ in range(3):
+            self.login("000001", 403)
+        for i in range(2):
+            row = {
+                "id": db.ident(),
+                "date": "2026-12-20",
+                "label": "Test",
+                "kind": "Donation",
+                "amount": 10000,
+                "method": "Cash",
+            }
+            v = self.write(self.owner, row)["revision"]
+            row["amount"] = 15000
+            self.write(self.owner, row, v)
+            self.write(self.owner, row, v + 1, op="delete")
+        event = next(e for e in self.review()["events"] if e.get("version") == 6)
+        self.send(self.owner, "cashbook-activity/delete", {"activityId": event["id"]})
+        self.write(self.owner, {"id": row["id"]}, 6, op="restore", backup=event["id"])
+        audit = self.review()
+        self.assertTrue(
+            {
+                "Repeated failed codes",
+                "Multiple deletions",
+                "New device",
+                "Activity hidden",
+                "Amount changed",
+            }
+            <= {e.get("alert") for e in audit["events"]}
+        )
+        self.assertIn(event, audit["events"])
+        self.assertEqual(audit["sessions"][0]["changes"], 7)
+        for value in [
+            "scrypt:",
+            "dummy secret",
+            "000001",
+            self.owner[1]["X-Jalsa-Sync"],
+        ]:
+            self.assertNotIn(value, str(audit))
+        with self.assertRaises(DBAPIError), db.transaction(self.engine, True) as c:
+            c.execute(db.audit.delete().filter_by(event=ps.EVENT))
+
+    def test_logout_expiry_single(self):
+        client = self.login("345677")
+        self.send(client, "report-authorize", {})
+        rid = db.ident()
+        m = self.login("345677", publishId=rid)
+        item = {"id": db.ident(), "kind": "Member", "label": "B"}
+        self.write(m, item, status=403)
+        self.write(m, item, requestId=rid)
+        self.write(m, item, status=403, requestId=rid)
+        m = self.login("345677")
+        with (
+            patch("jalsa.personal_sync.time.time", return_value=20000000000),
+            db.transaction(self.engine) as c,
+        ):
+            states = {s["status"] for s in ps.review(c)["sessions"]}
+            self.assertTrue({"Expired", "Signed out", "Published once"} <= states)
+
+    def test_waiver_and_refund_are_separate(self):
+        from jalsa import sync
+
+        with db.transaction(self.engine, True) as c:
+            sync.guard(c, "committee", "111112", "111114")
+        self.manage("Permissions", rights=["waive", "refund"])
+        m = self.login("345677")
+        member = db.ident()
+        payment = {
+            "id": db.ident(),
+            "kind": "Membership",
+            "newMember": member,
+            "label": "Demo",
+            "amount": 90000,
+            "date": "2026-12-20",
+            "method": "Cash",
+        }
+        rev = self.write(self.owner, payment)["revision"]
+        change = {
+            "op": "waive",
+            "item": {"id": member},
+            "version": 1,
+            "revision": rev,
+            "pending": 10000,
+            "requestId": db.ident(),
+        }
+        self.send(m, "report-sync", {"change": change, "password": "wrong"}, 403)
+        self.send(m, "report-sync", {"change": change, "password": "dummy secret"})
+        self.send(m, "cashbook-access", status=403)
+        donation = {
+            "id": db.ident(),
+            "kind": "Donation",
+            "amount": 40000,
+            "date": "2026-12-20",
+            "method": "Cash",
+            "label": "Demo",
+        }
+        v = self.write(self.owner, donation)["revision"]
+        donation["amount"] = 35000
+        self.write(m, {**donation, "label": "Changed"}, v, 400, reason="Refund")
+        self.write(m, donation, v, reason="Refund")
+        events = [e for e in self.review()["events"] if e["uid"] == self.uid]
+        self.assertTrue(
+            {"Fee waived", "Failed password", "Amount changed"}
+            <= {e.get("alert") for e in events}
+        )
+        self.assertTrue(
+            any(e.get("memberLabel") == "Demo" for e in self.review()["events"])
+        )

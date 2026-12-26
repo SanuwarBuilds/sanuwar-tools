@@ -115,7 +115,7 @@ async function request(path, body) {
   if (!res.ok) {
     if (res.status === 403 && (path.startsWith("cashbook-") || body?.change?.op === "restore")) lockActivity();
     else if ([401, 403].includes(res.status) && path === "report-sync" &&
-             data.error !== "Incorrect activity password.") off();
+             data.error !== "Incorrect activity password." && data.error !== "Permission denied.") off();
     const error = new Error(data.error || "Request failed. Please retry.");
     if (path === "expense-description") {
       error.expenseHint = {
@@ -130,8 +130,8 @@ async function request(path, body) {
 }
 function accept(data) {
   if (data.role && !active()) return;
+  if (!data.role && token) { off(); return; }
   if (!snapshot || data.revision >= snapshot.revision) snapshot = data;
-  if (!data.role && token) off();
   render();
 }
 async function refresh() {
@@ -281,6 +281,8 @@ async function save(item, previous, op = "save", reason = "") {
   };
   const key = prefix + item.id;
   const send = active() && !previous?.local;
+  const right = reason === "Refund" ? "refund" : op === "delete" ? "delete" : previous ? "edit" : "add";
+  if (send && !allowedSync(right)) throw Error(tr("Permission denied."));
   if (
     previous?.local &&
     op === "delete" &&
@@ -460,6 +462,7 @@ function privateDetailsPrompt(body) {
   body.append(unlock);
 }
 
+const allowedSync = right => !snapshot?.personal || snapshot.rights.includes(right);
 const canManageRecords = () => active() && !!snapshot?.role;
 
 function renderExpenseProfile(body, entry, draft) {
@@ -496,7 +499,7 @@ function renderExpenseProfile(body, entry, draft) {
     } else summaryLine(body, title, value);
   }
   appendReceipt(body, entry);
-  if (!canManageRecords()) return true;
+  if (!canManageRecords() || !allowedSync("edit")) return true;
   const editExpense = button("Edit Expense", () => {
     if (!canManageRecords()) return;
     const current = entry.local ? entry : official.expenses.find(row => row.id === entry.id);
@@ -528,9 +531,10 @@ function memberActions(body, person) {
     if (canManageRecords()) deleteEntry(person);
   });
   remove.disabled = memberHasPayments(person.id);
-  controls.append(rename, remove);
+  if (allowedSync("edit")) controls.append(rename);
+  if (allowedSync("delete")) controls.append(remove);
   body.append(controls);
-  if (remove.disabled)
+  if (remove.disabled && allowedSync("delete"))
     body.append(node("p", tr("This member has linked payments and cannot be deleted.")));
 }
 
@@ -860,7 +864,7 @@ function actions(row) {
   menu.append(button("View Details", () => details(row)));
   const writable = row.local || snapshot?.role;
   if (
-    writable &&
+    writable && (row.local || allowedSync("refund")) &&
     !row.deleted && row.amount > 0 &&
     ["Donation", "Membership"].includes(row.kind)
   ) {
@@ -913,10 +917,10 @@ function actions(row) {
     edit(row.kind, row),
   );
   editAction.disabled =
-    !writable || (legacy && snapshot?.role !== "Super Admin");
+    !writable || (!row.local && !allowedSync("edit")) || (legacy && snapshot?.role !== "Super Admin");
   if (!row.deleted && (!["Expense", "Member"].includes(row.kind) || canManageRecords()))
     menu.append(editAction);
-  if (!row.deleted && (row.kind !== "Member" || canManageRecords())) {
+  if (!row.deleted && (row.local || allowedSync("delete")) && (row.kind !== "Member" || canManageRecords())) {
     const remove = button("Delete Entry", () => deleteEntry(row));
     if (!writable) remove.textContent = tr("Delete Entry (PIN)");
     menu.append(remove);
@@ -1838,7 +1842,7 @@ function edit(kind, row = null, memberId = "", due = null) {
   }
   build();
   const waiverButton = $id("waive-fee");
-  waiverButton.hidden = !(kind === "Membership" && due && willSync && canManageRecords() &&
+  waiverButton.hidden = !(kind === "Membership" && due && willSync && canManageRecords() && allowedSync("waive") &&
     due.paid > 0 && due.pending > 0 && !due.waived);
   waiverButton.onclick = null;
   if (!waiverButton.hidden) {
@@ -2025,6 +2029,8 @@ const deletedOnly = () => $id("activity-deleted").getAttribute("aria-pressed") =
 function updateActivity() {
   const synced = active() && !!snapshot?.role;
   const enabled = synced && !!activityToken;
+  $id("activity").hidden = !!snapshot?.personal && !snapshot.owner;
+  window.updateSyncPanel?.(enabled && snapshot?.owner && $id("activity").open);
   $id("unlock-activity").hidden = synced;
   $id("activity-login").hidden = !synced || enabled;
   $id("activity-body").hidden = !enabled;
@@ -2089,7 +2095,7 @@ async function deleteActivity(entry, line) {
   setBusy(true);
   try {
     await request("cashbook-activity/delete", {activityId: entry.activityId});
-    if (grant === activityToken) await loadActivity();
+    if (grant === activityToken) { await loadActivity(); window.refreshSyncPanel?.(); }
   } catch (error) {
     if (grant === activityToken) activityNote.textContent = tr(error.message);
   } finally {
@@ -2178,8 +2184,8 @@ function subscribe() {
 }
 subscribe();
 setInterval(() => {
-  if (!connected && !document.hidden && !busy) refresh();
+  if ((!connected || snapshot?.personal) && !document.hidden && !busy) refresh();
 }, 5000);
 setInterval(() => {
-  if (connected && !document.hidden && !busy) refresh();
+  if (connected && !snapshot?.personal && !document.hidden && !busy) refresh();
 }, 60000);

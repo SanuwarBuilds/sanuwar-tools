@@ -116,7 +116,7 @@ def authorize(c, identity, code, expected, *, activity=False):
     if (
         isinstance(code, str)
         and (1 <= len(code) <= 128 if activity else re.fullmatch("[0-9]{6}", code))
-        and check_password_hash(expected, code)
+        and (expected(code) if callable(expected) else check_password_hash(expected, code))
     ):
         return True
     state["attempts"] += 1
@@ -168,6 +168,15 @@ def feed(c, role="", user=None):
         "entries": rows,
         "revision": event["revision"] if event else 0,
         "role": role,
+        **(
+            {
+                "personal": True,
+                "rights": user["rights"],
+                "owner": user["id"] == "sync-owner",
+            }
+            if user and "sessionId" in user
+            else {}
+        ),
         "actor": user["name"] if role else "",
         "asOf": int(time.time()),
     }
@@ -372,6 +381,24 @@ def save(c, change, user, role, *, waiver_authorized=False):
         409,
     )
     old = existing["data"] if existing else {}
+    if "sessionId" in user and user["id"] != "sync-owner":
+        right = ("edit" if old else "add") if op == "save" else op
+        if change.get("reason") == "Refund":
+            right = "refund"
+            # A refund cannot be used to rewrite other fields.
+            clean = {
+                k: v
+                for k, v in old.items()
+                if k
+                not in ("createdBy", "modifiedBy", "createdAt", "modifiedAt", "amount")
+            }
+            require(
+                {k: v for k, v in item.items() if k != "amount"} == clean,
+                "Invalid refund.",
+            )
+        if op == "save" and not item.get("member") and item.get("kind") == "Membership":
+            require("add" in user["rights"], "Permission denied.", 403)
+        require(right in user["rights"], "Permission denied.", 403)
     if op == "waive":
         require(set(item) == {"id"} and old.get("kind") == "Member")
         require(type(change["revision"]) is int and change["revision"] == revision,
@@ -414,6 +441,7 @@ def save(c, change, user, role, *, waiver_authorized=False):
 
     now = int(time.time())
     actor = user["name"]
+    member_snapshot = None
     if old.get("kind") == "Income" and op in ("delete", "restore"):
         # Reverse the stored entry without classifying it or changing its amount.
         require(role in (ADMIN, TREASURER), "Authorisation required.", 403)
@@ -492,6 +520,7 @@ def save(c, change, user, role, *, waiver_authorized=False):
                     "Publish the member record first.",
                     409,
                 )
+            member_snapshot = member.get("data", member)
             item.pop("phone", None)
             item.pop("village", None)
             item.pop("label", None)
@@ -521,7 +550,18 @@ def save(c, change, user, role, *, waiver_authorized=False):
         EVENT,
         user,
         "Refund" if change.get("reason") == "Refund" else op,
-        {"before": old, "after": item, "version": revision, "reversed": op == "delete"},
+        {
+            "before": old,
+            "after": item,
+            "version": revision,
+            "reversed": op == "delete",
+            **(
+                {"linkedMember": member_snapshot}
+                if member_snapshot and "sessionId" in user
+                else {}
+            ),
+            **({"sessionId": user["sessionId"]} if "sessionId" in user else {}),
+        },
         modules=[item["kind"]],
         count=1,
     )

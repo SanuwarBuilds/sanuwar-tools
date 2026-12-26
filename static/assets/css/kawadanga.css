@@ -1293,3 +1293,20 @@ header button { white-space: nowrap; }
 @keyframes launch-shine { to { background-position: 0 0; } }
 @keyframes launch-sweep { from { left: 0; opacity: 0; } 50% { opacity: 1; } to { left: 96%; opacity: 0; } }
 @keyframes launch-dust { from { opacity: 0; } 30% { opacity: 1; } to { opacity: 0; transform: translate(5px,-13px); } }
+
+/* Owner-only sync review */
+#access-panel {padding: 8px 0 14px; font-size: 13px; overflow-wrap: anywhere}
+#access-panel .audit-row {display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+#access-panel button {border:1px solid var(--line);padding:6px 10px;border-radius:10px;font-size:13px;min-height:36px;white-space:normal}
+#access-panel [aria-pressed=true] {background:var(--green);color:white}
+#access-panel .audit-list {max-height:57vh;overflow:auto;overscroll-behavior:contain}
+#access-panel .audit-card {padding:9px 10px;border-block-start:1px solid var(--line);border-inline-start:3px solid var(--green);margin:7px 0}
+#access-panel [data-level=red] {border-inline-start-color:#d03c35;background:#ed49320e}
+#access-panel [data-level=orange] {border-inline-start-color:#da911f;background:#f8b41c13}
+#access-panel .audit-name {border:none;padding:0;text-decoration:underline;text-underline-offset:3px;font-size:15px;min-height:28px}
+#access-panel small {display:block}
+#access-panel summary {cursor:pointer;display:list-item;font-weight:600;min-height:30px;padding:6px 0}
+#access-panel details div {padding:4px 0;border-top:1px dotted var(--line)}
+#access-panel .audit-form {display:grid;gap:8px;padding:10px 2px}
+#access-panel .audit-form label {display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+#access-panel input[type=checkbox] {width:18px;height:18px;min-height:18px}
