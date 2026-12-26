@@ -370,8 +370,8 @@ async function exportLedger(s, data, mode) {
         return;
       }
       if (donorPending) {
-        // Two columns of 25 fixed-height rows, read down each column.
-        const perColumn = 25, rowHeight = 26;
+        // Two columns of 30 fixed-height rows, read down each column.
+        const perColumn = 30, rowHeight = 21.7;
         for (let first = 0; first < records.length; first += perColumn * 2) {
           if (first) {
             await flush();
@@ -386,16 +386,18 @@ async function exportLedger(s, data, mode) {
             const row = i % perColumn;
             if (!row) {
               fill(x, y, width, 26, "#e5efe9");
-              text(translate("Name"), x + 6, y + 6, 11, true, green);
-              fit(translate("Pending"), right, y + 6, 76, 11, green, true);
+              text("#", x + 10, y + 6, 11, true, green);
+              text(translate("Name"), x + 30, y + 6, 11, true, green);
+              fit(translate("Pending"), right, y + 6, 64, 11, green, true);
             }
             const top = y + 26 + row * rowHeight;
             if (row % 2) fill(x, top, width, rowHeight, "#f6f9f7");
-            const nameWidth = width - 94;
+            fit(String(first + i + 1), x + 23, top + 5, 21, 10, muted, true, false);
+            const nameWidth = width - 106;
             const name = displayName(batch[i]);
             const lines = wrap(name, nameWidth + 12, 12, true);
             if (lines.length === 1) {
-              text(name, x + 6, top + 6, 12);
+              text(name, x + 30, top + 4, 12);
             } else {
               // Split the original name only at a word or grapheme boundary.
               const split = lines.length === 2 ? lines[0].length :
@@ -404,10 +406,10 @@ async function exportLedger(s, data, mode) {
                     (name[index] === " " ? 0 : name.length / 5);
                   return score(part.index) < score(best) ? part.index : best;
                 }, lines[0].length);
-              fit(name.slice(0, split), x + 6, top + 1, nameWidth, 10, navy, false, false);
-              fit(name.slice(split).trimStart(), x + 6, top + 13, nameWidth, 10, navy, false, false);
+              fit(name.slice(0, split), x + 30, top + 0.5, nameWidth, 9, navy, false, false);
+              fit(name.slice(split).trimStart(), x + 30, top + 11, nameWidth, 9, navy, false, false);
             }
-            fit(money(batch[i].pending), right, top + 6, 76, 12, amber, true);
+            fit(money(batch[i].pending), right, top + 4, 64, 12, amber, true);
             fill(x, top + rowHeight - 0.6, width, 0.6, "#d6e1db");
           }
           y += 26 + Math.min(batch.length, perColumn) * rowHeight;
