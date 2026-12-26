@@ -273,9 +273,11 @@ async function exportLedger(s, data, mode) {
   }
 
   // Keep the everyday report separate from the full registers and audit IDs.
+  const allMembers = mode === "all-members-pdf";
   const memberPending = mode === "member-pending-pdf";
   const donorPending = mode === "donor-pending-pdf";
   const pendingList = memberPending || donorPending;
+  const numberedList = pendingList || allMembers;
   const donorList = mode === "donor-received-pdf";
   async function simpleReport() {
     const day = (date) => date.split("-").reverse().join("/");
@@ -292,10 +294,10 @@ async function exportLedger(s, data, mode) {
       ctx.textAlign = "left";
     }
     function section(title, total = "") {
-      const size = donorPending ? 13 : 16;
+      const size = numberedList ? 13 : 16;
       fit(translate(title), 32, y, total ? 300 : 531, size, green);
       if (total) fit(total, 563, y, 220, size, amber, true);
-      y += donorPending ? 22 : 27;
+      y += numberedList ? 22 : 27;
     }
     function breakdown(x, title, rows, color) {
       text(translate(title), x, y, 14, true, color);
@@ -356,29 +358,46 @@ async function exportLedger(s, data, mode) {
       y += 20;
     }
 
-    fit(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 531, donorPending ? 16 : 21, navy);
-    y += donorPending ? 24 : 33;
-    if (pendingList || donorList) {
-      const title = memberPending ? "Pending member fees" : donorPending ? "Pending donations" : "Donations received";
-      const sourceRows = memberPending ? s.people : s.donorRows;
+    fit(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 531, numberedList ? 16 : 21, navy);
+    y += numberedList ? 24 : 33;
+    if (numberedList || donorList) {
+      const title = allMembers ? "All members" : memberPending ? "Pending member fees" : donorPending ? "Pending donations" : "Donations received";
+      const sourceRows = memberPending || allMembers ? registeredMembers(s.people) : s.donorRows;
       const records = pendingList ? sourceRows.filter(r => r.pending > 0) : sourceRows;
       const amount = r => pendingList ? r.pending : r.paid;
-      const total = money(records.reduce((sum, r) => sum + amount(r), 0));
+      const total = allMembers ? translate("Total members") + "  " + records.length :
+        money(records.reduce((sum, r) => sum + amount(r), 0));
       if (!records.length) {
         section(title, total);
         text(translate("No records"), 32, y, 12, false, muted);
         y += 24;
         return;
       }
-      if (donorPending) {
-        // Two columns of 30 fixed-height rows, read down each column.
-        const perColumn = 30, rowHeight = 22.2;
+      if (numberedList) {
+        // Read down each column, then across. Reserve room for the summary and footer.
+        const perColumn = memberPending ? 20 : allMembers ? 25 : 30;
+        const rowHeight = memberPending ? 32 : allMembers ? 25 : 22.2;
+        const inset = donorPending ? 0 : (rowHeight - 22) / 2;
         for (let first = 0; first < records.length; first += perColumn * 2) {
           if (first) {
             await flush();
             start();
           }
           section(title, total);
+          if (allMembers) {
+            const stats = [
+              ["Fully Paid", s.full, green], ["Partially Paid", s.partial, amber],
+              ["Unpaid", s.unpaid, red], ["Collected fees", money(s.fees), green],
+              ["Pending fees", money(s.pending), amber],
+            ];
+            stats.forEach(([key, value, color], index) => {
+              const x = 32 + index * 107;
+              fill(x, y, 103, 34, "#f0f5f3");
+              fit(translate(key), x + 6, y + 3, 91, 9, muted, false, false);
+              fit(String(value), x + 6, y + 15, 91, 13, color);
+            });
+            y += 41;
+          }
           const batch = records.slice(first, first + perColumn * 2);
           const width = batch.length > perColumn ? 259 : 531;
           for (let i = 0; i < batch.length; i++) {
@@ -389,19 +408,22 @@ async function exportLedger(s, data, mode) {
               fill(x, y, width, 26, "#e5efe9");
               text("#", x + 10, y + 6, 11, true, green);
               text(translate("Name"), x + 30, y + 6, 11, true, green);
-              fit(translate("Pending"), right, y + 6, 64, 11, green, true);
+              if (allMembers) fit(translate("Paid"), right - 52, y + 6, 49, 10, green, true);
+              fit(translate("Pending"), right, y + 6, allMembers ? 48 : 64, 11, green, true);
             }
-            const top = y + 26 + row * rowHeight;
-            if (row % 2) fill(x, top, width, rowHeight, "#f6f9f7");
+            const rowTop = y + 26 + row * rowHeight;
+            const top = rowTop + inset;
+            if (row % 2) fill(x, rowTop, width, rowHeight, "#f6f9f7");
             fit(String(first + i + 1) + ".", x + 23, top + 5, 21, 10, muted, true, false);
             const pending = money(batch[i].pending);
             ctx.font = "bold 12px Arial, Assamese, sans-serif";
-            const amountWidth = Math.min(64, ctx.measureText(pending).width);
+            const amountWidth = allMembers ? 100 : Math.min(64, ctx.measureText(pending).width);
             const nameWidth = width - 42 - amountWidth;
             const name = displayName(batch[i]);
-            const lines = wrap(name, nameWidth + 12, 14, true);
-            if (lines.length === 1) {
-              text(name, x + 30, top + 3, 14);
+            const nameSize = allMembers ? 12 : 14;
+            const lines = wrap(name, nameWidth + 12, nameSize, true);
+            if (lines.length === 1 || (!donorPending && ctx.measureText(name).width <= nameWidth * 1.15)) {
+              fit(name, x + 30, top + (allMembers ? 4 : 3), nameWidth, nameSize, navy, false, false);
             } else {
               // Split the original name only at a word or grapheme boundary.
               const split = lines.length === 2 ? lines[0].length :
@@ -413,8 +435,12 @@ async function exportLedger(s, data, mode) {
               fit(name.slice(0, split), x + 30, top + 0.5, nameWidth, 9.5, navy, false, false);
               fit(name.slice(split).trimStart(), x + 30, top + 11.3, nameWidth, 9.5, navy, false, false);
             }
-            fit(pending, right, top + 4, amountWidth, 12, amber, true);
-            fill(x, top + rowHeight - 0.6, width, 0.6, "#d6e1db");
+            if (allMembers) {
+              // Excess membership payments belong to donations, not the fee column.
+              fit(money(batch[i].fee), right - 52, top + 5, 48, 11, green, true);
+              fit(pending, right, top + 5, 48, 11, batch[i].pending ? amber : muted, true);
+            } else fit(pending, right, top + 4, amountWidth, 12, amber, true);
+            fill(x, rowTop + rowHeight - 0.6, width, 0.6, "#d6e1db");
           }
           y += 26 + Math.min(batch.length, perColumn) * rowHeight;
         }
@@ -422,7 +448,7 @@ async function exportLedger(s, data, mode) {
       }
       await list(title, [
         ["Name", 40, 350],
-        [pendingList ? "Pending" : "Received", 555, 150, true, pendingList ? amber : green],
+        ["Received", 555, 150, true, green],
       ], records.map(r => [displayName(r), money(amount(r))]), total);
       return;
     }
@@ -676,7 +702,7 @@ async function exportLedger(s, data, mode) {
     });
   }
   start();
-  if (mode === "pdf" || pendingList || donorList) await simpleReport();
+  if (mode === "pdf" || numberedList || donorList) await simpleReport();
   else await detailedReport();
   await flush();
   const a = document.createElement("a");
@@ -685,7 +711,7 @@ async function exportLedger(s, data, mode) {
   );
   a.download =
     (localCopy ? "Unofficial_" : privateCopy ? "Private_" : "") +
-    (memberPending ? "Jalsa_Pending_Members_" : donorPending ? "Jalsa_Pending_Donors_" :
+    (allMembers ? "Jalsa_All_Members_" : memberPending ? "Jalsa_Pending_Members_" : donorPending ? "Jalsa_Pending_Donors_" :
       donorList ? "Jalsa_Donors_" :
       mode === "pdf" ? "Jalsa_Summary_" : "Jalsa_Financial_Report_") +
     at.slice(0, 16).replace(" ", "_").replace(":", "-") +

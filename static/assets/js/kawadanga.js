@@ -780,6 +780,7 @@ function render() {
   readPending();
   const rows = snapshot?.entries || [];
   official = calculateLedger(rows);
+  $id("all-members-count").textContent = snapshot ? String(official.people.length) : "—";
   projected = calculateLedger(merge(rows, pending));
   const s = preview ? projected : official;
   renderDues(s);
@@ -1878,7 +1879,7 @@ $id("drafts").onclick = () => {
   render();
 };
 $id("refresh").onclick = refresh;
-for (const key of ["pdf", "detailed-pdf", "local-pdf", "private-pdf", "member-pending-pdf", "donor-pending-pdf", "donor-received-pdf"]) {
+for (const key of ["pdf", "detailed-pdf", "local-pdf", "private-pdf", "member-pending-pdf", "all-members-pdf", "donor-pending-pdf", "donor-received-pdf"]) {
   $id(key).onclick = async () => {
     const trigger = $id(key);
     trigger.disabled = true;

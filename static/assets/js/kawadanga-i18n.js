@@ -124,6 +124,8 @@ const assameseLabels = {
   Members: "সদস্যসকল",
   "Search member name, ID or phone": "সদস্যৰ নাম, আইডি বা ফোন নম্বৰ বিচাৰক",
   "Search members": "সদস্য বিচাৰক",
+  "All members": "সকলো সদস্য",
+  "Total members": "মুঠ সদস্য",
   "Registered members": "পঞ্জীয়নভুক্ত সদস্য",
   "Have paid": "ধন দিয়া সদস্য",
   "Fully paid": "সম্পূৰ্ণ পৰিশোধ",
