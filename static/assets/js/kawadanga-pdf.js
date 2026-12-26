@@ -369,6 +369,51 @@ async function exportLedger(s, data, mode) {
         y += 24;
         return;
       }
+      if (donorPending) {
+        // Two columns of 25 fixed-height rows, read down each column.
+        const perColumn = 25, rowHeight = 26;
+        for (let first = 0; first < records.length; first += perColumn * 2) {
+          if (first) {
+            await flush();
+            start();
+          }
+          section(title, total);
+          const batch = records.slice(first, first + perColumn * 2);
+          const width = batch.length > perColumn ? 259 : 531;
+          for (let i = 0; i < batch.length; i++) {
+            const x = i < perColumn ? 32 : 304;
+            const right = x + width - 6;
+            const row = i % perColumn;
+            if (!row) {
+              fill(x, y, width, 26, "#e5efe9");
+              text(translate("Name"), x + 6, y + 6, 11, true, green);
+              fit(translate("Pending"), right, y + 6, 76, 11, green, true);
+            }
+            const top = y + 26 + row * rowHeight;
+            if (row % 2) fill(x, top, width, rowHeight, "#f6f9f7");
+            const nameWidth = width - 94;
+            const name = displayName(batch[i]);
+            const lines = wrap(name, nameWidth + 12, 12, true);
+            if (lines.length === 1) {
+              text(name, x + 6, top + 6, 12);
+            } else {
+              // Split the original name only at a word or grapheme boundary.
+              const split = lines.length === 2 ? lines[0].length :
+                [...segments.segment(name)].slice(1).reduce((best, part) => {
+                  const score = index => Math.abs(index - name.length / 2) +
+                    (name[index] === " " ? 0 : name.length / 5);
+                  return score(part.index) < score(best) ? part.index : best;
+                }, lines[0].length);
+              fit(name.slice(0, split), x + 6, top + 1, nameWidth, 10, navy, false, false);
+              fit(name.slice(split).trimStart(), x + 6, top + 13, nameWidth, 10, navy, false, false);
+            }
+            fit(money(batch[i].pending), right, top + 6, 76, 12, amber, true);
+            fill(x, top + rowHeight - 0.6, width, 0.6, "#d6e1db");
+          }
+          y += 26 + Math.min(batch.length, perColumn) * rowHeight;
+        }
+        return;
+      }
       await list(title, [
         ["Name", 40, 350],
         [pendingList ? "Pending" : "Received", 555, 150, true, pendingList ? amber : green],
