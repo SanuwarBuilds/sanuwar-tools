@@ -305,8 +305,8 @@ const assameseLabels = {
   "Edit Donation": "অনুদান সলনি কৰক",
   "Edit Expense": "খৰচ সলনি কৰক",
   "Edit Income": "আয় সলনি কৰক",
-  "Only new actions will sync for up to 15 minutes. Saved drafts stay on this device.":
-    "১৫ মিনিটলৈকে কেৱল নতুন তথ্য ছিংক হ’ব। আগৰ খচৰা এই ডিভাইচতে থাকিব।",
+  "Only new actions will sync for up to 1 hour. Saved drafts stay on this device.":
+    "১ ঘণ্টালৈকে কেৱল নতুন তথ্য ছিংক হ’ব। আগৰ খচৰা এই ডিভাইচতে থাকিব।",
   "This changes the official report once. Sync will remain off.":
     "মূল প্ৰতিবেদন এবাৰ সলনি হ’ব। ছিংক বন্ধ থাকিব।",
   "Entry deleted. Data Sync is off.": "তথ্য মচা হ'ল। ছিংক বন্ধ আছে।",

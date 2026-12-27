@@ -207,7 +207,7 @@ function authorize(change = null, afterUnlock = null) {
       " from the official report? Enter the PIN for this deletion only. Data Sync will stay off."
     : change
     ? tr("This changes the official report once. Sync will remain off.")
-    : tr("Only new actions will sync for up to 15 minutes. Saved drafts stay on this device.");
+    : tr("Only new actions will sync for up to 1 hour. Saved drafts stay on this device.");
   if (change?.item.kind === "Expense" && !deleting)
     $id("consent").textContent += " " + tr(expenseNotice);
   $id("error").textContent = "";

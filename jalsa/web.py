@@ -838,7 +838,8 @@ def authorize_report():
     require(publish_id is None or valid_id(publish_id))
     address = hashlib.sha256((request.remote_addr or "unknown").encode()).hexdigest()
     device = session.setdefault("cashbook_device", "pin:" + db.ident())
-    expiry = int(time.time()) + 900
+    # Single-draft approvals keep their shorter window.
+    expiry = int(time.time()) + (15 * 60 if publish_id else 60 * 60)
     with db.transaction(database(), True) as c:
         data = ps.state(c)
         if data:

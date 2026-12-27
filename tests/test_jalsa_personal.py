@@ -160,6 +160,23 @@ class AccessTest(unittest.TestCase):
         with self.assertRaises(DBAPIError), db.transaction(self.engine, True) as c:
             c.execute(db.audit.delete().filter_by(event=ps.EVENT))
 
+    def test_personal_sync_expires_after_one_hour(self):
+        start = int(ps.time.time())
+        with patch("jalsa.web.time.time", return_value=start):
+            moderator = self.login("345677")
+            session = next(s for s in self.review()["sessions"] if s["uid"] == self.uid)
+            self.assertEqual(session["expires"], start + 3600)
+        with patch("jalsa.web.time.time", return_value=start + 3599):
+            self.assertTrue(self.send(moderator, "report-feed")["personal"])
+            self.send(self.owner, "cashbook-access", status=403)
+        with patch("jalsa.web.time.time", return_value=start + 3600):
+            self.assertFalse(self.send(moderator, "report-feed")["role"])
+            self.write(
+                moderator,
+                {"id": db.ident(), "kind": "Member", "label": "A"},
+                status=403,
+            )
+
     def test_logout_expiry_single(self):
         client = self.login("345677")
         self.send(client, "report-authorize", {})
