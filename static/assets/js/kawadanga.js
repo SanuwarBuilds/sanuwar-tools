@@ -269,7 +269,7 @@ $id("sync").onclick = async () => {
     setBusy(false);
   }
 };
-async function save(item, previous, op = "save", reason = "") {
+async function save(item, previous, op = "save", reason = "", due = null) {
   if (busy) return;
   const change = {
     item,
@@ -279,6 +279,7 @@ async function save(item, previous, op = "save", reason = "") {
     requestId: uid(),
     at: Math.floor(Date.now() / 1000),
   };
+  if (due) change.expectedPending = due.pending;
   const key = prefix + item.id;
   const send = active() && !previous?.local;
   const right = reason === "Refund" ? "refund" : op === "delete" ? "delete" : previous ? "edit" : "add";
@@ -581,6 +582,7 @@ function renderProfile() {
     totals.append(cell);
   }
   body.append(totals);
+  addPaymentShortcut(body, person, donor ? "donor" : "member", false, draft);
   if (!donor && person.waived) {
     summaryLine(body, "Fee waived", money(person.waived));
     if (canManageRecords()) body.append(node("p", tr("Approved for financial hardship.")));
@@ -619,13 +621,41 @@ function selectDues(key) {
 for (const key of ["member", "donor"])
   $id(key + "-switch").onclick = () => selectDues(key);
 
+// Resolve by membership or pledge ID. Two donors can have the same name.
+function paymentDue(report, key, id) {
+  return (key === "member" ? report.people : report.promises).find(p => p.id === id);
+}
+
+function addPaymentShortcut(host, person, key, compact = false, draft = preview) {
+  if (!person?.pending || person.implicit || draft || !allowedSync("add")) return;
+  const pay = button("Pay", () => {
+    if (busy || $id("editor").open) return;
+    const due = paymentDue(official, key, person.id);
+    const withDrafts = paymentDue(projected, key, person.id);
+    if (withDrafts?.pending !== due?.pending || withDrafts?.label !== due?.label) {
+      alert(tr("Review the existing local change first."));
+      return;
+    }
+    if (!due?.pending || due.implicit || due.pending !== person.pending || due.label !== person.label) {
+      alert(tr("Entry changed on another device. Refresh and review."));
+      return;
+    }
+    edit(key === "member" ? "Membership" : "Donation", null, key === "member" ? due.id : "", due);
+  });
+  pay.className = "due-pay quick-payment";
+  if (!compact) pay.append(" " + money(person.pending));
+  pay.setAttribute("aria-label", [tr("Record payment"), person.label, money(person.pending)].join(" · "));
+  pay.setAttribute("aria-haspopup", "dialog");
+  host.append(pay);
+}
+
 function renderDues(s) {
   const total = s.pending + s.donationPending;
   $id("dues").hidden = !snapshot;
   $id("due-list").hidden = !total;
   $id("due-empty").hidden = !!total;
   $id("due-total").textContent = money(total);
-  function group(key, entries, sum, kind) {
+  function group(key, entries, sum) {
     $id(key + "-due-total").textContent = money(sum);
     $id(key + "-switch").disabled = !sum;
     const rows = document.createDocumentFragment();
@@ -635,18 +665,13 @@ function renderDues(s) {
       const name = profileName(entry, key);
       name.append(node("small", "ID " + entry.id.slice(-6)));
       row.append(name, node("b", money(entry.pending)));
-      if (!preview && !entry.implicit) {
-        const pay = button("Pay", () => edit(kind, null, key === "member" ? entry.id : "", entry));
-        pay.className = "due-pay";
-        pay.setAttribute("aria-label", tr("Record payment") + " · " + entry.label);
-        row.append(pay);
-      }
+      addPaymentShortcut(row, entry, key, true);
       rows.append(row);
     }
     $id(key + "-dues").replaceChildren(rows);
   }
-  group("member", s.people, s.pending, "Membership");
-  group("donor", s.promises, s.donationPending, "Donation");
+  group("member", s.people, s.pending);
+  group("donor", s.promises, s.donationPending);
   const donorsSelected = $id("donor-switch").getAttribute("aria-pressed") === "true";
   selectDues(s.donationPending && (!s.pending || donorsSelected) ? "donor" : "member");
 }
@@ -711,6 +736,7 @@ function renderRoster() {
       if (entry.pending) status.className = "outstanding";
       amounts.append(status);
       row.append(identity, amounts);
+      addPaymentShortcut(row, entry, key, true);
       fragment.append(row);
     }
     if (!count) fragment.append(node("li", tr(empty)));
@@ -945,6 +971,11 @@ function actions(row) {
 function details(row) {
   const info = $id("info");
   info.replaceChildren();
+  if (!row.deleted && !row.local && ["Member", "Membership", "Donation"].includes(row.kind)) {
+    const key = row.kind === "Donation" ? "donor" : "member";
+    const id = key === "donor" ? donorId(row) : row.member || row.id;
+    addPaymentShortcut(info, paymentDue(official, key, id), key);
+  }
   for (const [key, value] of Object.entries(row)) {
     if (
       ["payerIds", "receipt", "bill", "history", "local", "failed", "deleted"].includes(
@@ -1038,6 +1069,7 @@ function renderPeople() {
       const article = node("article");
       article.append(profileName(donor, "donor"), " · " + tr(status),
         node("p", tr("Paid") + " " + money(donor.paid) + " · " + tr("Pending") + " " + money(donor.pending)));
+      addPaymentShortcut(article, donor, "donor");
       list.append(article);
     }
     if (!list.childElementCount) list.append(node("p", tr("No matches")));
@@ -1079,9 +1111,9 @@ function renderPeople() {
       badge(m),
     );
     if (!m.implicit) article.append(actions(m.origin || m));
-    article.append(
-      button("Add installment", () => edit("Membership", null, m.id)),
-    );
+    if (m.pending) addPaymentShortcut(article, m, "member");
+    else if (allowedSync("add"))
+      article.append(button("Add installment", () => edit("Membership", null, m.id)));
     for (const payment of m.history)
       article.append(
         button(payment.date + " · " + money(payment.amount), () =>
@@ -1250,6 +1282,8 @@ function renderHistory() {
       badge(row),
       actions(row.parent ? s.ledger.find((r) => r.id === row.parent) : row),
     );
+    if (!row.deleted && !local)
+      addPaymentShortcut(article, donor || member, donor ? "donor" : "member", false, false);
     const toggle = article.querySelector("summary");
     toggle.setAttribute("aria-label", tr("Actions ▾") + " · " + label);
     toggle.title = tr("Actions ▾");
@@ -1677,6 +1711,7 @@ function edit(kind, row = null, memberId = "", due = null) {
           memberId || initial.member || "",
         )
       );
+      if (due) member.disabled = true;
       if ((initial.member || memberId) && !member.value)
         member.add(
           new Option(
@@ -1774,7 +1809,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       );
       amount.min = "0.01";
       amount.step = "0.01";
-      amount.max = "100000000";
+      amount.max = due ? String(due.pending / 100) : "100000000";
       amount.inputMode = "decimal";
       amount.readOnly = originalKind === "Income";
       if (parent) amount.max = String((parent.pending + (initial.amount || 0)) / 100);
@@ -1879,6 +1914,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       item.payerIds = payers.ids();
       item.paidBy = payers.value();
     }
+    if (due && kind === "Membership") item.member = due.id;
     if (kind === "Membership" && !item.member)
       item.newMember = original?.newMember || uid();
     if (item.amount) item.amount = Math.round(Number(item.amount) * 100);
@@ -1911,8 +1947,14 @@ function edit(kind, row = null, memberId = "", due = null) {
       } else if (original?.receipt) item.receipt = original.receipt;
       if (willSync && (!active() || formToken !== token))
         throw Error("Sync expired. Reopen this form to save locally.");
-      await save(item, row);
+      if (due) {
+        const current = paymentDue(willSync ? official : projected, kind === "Membership" ? "member" : "donor", due.id);
+        if (current?.pending !== due.pending || current.label !== due.label)
+          throw Error("Entry changed on another device. Refresh and review.");
+      }
+      await save(item, row, "save", "", due);
       $id("editor").close();
+      if (due && $id("details").open) $id("details").close();
     } catch (error) {
       $id("notice").textContent = tr(error.message);
     }

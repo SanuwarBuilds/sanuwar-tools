@@ -1310,3 +1310,11 @@ header button { white-space: nowrap; }
 #access-panel .audit-form {display:grid;gap:8px;padding:10px 2px}
 #access-panel .audit-form label {display:flex;flex-wrap:wrap;align-items:center;gap:5px}
 #access-panel input[type=checkbox] {width:18px;height:18px;min-height:18px}
+
+.quick-payment { align-self: center; flex-shrink: 0; min-height: 36px; font-weight: 700; }
+#roster li:has(.quick-payment) { gap: 6px; align-items: center; }
+#roster li:has(.quick-payment) b { max-width: 42%; }
+#list .quick-payment, #people .quick-payment, #info .quick-payment {
+  margin: 4px 0 2px 6px; padding: 5px 10px; font-size: 13px;
+}
+#profile-body .quick-payment { width: 100%; min-height: 44px; margin: 8px 0; }

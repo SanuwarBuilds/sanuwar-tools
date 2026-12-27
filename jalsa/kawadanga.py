@@ -254,6 +254,36 @@ def validate(item):
                 item.pop(field, None)
 
 
+def check_pending_payment(c, item, expected):
+    # The same report lock protects this check and the following installment insert.
+    rows = records(c)
+    if item["kind"] == "Membership":
+        key = item.get("member")
+        require(valid_id(key))
+        parent = rows.get(key)
+        require(parent and parent["kind"] == "Member", "Member unavailable", 409)
+        paid = sum(
+            r["amount"]
+            for r in rows.values()
+            if r["kind"] == "Membership" and r.get("member") == key
+        )
+        remaining = MEMBERSHIP_FEE_PAISE - parent.get("waived", 0) - paid
+    else:
+        key = item.get("pledgeId")
+        require(item["kind"] == "Donation" and valid_id(key))
+        parent = rows.get(key)
+        require(parent and parent.get("pledge"), "Publish the donor pledge first.", 409)
+        paid = sum(r["amount"] for r in rows.values() if r.get("pledgeId") == key)
+        remaining = parent["pledge"] - parent["amount"] - paid
+    require(
+        type(expected) is int
+        and expected == remaining
+        and 0 < item["amount"] <= remaining,
+        "Entry changed on another device. Refresh and review.",
+        409,
+    )
+
+
 def check_pledge(c, item, old, deleting):
     # The transaction holds the report write lock, including for concurrent installments.
     if deleting:
@@ -468,6 +498,9 @@ def save(c, change, user, role, *, waiver_authorized=False):
         item = dict(old)
     elif not restoring and op != "waive":
         validate(item)
+        if "expectedPending" in change:
+            require(not old)
+            check_pending_payment(c, item, change["expectedPending"])
         # Member edits cannot grant, remove or change a server-approved waiver.
         if old.get("waived"):
             item["waived"] = old["waived"]

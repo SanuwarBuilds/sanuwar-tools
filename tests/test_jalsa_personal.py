@@ -243,3 +243,46 @@ class AccessTest(unittest.TestCase):
         self.assertTrue(
             any(e.get("memberLabel") == "Demo" for e in self.review()["events"])
         )
+
+    def test_pending_shortcuts_allow_partial_payment_but_reject_stale_balance(self):
+        base = {"date": "2026-12-20", "method": "Cash", "label": "Same name"}
+        member, pledge = db.ident(), db.ident()
+        self.write(
+            self.owner,
+            {
+                **base,
+                "kind": "Membership",
+                "id": db.ident(),
+                "newMember": member,
+                "amount": 60000,
+            },
+        )
+        self.write(
+            self.owner,
+            {
+                **base,
+                "kind": "Donation",
+                "id": pledge,
+                "pledge": 50000,
+                "amount": 10000,
+            },
+        )
+        for target in [
+            {"kind": "Membership", "member": member},
+            {"kind": "Donation", "pledgeId": pledge},
+        ]:
+
+            def pay(amount, pending, status=200, target=target):
+                return self.write(
+                    self.owner,
+                    {**base, **target, "id": db.ident(), "amount": amount},
+                    expectedPending=pending,
+                    status=status,
+                )
+
+            pay(10000, 40000)
+            pay(5000, 40000, 409)
+            pay(30001, 30000, 409)
+            pay(30000, 30000)
+            pay(1, 1, 409)
+        self.assertEqual(self.send(self.owner, "report-feed")["revision"], 7)
