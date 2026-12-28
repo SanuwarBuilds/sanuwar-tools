@@ -321,7 +321,7 @@ header {
   padding: 8px;
 }
 .quick.list-downloads {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
 }
 #waive-fee {
@@ -355,7 +355,7 @@ header {
 .list-downloads button { overflow-wrap: anywhere; }
 .list-downloads span { display: block; margin-top: 4px; font-size: .9em; font-weight: 500; }
 @media (max-width: 740px) {
-  .quick.list-downloads { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .quick.list-downloads { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
   .list-downloads :is(#detailed-pdf, #private-pdf, #donor-received-pdf) { grid-column: 1 / -1; }
   .quick.list-downloads button:not(.primary) { padding: 8px 4px; }
 }
@@ -522,16 +522,6 @@ input[type="checkbox"] {
 #dues { border-top: 4px solid #ce892e; margin: 18px 0; }
 #due-total, .due-person b { color: #914808; overflow-wrap: anywhere; }
 #due-total { font-size: 1.3rem; }
-.due-switch { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6px; margin-top: 9px; }
-.due-switch button {
-  padding: 5px 8px;
-  background: #f2f5f3;
-  border-radius: 9px;
-  font-size: 13px;
-  overflow-wrap: anywhere;
-}
-.due-switch b { display: inline-block; }
-.due-switch [aria-pressed="true"] { background: var(--green); color: white; }
 .due-scroll { max-height: 159px; overflow-y: auto; }
 .due-scroll:focus-visible { outline: 2px solid var(--green); }
 .due-person { min-height: 53px; display: grid; grid-template-columns: minmax(0,1fr) fit-content(38%) auto; gap: 8px; padding: 4px 0; font-size: 14px; }
@@ -541,7 +531,7 @@ input[type="checkbox"] {
 #profile-body .row { align-items: start; font-size: 14px; }
 #profile-body .row b { max-width: 60%; white-space: pre-line; }
 .profile-unlock { background: #e5f3ec; padding: 6px 10px; margin: 5px 0; border-radius: 8px; width: 100%; font-size: 13px; }
-.pledge-note { grid-column: 1/-1; background: #fff3dd; border-radius: 10px; color: #754008; padding: 10px 12px; }
+
 #language {
   order: 1;
   width: auto;
@@ -576,7 +566,6 @@ html[lang="as"] body { line-height: 1.65; }
   }
   #dues h2, #due-total { font-size: 16px; }
   #due-empty { font-size: 13px; margin-top: 2px; }
-  .due-switch b { display: block; }
   .due-person { font-size: 13px; gap: 5px; }
 }
 
@@ -891,7 +880,6 @@ html[lang="as"] body { line-height: 1.65; }
     .due-pay,
     #more-history,
     article summary,
-    .due-switch button,
     #list article details[open] summary,
     #list article summary:hover,
     #expense-list li:has(button):hover
@@ -901,8 +889,7 @@ html[lang="as"] body { line-height: 1.65; }
 .dark
   :is(
     .primary,
-    #sync[aria-checked="true"] i,
-    .due-switch [aria-pressed="true"]
+    #sync[aria-checked="true"] i
   ) {
   background: #107450;
   color: white;

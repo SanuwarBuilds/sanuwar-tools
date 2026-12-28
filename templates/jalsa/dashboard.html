@@ -11,10 +11,10 @@
 <meta name="theme-color" content="#115c49">
 <script src="/assets/js/kawadanga-install.js?v=3"></script>
 <title>Kawadanga Purabosti Jalsa · Financial report</title>
-<link rel="stylesheet" href="/assets/css/kawadanga.css?v=52">
+<link rel="stylesheet" href="/assets/css/kawadanga.css?v=53">
 <script defer src="/assets/vendor/pdf-lib.js"></script>
 {% for script in ['kawadanga-i18n','kawadanga-ledger','kawadanga-pdf','kawadanga','kawadanga-access'] %}
-<script defer src="/assets/js/{{ script }}.js?v=66"></script>
+<script defer src="/assets/js/{{ script }}.js?v=67"></script>
 {% endfor %}
 </head>
 {% from "jalsa/dashboard-icons.html" import icon, symbols %}
@@ -56,18 +56,9 @@
 </div>
 <div class="dashboard-lists">
 <details open id="dues" class="panel breakdown" hidden>
-<summary class="bar"><h2>Pending payments</h2><strong id="due-total"></strong></summary>
-<p id="due-empty" hidden>No pending membership fees or donations.</p>
-<div id="due-list">
-<div class="due-switch">
-{% for key, label in [('member', 'Members'), ('donor', 'Donors')] %}
-<button id="{{ key }}-switch" aria-pressed="false" aria-controls="{{ key }}-dues">{{ label }} <b id="{{ key }}-due-total"></b></button>
-{% endfor %}
-</div>
-{% for key in ['member','donor'] %}
-<div class="due-scroll" id="{{ key }}-dues" tabindex="0" role="region" aria-labelledby="{{ key }}-switch" hidden></div>
-{% endfor %}
-</div>
+<summary class="bar"><h2 id="member-dues-heading">Pending member fees</h2><strong id="due-total"></strong></summary>
+<p id="due-empty" hidden>No pending membership fees.</p>
+<div class="due-scroll" id="member-dues" tabindex="0" role="region" aria-labelledby="member-dues-heading"></div>
 </details>
 <details open class="panel breakdown roster" id="expenses" aria-labelledby="expenses-heading" tabindex="-1" hidden>
 <summary class="bar"><h2 id="expenses-heading">Expenses</h2><strong id="expenses-total"></strong></summary>
@@ -146,7 +137,6 @@
 <button id="detailed-pdf">Export Complete PDF Report ↓</button>
 <button id="member-pending-pdf" type="button"><strong>Pending member fees</strong><span>Download PDF ↓</span></button>
 <button id="local-pdf">Unofficial preview PDF ↓</button>
-<button id="donor-pending-pdf" type="button"><strong>Pending donations</strong><span>Download PDF ↓</span></button>
 <button id="donor-received-pdf" type="button"><strong>Donations received</strong><span>Download PDF ↓</span></button>
 <button id="all-members-pdf" class="primary" type="button">
 <strong>All members</strong><b id="all-members-count">—</b>

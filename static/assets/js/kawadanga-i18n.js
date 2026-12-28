@@ -37,8 +37,8 @@ const assameseLabels = {
   "+ Money received     − Money spent": "+ জমা ধন     − খৰচ হোৱা ধন",
   "Export Complete PDF Report ↓": "সম্পূৰ্ণ প্ৰতিবেদন PDF ডাউনলোড কৰক ↓",
   "Pending payments": "বাকী থকা ধন",
-  "No pending membership fees or donations.":
-    "সদস্যৰ বৰঙণি বা অনুদানৰ ধন বাকী নাই।",
+  "No pending membership fees.":
+    "সদস্যৰ কোনো বৰঙণি বাকী নাই।",
   "Donor overview": "দাতাৰ হিচাপ",
   "Donation collection": "সংগৃহীত অনুদান",
   "Search donors": "দাতা বিচাৰক",

@@ -275,9 +275,8 @@ async function exportLedger(s, data, mode) {
   // Keep the everyday report separate from the full registers and audit IDs.
   const allMembers = mode === "all-members-pdf";
   const memberPending = mode === "member-pending-pdf";
-  const donorPending = mode === "donor-pending-pdf";
-  const pendingList = memberPending || donorPending;
-  const numberedList = pendingList || allMembers;
+  const transactions = s.ledger.filter(r => r.kind !== "Donation" || r.amount > 0);
+  const numberedList = memberPending || allMembers;
   const donorList = mode === "donor-received-pdf";
   async function simpleReport() {
     const day = (date) => date.split("-").reverse().join("/");
@@ -361,10 +360,10 @@ async function exportLedger(s, data, mode) {
     fit(translate("Uttar Kawadanga First Annual Islamic Jalsa"), 32, y, 531, numberedList ? 16 : 21, navy);
     y += numberedList ? 24 : 33;
     if (numberedList || donorList) {
-      const title = allMembers ? "All members" : memberPending ? "Pending member fees" : donorPending ? "Pending donations" : "Donations received";
-      const sourceRows = memberPending || allMembers ? registeredMembers(s.people) : s.donorRows;
-      const records = pendingList ? sourceRows.filter(r => r.pending > 0) : sourceRows;
-      const amount = r => pendingList ? r.pending : r.paid;
+      const title = allMembers ? "All members" : memberPending ? "Pending member fees" : "Donations received";
+      const sourceRows = memberPending || allMembers ? registeredMembers(s.people) : s.receivedDonors;
+      const records = memberPending ? sourceRows.filter(r => r.pending > 0) : sourceRows;
+      const amount = r => memberPending ? r.pending : r.paid;
       const total = allMembers ? translate("Total members") + "  " + records.length :
         money(records.reduce((sum, r) => sum + amount(r), 0));
       if (!records.length) {
@@ -375,9 +374,9 @@ async function exportLedger(s, data, mode) {
       }
       if (numberedList) {
         // Read down each column, then across. Reserve room for the summary and footer.
-        const perColumn = memberPending ? 20 : allMembers ? 25 : 30;
-        const rowHeight = memberPending ? 32 : allMembers ? 25 : 22.2;
-        const inset = donorPending ? 0 : (rowHeight - 22) / 2;
+        const perColumn = memberPending ? 20 : 25;
+        const rowHeight = memberPending ? 32 : 25;
+        const inset = (rowHeight - 22) / 2;
         for (let first = 0; first < records.length; first += perColumn * 2) {
           if (first) {
             await flush();
@@ -423,7 +422,7 @@ async function exportLedger(s, data, mode) {
               ? " · " + translate("Fee waived") + " " + money(batch[i].waived) : "");
             const nameSize = allMembers ? 12 : 14;
             const lines = wrap(name, nameWidth + 12, nameSize, true);
-            if (lines.length === 1 || (!donorPending && ctx.measureText(name).width <= nameWidth * 1.15)) {
+            if (lines.length === 1 || (ctx.measureText(name).width <= nameWidth * 1.15)) {
               fit(name, x + 30, top + (allMembers ? 4 : 3), nameWidth, nameSize, navy, false, false);
             } else {
               // Split the original name only at a word or grapheme boundary.
@@ -453,7 +452,7 @@ async function exportLedger(s, data, mode) {
       ], records.map(r => [displayName(r), money(amount(r))]), total);
       return;
     }
-    const dates = s.ledger.map((r) => day(r.date));
+    const dates = transactions.map((r) => day(r.date));
     const period = dates.length
       ? dates[0] === dates.at(-1) ? dates[0] : dates[0] + " – " + dates.at(-1)
       : translate("No transactions");
@@ -476,8 +475,8 @@ async function exportLedger(s, data, mode) {
     breakdown(32, "Total received", [
       ["Membership", s.fees], ["Donations", s.direct + s.extra],
     ], green);
-    breakdown(313, "Pending payments", [
-      ["Pending fees", s.pending], ["Pending donations", s.donationPending],
+    breakdown(313, "Membership", [
+      ["Pending fees", s.pending], ["Fee waived", s.waived],
     ], amber);
     y += 77;
     fill(32, y, 531, 1, "#c7d9cf");
@@ -490,19 +489,14 @@ async function exportLedger(s, data, mode) {
       text(count, x, y + 18, 17, true);
     });
     y += 53;
-    if (s.waived) {
-      text(translate("Fee waived") + " · " + money(s.waived), 32, y, 11, true, muted);
-      y += 20;
-    }
-    const due = [...s.people, ...s.promises].filter((r) => r.pending > 0);
-    await list("Pending payments", [
-      ["Name", 40, 191], ["Type", 235, 98], ["Paid", 433, 94, true],
+    const due = s.people.filter((r) => r.pending > 0);
+    await list("Pending member fees", [
+      ["Name", 40, 288], ["Paid", 433, 94, true],
       ["Pending", 555, 115, true, amber],
-    ], due.map((r) => [label(r), translate(r.kind === "Member" ? "Member" : "Donor"),
-      money(r.paid), money(r.pending)]), money(s.pending + s.donationPending),
+    ], due.map((r) => [label(r), money(r.paid), money(r.pending)]), money(s.pending),
       translate("Pending amounts are not included in the available balance."));
     if (!due.length) {
-      text(translate("No pending membership fees or donations."), 32, y, 12, true, green);
+      text(translate("No pending membership fees."), 32, y, 12, true, green);
       y += 34;
     }
     await list("Expenses by category", [
@@ -539,7 +533,7 @@ async function exportLedger(s, data, mode) {
     y += 24;
     text(translate("A   Complete Financial Report"), 32, y, 16, true);
     y += 25;
-    const dates = [...s.ledger, ...s.legacy].map((r) => r.date).sort();
+    const dates = [...transactions, ...s.legacy].map((r) => r.date).sort();
     text(
       translate("Period") + "  " +
         (dates.length ? dates[0] + " – " + dates.at(-1) : translate("No transactions")) +
@@ -619,7 +613,7 @@ async function exportLedger(s, data, mode) {
         ["#", "Date", "Donor", "Method", "Source ID", "Amount"],
         [6, 15, 25, 14, 24, 16],
         s.donations
-          .filter((r) => !!r.parent === linked)
+          .filter((r) => r.amount > 0 && !!r.parent === linked)
           .map((r, i) => [
             i + 1,
             r.date,
@@ -632,15 +626,6 @@ async function exportLedger(s, data, mode) {
       await summary([[title, money(total)]]);
     }
     await summary([["Total donations", money(s.direct + s.extra)]]);
-    if (s.promises.length) {
-      await heading("Donation pledges");
-      await table(
-        ["Date", "Donor", "Promised", "Received", "Pending"],
-        [16, 30, 18, 18, 18],
-        s.promises.map((r) => [r.date, label(r), money(r.pledge), money(r.paid), money(r.pending)]),
-      );
-      await summary([["Pending donations", money(s.donationPending)]]);
-    }
     if (!s.expenses.length) await heading("E   Expenses by category");
     let serial = 0;
     for (const [name, total] of s.categories) {
@@ -666,7 +651,7 @@ async function exportLedger(s, data, mode) {
     await table(
       ["Date", "Transaction ID", "Description", "Received", "Spent", "Balance"],
       [14, 20, 24, 14, 13, 15],
-      s.ledger.map((r) => [
+      transactions.map((r) => [
         r.date,
         r.id,
         [translate(r.kind), displayName(r), r.reason].filter(Boolean).join(" · "),
@@ -717,7 +702,7 @@ async function exportLedger(s, data, mode) {
   );
   a.download =
     (localCopy ? "Unofficial_" : privateCopy ? "Private_" : "") +
-    (allMembers ? "Jalsa_All_Members_" : memberPending ? "Jalsa_Pending_Members_" : donorPending ? "Jalsa_Pending_Donors_" :
+    (allMembers ? "Jalsa_All_Members_" : memberPending ? "Jalsa_Pending_Members_" :
       donorList ? "Jalsa_Donors_" :
       mode === "pdf" ? "Jalsa_Summary_" : "Jalsa_Financial_Report_") +
     at.slice(0, 16).replace(" ", "_").replace(":", "-") +

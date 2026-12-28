@@ -88,6 +88,10 @@ test("custom pledges track each donor separately and only received cash is count
   assert.equal(s.received, 85675);
   assert.equal(s.balance, 85675);
   assert.equal(calculate([pledge]).donors, 0);
+  assert.equal(calculate([pledge]).receivedDonors.length, 0);
+  assert.deepEqual(Array.from(s.receivedDonors, d => [d.id, d.paid]), [
+    [pledge.id, 5675], [other.id, 50000],
+  ]);
   rows.push({ ...part, amount: 40000, id: "final" });
   assert.equal(calculate(rows).promises[0].pending, 0);
   rows.pop();

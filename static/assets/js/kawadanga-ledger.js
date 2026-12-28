@@ -157,6 +157,7 @@ function calculateLedger(rows) {
       source: "Excess Membership Payment",
     });
   }
+  const receivedDonors = donorRows.filter((r) => r.paid > 0);
   const full = people.filter((m) => !m.pending).length,
     unpaid = people.filter((m) => !m.paid).length;
   const waived = people.reduce((sum, m) => sum + (m.waived || 0), 0);
@@ -174,7 +175,8 @@ function calculateLedger(rows) {
     pending: expected - fees,
     percent: expected ? Math.round((fees * 10000) / expected) / 100 : 0,
     donorRows,
-    donors: donorRows.filter((r) => r.paid > 0).length,
+    receivedDonors,
+    donors: receivedDonors.length,
     direct,
     extra,
     received: fees + direct + extra,

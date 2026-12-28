@@ -566,23 +566,27 @@ function renderProfile() {
     .filter(Boolean).join("\n"));
   body.append(meta);
   if (!person.local && !person.anonymous) privateDetailsPrompt(body);
-  const status = node("strong", tr(person.status));
-  status.className = person.pending ? "partial" : "full";
-  body.append(status);
   if (draft) body.append(node("p", tr("Unofficial local preview")));
-  const totals = node("div");
-  totals.className = "profile-totals";
-  for (const [title, amount] of [
-    donor ? ["Promised", person.pledge] : ["Required", person.required],
-    [donor ? "Received" : "Paid", person.paid],
-    ["Pending", person.pending],
-  ]) {
-    const cell = node("div", tr(title));
-    cell.append(node("b", amount == null ? "—" : money(amount)));
-    totals.append(cell);
+  if (donor) {
+    summaryLine(body, "Received", money(person.paid));
+  } else {
+    const status = node("strong", tr(person.status));
+    status.className = person.pending ? "partial" : "full";
+    body.append(status);
+    const totals = node("div");
+    totals.className = "profile-totals";
+    for (const [title, amount] of [
+      ["Required", person.required],
+      ["Paid", person.paid],
+      ["Pending", person.pending],
+    ]) {
+      const cell = node("div", tr(title));
+      cell.append(node("b", amount == null ? "—" : money(amount)));
+      totals.append(cell);
+    }
+    body.append(totals);
+    addMemberPayment(body, person, false, draft);
   }
-  body.append(totals);
-  addPaymentShortcut(body, person, donor ? "donor" : "member", false, draft);
   if (!donor && person.waived) {
     summaryLine(body, "Fee waived", money(person.waived));
     if (canManageRecords()) body.append(node("p", tr("Approved for financial hardship.")));
@@ -596,12 +600,13 @@ function renderProfile() {
   body.append(node("h3", tr("Payment history")));
   if (!person.paid) body.append(node("p", tr("No payments yet")));
   for (const payment of [...person.history].reverse()) {
+    if (donor && !payment.amount) continue;
     const item = node("div");
     item.className = "profile-payment";
     const line = node("div");
     line.className = "bar";
     line.append(node("strong", [payment.date.split("-").reverse().join("/"), payment.amount && tr(payment.method)]
-      .filter(Boolean).join(" · ")), node("b", payment.amount ? money(payment.amount) : tr("Promised") + " " + money(payment.pledge)));
+      .filter(Boolean).join(" · ")), node("b", money(payment.amount)));
     item.append(line);
     if (payment.local) item.append(badge(payment));
     if (payment.collector) item.append(node("p", tr("Collected by") + " · " + payment.collector));
@@ -612,26 +617,16 @@ function renderProfile() {
   return true;
 }
 
-function selectDues(key) {
-  for (const group of ["member", "donor"]) {
-    $id(group + "-switch").setAttribute("aria-pressed", String(key === group));
-    $id(group + "-dues").hidden = key !== group;
-  }
-}
-for (const key of ["member", "donor"])
-  $id(key + "-switch").onclick = () => selectDues(key);
-
-// Resolve by membership or pledge ID. Two donors can have the same name.
-function paymentDue(report, key, id) {
-  return (key === "member" ? report.people : report.promises).find(p => p.id === id);
+function paymentDue(report, id) {
+  return report.people.find(p => p.id === id);
 }
 
-function addPaymentShortcut(host, person, key, compact = false, draft = preview) {
+function addMemberPayment(host, person, compact = false, draft = preview) {
   if (!person?.pending || person.implicit || draft || !allowedSync("add")) return;
   const pay = button("Pay", () => {
     if (busy || $id("editor").open) return;
-    const due = paymentDue(official, key, person.id);
-    const withDrafts = paymentDue(projected, key, person.id);
+    const due = paymentDue(official, person.id);
+    const withDrafts = paymentDue(projected, person.id);
     if (withDrafts?.pending !== due?.pending || withDrafts?.label !== due?.label) {
       alert(tr("Review the existing local change first."));
       return;
@@ -640,7 +635,7 @@ function addPaymentShortcut(host, person, key, compact = false, draft = preview)
       alert(tr("Entry changed on another device. Refresh and review."));
       return;
     }
-    edit(key === "member" ? "Membership" : "Donation", null, key === "member" ? due.id : "", due);
+    edit("Membership", null, due.id, due);
   });
   pay.className = "due-pay quick-payment";
   if (!compact) pay.append(" " + money(person.pending));
@@ -650,30 +645,22 @@ function addPaymentShortcut(host, person, key, compact = false, draft = preview)
 }
 
 function renderDues(s) {
-  const total = s.pending + s.donationPending;
   $id("dues").hidden = !snapshot;
-  $id("due-list").hidden = !total;
-  $id("due-empty").hidden = !!total;
-  $id("due-total").textContent = money(total);
-  function group(key, entries, sum) {
-    $id(key + "-due-total").textContent = money(sum);
-    $id(key + "-switch").disabled = !sum;
-    const rows = document.createDocumentFragment();
-    for (const entry of entries.filter((e) => e.pending > 0)) {
-      const row = node("div");
-      row.className = "row due-person";
-      const name = profileName(entry, key);
-      name.append(node("small", "ID " + entry.id.slice(-6)));
-      row.append(name, node("b", money(entry.pending)));
-      addPaymentShortcut(row, entry, key, true);
-      rows.append(row);
-    }
-    $id(key + "-dues").replaceChildren(rows);
+  $id("due-empty").hidden = !!s.pending;
+  $id("due-total").textContent = money(s.pending);
+  $id("member-dues").hidden = !s.pending;
+  const rows = document.createDocumentFragment();
+  for (const entry of s.people) {
+    if (!entry.pending) continue;
+    const row = node("div");
+    row.className = "row due-person";
+    const name = profileName(entry, "member");
+    name.append(node("small", "ID " + entry.id.slice(-6)));
+    row.append(name, node("b", money(entry.pending)));
+    addMemberPayment(row, entry, true);
+    rows.append(row);
   }
-  group("member", s.people, s.pending);
-  group("donor", s.promises, s.donationPending);
-  const donorsSelected = $id("donor-switch").getAttribute("aria-pressed") === "true";
-  selectDues(s.donationPending && (!s.pending || donorsSelected) ? "donor" : "member");
+  $id("member-dues").replaceChildren(rows);
 }
 function renderExpenses() {
   const report = preview ? projected : official;
@@ -729,14 +716,16 @@ function renderRoster() {
       const identity = profileName(entry, key);
       const source = entry.source === "Excess Membership Payment" ? tr(entry.source) + " · " : "";
       identity.append(node("small", source + "ID " + entry.id.slice(-6)));
-      const amounts = node("b", tr("Paid") + " " + money(entry.fee ?? entry.paid));
-      const status = node("small", entry.pending
-        ? tr("Pending") + " " + money(entry.pending)
-        : tr("Fully paid"));
-      if (entry.pending) status.className = "outstanding";
-      amounts.append(status);
+      const amounts = node("b", tr(key === "member" ? "Paid" : "Received") + " " + money(entry.fee ?? entry.paid));
       row.append(identity, amounts);
-      addPaymentShortcut(row, entry, key, true);
+      if (key === "member") {
+        const status = node("small", entry.pending
+          ? tr("Pending") + " " + money(entry.pending)
+          : tr("Fully paid"));
+        if (entry.pending) status.className = "outstanding";
+        amounts.append(status);
+        addMemberPayment(row, entry, true);
+      }
       fragment.append(row);
     }
     if (!count) fragment.append(node("li", tr(empty)));
@@ -746,7 +735,7 @@ function renderRoster() {
     list.replaceChildren(fragment);
   }
   group("member", registeredMembers(report.people), "No registered members yet");
-  group("donor", report.donorRows, "No donations yet");
+  group("donor", report.receivedDonors, "No donations yet");
 }
 function theme(dark) {
   document.documentElement.classList.toggle("dark", dark);
@@ -971,13 +960,11 @@ function actions(row) {
 function details(row) {
   const info = $id("info");
   info.replaceChildren();
-  if (!row.deleted && !row.local && ["Member", "Membership", "Donation"].includes(row.kind)) {
-    const key = row.kind === "Donation" ? "donor" : "member";
-    const id = key === "donor" ? donorId(row) : row.member || row.id;
-    addPaymentShortcut(info, paymentDue(official, key, id), key);
-  }
+  if (!row.deleted && !row.local && ["Member", "Membership"].includes(row.kind))
+    addMemberPayment(info, paymentDue(official, row.member || row.id));
   for (const [key, value] of Object.entries(row)) {
     if (
+      (row.kind === "Donation" && ["pledge", "pledgeId", "pending"].includes(key)) ||
       ["payerIds", "receipt", "bill", "history", "local", "failed", "deleted"].includes(
         key,
       ) ||
@@ -986,7 +973,6 @@ function details(row) {
       continue;
     const text = [
       "amount",
-      "pledge",
       "paid",
       "fee",
       "pending",
@@ -1062,14 +1048,12 @@ function renderPeople() {
     list.replaceChildren();
     $id("member-title").textContent = tr("Donors");
     const query = field.value.trim().toLowerCase();
-    for (const donor of report.donorRows) {
-      const status = !donor.paid ? "Unpaid" : donor.pending ? "Partially Paid" : "Fully Paid";
+    for (const donor of report.receivedDonors) {
       const name = donor.anonymous ? tr("Anonymous") : donor.label;
       if (!(name + " " + donor.id).toLowerCase().includes(query)) continue;
       const article = node("article");
-      article.append(profileName(donor, "donor"), " · " + tr(status),
-        node("p", tr("Paid") + " " + money(donor.paid) + " · " + tr("Pending") + " " + money(donor.pending)));
-      addPaymentShortcut(article, donor, "donor");
+      article.append(profileName(donor, "donor"),
+        node("p", tr("Received") + " " + money(donor.paid)));
       list.append(article);
     }
     if (!list.childElementCount) list.append(node("p", tr("No matches")));
@@ -1111,7 +1095,7 @@ function renderPeople() {
       badge(m),
     );
     if (!m.implicit) article.append(actions(m.origin || m));
-    if (m.pending) addPaymentShortcut(article, m, "member");
+    if (m.pending) addMemberPayment(article, m);
     else if (allowedSync("add"))
       article.append(button("Add installment", () => edit("Membership", null, m.id)));
     for (const payment of m.history)
@@ -1177,6 +1161,7 @@ function renderHistory() {
   const list = $id("list");
   list.replaceChildren();
   rows = rows.filter((r) => {
+    if (!local && r.kind === "Donation" && !r.amount) return false;
     if (val("kind") && r.kind !== val("kind") && !r.parent) return false;
     if (val("status") && statusOf(r) !== val("status")) return false;
     if (
@@ -1208,7 +1193,7 @@ function renderHistory() {
   historyToggle.textContent = tr(expanded ? "Show less" : "View all");
   const report = local ? projected : official;
   const people = new Map(report.people.map((m) => [m.id, m]));
-  const donors = new Map(report.donorRows.map((d) => [d.id, d]));
+  const donors = new Map(report.receivedDonors.map((d) => [d.id, d]));
   (expanded ? rows : rows.slice(0, 5)).forEach((row) => {
     const article = node("article"),
       head = node("div");
@@ -1248,12 +1233,6 @@ function renderHistory() {
           .join(" · "),
       ),
     );
-    if (row.pledge) {
-      const pledge = (local ? projected : official).promises.find((p) => p.id === row.id);
-      if (pledge) article.append(node("strong", tr("Promised") + " " + money(pledge.pledge) +
-        " · " + tr("Received") + " " + money(pledge.paid) + " · " + tr("Pending") + " " + money(pledge.pending)));
-    }
-    if (row.pledgeId) article.append(node("small", (isAssamese() ? "প্ৰতিশ্ৰুতিৰ কিস্তি " : "Payment for pledge ") + row.pledgeId.slice(-6)));
     if (expenseText(row)) article.append(node("strong", expenseText(row)));
     if (row.kind === "Income")
       article.append(
@@ -1282,8 +1261,8 @@ function renderHistory() {
       badge(row),
       actions(row.parent ? s.ledger.find((r) => r.id === row.parent) : row),
     );
-    if (!row.deleted && !local)
-      addPaymentShortcut(article, donor || member, donor ? "donor" : "member", false, false);
+    if (!row.deleted && !local && member && !donor)
+      addMemberPayment(article, member, false, false);
     const toggle = article.querySelector("summary");
     toggle.setAttribute("aria-label", tr("Actions ▾") + " · " + label);
     toggle.title = tr("Actions ▾");
@@ -1628,7 +1607,7 @@ function edit(kind, row = null, memberId = "", due = null) {
   const willSync = active() && !isLocal;
   const formToken = token;
   const initial = row || {};
-  const pledgeId = initial.pledgeId || (kind === "Donation" ? due?.id : "");
+  const pledgeId = initial.pledgeId;
   const account = willSync ? official : projected;
   const parent = account.promises.find((p) => p.id === pledgeId);
   const linked = account.promises.find((p) => p.id === initial.id);
@@ -1749,7 +1728,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       field("phone", "Phone number", "tel");
       field("village", "Address or village");
     } else if (kind === "Donation" && parent) {
-      fields.append(node("strong", parent.label + " · " + money(parent.pending) + (isAssamese() ? " বাকী" : " pending")));
+      fields.append(node("strong", parent.label));
       field("collector", "Collected by");
     } else if (kind === "Donation") {
       const anon = /** @type {HTMLInputElement} */ (
@@ -1760,6 +1739,10 @@ function edit(kind, row = null, memberId = "", due = null) {
         field("phone", "Phone number", "tel"),
         field("village", "Address or village"),
       ];
+      if (initial.pledge) {
+        anon.disabled = true;
+        personal[0].required = true;
+      }
       anon.onchange = () =>
         personal.forEach((el) => {
           el.disabled = anon.checked;
@@ -1822,40 +1805,10 @@ function edit(kind, row = null, memberId = "", due = null) {
         );
         file.accept = "image/jpeg,image/png,image/webp";
       }
-      if (kind === "Donation" && !parent) {
-        const pledge = /** @type {HTMLInputElement} */ (field(
-          "pledge", "Total promised (₹)", "number", !!alreadyPaid,
-          initial.pledge ? initial.pledge / 100 : "",
-        ));
-        pledge.placeholder = tr("Optional for paid donations");
-        pledge.inputMode = "decimal";
-        pledge.step = "0.01";
-        pledge.min = "0.01";
-        pledge.max = "100000000";
-        const hint = node("p");
-        hint.className = "pledge-note";
-        hint.setAttribute("aria-live", "polite");
-        fields.append(hint);
-        const anon = /** @type {HTMLInputElement} */ (fields.querySelector('[name="anonymous"]'));
-        const name = /** @type {HTMLInputElement} */ (fields.querySelector('[name="label"]'));
-        const update = () => {
-          const promised = Math.round(Number(pledge.value) * 100);
-          const left = promised - alreadyPaid - Math.round(Number(amount.value) * 100);
-          amount.min = promised ? "0" : "0.01";
-          anon.disabled = !!promised || !!alreadyPaid;
-          pledge.disabled = anon.checked;
-          name.required = !!promised;
-          name.setCustomValidity(promised && (!name.value.trim() || name.value.trim().toLowerCase() === "anonymous")
-            ? tr("Enter the donor’s name for a pledge.") : "");
-          pledge.setCustomValidity(promised && left < 0 ? tr("The promised total must cover all payments.") : "");
-          hint.hidden = anon.checked;
-          hint.textContent = promised
-            ? (alreadyPaid ? money(alreadyPaid) + (isAssamese() ? " পৰৱৰ্তী কিস্তিত · " : " in later payments · ") : "") +
-              (left < 0 ? tr("Payments exceed the promised total.") : tr("Pending") + " " + money(left) + (left ? (isAssamese() ? " · ছিংকৰ পিছত দাতাৰ নাম আৰু বাকী ধন সকলোৱে দেখিব।" : " · The donor name and balance will be public after sync.") : ""))
-            : tr("For a pending donation, enter the donor’s name and total promised. Enter 0 received if unpaid.");
-        };
-        for (const input of [amount, pledge, anon, name]) input.addEventListener("input", update);
-        update();
+      // Keep historical links intact when editing an existing donation.
+      if (kind === "Donation" && initial.pledge) {
+        amount.min = initial.amount ? "0.01" : "0";
+        amount.max = String((initial.pledge - alreadyPaid) / 100);
       }
       field(
         "date",
@@ -1918,7 +1871,7 @@ function edit(kind, row = null, memberId = "", due = null) {
     if (kind === "Membership" && !item.member)
       item.newMember = original?.newMember || uid();
     if (item.amount) item.amount = Math.round(Number(item.amount) * 100);
-    if (item.pledge) item.pledge = Math.round(Number(item.pledge) * 100);
+    if (kind === "Donation" && initial.pledge) item.pledge = initial.pledge;
     if (parent) {
       item.pledgeId = parent.id;
       item.label = parent.label;
@@ -1948,7 +1901,7 @@ function edit(kind, row = null, memberId = "", due = null) {
       if (willSync && (!active() || formToken !== token))
         throw Error("Sync expired. Reopen this form to save locally.");
       if (due) {
-        const current = paymentDue(willSync ? official : projected, kind === "Membership" ? "member" : "donor", due.id);
+        const current = paymentDue(willSync ? official : projected, due.id);
         if (current?.pending !== due.pending || current.label !== due.label)
           throw Error("Entry changed on another device. Refresh and review.");
       }
@@ -2003,7 +1956,7 @@ $id("drafts").onclick = () => {
   render();
 };
 $id("refresh").onclick = refresh;
-for (const key of ["pdf", "detailed-pdf", "local-pdf", "private-pdf", "member-pending-pdf", "all-members-pdf", "donor-pending-pdf", "donor-received-pdf"]) {
+for (const key of ["pdf", "detailed-pdf", "local-pdf", "private-pdf", "member-pending-pdf", "all-members-pdf", "donor-received-pdf"]) {
   $id(key).onclick = async () => {
     const trigger = $id(key);
     trigger.disabled = true;
