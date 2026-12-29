@@ -996,7 +996,15 @@ header button { white-space: nowrap; }
 .roster-totals strong.wide { font-size: 13px; }
 .dark .roster-totals button { background: #25473a; color: var(--green); }
 .dark .roster-totals button:last-child { background: #352c49; color: var(--purple); }
-.expense-edit { width: 100%; margin-top: 12px; }
+.expense-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.expense-edit { min-height: 44px; padding: 8px 14px; }
 
 #activity-list .remove-activity { color: #a23624; }
 .dark #activity-list .remove-activity { color: var(--coral); }

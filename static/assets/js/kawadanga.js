@@ -475,7 +475,10 @@ function renderExpenseProfile(body, entry, draft) {
   if (draft) body.append(node("p", tr("Unofficial local preview")));
   const amount = node("strong", money(entry.amount));
   amount.className = "expense-amount";
-  body.append(amount);
+  const actions = node("div");
+  actions.className = "expense-actions";
+  actions.append(amount);
+  body.append(actions);
   for (const [title, value] of [
     ["Assamese title", !isAssamese() && entry.titleAs],
     ["English title", isAssamese() && entry.titleEn],
@@ -502,14 +505,14 @@ function renderExpenseProfile(body, entry, draft) {
   appendReceipt(body, entry);
   if (!canManageRecords() || !allowedSync("edit")) return true;
   const editExpense = button("Edit Expense", () => {
-    if (!canManageRecords()) return;
+    if (busy || !canManageRecords() || !allowedSync("edit")) return;
     const current = entry.local ? entry : official.expenses.find(row => row.id === entry.id);
     if (!current) return;
     $id("profile").close();
     edit("Expense", current);
   });
   editExpense.className = "primary expense-edit";
-  body.append(editExpense);
+  actions.append(editExpense);
   return true;
 }
 
