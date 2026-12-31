@@ -62,6 +62,24 @@ def database():
         raise Problem("Invalid database configuration", 503) from None
 
 
+def site_availability(write=False):
+    try:
+        with db.transaction(database(), write) as c:
+            if write:
+                kawadanga.set_site_enabled(c, request.get_json().get("enabled"))
+            result = jsonify(enabled=kawadanga.site_enabled(c))
+    except Problem as exc:
+        return issue(exc)
+    except sa.exc.SQLAlchemyError as exc:
+        return unavailable(exc)
+    result.headers["Cache-Control"] = "no-store"
+    return result
+
+
+def require_enabled(c):
+    require(kawadanga.site_enabled(c), "Kawadanga Jalsa is disabled.", 403)
+
+
 @bp.after_request
 def protect(response):
     response.headers.update(
@@ -113,6 +131,7 @@ def authenticate():
         "jalsa.describe_expense",
         "jalsa.cashbook_history",
         "jalsa.sync_admin",
+        "jalsa.cashbook_reset",
         "jalsa.cashbook_activity",
         "jalsa.delete_activity",
         "jalsa.authorize_activity",
@@ -177,6 +196,10 @@ def access(c, e):
 
 @bp.get("")
 def dashboard():
+    if current_app.config.get("JALSA_DATABASE_URL") or os.getenv("JALSA_DATABASE_URL"):
+        with db.transaction(database()) as c:
+            if not kawadanga.site_enabled(c):
+                return "Kawadanga Jalsa is temporarily unavailable.", 404
     return render_template(
         "jalsa/dashboard.html",
         categories=kawadanga.CATEGORIES,
@@ -740,6 +763,7 @@ def report_user():
 
 def report_access(c, *, writing=False):
     """A dashboard PIN never grants access to the separate committee workspace."""
+    require_enabled(c)
     access = session.get("kawadanga_access") or []
     if (
         len(access) == 4
@@ -791,6 +815,7 @@ def report_feed():
 @bp.get("/receipt/<key>")
 def report_receipt(key):
     with db.transaction(database()) as c:
+        require_enabled(c)
         expense_id = request.args.get("expense")
         if expense_id is not None:
             # Only the current bill of a published expense is public.
@@ -841,6 +866,7 @@ def authorize_report():
     # Single-draft approvals keep their shorter window.
     expiry = int(time.time()) + (15 * 60 if publish_id else 60 * 60)
     with db.transaction(database(), True) as c:
+        require_enabled(c)
         data = ps.state(c)
         if data:
             agent = next(
@@ -943,7 +969,35 @@ def sync_admin():
         if writing:
             ps.manage(c, owner, g.b)
             return {"ok": True}
-        return jsonify(ps.review(c))
+        event = db.one(c, db.events, id=kawadanga.EVENT)
+        marker = ((event or {}).get("last") or {}).get("cashbookReset")
+        undo = bool(marker and marker["revision"] == event["revision"])
+        return jsonify(**ps.review(c), canUndoReset=undo)
+
+
+@bp.post("/cashbook-reset")
+def cashbook_reset():
+    action = g.b.get("confirmation")
+    require(action in ("RESET", "RESTORE"), "Confirmation required.")
+    # An unlocked history panel alone must never authorise a reset.
+    with db.transaction(database(), True) as c:
+        owner = require_activity(c)
+        require(owner["id"] == ps.OWNER and "sessionId" in owner, "Owner only.", 403)
+        expected = os.getenv("KAWADANGA_ACTIVITY_HASH", "")
+        require(expected.startswith("scrypt:"), "Special password is not configured.", 503)
+        accepted = kawadanga.authorize(
+            c, "reset:owner", g.b.get("password"), expected, activity=True
+        )
+        if accepted:
+            undo = action == "RESTORE"
+            count = kawadanga.reset_book(c, g.b.get("revision"), undo)
+            ps.audit(c, owner, "Reset undone" if undo else "Cashbook reset", count=count)
+            result = kawadanga.feed(c, report_access(c)[0], owner)
+        else:
+            ps.audit(c, owner, "Failed password")
+    # Keep failed attempts committed for the rate limiter.
+    require(accepted, "Incorrect special password.", 403)
+    return jsonify(result)
 
 
 @bp.post("/expense-description")

@@ -187,6 +187,7 @@ body:is(.file-home, .wd-directory-page) #main .wp-tiles svg {
 }
 
 .wp-task-links { align-items: center; }
+.wp-task-links a.wp-jalsa[hidden] { display: none; }
 .wp-task-links a.wp-jalsa {
   display: inline-flex;
   align-items: center;

@@ -18,6 +18,18 @@
     "Name already in use.":"এই নাম ইতিমধ্যে ব্যৱহাৰ হৈছে।","Label":"নাম","Kind":"প্ৰকাৰ","Method":"পৰিশোধৰ পদ্ধতি",
     "Waived":"ৰেহাই","Pledge":"প্ৰতিশ্ৰুত ধন","Name":"নাম","Id":"আইডি","Date":"তাৰিখ","Reason":"কাৰণ"
   });
+  Object.assign(assameseLabels, {
+    "Reset all data":"সকলো হিচাপ ৰিছেট কৰক",
+    "Undo reset":"পুৰণি হিচাপ ঘূৰাই আনক",
+    "Cashbook reset":"হিচাপ ৰিছেট কৰা হ’ল",
+    "Reset undone":"পুৰণি হিচাপ ঘূৰাই অনা হ’ল",
+    "Archive all synced members, donations, payments and expenses. Totals will start at zero. Undo is available only until the next entry.":"ছিংক কৰা সকলো সদস্য, অনুদান, পৰিশোধ আৰু খৰচ সংৰক্ষণ কৰি হিচাপ শূন্যৰ পৰা আৰম্ভ কৰা হ’ব। নতুন তথ্য যোগ কৰাৰ আগলৈকেহে পুৰণি হিচাপ ঘূৰাই আনিব পাৰিব।",
+    "Restore the last archived report?":"শেষৰ সংৰক্ষিত হিচাপ ঘূৰাই আনিবনে?",
+    "Users, history and local drafts are kept.":"ব্যৱহাৰকাৰী, ইতিহাস আৰু স্থানীয় খচৰা সুৰক্ষিত থাকিব।",
+    "Type to confirm":"নিশ্চিত কৰিবলৈ লিখক",
+    "Refresh and review the current report.":"প্ৰতিবেদন পুনৰ লোড কৰি হিচাপ পৰীক্ষা কৰক।",
+    "Review local drafts first.":"প্ৰথমে স্থানীয় খচৰাবোৰ পৰীক্ষা কৰক।"
+  });
   const panel = $id("access-panel"), recovery = $id("recovery");
   const tabs = ["Activity history","Authorised users","Sync sessions","Security alerts","Backup & restore"];
   const rights = {add:"Add", edit:"Edit", delete:"Delete", refund:"Refund", waive:"Waive fee"};
@@ -171,6 +183,63 @@
     if(e.status) card.append(button("View changes",()=>select(0,e.uid,e.sessionId)));
     return card;
   }
+  function resetControls(host) {
+    const undo = data.canUndoReset;
+    if (!undo && !snapshot.entries.length) return;
+    const revision = snapshot.revision, grant = activityToken;
+    const word = undo ? "RESTORE" : "RESET";
+    const title = undo ? "Undo reset" : "Reset all data";
+    const box = node("details");
+    box.className = "cashbook-reset";
+    box.append(node("summary",tr(title)));
+    const warning = tr(undo ? "Restore the last archived report?" :
+      "Archive all synced members, donations, payments and expenses. Totals will start at zero. Undo is available only until the next entry.");
+    box.append(node("p",warning),node("p",tr("Users, history and local drafts are kept.")));
+    const form = node("form");
+    function field(label,type) {
+      const wrap=node("label",label), input=node("input");
+      input.type=type;
+      input.required=true;
+      input.autocomplete="off";
+      input.maxLength=128;
+      wrap.append(input);
+      form.append(wrap);
+      return input;
+    }
+    const password=field(tr("Special password"),"password");
+    const confirmWord=field(tr("Type to confirm")+" · "+word,"text");
+    confirmWord.pattern=word;
+    const submit=node("button",tr(title));
+    submit.type="submit";
+    const error=node("p");
+    error.setAttribute("role","alert");
+    form.append(submit,error);
+    box.append(form);
+    host.append(box);
+    box.ontoggle=()=>{if(!box.open) form.reset();};
+    form.onsubmit=async event=>{
+      event.preventDefault();
+      if (busy || saving || !active() || grant!==activityToken || confirmWord.value!==word) return;
+      if (drafts().length) { error.textContent=tr("Review local drafts first."); return; }
+      if (!confirm(warning)) return;
+      submit.disabled=true;
+      setBusy(true);
+      try {
+        const result=await request("cashbook-reset",{password:password.value,confirmation:word,revision});
+        if (grant===activityToken && active()) {
+          accept(result);
+          message(undo ? "Reset undone" : "Cashbook reset");
+        } else await refresh();
+      } catch(e) {
+        if (grant===activityToken) error.textContent=tr(e.message);
+        else message(e.message);
+      } finally {
+        form.reset();
+        submit.disabled=false;
+        setBusy(false);
+      }
+    };
+  }
   function renderPanel(){
     if(!data)return;
     const nav=group("row"), actions=group("row"), list=group("list");
@@ -182,7 +251,7 @@
     });
     recovery.hidden=tab!==4;
     panel.replaceChildren(nav,actions,note,list);
-    if(tab===4){if(!deletedOnly()) $id("activity-deleted").click();return;}
+    if(tab===4){resetControls(list);if(!deletedOnly()) $id("activity-deleted").click();return;}
     actions.append(button("Refresh ↻",refreshPanel),button("Lock",lockActivity));
     if(tab===1){users(list);return;}
     const rows=tab===2?data.sessions:data.events.filter(e=>

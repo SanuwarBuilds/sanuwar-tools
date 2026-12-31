@@ -113,6 +113,10 @@ async function request(path, body) {
   });
   const data = await res.json();
   if (!res.ok) {
+    if (res.status === 403 && data.error === "Kawadanga Jalsa is disabled.") {
+      location.replace("/");
+      throw Error(data.error);
+    }
     if (res.status === 403 && (path.startsWith("cashbook-") || body?.change?.op === "restore")) lockActivity();
     else if ([401, 403].includes(res.status) && path === "report-sync" &&
              data.error !== "Incorrect activity password." && data.error !== "Permission denied.") off();

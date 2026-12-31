@@ -85,6 +85,56 @@ class AccessTest(unittest.TestCase):
         change.update(extra)
         return self.send(ctx, "report-sync", {"change": change}, status)
 
+    def test_owner_reset_requires_fresh_password_and_is_reversible(self):
+        item = {"id": db.ident(), "kind": "Member", "label": "Test"}
+        original = self.write(self.owner, item)
+        payload = dict(confirmation="RESET", revision=original["revision"], password="dummy secret")
+        path = "cashbook-reset"
+        self.send(self.login("345677"), path, payload, 403)
+        self.send(self.login("123455"), path, payload, 403)
+        self.send(self.owner, path, dict(payload, password="wrong"), 403)
+        self.send(self.owner, path, dict(payload, confirmation=""), 400)
+        self.send(self.owner, path, dict(payload, revision=0), 409)
+        self.assertEqual(self.send(self.owner, "report-feed")["entries"], original["entries"])
+        empty = self.send(self.owner, path, payload)
+        self.assertEqual(empty["entries"], [])
+        self.assertTrue(self.review()["canUndoReset"])
+        self.send(self.owner, path, payload, 409)
+        self.write(self.owner, item, original["revision"], 409)
+        undo = dict(payload, confirmation="RESTORE", revision=empty["revision"])
+        restored = self.send(self.owner, path, undo)
+        self.assertEqual(restored["entries"], original["entries"])
+        self.assertFalse(self.review()["canUndoReset"])
+        self.send(self.owner, path, dict(payload, revision=restored["revision"]))
+        new = self.write(self.owner, dict(item, id=db.ident(), label="New"))
+        self.send(self.owner, path, dict(undo, revision=new["revision"]), 409)
+        self.assertEqual(self.send(self.owner, "report-feed")["entries"], new["entries"])
+
+    def test_site_switch_blocks_dashboard_and_writes_without_changing_records(self):
+        admin = app.test_client()
+        url = "/api/admin/jalsa-availability"
+        headers = {"X-CSRF-Token": "dummy"}
+        with admin.session_transaction() as session:
+            session["csrf_token"] = "dummy"
+        def switch(value):
+            return admin.post(url, json={"enabled": value}, headers=headers)
+        self.assertEqual(switch(False).status_code, 401)
+        with admin.session_transaction() as session:
+            session["admin_logged_in"] = True
+        self.assertEqual(admin.post(url, json={"enabled": False}).status_code, 403)
+        self.assertEqual(switch("false").status_code, 400)
+        item = {"id": db.ident(), "kind": "Member", "label": "Test"}
+        original = self.write(self.owner, item)
+        self.assertTrue(admin.get("/api/jalsa-availability").json["enabled"])
+        self.assertFalse(switch(False).json["enabled"])
+        self.assertEqual(admin.get(ROOT.rstrip("/")).status_code, 404)
+        self.send(self.owner, "report-feed", status=403)
+        self.write(self.owner, item, 1, 403)
+        self.login("123455", 403)
+        self.assertTrue(switch(True).json["enabled"])
+        self.assertEqual(admin.get(ROOT.rstrip("/")).status_code, 200)
+        self.assertEqual(self.send(self.owner, "report-feed")["entries"], original["entries"])
+
     def test_revoke_reset_permissions(self):
         self.assertFalse(self.send(self.old, "report-feed")["role"])
         self.assertNotEqual(self.send(self.owner, "report-feed")["role"], "Super Admin")

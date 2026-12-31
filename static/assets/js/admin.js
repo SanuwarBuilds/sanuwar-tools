@@ -242,6 +242,39 @@
       toast("Sign out failed. Try again.");
     }
   });
+  function jalsaCard() {
+    const status = el("p", {role:"status"}, "Checking availability…");
+    const toggle = el("button", {type:"button", class:"button button-light"}, "Loading…");
+    toggle.disabled = true;
+    let enabled;
+    function show(result) {
+      enabled = result.enabled;
+      status.textContent = enabled ? "Enabled · Dashboard and sync available" : "Disabled · Dashboard and sync paused";
+      toggle.textContent = enabled ? "Disable Kawadanga Jalsa" : "Enable Kawadanga Jalsa";
+      toggle.disabled = false;
+    }
+    async function load() {
+      toggle.disabled = true;
+      try { show(await api("/api/jalsa-availability")); }
+      catch {
+        enabled = undefined;
+        status.textContent = "Could not check availability.";
+        toggle.textContent = "Retry";
+        toggle.disabled = false;
+      }
+    }
+    toggle.onclick = async () => {
+      if (enabled === undefined) return load();
+      if (enabled && !confirm("Hide Kawadanga Jalsa and pause dashboard access and sync for everyone? Saved records will be kept.")) return;
+      toggle.disabled = true;
+      try {
+        show(await mutate("/api/admin/jalsa-availability", "POST", {enabled: !enabled}));
+      } catch (error) { toast(error.message); await load(); }
+    };
+    load();
+    return card("Kawadanga Jalsa", el("div", {}, status, toggle), "Controls the homepage link and public dashboard. Saved records are kept.");
+  }
+
   function dashboard() {
     const stats = [
       [
@@ -378,6 +411,7 @@
         ),
       ),
       el("div", { class: "dashboard-columns" }, recentCard, quick),
+      jalsaCard(),
       card("Visitor analytics", el("div",{},el("p",{},"See visitors, page views and popular downloads in your private traffic report."),el("button",{class:"button button-light",onclick:()=>navigate("analytics")},"Open visitor analytics"))),
       card("A little workspace care", health),
     );

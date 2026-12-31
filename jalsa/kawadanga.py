@@ -698,3 +698,62 @@ def notify_report(c, revision):
             "Jalsa broadcast failed, using polling (SQLSTATE %s)",
             getattr(error.orig, "sqlstate", None),
         )
+
+
+# Separate from personal PINs and the committee workspace. Missing means enabled
+# for installations that predate the site switch.
+SITE_SWITCH = "kawadanga-site"
+
+
+def site_enabled(c):
+    row = db.one(c, db.security, id=SITE_SWITCH)
+    return row is None or row["digest"] == "enabled"
+
+
+def set_site_enabled(c, enabled):
+    require(type(enabled) is bool)
+    if enabled == site_enabled(c):
+        return
+    setting = db.one(c, db.security, id=SITE_SWITCH)
+    values = dict(digest="enabled" if enabled else "disabled",
+                  revision=setting["revision"] + 1 if setting else 1)
+    if setting:
+        c.execute(db.security.update().filter_by(id=SITE_SWITCH).values(**values))
+    else:
+        c.execute(db.security.insert().values(id=SITE_SWITCH, **values))
+
+
+def reset_book(c, revision, undo):
+    """Archive a single cashbook under the global write lock. Never purge rows."""
+    event = db.one(c, db.events, id=EVENT)
+    require(event and type(revision) is int and revision == event["revision"],
+            "Refresh and review the current report.", 409)
+    last = dict(event["last"] or {})
+    marker = last.get("cashbookReset")
+    rows = db.records
+    scope = rows.c.event == EVENT
+    active = sa.and_(scope, rows.c.status.in_(["Published", "Reversed"]))
+    if undo:
+        require(marker and marker["revision"] == revision and
+                not c.execute(sa.select(rows.c.id).where(active).limit(1)).first(),
+                "Restore requires an unchanged empty report.", 409)
+        batch = revision
+    else:
+        require(c.execute(sa.select(rows.c.id).where(scope, rows.c.status == "Published")
+                          .limit(1)).first(), "No entries to reset.", 409)
+        batch = revision + 1
+    count = 0
+    for status in ("Published", "Reversed"):
+        archived = f"Archived:{batch}:{status}"
+        before, after = (archived, status) if undo else (status, archived)
+        count += c.execute(rows.update().where(scope, rows.c.status == before)
+                           .values(status=after)).rowcount
+    if undo:
+        require(count == marker["count"], "Archive incomplete.", 409)
+        del last["cashbookReset"]
+    else:
+        last["cashbookReset"] = {"revision": batch, "count": count}
+    c.execute(db.events.update().filter_by(id=EVENT).values(revision=revision + 1, last=last))
+    if c.dialect.name == "postgresql":
+        notify_report(c, revision + 1)
+    return count

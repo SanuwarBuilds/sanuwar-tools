@@ -1,6 +1,10 @@
 "use strict";
 (async () => {
   const { $, el, api, image, external, empty, tabs, open, toast } = ST;
+  const jalsa = $(".wp-jalsa");
+  if (jalsa) api("/api/jalsa-availability").then(({enabled}) => {
+    jalsa.hidden = !enabled;
+  }).catch(() => { jalsa.hidden = true; });
   let tools = [], selected = "All", categoryOrder = [];
   const grid = $("#tools-grid");
   const categorySelect = $("#category-select");

@@ -23,7 +23,7 @@ import seo
 from tool_guides import API_STUDIO_HELP, GUIDES, STUDY_TOOL_HELP
 import monetization
 import user_auth
-from jalsa.web import bp as jalsa_blueprint
+from jalsa.web import bp as jalsa_blueprint, site_availability
 from student_maths import MATHS_PATH, PAPER_URL, PRACTICE, QUESTIONS
 import visitor_analytics
 from cover_images import thumbnail_receipt
@@ -902,6 +902,17 @@ def admin_login():
 @login_required
 def admin():
     return render_template("admin.html")
+
+@app.get("/api/jalsa-availability")
+def jalsa_availability():
+    return site_availability()
+
+
+@app.post("/api/admin/jalsa-availability")
+@login_required
+def admin_jalsa_availability():
+    return site_availability(write=True)
+
 
 @app.route("/admin/logout", methods=["POST"])
 def admin_logout():
